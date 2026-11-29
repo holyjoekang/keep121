@@ -66,10 +66,10 @@
     const chapters = $$('#hvChapters button'), fills = chapters.map(b => $('i b', b));
     const playBtn = $('#hvPlay'), caption = $('#hvCaption');
     const CAPTIONS = [
-      '09:10 · 호이안 — 정차지 점호, 명찰 탭으로 26명 28초',
-      '14:20 · 휴게소 — 버스 출발 3분 안에, 타지 않은 한 명을 알아챕니다',
-      '14:23 · Keep Tag가 위치를 알려주고, 가이드가 직접 확인합니다',
-      '18:42 · 가족에게는 “호텔 도착, 가이드 확인됨” 한 줄',
+      '점호 예시 · 참가자는 설치 없이, 인솔자가 직접 확인합니다',
+      '출발 보류 예시 · 미확인 1명, 연락과 현장 확인이 먼저입니다',
+      '선택형 위치 링크 · 거리 등급은 집합 전 참고 정보입니다',
+      '보호자 알림 예시 · 직접 확인한 사실만 전달하는 2027 고도화 계획',
     ].map(s => tx(s));
     const DUR = [5200, 6000, 6000, 5600];
 
@@ -79,7 +79,7 @@
       const a = i * 2.39996, r = 18 + Math.sqrt(i / 26) * 46;
       const c = svgEl('circle', { cx: (120 + Math.cos(a) * r).toFixed(1), cy: (120 + Math.sin(a) * r).toFixed(1), r: 4.5 });
       c.style.animationDelay = (0.3 + i * 0.06) + 's';
-      dotsG.appendChild(c);
+      if (dotsG) dotsG.appendChild(c);
     }
     const counter = $('.hv-count', root);
     function countUp() {

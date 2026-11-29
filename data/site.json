@@ -46,7 +46,7 @@
     "label": "파일럿 문의"
   },
   "footer": {
-    "tagHtml": "<span lang=\"en\">Every one, kept.</span> 사람도 물건도, 빠짐없이.",
+    "tagHtml": "<span lang=\"en\">Every one, kept.</span> 한 사람도 빠짐없이, 확인하고 출발합니다.",
     "columns": [
       {
         "title": "Service",
@@ -65,7 +65,7 @@
           },
           {
             "href": "guide/",
-            "label": "Keep121 Guide 앱 (MVP)"
+            "label": "Guide 공개 체험"
           },
           {
             "href": "keeptrip.html",
@@ -161,7 +161,7 @@
         ]
       }
     ],
-    "disclaimer": "Keep121은 국내 단체이동의 인원 확인 보조 서비스로 안전·구조를 보장하지 않습니다. 본 사이트는 2026년 11월 국내 사업 전환 계획을 반영합니다. 인터뷰·실증은 예정 단계이며 확정 계약이나 실측 성과가 아닙니다. 시장·재무·가격·KPI는 별도 검증 전까지 가설 또는 목표입니다. 개인정보·위치정보·미성년자 보호 요건은 실제 도입 전에 검토합니다.",
+    "disclaimer": "Keep121은 인솔자용 단체 이동 확인 보조 서비스이며 안전·구조를 보장하지 않습니다. 2026년 11월 1R 사업계획서 기준으로 MVP 제작·파일럿 예정·확장 계획을 구분합니다. 가격은 제안 기준, 시장·매출·시뮬레이션 수치는 추정 또는 목표이며 실제 성과가 아닙니다.",
     "copy": "© 2026 Keep121. All rights reserved.",
     "creditHtml": "사진: <a href=\"https://unsplash.com\" target=\"_blank\" rel=\"noopener\">Unsplash</a> (Unsplash License) · 인물·장소 사진은 분위기를 위한 이미지이며 실제 고객·현장이 아닙니다."
   },
@@ -194,8 +194,7 @@
     {
       "id": "b2b",
       "file": "b2b.html",
-      "name": "B2B 확장 전략",
-      "script": "assets/js/b2b.js?v=202611122347"
+      "name": "B2B 확장 전략"
     },
     {
       "id": "proposals",
@@ -260,7 +259,7 @@
         },
         {
           "href": "guide/",
-          "label": "Keep121 Guide 앱 (MVP)"
+          "label": "Guide 공개 체험"
         },
         {
           "href": "keeptrip.html",
