@@ -47,7 +47,13 @@ async function renderFav(){
 }
 // Daily feature uses Korea Standard Time. The opening joke advances on every page visit.
 const kstDay=()=>Math.floor((Date.now()+9*3600000)/86400000);
-const dailyIndex=day=>((day%J.length)+J.length)%J.length;
+const dailyIndex=day=>{
+  const date=new Date(day*86400000).toISOString().slice(0,10);
+  const featured=J.findIndex(j=>j.featureDate===date);
+  if(featured>=0)return featured;
+  const fallback=J.map((j,i)=>({j,i})).filter(({j})=>!j.featureDate);
+  return fallback[((day%fallback.length)+fallback.length)%fallback.length].i;
+};
 let displayedDay=null, visitJoke=null;
 function dailyRefresh(){
   const day=kstDay();
