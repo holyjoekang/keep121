@@ -5,3 +5,6 @@
 2. Add only public URL and publishable/anon key to `keeptrend/ranking-config.js`. No service-role key. Anonymous identity per browser, one submission per weekly round. Public nickname and score only, tied scores share rank. SQL scores submitted answers on server. Because the public practice bank contains answers and anonymous identities can be reset, this is a casual learning leaderboard, not a secure competition; no prizes. Moderation and deletion flows are future work.
 3. Test sign-in, duplicate submissions, two separate browsers, cross-user rank, weekly rollover and mobile screen.
 4. Weekly question revisions require coordinated frontend bank and SQL seed versioning; current schedule only rotates the fixed bank and refreshes related reading. New editorial questions require fact checking. Source links are relevant readings, not all direct item-level citations.
+
+## Weekly editorial news quiz
+`keeptrend/weekly-special.json` is the separate non-ranked news quiz. Each weekly editorial set must contain 5 sourced, objectively keyed questions from the last seven days; date and source link preserved. Weekly challenge remains a separate fixed bank to avoid ranking inconsistencies. The latest quiz may be refreshed by scheduled editorial automation, not the RSS workflow. If no current set is available, the UI labels the previous set as such.
