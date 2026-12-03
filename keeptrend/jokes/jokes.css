@@ -50,3 +50,5 @@
   header .nav{gap:6px}
 }
 @media(prefers-reduced-motion:reduce){.jcard-art.is-revealed{animation:none}}
+
+.jcuration{color:var(--muted);font-size:13px}.jcuration summary{cursor:pointer;font-weight:750;color:var(--ink)}.jcuration li{margin:12px 0}.jcuration a{text-decoration:underline;text-underline-offset:3px}.jarchive-note{font-size:13px;color:var(--muted);padding-top:18px;border-top:1px solid var(--line)}
