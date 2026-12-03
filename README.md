@@ -65,3 +65,7 @@ python -m http.server 5173
 Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않습니다. 시장·재무 수치는 가정이며, 시뮬레이션 수치는 “추정”, 파일럿 결과는 “실측”, 파일럿 목표는 “목표”로 구분해 표기합니다.
 
 <!-- pages rebuild 2026-11-18 -->
+
+## 2026-12-03 KeepTrend
+
+- [KeepTrend](https://keep121.co.kr/keeptrend/) — 세대별 트렌드 학습 퀴즈 자매 서비스. [설계 및 변경 기록](docs/keeptrend-v1.md)

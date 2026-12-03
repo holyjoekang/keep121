@@ -39,6 +39,10 @@
     {
       "href": "modoo.html",
       "label": "모두의 창업"
+    },
+    {
+      "href": "keeptrend/",
+      "label": "KeepTrend (트렌드 퀴즈)"
     }
   ],
   "cta": {
@@ -70,6 +74,10 @@
           {
             "href": "keeptrip.html",
             "label": "KeepTrip (자매 앱)"
+          },
+          {
+            "href": "keeptrend/",
+            "label": "KeepTrend (트렌드 퀴즈)"
           }
         ]
       },
@@ -264,6 +272,10 @@
         {
           "href": "keeptrip.html",
           "label": "KeepTrip (자매 앱)"
+        },
+        {
+          "href": "keeptrend/",
+          "label": "KeepTrend (트렌드 퀴즈)"
         }
       ]
     },
