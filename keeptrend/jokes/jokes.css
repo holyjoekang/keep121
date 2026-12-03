@@ -1,1 +1,52 @@
 .jhero{margin-top:25px;border-radius:25px;background:#23306b;color:white;padding:45px 32px;background-image:radial-gradient(circle at 85% 15%,#e6a34766,transparent 45%)}.jhero .eyebrow{color:#f2a541}.jhero h1{font-size:clamp(40px,7vw,70px);line-height:1.12;margin:15px 0;letter-spacing:-.065em}.jhero p{color:#e1e7f7}.jstats{display:flex;gap:10px;flex-wrap:wrap}.jstats b{background:#ffffff20;padding:8px 12px;border-radius:18px;font-size:13px}.jcard{background:#fff;border:1px solid #e3e2da;border-radius:22px;padding:clamp(20px,4vw,38px);box-shadow:0 10px 30px #23306b0a}.jcard h3{font-size:clamp(23px,4vw,35px);letter-spacing:-.05em;line-height:1.4}.janswer{padding:20px;background:#fff4dd;border-radius:12px;font-size:23px;font-weight:800;margin:16px 0;color:#633f14}.jfilters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.jfilters button[aria-pressed=true]{background:#23306b;color:white}.jtools{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0 0}.jtools button{min-height:42px}#search{width:100%;padding:13px;border:1px solid #d5d6d7;border-radius:12px;font:inherit;background:white}#library details,#favList details{border-bottom:1px solid #ddd;padding:13px 8px}#library summary,#favList summary{cursor:pointer;font-weight:700}#library p,#favList p{color:#84521e;font-weight:700}.jstatus{font-size:12px;color:#647084}
+/* KeepTrend illustrated Fun Lab — original palette and controls retained. */
+.jhero{display:grid;grid-template-columns:1.15fr 1fr;gap:32px;align-items:center;overflow:hidden}
+.jhero-copy{min-width:0}
+.jhero-art{margin:0 auto;width:min(100%,400px);transform:rotate(2deg)}
+.jhero-art img{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 14px 0 #131d4540}
+.jhero-art figcaption{text-align:center;color:#ffe0a3;font-size:13px;font-weight:750;margin-top:14px;letter-spacing:.04em}
+.jcard-layout{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:26px;align-items:center}
+.jcard-copy{min-width:0}
+.jcard h3{overflow-wrap:anywhere}
+.jcard-art{margin:0;text-align:center;align-self:center}
+.jcard-art img{width:100%;height:auto;aspect-ratio:1;display:block;object-fit:contain;border-radius:22px;background:#f7f6f1}
+.jcard-art figcaption{margin-top:10px;color:#647084;font-size:12px;font-weight:700}
+.jcard-art.is-revealed{animation:joke-pop .35s ease-out}
+.jcard-art.is-revealed figcaption{color:#84521e}
+.janswer:focus-visible{outline:3px solid #227cb8;outline-offset:4px}
+.jfilters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.jfilters .filter-all{grid-column:1/-1;justify-self:start;min-height:44px;padding:10px 23px}
+.jfilters .filter-theme{border-radius:17px;background:white;display:flex;align-items:center;gap:12px;padding:10px;text-align:left;min-width:0;font-size:15px}
+.filter-theme img{width:96px;max-width:55%;height:auto;aspect-ratio:1;border-radius:11px;object-fit:contain}
+.filter-theme span{font-weight:800;white-space:nowrap}
+.jfilters button[aria-pressed=true]{background:#23306b;color:white;border-color:#23306b}
+.jfilters button:hover{border-color:#b8894d}
+@keyframes joke-pop{from{transform:scale(.94)}to{transform:scale(1)}}
+@media(max-width:900px){.jfilters .filter-theme{gap:8px;font-size:14px}.filter-theme img{width:72px}.jhero{gap:20px}}
+@media(max-width:760px){
+  .jhero{grid-template-columns:1fr;padding:30px 24px;gap:24px;margin-top:16px}
+  .jhero-art{width:min(100%,260px);transform:rotate(2deg)}
+  .jhero h1{font-size:48px}
+  .jhero p{font-size:14px}
+  .jfilters{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .jfilters .filter-theme{font-size:14px}
+  .jcard-layout{grid-template-columns:minmax(0,1fr) 160px;gap:18px}
+  header .nav{gap:8px;flex-wrap:wrap;height:auto;min-height:62px;padding-top:10px;padding-bottom:10px}
+  header .brand{font-size:19px;letter-spacing:-1px}
+}
+@media(max-width:540px){
+  .jcard-layout{grid-template-columns:minmax(0,1fr)}
+  .jcard-art{grid-row:1;width:136px;justify-self:center}
+  .jcard-art figcaption{margin-top:6px}
+  .jcard h3{margin-top:12px}
+  .jstats{gap:6px}.jstats b{font-size:11px;padding:7px 9px}
+  .jtools button{min-height:44px}
+}
+@media(max-width:360px){
+  .filter-theme img{width:56px}
+  .jfilters .filter-theme{gap:6px;font-size:13px;padding:8px}
+  header .brand{font-size:17px}
+  header .quiet{padding:7px}
+  header .nav{gap:6px}
+}
+@media(prefers-reduced-motion:reduce){.jcard-art.is-revealed{animation:none}}
