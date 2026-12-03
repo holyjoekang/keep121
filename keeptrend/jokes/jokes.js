@@ -9,13 +9,12 @@ const jokeArt = {
   '말장난': ['wordplay', '빈 말풍선 두 개를 저글링하듯 들어 올린 장난스러운 아재'],
   '생활': ['life', '양말을 어깨에 얹고 빨래 바구니를 든 슬리퍼 차림의 아재']
 };
-const jokePhotos={'음식':[15481459,'신선한 샐러드'],'동물':[16395150,'함께 앉아 있는 개와 고양이'],'직장':[7567556,'노트북으로 자료를 살피는 사람'],'여행':[21695524,'여행지에서 사진을 찍는 모습'],'학교':[8199762,'도서관에서 공부하는 사람들'],'기술':[36169772,'전자 회로 기판'],'말장난':[4350223,'스마트폰을 보며 즐겁게 이야기하는 친구들'],'생활':[8153747,'카페에서 이야기하는 사람들']};
 function themeImage(category,small=false){
-  const [name]=jokeArt[category]||jokeArt['생활'];
-  const [id,alt]=jokePhotos[category]||jokePhotos['생활'];
-  return '<img src="https://images.pexels.com/photos/'+id+'/pexels-photo-'+id+'.jpeg?auto=compress&amp;cs=tinysrgb&amp;w='+(small?160:400)+'" width="400" height="267" loading="lazy" decoding="async" alt="'+E(alt)+'" data-fallback="images/'+name+'-400.webp" onerror="this.onerror=null;this.src=this.dataset.fallback">';
+  const [name,alt]=jokeArt[category]||jokeArt['생활'];
+  return '<img src="images/'+name+'-160.webp" srcset="images/'+name+'-160.webp 160w, images/'+name+'-400.webp 400w" sizes="'+(small?'32px':'(max-width:760px) 112px, 200px')+'" width="400" height="400" loading="lazy" decoding="async" alt="'+E(alt)+'">';
 }
-function reactionImage(){return '<img src="https://images.pexels.com/photos/36729758/pexels-photo-36729758.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=400" width="400" height="267" alt="카페에서 함께 웃는 친구들" onerror="this.onerror=null;this.src=\'images/reaction-320.webp\'">';}
+function openingImage(){return '<img src="images/hero-480.webp" srcset="images/hero-480.webp 480w, images/hero-800.webp 800w" sizes="(max-width:760px) 112px, 300px" width="800" height="800" fetchpriority="high" alt="노란 조끼를 입고 마이크를 든 채 윙크하며 엄지를 치켜세우는 익살스러운 아재">';}
+function reactionImage(){return '<img src="images/reaction-320.webp" width="320" height="320" decoding="async" alt="두 손을 펼치고 호탕하게 웃는 아재">';}
 function revealArt(el) {
   const art=el.querySelector('.jcard-art');
   art.innerHTML=''+reactionImage()+'<figcaption>피식했다면 성공!</figcaption>';
@@ -99,7 +98,7 @@ function showOpening(){
   $('openingAnswer').textContent=visitJoke.a;
   $('openingAnswer').hidden=true;
   $('openingReveal').hidden=false;
-  $('openingArt').innerHTML=themeImage(visitJoke.category)+'<figcaption>'+E(theme[2])+'</figcaption>';
+  $('openingArt').innerHTML=openingImage()+'<figcaption>'+E(theme[2])+'</figcaption>';
   $('openingReveal').onclick=()=>{
     $('openingAnswer').hidden=false;
     $('openingReveal').hidden=true;
