@@ -29,10 +29,6 @@
       "label": "실증·로드맵"
     },
     {
-      "href": "keeptrip.html",
-      "label": "KeepTrip"
-    },
-    {
       "href": "company.html",
       "label": "회사"
     },
@@ -41,8 +37,8 @@
       "label": "모두의 창업"
     },
     {
-      "href": "keeptrend/",
-      "label": "KeepTrend (트렌드 퀴즈)"
+      "href": "related.html",
+      "label": "관련 사이트 전체"
     }
   ],
   "cta": {
@@ -70,14 +66,6 @@
           {
             "href": "guide/",
             "label": "Guide 공개 체험"
-          },
-          {
-            "href": "keeptrip.html",
-            "label": "KeepTrip (자매 앱)"
-          },
-          {
-            "href": "keeptrend/",
-            "label": "KeepTrend (트렌드 퀴즈)"
           }
         ]
       },
@@ -140,6 +128,27 @@
           {
             "href": "saga-legacy.html",
             "label": "레거시아카데미 1일 제안"
+          }
+        ]
+      },
+      {
+        "title": "Keep Family",
+        "links": [
+          {
+            "href": "related.html",
+            "label": "관련 사이트 전체"
+          },
+          {
+            "href": "related.html#keeptrip",
+            "label": "KeepTrip · 여행"
+          },
+          {
+            "href": "related.html#keepmentor",
+            "label": "KeepMentor · 멘토링"
+          },
+          {
+            "href": "related.html#keeptrend",
+            "label": "KeepTrend · 트렌드"
           }
         ]
       },
@@ -221,6 +230,11 @@
       "name": "파일럿·로드맵"
     },
     {
+      "id": "related",
+      "file": "related.html",
+      "name": "관련 사이트"
+    },
+    {
       "id": "keeptrip",
       "file": "keeptrip.html",
       "name": "KeepTrip"
@@ -268,14 +282,6 @@
         {
           "href": "guide/",
           "label": "Guide 공개 체험"
-        },
-        {
-          "href": "keeptrip.html",
-          "label": "KeepTrip (자매 앱)"
-        },
-        {
-          "href": "keeptrend/",
-          "label": "KeepTrend (트렌드 퀴즈)"
         }
       ]
     },
@@ -340,6 +346,28 @@
         {
           "href": "saga-legacy.html",
           "label": "레거시아카데미 1일 제안"
+        }
+      ]
+    },
+    {
+      "label": "관련 사이트",
+      "en": "Keep Family",
+      "items": [
+        {
+          "href": "related.html",
+          "label": "관련 사이트 전체"
+        },
+        {
+          "href": "related.html#keeptrip",
+          "label": "KeepTrip · 여행"
+        },
+        {
+          "href": "related.html#keepmentor",
+          "label": "KeepMentor · 멘토링"
+        },
+        {
+          "href": "related.html#keeptrend",
+          "label": "KeepTrend · 트렌드"
         }
       ]
     },

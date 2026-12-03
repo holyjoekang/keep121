@@ -69,3 +69,7 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 ## 2026-12-03 KeepTrend
 
 - [KeepTrend](https://keep121.co.kr/keeptrend/) — 세대별 트렌드 학습 퀴즈 자매 서비스. [설계 및 변경 기록](docs/keeptrend-v1.md)
+
+## 2026-12-03 Keep Family 관련 사이트
+
+- `related.html` / `content/pages/related.html` — KeepTrip·KeepMentor·KeepTrend 자매 서비스 소개 및 바로가기, 핵심 Guide 체험 링크. 공통 메뉴·푸터·홈 CTA 연결. 서비스 계정 및 데이터는 통합하지 않음.
