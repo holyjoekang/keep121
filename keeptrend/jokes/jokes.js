@@ -18,7 +18,7 @@ function revealArt(el) {
   art.innerHTML='<img src="images/reaction-320.webp" width="320" height="320" decoding="async" alt="정답을 공개하고 두 손을 펼쳐 호탕하게 웃는 아재"><figcaption>피식했다면 성공!</figcaption>';
   art.classList.add('is-revealed');
 }
-function card(el,j){el.innerHTML='<div class="jcard-layout"><div class="jcard-copy"><span class="tag">'+E(j.category)+' · #'+j.id+'</span><h3>'+E(j.q)+'</h3><div class="janswer" tabindex="-1" hidden>'+E(j.a)+'</div><button class="primary revealAnswer">정답 공개 😄</button><div class="jtools"><button class="quiet keep">'+(fav.has(j.id)?'♥ 보관됨':'♡ 보관하기')+'</button><button class="quiet share">공유하기 ↗</button></div><p class="jstatus" aria-live="polite"></p></div><figure class="jcard-art">'+themeImage(j.category)+'<figcaption>곰곰이 생각 중…</figcaption></figure></div>';el.querySelector('.revealAnswer').onclick=()=>{el.querySelector('.janswer').hidden=false;el.querySelector('.revealAnswer').hidden=true;revealArt(el);el.querySelector('.janswer').focus({preventScroll:true});remember(j)};el.querySelector('.keep').onclick=e=>{fav.has(j.id)?fav.delete(j.id):fav.add(j.id);save('kt.joke.fav',fav);e.target.textContent=fav.has(j.id)?'♥ 보관됨':'♡ 보관하기';stats();renderFav()};el.querySelector('.share').onclick=async()=>{const text=j.q+'\n정답: '+j.a+'\n'+location.href;try{if(navigator.share)await navigator.share({text});else if(navigator.clipboard){await navigator.clipboard.writeText(text);el.querySelector('.jstatus').textContent='복사했습니다.'}else el.querySelector('.jstatus').textContent=text}catch(e){if(e.name!=='AbortError')el.querySelector('.jstatus').textContent=text}}}function next(){let pool=J.filter(j=>filter==='전체'||j.category===filter);let fresh=pool.filter(j=>!cycle.has(j.id)&&j.id!==current?.id);if(!fresh.length){pool.forEach(j=>cycle.delete(j.id));fresh=pool.filter(j=>j.id!==current?.id)}current=(fresh.length?fresh:pool)[Math.floor(Math.random()*(fresh.length||pool.length))];cycle.add(current.id);save('kt.joke.cycle',cycle);card($('random'),current)}function filters(){
+function card(el,j){el.innerHTML='<div class="jcard-layout"><div class="jcard-copy"><span class="tag">'+E(j.category)+' · #'+j.id+'</span><h3>'+E(j.q)+'</h3><div class="janswer" tabindex="-1" hidden>'+E(j.a)+'</div><button class="primary revealAnswer">정답 공개 😄</button><div class="jtools"><button class="quiet keep">'+(fav.has(j.id)?'♥ 보관됨':'♡ 보관하기')+'</button><button class="quiet share">공유하기 ↗</button></div><p class="jstatus" aria-live="polite"></p></div><figure class="jcard-art">'+themeImage(j.category)+'<figcaption>곰곰이 생각 중…</figcaption></figure></div>';el.querySelector('.revealAnswer').onclick=()=>{el.querySelector('.janswer').hidden=false;el.querySelector('.revealAnswer').hidden=true;revealArt(el);el.querySelector('.janswer').focus({preventScroll:true});remember(j)};el.querySelector('.keep').onclick=e=>{fav.has(j.id)?fav.delete(j.id):fav.add(j.id);save('kt.joke.fav',fav);e.target.textContent=fav.has(j.id)?'♥ 보관됨':'♡ 보관하기';stats();renderFav()};el.querySelector('.share').onclick=async()=>{const text=j.q+'\n정답: '+j.a+'\n'+location.href;try{if(navigator.share)await navigator.share({text});else if(navigator.clipboard){await navigator.clipboard.writeText(text);el.querySelector('.jstatus').textContent='복사했습니다.'}else el.querySelector('.jstatus').textContent=text}catch(e){if(e.name!=='AbortError')el.querySelector('.jstatus').textContent=text}}}function next(){let pool=J.filter(j=>filter==='전체'||j.category===filter);if(pool.length>2)pool=pool.filter(j=>j.id!==visitJoke?.id&&j.id!==J[dailyIndex(kstDay())].id);let fresh=pool.filter(j=>!cycle.has(j.id)&&j.id!==current?.id);if(!fresh.length){pool.forEach(j=>cycle.delete(j.id));fresh=pool.filter(j=>j.id!==current?.id)}current=(fresh.length?fresh:pool)[Math.floor(Math.random()*(fresh.length||pool.length))];cycle.add(current.id);save('kt.joke.cycle',cycle);card($('random'),current)}function filters(){
   $('filters').innerHTML=cats.map(c=>'<button class="quiet '+(c==='전체'?'filter-all':'filter-theme')+'" data-cat="'+E(c)+'" aria-pressed="'+(c===filter)+'">'+(c==='전체'?'':themeImage(c,true))+'<span>'+E(c)+'</span></button>').join('');
   $('filters').querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>{
     filter=b.dataset.cat;limit=20;filters();next();library();
@@ -45,4 +45,62 @@ async function renderFav(){
     $('favList').insertAdjacentHTML('beforeend','<p>이전 보관 항목을 불러오지 못했습니다. 보관함을 다시 열어 주세요.</p>');
   }
 }
-const day=Math.floor((Date.now()+9*3600000)/86400000);card($('daily'),J[((day%J.length)+J.length)%J.length]);filters();next();library();stats();renderFav();$('next').onclick=next;$('search').oninput=()=>{limit=20;library()};$('more').onclick=()=>{limit+=20;library()};$('favBtn').onclick=()=>{$('favorites').hidden=false;renderFav();$('favorites').scrollIntoView({behavior:'smooth'})};$('reset').onclick=()=>{if(confirm('읽은 기록만 초기화할까요? 보관함은 유지됩니다.')){seen.clear();cycle.clear();save('kt.joke.seen',seen);save('kt.joke.cycle',cycle);stats();next()}};
+// Daily feature uses Korea Standard Time. The opening joke advances on every page visit.
+const kstDay=()=>Math.floor((Date.now()+9*3600000)/86400000);
+const dailyIndex=day=>((day%J.length)+J.length)%J.length;
+let displayedDay=null, visitJoke=null;
+function dailyRefresh(){
+  const day=kstDay();
+  if(day===displayedDay)return;
+  displayedDay=day;
+  card($('daily'),J[dailyIndex(day)]);
+  const dateLabel=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',weekday:'long'}).format(new Date());
+  const label=$('dailyDate');
+  if(label)label.textContent=dateLabel+' · 매일 새로운 한 편';
+  if(visitJoke?.id===J[dailyIndex(day)].id)showOpening();
+}
+const openingThemes=[
+  ['#23306b','#e6a34766','오늘도 진지하게, 썰렁하게.','첫 방문부터 피식!'],
+  ['#713b29','#ffd27c66','웃음은 공짜, 부작용은 썰렁함.','커피보다 강력한 한 방'],
+  ['#20564d','#9ee8ac66','아재력 충전 완료!','웃으면 오늘도 성공'],
+  ['#533b77','#efb2da66','정답을 알면 더 억울합니다.','오늘의 웃음 처방전']
+];
+let memoryVisit=0;
+function showOpening(){
+  const daily=J[dailyIndex(kstDay())];
+  const pool=J.filter(j=>j.id!==daily.id);
+  let n=memoryVisit,last=null,day=kstDay();
+  try{
+    const saved=JSON.parse(localStorage.getItem('kt.joke.opening.v1')||'null');
+    if(saved&&Number.isSafeInteger(saved.n)&&saved.n>=0){n=saved.n;last=saved.last}
+  }catch{}
+  // Step through the entire pool, avoiding the last opening and today's feature.
+  const position=(n+dailyIndex(day))%pool.length;
+  visitJoke=pool[position];
+  if(visitJoke.id===last)visitJoke=pool[(position+1)%pool.length];
+  const theme=openingThemes[n%openingThemes.length];
+  memoryVisit=n+1;
+  try{localStorage.setItem('kt.joke.opening.v1',JSON.stringify({n:n+1,last:visitJoke.id}))}catch{}
+  const hero=document.querySelector('.jhero');
+  if(!$('openingQuestion')||!hero)return;
+  hero.style.backgroundColor=theme[0];
+  hero.style.backgroundImage='radial-gradient(circle at 85% 15%,'+theme[1]+',transparent 48%)';
+  $('openingHeadline').textContent=theme[3];
+  $('openingQuestion').textContent=visitJoke.q;
+  $('openingAnswer').textContent=visitJoke.a;
+  $('openingAnswer').hidden=true;
+  $('openingReveal').hidden=false;
+  $('openingArt').innerHTML=themeImage(visitJoke.category)+'<figcaption>'+E(theme[2])+'</figcaption>';
+  $('openingReveal').onclick=()=>{
+    $('openingAnswer').hidden=false;
+    $('openingReveal').hidden=true;
+    $('openingArt').innerHTML='<img src="images/reaction-320.webp" width="320" height="320" alt="호탕하게 웃는 아재"><figcaption>피식했다면 성공!</figcaption>';
+    remember(visitJoke);
+  };
+}
+dailyRefresh();showOpening();
+if($('openingNext'))$('openingNext').onclick=showOpening;
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)dailyRefresh()});
+window.addEventListener('pageshow',e=>{if(e.persisted){dailyRefresh();showOpening()}});
+setInterval(dailyRefresh,15000);
+filters();next();library();stats();renderFav();$('next').onclick=next;$('search').oninput=()=>{limit=20;library()};$('more').onclick=()=>{limit+=20;library()};$('favBtn').onclick=()=>{$('favorites').hidden=false;renderFav();$('favorites').scrollIntoView({behavior:'smooth'})};$('reset').onclick=()=>{if(confirm('읽은 기록만 초기화할까요? 보관함은 유지됩니다.')){seen.clear();cycle.clear();save('kt.joke.seen',seen);save('kt.joke.cycle',cycle);stats();next()}};
