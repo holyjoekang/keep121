@@ -1,12 +1,29 @@
 {
   "edition": "2026-12-04",
-  "updatedAt": "2026-12-04T03:34:00+09:00",
-  "windowStart": "2026-12-03T03:34:00+09:00",
-  "windowEnd": "2026-12-04T03:34:00+09:00",
-  "note": "창간 사전판 · 실제 조회 순위 미확인. 아래 순서는 공공성·파급력 중심 편집 순서입니다. 일부 해외 기사는 원문 날짜만 표시합니다. 11건의 요약을 원문 및 보완 출처에 근거해 핵심 사실·배경·맥락 중심으로 재편집했습니다.",
+  "updatedAt": "2026-12-04T06:02:58+09:00",
+  "windowStart": "2026-12-03T06:00:00+09:00",
+  "windowEnd": "2026-12-04T06:00:00+09:00",
+  "note": "정규판 · 공개 원문과 송고시각 또는 최신 후속 보도 기준. WMO 발표 시각은 공식 페이지에 날짜만 표시되어 시각이 명시된 Guardian 영상 보도를 주출처로 삼았습니다. 확인된 매체별 조회 순위는 해당 매체의 관찰 시점 순위이며 글로벌 통합 순위가 아닙니다. 미확인 인기도는 null, 독립 교차보도가 확인되지 않은 항목도 가점을 부여하지 않고 중요도·최신성 등 확인 가능한 지표에 비례해 편집했습니다. 일부 외신 원문의 정확한 시각·전문 및 네이버·연합뉴스 조회순위 접근이 제한되어 제외하거나 검증 가능한 대체 기사로 선정했습니다. 요약은 독자적 사실 정리, why는 편집 해설입니다.",
   "articles": [
     {
       "id": "20261204-1",
+      "category": "world",
+      "title": "김정은 첫 국빈 방중 마무리…북중 전략 협력 재확인",
+      "summary": "김정은 북한 국무위원장은 12월 3일 톈진 방문을 끝으로 사흘간의 첫 국빈 방중 일정을 마쳤다. 베이징에서 시진핑 중국 국가주석과 이틀 연속 회동하며 양국의 정치·경제 협력을 강화하기로 했고, 톈진에서는 산업 현장을 살폈다. 두 정상은 지난 6월 평양 회담 이후 약 6개월 만에 다시 만났으며, 구체적인 협력 사업은 후속 발표를 지켜봐야 한다.",
+      "why": "북중 관계의 밀착은 한반도 외교뿐 아니라 동북아 교역과 대북 정책에도 영향을 줄 수 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203000253083",
+      "publishedAt": "2026-12-03T17:02:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/takeaways-north-korean-leader-kims-second-third-days-china-2026-12-03/"
+        }
+      ]
+    },
+    {
+      "id": "20261204-2",
       "category": "tech",
       "title": "빅테크 8개사, 양자내성 암호로 신속한 전환 촉구",
       "summary": "OpenAI·앤트로픽·구글·마이크로소프트 등 8개 기술기업이 미국 정부의 양자내성 암호(PQC) 전환 지침을 공동 지지했다. 양자컴퓨터 등의 발전에 대비해 민감한 정보를 보호하는 암호 알고리즘을 교체하자는 취지다. 공동성명은 12월 2일 발표됐으며, 3일 후속 보도에서는 전환의 시급성이 부각됐다.",
@@ -23,11 +40,61 @@
         {
           "name": "Anthropic 공동성명",
           "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
         }
       ]
     },
     {
-      "id": "20261204-2",
+      "id": "20261204-3",
+      "category": "industry",
+      "title": "현대차 울산 전기차 신공장 준공…연 20만대 생산능력",
+      "summary": "현대자동차는 12월 3일 울산에 전기차 전용 공장을 준공했다. 약 2조6천억원을 투입한 공장은 연간 최대 20만대를 생산하도록 설계됐고, 이미 지난 10월부터 제네시스 GV90 생산을 시작했다. 1996년 아산공장 이후 30년 만에 마련한 국내 신공장으로, 생산능력은 실제 연간 판매량이나 가동률과는 구분해야 한다.",
+      "why": "전동화 중심의 부품 공급망과 공장 내 자동화·물류 서비스의 새로운 수요가 생길 수 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203039800003",
+      "publishedAt": "2026-12-03T11:20:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/hyundai-motor-opens-cutting-edge-ev-factory-south-korea-2026-12-03/"
+        },
+        {
+          "name": "자동화 현장 후속 보도",
+          "url": "https://www.yna.co.kr/view/AKR20261203158200003"
+        }
+      ]
+    },
+    {
+      "id": "20261204-4",
+      "category": "science",
+      "title": "WMO, 역대 가장 강한 엘니뇨 내년 3월까지 지속 전망",
+      "summary": "세계기상기구(WMO)는 12월 3일 1950년 이후 가장 강력한 엘니뇨가 적어도 2027년 3월까지 이어질 확률을 거의 100%로 전망했다. 열대 태평양 수온은 12월부터 2월까지 평년보다 평균 3.6도 높을 것으로 예상되며, 정점이 지나도 강수와 기온 이상은 지속될 수 있다. 이번 수치는 확정된 미래 관측값이 아니라 최신 예측에 따른 것이다.",
+      "why": "농산물 조달과 물류망의 기상 위험을 선제적으로 점검하고 지역별 홍수·가뭄 대비책을 세울 필요가 있다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/video/2026/dec/03/this-el-nino-is-off-our-charts-says-world-meteorologist-video",
+      "publishedAt": "2026-12-03T21:07:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "WMO 공식 발표",
+          "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/61710070bc0a95cc7d2c08d31334972f"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/environment/supersized-el-nino-persist-into-2027-prolonging-extreme-weather-risk-wmo-says-2026-12-03/"
+        }
+      ]
+    },
+    {
+      "id": "20261204-5",
       "category": "economy",
       "title": "2027년 세계경제 성장률 반등 전망…AI 수익성은 변수",
       "summary": "국제금융센터의 전망을 인용한 연합뉴스 보도에 따르면 2027년에는 AI 투자 확대와 중동발 공급 충격 완화로 세계경제가 올해보다 성장할 것으로 예상된다. IMF는 세계 성장률이 3.1%에서 3.4%, OECD는 2.9%에서 3.1%로 높아질 것으로 전망했다. 다만 AI 투자 수익성에 대한 의문과 높은 금리의 장기화는 회복세를 제약할 수 있다.",
@@ -35,52 +102,6 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261203144800002",
       "publishedAt": "2026-12-03T15:39:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261204-3",
-      "category": "science",
-      "title": "WMO, 기록적 엘니뇨 2027년 3월까지 지속 전망",
-      "summary": "세계기상기구(WMO)는 12월 3일 기록적 엘니뇨가 정점에 접근했으며 적어도 2027년 3월까지 이어질 가능성이 거의 100%라고 밝혔다. 엘니뇨는 열대 태평양의 해수면 온도가 평년보다 높아지는 현상으로, 약화된 이후에도 기온과 강수량, 해양 생태계에 영향을 줄 수 있다. 관련 홍수와 가뭄은 이미 여러 지역의 경제와 기반시설에 피해를 주고 있다.",
-      "why": "농산물 가격, 운송 차질, 기후 재난 대비 계획을 점검해야 할 이유다.",
-      "source": "WMO",
-      "url": "https://public.wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
-      "publishedAt": "2026-12-03",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/business/environment/supersized-el-nio-persist-into-2027-prolonging-extreme-weather-risk-wmo-says-2026-12-03/"
-        }
-      ]
-    },
-    {
-      "id": "20261204-4",
-      "category": "world",
-      "title": "우크라이나 전쟁 교착 속 OSCE, 차기 의장국 논의",
-      "summary": "유럽과 북미 등 57개 회원국이 참여하는 유럽안보협력기구(OSCE)의 외교장관들이 스위스 루가노에서 회의를 열었다. 우크라이나 전쟁을 둘러싼 회원국 간 갈등에 미국·러시아 등 주요국 외교장관의 불참까지 겹치면서 즉각적인 종전 협상에 대한 기대는 낮다. 회의의 실질적 과제는 차기 의장국을 정하고 기구의 기능을 유지하는 것이다.",
-      "why": "휴전이나 평화협정 이후 감시·이행 역할을 맡을 수 있는 다자 안보 협력 체계의 지속 여부가 관건이다.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/americas/osce-meets-switzerland-with-future-clouded-by-ukraine-war-deadlock-2026-12-03/",
-      "publishedAt": "2026-12-03",
-      "popularity": null,
-      "related": [
-        {
-          "name": "스위스 정부",
-          "url": "https://www.admin.ch/fr/newnsb/hPMmLlYzoegJ"
-        }
-      ]
-    },
-    {
-      "id": "20261204-5",
-      "category": "industry",
-      "title": "유가 하락…미국 공급 증가와 걸프 해상 위험이 맞서",
-      "summary": "12월 3일 로이터 보도에서 브렌트유와 미국 서부텍사스산원유(WTI)는 각각 배럴당 94.36달러, 86.24달러로 약세를 나타냈다. 미국 원유·연료 재고 증가와 생산 확대가 하락 요인인 반면, 걸프 해역 선박 공격과 호르무즈 해협 운송 위험은 가격 상승 압력으로 작용했다. 이 수치는 기사 보도 시점 기준으로 종가와는 다를 수 있다.",
-      "why": "유가가 낮아져도 운송 보험료와 우회 비용이 높아질 수 있어 물류 원가를 별도로 관리해야 한다.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/",
-      "publishedAt": "2026-12-03",
       "popularity": null,
       "related": []
     },
@@ -99,22 +120,29 @@
     {
       "id": "20261204-7",
       "category": "tech",
-      "title": "앤트로픽, 2027년 초 인도 응용 AI 연구소 설립 추진",
-      "summary": "앤트로픽은 2027년 초 인도에서 소규모 현지 엔지니어 팀을 중심으로 응용 AI 연구소를 가동할 계획이다. 기존 AI 모델을 활용해 정부·연구기관·비영리기관과 협력하고 시민 서비스, 사이버 보안, 보건·농업·교육 분야의 실제 문제를 해결하는 것이 목표다. 세부 투자 규모와 연구소 위치는 아직 발표되지 않았다.",
-      "why": "글로벌 AI 경쟁이 범용 모델 개발뿐 아니라 현지화된 공공·산업 서비스 구축으로 확장되는 사례다.",
-      "source": "Financial Express",
-      "url": "https://www.financialexpress.com/business/news-anthropic-to-set-up-frontier-ai-lab-in-india-early-next-year-4401046/",
-      "publishedAt": "2026-12-03",
+      "title": "SK하이닉스, 미국 빅테크 고객별 전담팀 신설",
+      "summary": "SK하이닉스는 12월 3일 내년도 조직 개편을 발표하며 미국의 엔비디아·마이크로소프트·아마존 등 핵심 고객별 전담 조직을 새로 두기로 했다. 미국과 일본, 대만에는 영업과 연구개발을 연계할 거점을 마련하고 고객과 제품 기획 단계부터 협업할 계획이다. 이번 조치는 맞춤형 AI 메모리 수요에 대응하는 조직 전략이며 신규 공급 계약을 확정했다는 발표는 아니다.",
+      "why": "메모리 시장에서 범용 제품 판매보다 고객과의 공동 설계 및 기술 영업 역량이 중요해지고 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203119451003",
+      "publishedAt": "2026-12-03T15:14:00+09:00",
       "popularity": null,
-      "related": [
-        {
-          "name": "Express Computer",
-          "url": "https://www.expresscomputer.in/news/anthropic-plans-applied-ai-lab-in-india-for-public-benefit/142013/"
-        }
-      ]
+      "related": []
     },
     {
       "id": "20261204-8",
+      "category": "korea",
+      "title": "과기정통부 내년 예산 29.7조원…AI 대전환에 9.4조원",
+      "summary": "과학기술정보통신부는 12월 3일 내년도 예산과 기금운용계획이 29조7천290억원으로 확정됐다고 밝혔다. 전날 국회에서 의결된 규모는 올해 추가경정예산 기준보다 24.8% 늘었으며 AI 전환 분야에 9조4천억원을 배정했다. 첨단기술 확보와 디지털 기반 지역 균형 성장도 주요 투자 방향으로, 세부 공고와 실제 사업 집행은 별도로 확인해야 한다.",
+      "why": "기업과 연구기관은 내년도 AI·R&D 사업의 지원 대상과 조달 일정을 추적할 필요가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203060800017",
+      "publishedAt": "2026-12-03T11:01:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-9",
       "category": "economy",
       "title": "자본시장 대전환위원회 출범…주주 중심 시장 개혁 추진",
       "summary": "12월 3일 김용범 위원장을 비롯한 9명의 민간 전문가로 구성된 자본시장 대전환위원회가 첫 회의를 열었다. 위원회는 단기적인 주가 부양보다 시장 공정성, 주주 권익을 고려한 기업경영, 증시 투자 수요 확대에 초점을 맞춘다. 개혁 과제의 구체화 및 제도화는 후속 논의를 통해 추진된다.",
@@ -123,15 +151,86 @@
       "url": "https://www.yna.co.kr/view/AKR20261203115800002",
       "publishedAt": "2026-12-03T13:52:00+09:00",
       "popularity": null,
-      "related": [
-        {
-          "name": "금융위원회 보도자료",
-          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792176"
-        }
-      ]
+      "related": []
     },
     {
-      "id": "20261204-9",
+      "id": "20261204-10",
+      "category": "health",
+      "title": "2027년 HPV 무료접종 확대…12~26세 여성 소득 제한 폐지",
+      "summary": "질병관리청은 12월 3일 내년 예산을 1조4천808억원으로 확정했다고 발표했다. 12~26세 여성의 HPV 무료접종에 소득 제한을 없애고 국가예방접종 백신을 4가에서 9가로 바꾸며 청소년 독감 무료접종 연령도 15세까지 넓힐 예정이다. 75세 이상에는 면역 반응을 강화한 독감 백신을 적용할 계획으로, 실제 시행 시기는 별도 안내를 확인해야 한다.",
+      "why": "예방접종 접근성이 확대되면 비용 때문에 접종을 미루던 사람들의 부담을 줄일 수 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203147500530",
+      "publishedAt": "2026-12-03T15:56:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-11",
+      "category": "culture",
+      "title": "중국, AI 숏폼 드라마 품질·추천 알고리즘 규제 강화",
+      "summary": "중국 방송 규제기관이 AI 기반 초단편 드라마의 반복적 소재와 과도한 자극성을 줄이기 위한 8개 조치를 내놓았다. 당국의 9월 집계에 따르면 올해 첫 8개월 동안 공개된 작품은 약 43만 편이며 그중 90% 이상이 AI로 제작됐다. 플랫폼의 시청 보상과 추천 방식, 아동 보호 등에도 규제 범위를 넓히는 것으로, 제작 기술 자체를 전면 금지하는 것은 아니다.",
+      "why": "AI 영상의 양적 성장만으로는 지속적인 수익을 보장하기 어렵고, 플랫폼의 품질·권리 관리 능력이 중요해진다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+      "publishedAt": "2026-12-03T12:00:00+09:00",
+      "popularity": {
+        "rank": 6,
+        "source": "The Guardian · Most viewed in world news",
+        "checkedAt": "2026-12-04T06:01:17+09:00"
+      },
+      "related": []
+    },
+    {
+      "id": "20261204-12",
+      "category": "world",
+      "title": "사우디 수도 리야드에서 후티 공격으로 부상자 발생",
+      "summary": "사우디아라비아 수도 리야드에서 12월 3일 예멘 후티 측의 공격과 관련해 민간인 부상자가 발생했다고 가디언이 보도했다. 최근 사우디와 후티 사이의 무력 충돌이 격화되고 있는 가운데 수도의 업무시설까지 피해가 이어졌다. 이번 사건은 양측의 긴장이 높아지고 있음을 보여주지만 추가 피해 여부나 향후 대응의 범위는 아직 불확실하다.",
+      "why": "중동 내 무력 충돌의 확대는 현지 사업장의 안전관리와 항공·해상운송 계획에 부담을 줄 수 있다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
+      "publishedAt": "2026-12-03T13:22:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-13",
+      "category": "health",
+      "title": "영국 잉글랜드 독감 환자 급증…의료기관 부담 확대",
+      "summary": "잉글랜드 국민보건서비스(NHS)의 겨울철 의료 통계에서 지난주 하루 평균 약 3,834명의 독감 환자가 입원 치료를 받은 것으로 나타났다. 이 가운데 중환자실 환자는 139명으로, 지난해 같은 시기의 69명을 크게 웃돌았다. 이번 수치는 잉글랜드의 특정 주간 병원 자료이며 영국 전체의 감염자 수나 독감의 최종 유행 규모를 나타내지는 않는다.",
+      "why": "겨울철 의료 인력과 병상 확보, 예방접종 및 감염관리의 중요성을 보여주는 사례다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/03/hospital-admissions-flu-england-twice-as-high-compared-with-last-year-nhs",
+      "publishedAt": "2026-12-03T19:16:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-14",
+      "category": "science",
+      "title": "유럽 AI 데이터센터 계획, 탄소 배출 증가 가능성 제기",
+      "summary": "가디언의 12월 3일 조사 보도는 유럽에서 추진 중인 데이터센터 건설 계획이 모두 실현될 경우 연간 탄소 배출이 크게 늘 수 있다고 분석했다. 약 800곳에 이르는 계획을 토대로 추가 배출량을 연 1억1,600만 톤 수준으로 추정했으며 전력 공급의 탄소 집약도가 주요 변수다. 이는 건설 계획을 전제로 한 시나리오이지 현재 관측된 배출량은 아니다.",
+      "why": "AI 인프라 사업의 경쟁력은 컴퓨팅 성능뿐 아니라 저탄소 전력 조달과 에너지 효율에도 좌우된다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+      "publishedAt": "2026-12-03T14:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-15",
+      "category": "korea",
+      "title": "대통령, 핵심 기반시설 사이버 보안 강화 주문",
+      "summary": "이재명 대통령은 12월 3일 수석·보좌관 회의에서 해킹이 일상생활뿐 아니라 경제와 국가안보에도 위협이 되고 있다며 사이버 보안 강화의 필요성을 강조했다. 공격 기술의 고도화에 따른 핵심 기반시설의 위험을 언급하고 최근 미국 정보기관 피해 사례를 들었다. 이번 발언은 정책 방향을 제시한 것으로, 구체적인 신규 규제나 예산이 이날 확정된 것은 아니다.",
+      "why": "공공기관과 기업은 정보보안 투자를 비용이 아니라 사업 연속성을 위한 기본 조건으로 볼 필요가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203132300001",
+      "publishedAt": "2026-12-03T14:48:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-16",
       "category": "industry",
       "title": "AI 로봇 공공 보급 예산 3,100억원 확정",
       "summary": "대한상의·한국경제인협회 등 경제·산업단체들은 정부의 AI 로봇 공공 보급 예산 3,100억원 확정을 환영했다. 경찰·소방·국방 등 국민 안전과 관련된 분야에 로봇을 활용할 수 있도록 공공부문이 초기 구매자로 나선다는 취지다. 예산 확정은 실제 개별 기업의 수주나 사업 성과가 확정됐다는 의미는 아니다.",
@@ -143,19 +242,31 @@
       "related": []
     },
     {
-      "id": "20261204-10",
-      "category": "world",
-      "title": "주일대사, 한일관계는 주요국 외교의 지렛대",
-      "summary": "이혁 주일대사는 12월 3일 기자간담회에서 미중 경쟁이 심해지는 상황에서 안정적인 한일관계가 한국의 다른 강국과의 외교에도 도움이 된다고 평가했다. 이재명 대통령의 내년 초 일본 방문 추진과 정상 간 셔틀외교의 중요성도 언급했다. 이는 외교 전략에 관한 대사의 설명이며, 모든 정상회담 의제가 확정됐다는 뜻은 아니다.",
-      "why": "한일 협력의 지속 여부는 동아시아 외교뿐 아니라 경제와 산업 협력 환경에도 영향을 줄 수 있다.",
+      "id": "20261204-17",
+      "category": "science",
+      "title": "연구 정책도 데이터로 검증…메타사이언스 기획위 출범",
+      "summary": "과학기술정보통신부는 12월 3일 연구 활동과 정책의 효과를 과학적으로 분석하는 메타사이언스 기획위원회의 첫 회의를 열었다. 주요 정책연구기관과 데이터 분야 연구자들은 흩어진 연구 데이터를 활용하고 새로운 지원 방식의 효과를 검증할 필요성을 논의했다. 정부는 위원회를 정례 운영하며 추진 방향을 구체화할 예정으로, 아직 확정된 연구평가 제도는 아니다.",
+      "why": "연구개발 지원의 성과를 검증하는 방법 자체가 개선되면 한정된 연구 자원의 배분 효율이 높아질 수 있다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203166100504",
-      "publishedAt": "2026-12-03T16:57:00+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261203129400017",
+      "publishedAt": "2026-12-03T15:05:00+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261204-11",
+      "id": "20261204-18",
+      "category": "culture",
+      "title": "북한 태권도 유네스코 무형유산 단독 등재…남북 공동 등재 불발",
+      "summary": "유네스코 무형유산위원회는 12월 3일 중국 샤먼에서 북한이 신청한 태권도를 인류무형문화유산 대표목록에 올렸다. 북한의 여섯 번째 등재 사례로, 한국이 희망한 남북 공동 등재는 성사되지 않았다. 한국 정부는 자국 태권도 수련문화의 등재 추진 의사를 밝혔으며, 이번 결정이 태권도의 기원에 대한 독점적 권리를 부여하는 것은 아니다.",
+      "why": "전통문화의 국제적 보존과 교류라는 등재 제도의 취지를 이해하고 남북 간 문화 협력 가능성을 살펴볼 필요가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203042051005",
+      "publishedAt": "2026-12-03T15:34:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-19",
       "category": "society",
       "title": "경북도, 인구감소 대응 2027~2031년 정책 방향 마련",
       "summary": "경북도는 기존의 인구 유입 위주 대응에서 벗어나 지역경제와 인재 정착, 생활서비스 유지, 생활인구 확대, 지역 간 협력 등 네 가지 정책 방향을 마련했다. 향후 전문가 자문을 거쳐 2027~2031년 기본계획을 확정하고 연도별 실행계획과 재원 조달을 연계할 방침이다. 아직 구체적 사업별 예산이 확정된 단계는 아니다.",
@@ -163,6 +274,30 @@
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261203172700053",
       "publishedAt": "2026-12-03T17:09:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-20",
+      "category": "society",
+      "title": "용산구 공공수영장, 추가 관찰 필요한 회원 위한 안전모 도입",
+      "summary": "서울 용산구는 12월 3일 문화체육센터 공공수영장에서 몸 상태가 평소와 다르거나 추가 관찰을 희망하는 회원에게 빨간색 수영모를 무료 대여하고 있다고 밝혔다. 안전요원과 강사는 착용자를 우선적으로 살피고 이상 징후가 나타나면 수영 중단이나 응급 대응에 나선다. 이 제도는 관찰을 돕는 보조수단이며 사고 예방을 보장하거나 의학적 판단을 대신하지는 않는다.",
+      "why": "별도 전자기기 없이도 현장의 안전관리 절차를 개선할 수 있는 저비용 서비스 사례다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203135100004",
+      "publishedAt": "2026-12-03T14:56:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-21",
+      "category": "culture",
+      "title": "요트 국가대표 후보 훈련에 GPS·드론 데이터 도입",
+      "summary": "대한요트협회는 12월 3일 경북 울진에서 11월 11일부터 30일까지 진행한 미래 국가대표 집중훈련 결과를 발표했다. 후보선수 30명과 지도자 7명이 참가해 GPS 이동 기록과 드론 영상, 체력 측정 자료를 활용하여 출발 가속과 자세를 교정했다. 협회는 향후 유소년과 지역 선수단으로 프로그램을 확대할 계획이지만 전국 확대가 이미 완료된 것은 아니다.",
+      "why": "데이터 기반 코칭은 선수 개개인의 훈련 목표를 구체화하고 지도자의 경험을 보완할 수 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203150300007",
+      "publishedAt": "2026-12-03T15:49:00+09:00",
       "popularity": null,
       "related": []
     }
