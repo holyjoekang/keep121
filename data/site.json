@@ -149,6 +149,10 @@
           {
             "href": "related.html#keeptrend",
             "label": "KeepTrend · 트렌드"
+          },
+          {
+            "href": "keepnews/",
+            "label": "KeepNews · 데일리 뉴스"
           }
         ]
       },
@@ -368,6 +372,10 @@
         {
           "href": "related.html#keeptrend",
           "label": "KeepTrend · 트렌드"
+        },
+        {
+          "href": "keepnews/",
+          "label": "KeepNews · 데일리 뉴스"
         }
       ]
     },
