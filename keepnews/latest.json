@@ -1,0 +1,146 @@
+{
+  "edition": "2026-12-04",
+  "updatedAt": "2026-12-04T03:34:00+09:00",
+  "windowStart": "2026-12-03T03:34:00+09:00",
+  "windowEnd": "2026-12-04T03:34:00+09:00",
+  "note": "창간 사전판 · 실제 조회 순위 미확인. 아래 순서는 공공성·파급력 중심 편집 순서입니다. 일부 해외 기사는 원문 날짜만 표시합니다.",
+  "articles": [
+    {
+      "id": "20261204-1",
+      "category": "tech",
+      "title": "AI 시대 암호체계 전환에 빅테크 공동 촉구",
+      "summary": "주요 기술기업들이 새로운 AI 연구 결과를 배경으로 양자내성 암호 도입을 서둘러야 한다고 공동으로 밝혔다.",
+      "why": "기업의 보안 투자와 장기 데이터 보호 전략에 영향을 줄 수 있다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+      "publishedAt": "2026-12-03T15:24:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-2",
+      "category": "economy",
+      "title": "2027년 세계경제 회복 전망과 AI 투자 변수",
+      "summary": "AI 투자와 공급충격 완화가 성장에 기여할 전망이지만 수익성과 고금리가 위험 요인으로 지목됐다.",
+      "why": "기업의 내년도 투자 계획과 자금조달 비용을 함께 점검할 필요가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203144800002",
+      "publishedAt": "2026-12-03T15:39:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-3",
+      "category": "science",
+      "title": "기록적 엘니뇨, 2027년 3월까지 지속 전망",
+      "summary": "세계기상기구는 현대 관측 이래 가장 강한 엘니뇨가 내년까지 이어질 가능성이 높다고 발표했다.",
+      "why": "농산물 공급과 물류 인프라, 재난 대응에 영향을 줄 수 있다.",
+      "source": "WMO",
+      "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
+      "publishedAt": "2026-12-03",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/environment/supersized-el-nio-persist-into-2027-prolonging-extreme-weather-risk-wmo-says-2026-12-03/"
+        }
+      ]
+    },
+    {
+      "id": "20261204-4",
+      "category": "world",
+      "title": "유럽안보협력기구 회의에서 러시아·우크라이나 긴장",
+      "summary": "스위스에서 열린 OSCE 회의에서 우크라이나 전쟁을 둘러싼 긴장과 기구의 향후 역할이 쟁점이 됐다.",
+      "why": "유럽 안보 협력과 외교적 해결 가능성을 살피는 데 중요하다.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/americas/osce-meets-switzerland-with-future-clouded-by-ukraine-war-deadlock-2026-12-03/",
+      "publishedAt": "2026-12-03",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-5",
+      "category": "industry",
+      "title": "해상 운송 위험과 공급 증가 전망이 유가에 교차 작용",
+      "summary": "걸프 해역의 운송 위험에도 원유 공급 증가 전망이 유가에 하방 압력을 가했다.",
+      "why": "해운 운임과 연료비, 공급망 리스크를 함께 봐야 한다.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/",
+      "publishedAt": "2026-12-03",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-6",
+      "category": "korea",
+      "title": "김건희 알선수재 사건 징역 5년 확정",
+      "summary": "대법원은 12월 3일 알선수재 혐의에 대해 징역 5년을 선고한 원심을 확정했다.",
+      "why": "법원의 최종 판단으로 국내 정치·사법 분야의 주요 이슈다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261203123300011",
+      "publishedAt": "2026-12-03T14:30:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-7",
+      "category": "tech",
+      "title": "앤트로픽, 인도에 응용 AI 연구소 추진",
+      "summary": "앤트로픽이 2027년 초 인도에서 응용 프런티어 AI 연구소 출범을 추진한다.",
+      "why": "글로벌 AI 기업의 인도 시장 진출과 기술 인재 생태계에 주목할 만하다.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/india/anthropic-launch-applied-frontier-ai-lab-india-early-2027-2026-12-03/",
+      "publishedAt": "2026-12-03",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-8",
+      "category": "economy",
+      "title": "자본시장 대전환위원회 출범",
+      "summary": "금융투자·기업·학계·법조계 전문가가 참여하는 위원회가 주주 중심 경영과 증시 체질 개선을 논의한다.",
+      "why": "국내 기업 지배구조와 자본시장 정책의 향후 방향을 확인할 계기다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261203115800002",
+      "publishedAt": "2026-12-03T13:52:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-9",
+      "category": "industry",
+      "title": "AI 로봇 공공 보급 예산에 경제단체 환영",
+      "summary": "경제단체가 AI 로봇의 공공 보급을 위한 3100억원 규모 예산을 환영했다.",
+      "why": "공공 구매가 로봇 기업의 초기 시장 형성에 기여할지 주목된다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203170300003",
+      "publishedAt": "2026-12-03T16:58:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-10",
+      "category": "world",
+      "title": "한일 관계의 외교적 역할 강조",
+      "summary": "주일대사가 한일 관계를 주요국과의 관계에서도 중요한 외교 자산으로 평가했다.",
+      "why": "동아시아 협력과 기업의 대외 환경을 이해하는 데 참고할 수 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261203166100504",
+      "publishedAt": "2026-12-03T16:57:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261204-11",
+      "category": "society",
+      "title": "인구감소지역 대응 기본계획 정책 방향 마련",
+      "summary": "경북도가 인구감소지역에 대응하는 5개년 기본계획의 정책 방향을 마련했다.",
+      "why": "지역 경제와 생활 인프라 정책의 변화에 관심을 둘 만하다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261203172700053",
+      "publishedAt": "2026-12-03T17:09:00+09:00",
+      "popularity": null,
+      "related": []
+    }
+  ]
+}
