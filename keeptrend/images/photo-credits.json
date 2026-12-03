@@ -1,0 +1,138 @@
+[
+  {
+    "key": "hero",
+    "id": 5940844,
+    "photographer": "Kampus Production",
+    "alt": "서로 의견을 나누며 책과 노트북을 활용하는 사람들",
+    "source": "https://www.pexels.com/photo/5940844/",
+    "thumbnail": "https://images.pexels.com/photos/5940844/pexels-photo-5940844.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "books",
+    "id": 40815062,
+    "photographer": "İrem Yılmaztürk",
+    "alt": "책과 노트북이 놓인 책상",
+    "source": "https://www.pexels.com/photo/40815062/",
+    "thumbnail": "https://images.pexels.com/photos/40815062/pexels-photo-40815062.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "weekly",
+    "id": 8199762,
+    "photographer": "Yan Krukau",
+    "alt": "도서관에서 함께 공부하는 사람들",
+    "source": "https://www.pexels.com/photo/8199762/",
+    "thumbnail": "https://images.pexels.com/photos/8199762/pexels-photo-8199762.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "jokes",
+    "id": 8153747,
+    "photographer": "Alena Darmel",
+    "alt": "카페에서 즐겁게 대화하는 중장년층",
+    "source": "https://www.pexels.com/photo/8153747/",
+    "thumbnail": "https://images.pexels.com/photos/8153747/pexels-photo-8153747.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "news",
+    "id": 33719015,
+    "photographer": "Andrew Patrick Photo",
+    "alt": "현대 도시의 전경",
+    "source": "https://www.pexels.com/photo/33719015/",
+    "thumbnail": "https://images.pexels.com/photos/33719015/pexels-photo-33719015.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "ai",
+    "id": 36169772,
+    "photographer": "Jakub Pabis",
+    "alt": "정밀한 전자 회로 기판",
+    "source": "https://www.pexels.com/photo/36169772/",
+    "thumbnail": "https://images.pexels.com/photos/36169772/pexels-photo-36169772.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "digital",
+    "id": 28785252,
+    "photographer": "Andrey Matveev",
+    "alt": "스마트폰을 사용하는 손",
+    "source": "https://www.pexels.com/photo/28785252/",
+    "thumbnail": "https://images.pexels.com/photos/28785252/pexels-photo-28785252.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "culture",
+    "id": 6281030,
+    "photographer": "Yaroslav Shuraev",
+    "alt": "책과 디지털 기기로 학습하는 사람들",
+    "source": "https://www.pexels.com/photo/6281030/",
+    "thumbnail": "https://images.pexels.com/photos/6281030/pexels-photo-6281030.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "money",
+    "id": 7567556,
+    "photographer": "Tima Miroshnichenko",
+    "alt": "노트북으로 금융 데이터를 분석하는 사람",
+    "source": "https://www.pexels.com/photo/7567556/",
+    "thumbnail": "https://images.pexels.com/photos/7567556/pexels-photo-7567556.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "world",
+    "id": 9796748,
+    "photographer": "Dan Cristian Pădureț",
+    "alt": "풍력 발전기가 있는 자연 풍경",
+    "source": "https://www.pexels.com/photo/9796748/",
+    "thumbnail": "https://images.pexels.com/photos/9796748/pexels-photo-9796748.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "life",
+    "id": 5693378,
+    "photographer": "Alex Green",
+    "alt": "할머니와 손주들이 태블릿을 함께 사용하는 모습",
+    "source": "https://www.pexels.com/photo/5693378/",
+    "thumbnail": "https://images.pexels.com/photos/5693378/pexels-photo-5693378.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "slang",
+    "id": 4350223,
+    "photographer": "Ketut Subiyanto",
+    "alt": "스마트폰을 보며 대화하고 웃는 친구들",
+    "source": "https://www.pexels.com/photo/4350223/",
+    "thumbnail": "https://images.pexels.com/photos/4350223/pexels-photo-4350223.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "travel",
+    "id": 21695524,
+    "photographer": "Oğuzhan Karataş",
+    "alt": "여행지의 풍경을 스마트폰으로 촬영하는 모습",
+    "source": "https://www.pexels.com/photo/21695524/",
+    "thumbnail": "https://images.pexels.com/photos/21695524/pexels-photo-21695524.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "food",
+    "id": 15481459,
+    "photographer": "Garley Gibson",
+    "alt": "신선한 채소가 담긴 샐러드",
+    "source": "https://www.pexels.com/photo/15481459/",
+    "thumbnail": "https://images.pexels.com/photos/15481459/pexels-photo-15481459.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "science",
+    "id": 32213405,
+    "photographer": "Yusuf Çelik",
+    "alt": "현미경을 사용하는 연구자",
+    "source": "https://www.pexels.com/photo/32213405/",
+    "thumbnail": "https://images.pexels.com/photos/32213405/pexels-photo-32213405.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "global",
+    "id": 36652829,
+    "photographer": "Rafael Rodrigues",
+    "alt": "컨테이너와 크레인이 있는 항구",
+    "source": "https://www.pexels.com/photo/36652829/",
+    "thumbnail": "https://images.pexels.com/photos/36652829/pexels-photo-36652829.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "future",
+    "id": 3082455,
+    "photographer": "Chokniti Khongchum",
+    "alt": "실험실의 현미경과 연구 장비",
+    "source": "https://www.pexels.com/photo/3082455/",
+    "thumbnail": "https://images.pexels.com/photos/3082455/pexels-photo-3082455.jpeg?auto=compress&cs=tinysrgb&w=360"
+  }
+]
