@@ -134,5 +134,21 @@
     "alt": "실험실의 현미경과 연구 장비",
     "source": "https://www.pexels.com/photo/3082455/",
     "thumbnail": "https://images.pexels.com/photos/3082455/pexels-photo-3082455.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "animals",
+    "id": 16395150,
+    "photographer": "Helena Jankovičová Kováčová",
+    "alt": "개와 고양이가 함께 앉은 모습",
+    "source": "https://www.pexels.com/photo/16395150/",
+    "thumbnail": "https://images.pexels.com/photos/16395150/pexels-photo-16395150.jpeg?auto=compress&cs=tinysrgb&w=360"
+  },
+  {
+    "key": "reaction",
+    "id": 36729758,
+    "photographer": "Vitaly Gariev",
+    "alt": "카페에서 웃으며 대화하는 친구들",
+    "source": "https://www.pexels.com/photo/36729758/",
+    "thumbnail": "https://images.pexels.com/photos/36729758/pexels-photo-36729758.jpeg?auto=compress&cs=tinysrgb&w=360"
   }
 ]
