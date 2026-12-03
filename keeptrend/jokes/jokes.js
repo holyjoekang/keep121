@@ -9,13 +9,16 @@ const jokeArt = {
   '말장난': ['wordplay', '빈 말풍선 두 개를 저글링하듯 들어 올린 장난스러운 아재'],
   '생활': ['life', '양말을 어깨에 얹고 빨래 바구니를 든 슬리퍼 차림의 아재']
 };
-function themeImage(category, small=false) {
-  const [name, alt] = jokeArt[category];
-  return '<img src="images/'+name+'-160.webp" srcset="images/'+name+'-160.webp 160w, images/'+name+'-400.webp 400w" sizes="'+(small?'(max-width: 760px) 72px, 96px':'(max-width: 540px) 136px, 200px')+'" width="400" height="400" loading="lazy" decoding="async" alt="'+E(alt)+'">';
+const jokePhotos={'음식':[15481459,'신선한 샐러드'],'동물':[16395150,'함께 앉아 있는 개와 고양이'],'직장':[7567556,'노트북으로 자료를 살피는 사람'],'여행':[21695524,'여행지에서 사진을 찍는 모습'],'학교':[8199762,'도서관에서 공부하는 사람들'],'기술':[36169772,'전자 회로 기판'],'말장난':[4350223,'스마트폰을 보며 즐겁게 이야기하는 친구들'],'생활':[8153747,'카페에서 이야기하는 사람들']};
+function themeImage(category,small=false){
+  const [name]=jokeArt[category]||jokeArt['생활'];
+  const [id,alt]=jokePhotos[category]||jokePhotos['생활'];
+  return '<img src="https://images.pexels.com/photos/'+id+'/pexels-photo-'+id+'.jpeg?auto=compress&amp;cs=tinysrgb&amp;w='+(small?160:400)+'" width="400" height="267" loading="lazy" decoding="async" alt="'+E(alt)+'" data-fallback="images/'+name+'-400.webp" onerror="this.onerror=null;this.src=this.dataset.fallback">';
 }
+function reactionImage(){return '<img src="https://images.pexels.com/photos/36729758/pexels-photo-36729758.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=400" width="400" height="267" alt="카페에서 함께 웃는 친구들" onerror="this.onerror=null;this.src=\'images/reaction-320.webp\'">';}
 function revealArt(el) {
   const art=el.querySelector('.jcard-art');
-  art.innerHTML='<img src="images/reaction-320.webp" width="320" height="320" decoding="async" alt="정답을 공개하고 두 손을 펼쳐 호탕하게 웃는 아재"><figcaption>피식했다면 성공!</figcaption>';
+  art.innerHTML=''+reactionImage()+'<figcaption>피식했다면 성공!</figcaption>';
   art.classList.add('is-revealed');
 }
 function card(el,j){el.innerHTML='<div class="jcard-layout"><div class="jcard-copy"><span class="tag">'+E(j.category)+' · #'+j.id+'</span><h3>'+E(j.q)+'</h3><div class="janswer" tabindex="-1" hidden>'+E(j.a)+'</div><button class="primary revealAnswer">정답 공개 😄</button><div class="jtools"><button class="quiet keep">'+(fav.has(j.id)?'♥ 보관됨':'♡ 보관하기')+'</button><button class="quiet share">공유하기 ↗</button></div><p class="jstatus" aria-live="polite"></p></div><figure class="jcard-art">'+themeImage(j.category)+'<figcaption>곰곰이 생각 중…</figcaption></figure></div>';el.querySelector('.revealAnswer').onclick=()=>{el.querySelector('.janswer').hidden=false;el.querySelector('.revealAnswer').hidden=true;revealArt(el);el.querySelector('.janswer').focus({preventScroll:true});remember(j)};el.querySelector('.keep').onclick=e=>{fav.has(j.id)?fav.delete(j.id):fav.add(j.id);save('kt.joke.fav',fav);e.target.textContent=fav.has(j.id)?'♥ 보관됨':'♡ 보관하기';stats();renderFav()};el.querySelector('.share').onclick=async()=>{const text=j.q+'\n정답: '+j.a+'\n'+location.href;try{if(navigator.share)await navigator.share({text});else if(navigator.clipboard){await navigator.clipboard.writeText(text);el.querySelector('.jstatus').textContent='복사했습니다.'}else el.querySelector('.jstatus').textContent=text}catch(e){if(e.name!=='AbortError')el.querySelector('.jstatus').textContent=text}}}function next(){let pool=J.filter(j=>filter==='전체'||j.category===filter);if(pool.length>2)pool=pool.filter(j=>j.id!==visitJoke?.id&&j.id!==J[dailyIndex(kstDay())].id);let fresh=pool.filter(j=>!cycle.has(j.id)&&j.id!==current?.id);if(!fresh.length){pool.forEach(j=>cycle.delete(j.id));fresh=pool.filter(j=>j.id!==current?.id)}current=(fresh.length?fresh:pool)[Math.floor(Math.random()*(fresh.length||pool.length))];cycle.add(current.id);save('kt.joke.cycle',cycle);card($('random'),current)}function filters(){
@@ -100,7 +103,7 @@ function showOpening(){
   $('openingReveal').onclick=()=>{
     $('openingAnswer').hidden=false;
     $('openingReveal').hidden=true;
-    $('openingArt').innerHTML='<img src="images/reaction-320.webp" width="320" height="320" alt="호탕하게 웃는 아재"><figcaption>피식했다면 성공!</figcaption>';
+    $('openingArt').innerHTML=''+reactionImage()+'<figcaption>피식했다면 성공!</figcaption>';
     remember(visitJoke);
   };
 }
