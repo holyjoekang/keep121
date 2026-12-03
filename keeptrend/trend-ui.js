@@ -1,10 +1,8 @@
 'use strict';
 (function(){
-const $=id=>document.getElementById(id), opts=['normal','large','xlarge'];
+const $=id=>document.getElementById(id);
 const photoIds={ai:36169772,digital:28785252,culture:6281030,money:7567556,world:9796748,life:5693378,slang:4350223,travel:21695524,food:15481459,science:32213405};
 const photo=(id,w)=>'https://images.pexels.com/photos/'+id+'/pexels-photo-'+id+'.jpeg?auto=compress&cs=tinysrgb&w='+w;
-function size(s,save){if(!opts.includes(s))s='normal';document.documentElement.dataset.font=s;document.querySelectorAll('[data-size]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.size===s)));if(save)try{localStorage.setItem('keepnews_font_size',s)}catch{}}
-document.querySelectorAll('[data-size]').forEach(b=>b.addEventListener('click',()=>size(b.dataset.size,true)));size(document.documentElement.dataset.font||'normal',false);
 const panels=[['fontBtn','fontPanel'],['menuBtn','menuPanel']];function close(){for(const [b,p] of panels){$(p).hidden=true;$(b).setAttribute('aria-expanded','false')}}for(const [b,p] of panels)$(b).addEventListener('click',()=>{const open=$(p).hidden;close();$(p).hidden=!open;$(b).setAttribute('aria-expanded',String(open))});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 $('todayLabel').textContent=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',weekday:'short'}).format(new Date());
 function fallback(img){if(img.dataset.fallback&&!img.dataset.failed){img.dataset.failed='1';img.src=img.dataset.fallback}else if(img.classList.contains('topic-photo')){img.remove();return}}

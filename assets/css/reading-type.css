@@ -1,0 +1,127 @@
+/* Keep Family shared mobile reading typography, 2026-12-04.
+   Naver-like five-step reading control; uses platform Korean fonts, no third-party font files. */
+html[data-reading]{font-size:16px;--rt-font:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",Arial,sans-serif;--rt-body:18px;--rt-list:18px;--rt-title:24px;--rt-heading:21px;--rt-meta:13px;--rt-blue:#3e75dc;--rt-text:#222;--rt-muted:#777}
+html[data-reading][data-font]{font-size:16px;zoom:1}
+html[data-reading][data-font=small]{--rt-body:16px;--rt-list:16px;--rt-title:22px;--rt-heading:19px;--rt-meta:12px}
+html[data-reading][data-font=normal]{--rt-body:18px;--rt-list:18px;--rt-title:24px;--rt-heading:21px;--rt-meta:13px}
+html[data-reading][data-font=large]{--rt-body:20px;--rt-list:20px;--rt-title:26px;--rt-heading:23px;--rt-meta:14px}
+html[data-reading][data-font=xlarge]{--rt-body:22px;--rt-list:22px;--rt-title:28px;--rt-heading:25px;--rt-meta:15px}
+html[data-reading][data-font=max]{--rt-body:24px;--rt-list:24px;--rt-title:30px;--rt-heading:27px;--rt-meta:16px}
+html[data-reading] body{font-family:var(--rt-font);font-size:var(--rt-body);line-height:1.7;letter-spacing:-.018em;color:var(--rt-text);-webkit-font-smoothing:antialiased;word-break:normal;overflow-wrap:anywhere}
+html[data-reading] button,html[data-reading] input,html[data-reading] select,html[data-reading] textarea{font-family:var(--rt-font)}
+html[data-reading] h1,html[data-reading] h2,html[data-reading] h3,html[data-reading] h4{font-family:var(--rt-font);letter-spacing:-.035em;font-weight:700;word-break:keep-all;overflow-wrap:anywhere}
+html[data-reading] .brand{font-family:var(--rt-font);font-weight:800;letter-spacing:-.065em}
+html[data-reading] .top .brand,html[data-reading] .kt-header .brand{font-size:25px;white-space:nowrap}
+html[data-reading] .top-actions,html[data-reading] .header-actions{flex-shrink:0}
+html[data-reading] .top-actions button,html[data-reading] .header-tool{font-size:11px;min-height:44px;line-height:1.2}
+html[data-reading] .top-actions b,html[data-reading] .header-tool b{font-size:18px;font-weight:500}
+html[data-reading] .tabs button,html[data-reading] .home-nav a{font-size:15px;letter-spacing:-.025em;min-height:44px}
+html[data-reading] .edition,html[data-reading] .strip,html[data-reading] .edition-strip{font-size:12px}
+html[data-reading] .sectionhead h2,html[data-reading] .section-title h2,html[data-reading] .heading h2,html[data-reading] .about h2{font-size:var(--rt-heading);line-height:1.4}
+html[data-reading] .sectionhead span,html[data-reading] .sectionhead small,html[data-reading] .section-title span{font-size:12px}
+html[data-reading] .primary,html[data-reading] .quiet{font-size:15px;line-height:1.4;min-height:44px;font-weight:650}
+html[data-reading] .eyebrow,html[data-reading] .tag{font-size:12px;line-height:1.4}
+html[data-reading] .meta,html[data-reading] .mini-date,html[data-reading] .note{font-size:var(--rt-meta);line-height:1.5}
+html[data-reading] .wrap{min-width:0}
+
+/* Five equally spaced circular previews; no page zoom or layout inflation. */
+html[data-reading] [data-reading-panel][hidden]{display:none!important}
+html[data-reading] [data-reading-panel]:not([hidden]){display:block!important;position:fixed;z-index:1000;top:64px;left:50%;transform:translateX(-50%);width:calc(100% - 32px);max-width:440px;min-width:0;margin:0;padding:18px 16px 19px;background:#fff;color:#171717;border:1px solid #ddd;border-radius:13px;box-shadow:0 3px 10px #00000025;font-family:var(--rt-font);font-size:14px;line-height:1.4;letter-spacing:-.025em;text-align:left;box-sizing:border-box}
+html[data-reading] .reading-panel-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 16px}
+html[data-reading] .reading-panel-head strong{font-size:17px;font-weight:750;line-height:1.4}
+html[data-reading] [data-reading-close]{width:36px;height:36px;min-height:36px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:white;color:#333}
+html[data-reading] [data-reading-close] svg{width:23px;height:23px}
+html[data-reading] .reading-options{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;align-items:start}
+html[data-reading] .reading-options:before{content:"";position:absolute;top:18px;left:10%;right:10%;height:12px;background:#f2f4f7;border-radius:10px;pointer-events:none}
+html[data-reading] [data-reading-panel] .reading-choice{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;min-height:80px;width:100%;padding:0;border:0!important;border-radius:0;background:transparent!important;color:#777;box-shadow:none;text-align:center;font:400 12px/1.3 var(--rt-font);white-space:nowrap;cursor:pointer}
+html[data-reading] .reading-choice .reading-circle{width:40px;height:40px;border:1px solid #e9e9e9;border-radius:50%;background:#fff;color:#666;display:grid;place-items:center;box-shadow:0 1px 3px #0000000e;font-weight:500;line-height:1}
+html[data-reading] .reading-choice[data-size=small] .reading-circle{font-size:13px}
+html[data-reading] .reading-choice[data-size=normal] .reading-circle{font-size:16px}
+html[data-reading] .reading-choice[data-size=large] .reading-circle{font-size:19px}
+html[data-reading] .reading-choice[data-size=xlarge] .reading-circle{font-size:22px}
+html[data-reading] .reading-choice[data-size=max] .reading-circle{font-size:25px}
+html[data-reading] [data-reading-panel] .reading-choice[aria-pressed=true]{color:var(--rt-blue);font-weight:700}
+html[data-reading] .reading-choice[aria-pressed=true] .reading-circle{background:var(--rt-blue);border-color:var(--rt-blue);color:white;box-shadow:0 2px 5px #3e75dc40}
+html[data-reading] .reading-choice:focus-visible,html[data-reading] [data-reading-close]:focus-visible{outline:2px solid var(--rt-blue);outline-offset:2px}
+html[data-reading] .reading-status{display:block;margin:5px 0 0;color:#888;font-size:11px;text-align:center;line-height:1.4}
+
+/* News: same scale as article-reading mode; full, natural line wrapping. */
+html[data-reading=news] .story h3{font-size:calc(var(--rt-list) + 2px);line-height:1.4;font-weight:700;color:#151515;margin-bottom:6px}
+html[data-reading=news] .story.feature h3{font-size:var(--rt-title);line-height:1.35;font-weight:750}
+html[data-reading=news] .story .story-summary,html[data-reading=news] .story.feature .story-summary{font-size:var(--rt-body);line-height:1.72;font-weight:400;color:#282828;letter-spacing:-.025em;word-break:normal;overflow-wrap:anywhere}
+html[data-reading=news] .story-summary strong{font-weight:600;color:#222}
+html[data-reading=news] .story .meta,html[data-reading=news] .story.feature .meta{font-size:var(--rt-meta);color:#777;line-height:1.5}
+html[data-reading=news] .story .why,html[data-reading=news] .story.feature .why{font-size:var(--rt-body)!important;line-height:1.7;color:#333}
+html[data-reading=news] .story .why b{font-size:var(--rt-meta);color:#555}
+html[data-reading=news] .story .links a,html[data-reading=news] .story .links button,html[data-reading=news] .story.feature .links a,html[data-reading=news] .insight summary{font-size:14px;min-height:40px;font-weight:500}
+html[data-reading=news] .kicker{font-size:12px;line-height:1.4}
+html[data-reading=news] .num,html[data-reading=news] .story.feature .num{font-family:var(--rt-font);font-size:13px}
+html[data-reading=news] .story-visual figcaption{font-size:10px}
+html[data-reading=news] .story,html[data-reading=news] .story.feature{padding-top:12px;padding-bottom:10px}
+html[data-reading=news] .info p,html[data-reading=news] .info details,html[data-reading=news] .family-section>p{font-size:var(--rt-meta);line-height:1.65}
+
+/* Trend home and dynamic quiz/result/history UI. */
+html[data-reading=trend] .hero h1{font-size:clamp(26px,4vw,42px);line-height:1.25}
+html[data-reading=trend] .hero p{font-size:calc(var(--rt-body) - 2px);line-height:1.6}
+html[data-reading=trend] .feature-card h3,html[data-reading=trend] .age b,html[data-reading=trend] #topics .topic b{font-size:var(--rt-list);line-height:1.4}
+html[data-reading=trend] .feature-card p,html[data-reading=trend] .challenge p,html[data-reading=trend] .heading p,html[data-reading=trend] .about p,html[data-reading=trend] .age small,html[data-reading=trend] #topics .topic small{font-size:calc(var(--rt-body) - 2px);line-height:1.62;letter-spacing:-.018em}
+html[data-reading=trend] #topics .topic small{font-size:calc(var(--rt-body) - 2px)}
+html[data-reading=trend] .challenge h2{font-size:var(--rt-heading)}
+html[data-reading=trend] .question{font-size:var(--rt-title);line-height:1.45}
+html[data-reading=trend] .option{font-size:var(--rt-body);line-height:1.6;min-height:52px}
+html[data-reading=trend] .option span{font-size:15px;flex-shrink:0}
+html[data-reading=trend] .feedback b,html[data-reading=trend] .resultsection h3{font-size:var(--rt-heading);line-height:1.4}
+html[data-reading=trend] .feedback p,html[data-reading=trend] .guide p,html[data-reading=trend] .review details,html[data-reading=trend] .historyrow,html[data-reading=trend] .scoretop p{font-size:var(--rt-body);line-height:1.7}
+html[data-reading=trend] .source,html[data-reading=trend] .feature-card strong,html[data-reading=trend] .startline p{font-size:var(--rt-meta)}
+html[data-reading=trend] .trend-news .newslink{font-size:var(--rt-list);line-height:1.5}
+html[data-reading=trend] .scoretop h2{font-size:var(--rt-title)}
+
+/* 2027 special: long-form reading, expanded keyword detail and source notes. */
+html[data-reading=special] .intro h1{font-size:var(--rt-title);line-height:1.35}
+html[data-reading=special] .head h3,html[data-reading=special] .deepgroup>summary,html[data-reading=special] .deepname{font-size:var(--rt-heading);line-height:1.45}
+html[data-reading=special] .trend h3{font-size:var(--rt-list);line-height:1.45}
+html[data-reading=special] .summary,html[data-reading=special] .analysis,html[data-reading=special] .action,html[data-reading=special] .trend p,html[data-reading=special] .deepintro,html[data-reading=special] .deepmeaning,html[data-reading=special] .deepcontent p,html[data-reading=special] .groupintro,html[data-reading=special] .intro p{font-size:var(--rt-body);line-height:1.72;color:#282828;letter-spacing:-.02em}
+html[data-reading=special] .summary{font-weight:600}
+html[data-reading=special] .deepcontent h4{font-size:var(--rt-list);line-height:1.5}
+html[data-reading=special] .links,html[data-reading=special] .deepsources{font-size:var(--rt-meta);line-height:1.55}
+html[data-reading=special] .actions button{font-size:13px;min-height:44px}
+
+/* Fun Lab: preserve original character art and larger readable questions. */
+html[data-reading=jokes] .jhero h1#openingHeadline{font-size:var(--rt-heading);line-height:1.4}
+html[data-reading=jokes] .jhero .opening-q{font-size:var(--rt-title);line-height:1.45;letter-spacing:-.035em}
+html[data-reading=jokes] .jcard h3{font-size:var(--rt-heading);line-height:1.5}
+html[data-reading=jokes] .janswer,html[data-reading=jokes] .jhero .janswer{font-size:calc(var(--rt-body) + 2px);line-height:1.55}
+html[data-reading=jokes] .heading p,html[data-reading=jokes] #library details,html[data-reading=jokes] #favList details,html[data-reading=jokes] #search{font-size:var(--rt-body);line-height:1.7}
+html[data-reading=jokes] .jhero .opening-controls button,html[data-reading=jokes] .jfilters .filter-all,html[data-reading=jokes] .jfilters .filter-theme{font-size:14px;min-height:44px}
+html[data-reading=jokes] .nav .brand{font-size:18px}
+html[data-reading=jokes] .nav .quiet,html[data-reading=jokes] .nav .back{font-size:12px}
+@media(max-width:780px){
+html[data-reading] .wrap{padding-left:16px;padding-right:16px}
+html[data-reading] .top .brand,html[data-reading] .kt-header .brand{font-size:23px}
+html[data-reading] .top-actions button,html[data-reading] .header-tool{min-width:37px}
+html[data-reading] .tabs button,html[data-reading] .home-nav a{padding-left:10px;padding-right:10px}
+html[data-reading=news] .story.feature h3{font-size:var(--rt-title)}
+html[data-reading=trend] .hero h1{font-size:26px}
+html[data-reading=trend] .startline{flex-wrap:wrap}
+html[data-reading=trend] .startline .primary{flex:1 0 auto}
+html[data-reading=trend] .feature-card,html[data-reading=trend] .challenge{grid-template-columns:minmax(0,1fr) 88px}
+html[data-reading=special] .intro{grid-template-columns:minmax(0,1fr) 80px}
+html[data-reading=special] .head{grid-template-columns:minmax(0,1fr) 82px}
+}
+@media(max-width:480px){
+html[data-reading][data-font=max] .story,html[data-reading][data-font=xlarge] .story,html[data-reading][data-font=max] .story.feature,html[data-reading][data-font=xlarge] .story.feature{grid-template-columns:minmax(0,1fr) 72px}
+html[data-reading=trend][data-font=max] .ages,html[data-reading=trend][data-font=xlarge] .ages{grid-template-columns:1fr}
+html[data-reading=trend][data-font=max] .challenge{grid-template-columns:1fr}
+html[data-reading=trend][data-font=max] .weekly-photo{display:none}
+html[data-reading=jokes][data-font=max] .jhero,html[data-reading=jokes][data-font=max] .jcard-layout{grid-template-columns:minmax(0,1fr)}
+html[data-reading=jokes][data-font=max] .jhero-art,html[data-reading=jokes][data-font=max] .jcard-art{width:min(130px,100%);justify-self:center}
+}
+@media(max-width:360px){
+html[data-reading] .wrap{padding-left:12px;padding-right:12px}
+html[data-reading] [data-reading-panel]:not([hidden]){width:calc(100% - 20px);padding:14px 10px 16px}
+html[data-reading] .reading-choice .reading-circle{width:37px;height:37px}
+html[data-reading] [data-reading-panel] .reading-choice{font-size:11px}
+html[data-reading] .top .brand,html[data-reading] .kt-header .brand{font-size:21px}
+html[data-reading] .top-actions button,html[data-reading] .header-tool{min-width:34px}
+}
+@media print{html[data-reading] [data-reading-panel]{display:none!important}}
