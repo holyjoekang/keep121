@@ -1,5 +1,5 @@
 // Keep121 Guide — 오프라인 캐시 (앱 껍데기만)
-const CACHE = 'keep-guide-v3';
+const CACHE = 'keep-guide-v3-ci-20261204';
 const SHELL = ['./', 'index.html', 'v3-app.css', 'v3-app.js', 'v3-config.json', 'manifest.webmanifest', 'icon.svg'];
 
 self.addEventListener('install', e => {

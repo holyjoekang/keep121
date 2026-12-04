@@ -195,3 +195,6 @@ textarea{width:100%;border:0;background:var(--card);padding:14px 16px;outline:0;
 @keyframes fade{from{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (min-width:700px){.nav h1{font-size:40px}.modes{grid-template-columns:repeat(4,1fr)}.sheet{bottom:auto;top:50%;transform:translateY(-50%);border-radius:14px;animation:fade .2s}}
+
+/* KeepGuide CI, inline for offline use */
+.nav-brand.keep-ci{display:inline-flex;align-items:center;gap:4px;color:var(--label,#23306B);text-decoration:none}.nav-brand .keep-ci-mark{width:27px;height:27px;flex:none}.nav-brand .keep-ci-word{width:calc(24px * var(--ci-ratio));height:24px;flex:none}
