@@ -153,6 +153,10 @@
           {
             "href": "keepnews/",
             "label": "KeepNews · 데일리 뉴스"
+          },
+          {
+            "href": "keephome/",
+            "label": "KeepHome · 개인 홈페이지"
           }
         ]
       },
@@ -376,6 +380,10 @@
         {
           "href": "keepnews/",
           "label": "KeepNews · 데일리 뉴스"
+        },
+        {
+          "href": "keephome/",
+          "label": "KeepHome · 개인 홈페이지"
         }
       ]
     },
