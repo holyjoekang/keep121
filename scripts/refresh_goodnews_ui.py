@@ -8,7 +8,7 @@ if "/* GoodNews: crimson accents" in text and (ROOT / "keepnews/goodnews-art.svg
     print("GoodNews refresh already applied.")
     raise SystemExit(0)
 start = text.index("/* GoodNews: separate editorial section")
-end = text.index("/* Visible edition archive", start)
+end = text.index("/* On-demand edition archive" if "/* On-demand edition archive" in text else "/* Visible edition archive", start)
 css = """/* GoodNews: crimson accents and compact, clearly labeled theme illustrations. */
 :root{--good-crimson:#9e1b32;--good-deep:#80162a;--good-line:#edcbd2;--good-paper:#fff6f8}
 .good-section{margin:16px 0 4px;padding:12px 14px 4px;background:var(--good-paper);border:1px solid var(--good-line);border-radius:12px;scroll-margin-top:54px}
