@@ -207,8 +207,8 @@ async function initGallery() {
     if(!visible || document.hidden)return;
     angle=reduced.matches?targetAngle:THREE.MathUtils.lerp(angle,targetAngle,.16);
     // Fit the full architectural model at narrow and wide aspect ratios.
-    const radius=camera.aspect<1?33:27;
-    camera.position.set(Math.sin(angle)*radius,23,Math.cos(angle)*radius);
+    const radius=camera.aspect<1?33:24;
+    camera.position.set(Math.sin(angle)*radius,camera.aspect<1?23:20,Math.cos(angle)*radius);
     camera.lookAt(target);camera.updateMatrixWorld();
     renderer.render(scene,camera);
     rooms.forEach((room,i)=>{
