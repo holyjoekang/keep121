@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>KeepNews original happiness, kindness and hope theme illustrations</title>
+<desc>Original decorative vector artwork for GoodNews. These are symbolic illustrations, not photographs or depictions of reported events.</desc>
+<symbol id="happiness" viewBox="0 0 100 100">
+<rect width="100" height="100" rx="14" fill="#fce8ed"/>
+<path d="M0 83Q25 70 50 83T100 83V100H0Z" fill="#f4c5cf"/>
+<g stroke="#b65b55" stroke-width="3" stroke-linecap="round"><path d="M50 12v6M50 76v6M15 47h6M79 47h6M25 22l4 5M72 68l4 5M24 72l5-5M73 26l4-5"/></g>
+<circle cx="50" cy="47" r="25" fill="#f7c878"/>
+<g fill="none" stroke="#80162a" stroke-width="2.8" stroke-linecap="round"><path d="M38 43q3-4 6 0M56 43q3-4 6 0M40 53q10 12 20 0"/></g>
+<path d="M78 88c-12-8-16-13-12-17 3-3 8-2 12 2 4-4 9-5 12-2 4 4 0 9-12 17Z" fill="#9e1b32"/>
+</symbol>
+<symbol id="kindness" viewBox="0 0 100 100">
+<rect width="100" height="100" rx="14" fill="#fff0e7"/>
+<circle cx="50" cy="45" r="32" fill="#fbe0df"/>
+<path d="M50 58C24 42 26 24 38 24c6 0 10 4 12 8 2-4 6-8 12-8 12 0 14 18-12 34Z" fill="#9e1b32"/>
+<path d="M10 64l15-8 18 11q6 5 1 9L29 69l16 13h11l17-13-16 7q-5-4 1-9l18-11 14 8-15 22H26Z" fill="#e3ac84"/>
+<path d="M29 69l16 13h11l17-13" fill="none" stroke="#a86c54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke="#bc705b" stroke-width="2" stroke-linecap="round"><path d="M18 29l5 3M77 31l5-3M50 12v5"/></g>
+</symbol>
+<symbol id="hope" viewBox="0 0 100 100">
+<rect width="100" height="100" rx="14" fill="#fce8ed"/>
+<circle cx="74" cy="24" r="12" fill="#f7c878"/>
+<path d="M12 87q38-16 76 0v13H12Z" fill="#efbcc8"/>
+<path d="M50 84V43" stroke="#6a7050" stroke-width="4" stroke-linecap="round"/>
+<path d="M49 65C23 66 20 50 22 41c17 0 30 7 27 24Z" fill="#8eaa80"/>
+<path d="M51 52c-1-19 11-27 29-25 0 15-11 27-29 25Z" fill="#6c8d69"/>
+<path d="M34 53l15 12M52 51l15-13" fill="none" stroke="#fff6e8" stroke-width="2" stroke-linecap="round"/>
+<path d="M28 30c-13-8-13-16-6-17 3 0 5 2 6 4 2-2 4-4 7-3 6 2 5 9-7 16Z" fill="#9e1b32"/>
+</symbol>
+</svg>
