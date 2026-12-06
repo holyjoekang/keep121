@@ -19,3 +19,6 @@
 @media(max-width:600px){.brief-section .form{padding:22px;gap:22px;border-radius:12px}.brief-section .form-row{grid-template-columns:1fr;gap:22px}.brief-section .form textarea{min-height:190px}.brief-section .choices{gap:8px}}
 @media(max-width:420px){.brief-section .form{padding:18px}.brief-section .choices .check{font-size:13px;padding:9px 10px}}
 
+
+/* Retired homepage promotion: guard against stale cached landing HTML. */
+#main #daily-intelligence,#main .daily-intelligence{display:none!important}
