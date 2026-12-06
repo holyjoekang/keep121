@@ -93,6 +93,46 @@
         "note": "공급사 참여 절차 및 조달 부문 문의 안내. 싱가포르 프로젝트 수요는 별도 확인.",
         "checkedAt": "2026-12-07"
       }
+    ],
+    "boe-shenyang-terminal-base-20261206": [
+      {
+        "label": "BOE 공식 공급사 협업·등록 포털",
+        "url": "https://supply.boe.com/",
+        "note": "공급사 등록, 구매 정책 및 공급사 행동규범 안내. 선양 프로젝트 담당 구매 조직 확인 필요.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "hema-changde-fulfillment-20261206": [
+      {
+        "label": "허마 공식 협력·입점 플랫폼",
+        "url": "https://marketplace.hemaos.com/login?merchantCode=HM",
+        "note": "상품 공급사·공동 운영·창고 임대 운영 협력 경로. 물류 외주 계약 접수 여부는 별도 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "heyuan-wuhan-biopharma-smart-plant-20261206": [
+      {
+        "label": "허위안바이오 공식 기업 문의",
+        "url": "https://www.oryzogen.com/",
+        "note": "기업 대표번호·공용 문의 이메일 및 사업부 문의 경로가 공개되어 있음. 제조·구매 조직 연결 요청.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "lingang-bci-data-center-20261206": [
+      {
+        "label": "린강실험실 공식 사이트·조달 공고",
+        "url": "https://www.lglab.ac.cn/",
+        "note": "공식 조달 공고·대표 문의 채널 확인. 데이터센터 별도 발주 공고 여부는 확인 필요.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "korloy-cheongju-plant2-20261201": [
+      {
+        "label": "KORLOY 본사·청주공장 공식 연락 채널",
+        "url": "https://www.korloy.com/ko/intro/map_kr.do",
+        "note": "공장·연구개발본부·영업소별 회사 연락처. 신규 공장 프로젝트 담당자 연결 여부는 별도 확인.",
+        "checkedAt": "2026-12-07"
+      }
     ]
   }
 }
