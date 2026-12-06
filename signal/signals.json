@@ -77,6 +77,42 @@
       ]
     },
     {
+      "id": "lingang-bci-data-center-20261206",
+      "company": "린강실험실 (临港实验室)",
+      "region": "중국",
+      "type": "거점·설비",
+      "date": "2026-12-06",
+      "title": "상하이 국가급 뇌-컴퓨터 인터페이스 데이터센터 구축 준비 착수",
+      "evidence": "상하이시 정부가 12월 6일 게시한 자료에 따르면 12월 5일 푸장혁신포럼에서 린강실험실 주도의 국가급 뇌-컴퓨터 인터페이스 데이터센터 구축 준비가 시작됐다. 고성능 컴퓨팅과 데이터 거버넌스, 프라이버시 보호 분석 및 모델 학습 지원을 목표로 한다.",
+      "source": "상하이시 인민정부 (해방일보)",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261206/039b6eba08374707bc38cfcdbe8d79bb.html",
+      "tags": [
+        "데이터센터",
+        "AI 인프라",
+        "데이터 거버넌스",
+        "프라이버시 컴퓨팅",
+        "의료 IT"
+      ]
+    },
+    {
+      "id": "shanghai-hym-animation-collaboration-20261206",
+      "company": "상하이 하이무영화그룹 (上海亥母影业集团) · 상하이 미술영화제작소",
+      "region": "중국",
+      "type": "파트너십",
+      "date": "2026-12-06",
+      "title": "상하이 린강 신규 애니메이션 공동 제작 협약",
+      "evidence": "상하이시 정부의 12월 6일 게시 자료에 따르면 양사는 최근 신규 애니메이션 영화 제작 협약을 체결했다. 제작·미술·창작팀을 공동 구성하고 각본 및 애니메이션 제작을 린강에서 진행하며 영화 IP의 관광 콘텐츠화를 추진할 계획이다.",
+      "source": "상하이시 인민정부 (해방일보)",
+      "url": "https://www.shanghai.gov.cn/nw4411/20261206/fa2097b1f5424a32b46ee63e9c9d2b6b.html",
+      "tags": [
+        "디지털 콘텐츠",
+        "영상 제작",
+        "클라우드",
+        "협업 솔루션",
+        "IP"
+      ]
+    },
+    {
       "id": "zhuhai-yiyuan-semiconductor-phase2-20261205",
       "company": "珠海奕源科技 (주하이 이위안과기)",
       "region": "중국",
@@ -170,6 +206,45 @@
         "물류",
         "재고관리",
         "연구개발"
+      ]
+    },
+    {
+      "id": "toshiba-wingarc-delivery-slip-poc-20261204",
+      "company": "도시바 (Toshiba) · WingArc1st",
+      "region": "일본",
+      "type": "파트너십",
+      "date": "2026-12-04",
+      "title": "전자 납품전표 물류 실증 참여기업 공개 모집",
+      "evidence": "양사는 2027년 1~3월 전자 납품전표의 사전 전송, 진위 확인, 수신 이력 기록 및 검품 효율화 실증을 추진한다. 2027년 2월 말까지 참여기업을 무상으로 모집하며 하역·대기시간 단축 효과를 검증할 계획이다. 구매 입찰 공고는 아니다.",
+      "source": "도시바 공식 뉴스룸",
+      "url": "https://www.global.toshiba/jp/news/digitalsolution/2026/12/news-20261204-01.html",
+      "tags": [
+        "물류",
+        "WMS",
+        "EDI",
+        "전자문서",
+        "디지털 전표",
+        "블록체인",
+        "SCM"
+      ]
+    },
+    {
+      "id": "glp-marq-tokai-nawa-20261204",
+      "company": "일본 GLP",
+      "region": "일본",
+      "type": "거점·설비",
+      "date": "2026-12-04",
+      "title": "아이치현 Marq 도카이 나와 대형 물류시설 착공",
+      "evidence": "일본 GLP는 아이치현 도카이시에 연면적 약 14만7천㎡의 물류시설을 착공했다고 발표했다. 기존 대형 고객 전용 시설로 2028년 10월 준공 예정이며 자동화 대응 공간과 위험물 창고, 면진 구조를 포함한다.",
+      "source": "일본 GLP 공식 보도자료",
+      "url": "https://www.glpjp.com/topics/press/1244/",
+      "tags": [
+        "물류",
+        "물류 자동화",
+        "WMS",
+        "창고 설비",
+        "BCP",
+        "SCM"
       ]
     },
     {
@@ -365,6 +440,25 @@
       ]
     },
     {
+      "id": "coupang-ls-busan-investment-20261202",
+      "company": "쿠팡로지스틱스서비스 · LS파워솔루션 · 레디포스트",
+      "region": "한국",
+      "type": "거점·설비",
+      "date": "2026-12-02",
+      "title": "부산 스마트물류센터 및 변압기 생산시설 투자계획 공개",
+      "evidence": "부산시보 12월 2일 기사에 따르면 10월 29일 체결된 3개사 투자양해각서의 합계는 1,630억원이다. 쿠팡로지스틱스서비스는 부산 남구 약 4만3천㎡ 스마트물류센터에 420억원, LS파워솔루션은 강서구 초고압 변압기 생산시설에 1,200억원 투자를 계획했다. 기존 협약의 후속 공개자료다.",
+      "source": "부산광역시 부산시보",
+      "url": "https://www.busan.go.kr/news/totalnews01/view?dataNo=73620",
+      "tags": [
+        "물류 자동화",
+        "WMS",
+        "AI",
+        "제조 IT",
+        "MES",
+        "전력 설비"
+      ]
+    },
+    {
       "id": "korloy-cheongju-plant2-20261201",
       "company": "코오로이 (KORLOY)",
       "region": "한국",
@@ -438,6 +532,25 @@
         "자동화",
         "WMS",
         "산업용 모터"
+      ]
+    },
+    {
+      "id": "ums-vietnam-property-20261201",
+      "company": "UMS Integration",
+      "region": "동남아",
+      "type": "거점·설비",
+      "date": "2026-12-01",
+      "title": "베트남 호찌민 제조시설 2개 인수계약 체결",
+      "evidence": "싱가포르 상장사 UMS는 11월 30일 베트남 자회사가 산업용지 15,356.5㎡ 및 연면적 합계 31,488㎡의 공장 2개 매매계약을 체결했다고 12월 1일 발표했다. 계약금액은 약 1,855억 베트남동이며 제조 역량 확대를 위한 투자로 거래 종결 전 단계다.",
+      "source": "UMS Integration 공식 투자자 자료 (SGX 공시)",
+      "url": "https://links.sgx.com/FileOpen/UMS%20-%20Press%20Release%20-%20Acquisition%20of%20Property%20in%20Vietnam.ashx?App=Announcement&FileID=913230",
+      "tags": [
+        "반도체",
+        "제조 IT",
+        "MES",
+        "공장 자동화",
+        "WMS",
+        "SCM"
       ]
     },
     {
