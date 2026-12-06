@@ -10,3 +10,6 @@ Every day at 07:00 Asia/Seoul. Research window: previous 07:00 to current 07:00 
 
 ## Publication QA
 Validate 12 unique slugs, six ordered sections per profile, relevant resolvable HTTP(S) sources, dates, character counts, distinct analysis and action items. Do not mark an abbreviated edition regular. Write dated archive first, then latest.json with identical validated content. On 2026-12-07, replace the existing preview archive with the full regular edition once ready. Preserve existing valid edition on failure and report incomplete work. Do not edit unrelated pages.
+
+## Profile-first delivery (2026-12-07)
+KeepExpert's primary product is the digital profile. Daily Brief is a supplementary service reached from each expert profile's existing menu, not from the main homepage or gallery. Fixed reader pages: `/expert/demos/{slug}/brief.html` for all 12 slugs, plus `/expert/bycho/brief.html` (academic) and `/expert/mjsong/brief.html` (mentor). These share `expert/brief/profile.js` and `profile.css` and load the same existing latest/archive JSON. Date selection accepts `?date=YYYY-MM-DD`. Legacy `/expert/brief/?profile=slug` URLs redirect to the corresponding reader (preserving valid date and supported showcase context). Daily publishing must only update JSON and archives; do not regenerate the reader pages or reintroduce homepage promotion.
