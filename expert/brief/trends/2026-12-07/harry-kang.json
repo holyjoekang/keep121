@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "profileId": "harry-kang",
+  "slug": "harry",
+  "name": "Harry KANG",
+  "trends": [
+    {
+      "title": "Global investor meetings in Seoul",
+      "fact": "The Herald Business reported on Dec 6 that K-Venture Investment Connect is scheduled for Dec 8–9 at COEX, with more than 80 Korean startups and over 120 planned investment consultations.",
+      "implication": "Prepare an English-language founder shortlist, separating investment readiness from pilot readiness; verify event access before outreach.",
+      "sourceTitle": "The Herald Business — K-Venture Investment Connect",
+      "url": "https://biz.heraldcorp.com/article/10960252",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "Korea's 2027 startup funding priorities",
+      "fact": "The Dec 4 government budget summary says the SME ministry's 2027 spending is finalized and the Everyone's Startup initiative is planned to expand.",
+      "implication": "Track the detailed calls and determine which cohorts may benefit from overseas market validation; do not assume SCCEI has an allocation.",
+      "sourceTitle": "Korean government policy news — 2027 SME budget",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977261",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Hong Kong–Shenzhen research connectivity",
+      "fact": "A Dec 2 legislative reply describes real-data transfer pilot tests in late November and a planned bridge targeted for mid-2027.",
+      "implication": "Create a Mandarin/English checklist for data transfer, IP, and local pilot eligibility; treat regulatory plans as pending.",
+      "sourceTitle": "Hong Kong ITIB — cross-boundary research flows",
+      "url": "https://www.itib.gov.hk/en/legislative_council_business/questions/2026/pr_20261202a.html",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Advanced packaging and semiconductor pilots",
+      "fact": "On Dec 3 Hong Kong's Chief Executive described two microelectronics pilot lines expected to begin operating this month.",
+      "implication": "Identify Korean semiconductor and advanced packaging startups that could explore research or validation contacts; confirm operating status.",
+      "sourceTitle": "Hong Kong Government — Advanced Packaging Developer Conference",
+      "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120200194.htm",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Foreign founder challenge in Seoul",
+      "fact": "Korea University's Nov 27 notice lists the OASIS-6 Global Startup Challenge on Dec 7, with 20 finalist teams and expert consultations. Registration deadline was Dec 2.",
+      "implication": "Review publicly announced finalists or results after the event for inbound collaboration themes, rather than assume attendance is available.",
+      "sourceTitle": "Korea University Global Service Center — OASIS-6",
+      "url": "https://gsc.korea.ac.kr/gsc/Life/Career/Career.do?article.offset=0&articleLimit=10&articleNo=1589654&mode=view&totalBoardNo=&totalNoticeYn=N",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "AI infrastructure in Hong Kong",
+      "fact": "A separate Dec 2 policy reply outlines three innovation parks and five research institutions, including an AI research institute expected to start this year.",
+      "implication": "Map institutional research and commercial testbed capabilities separately; bilingual research can help identify relevant points of contact.",
+      "sourceTitle": "Hong Kong ITIB — AI development",
+      "url": "https://www.itib.gov.hk/en/legislative_council_business/questions/2026/pr_20261202b.html",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Venture studios and founder formation",
+      "fact": "Korea's SME ministry published a venture-studio activation policy on Dec 3, describing an investor-led company-building model.",
+      "implication": "Watch the implementation criteria and distinguish studio formation support from cross-border acceleration.",
+      "sourceTitle": "Korean government — venture studio policy",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792234",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Emerging-market institutional partnership",
+      "fact": "UNIDO ITPO Korea's July 7 account describes discussions with SCCEI on market-specific technology and investment cooperation; no signed outcome is asserted.",
+      "implication": "Use the public discussion as a model for a country-demand map, not as a claim of Harry's involvement or a confirmed partnership.",
+      "sourceTitle": "UNIDO ITPO Korea — SCCEI discussion",
+      "url": "https://itpo-seoul.unido.org/bbs/board.php?bo_table=m05_01&wr_id=798",
+      "date": "2026-07-07"
+    },
+    {
+      "title": "Boston accelerator model",
+      "fact": "The June 29 Seoul Business Agency call described a Boston accelerator for Seoul-based startups with English-capable executives; applications closed July 7.",
+      "implication": "Use the archived call to benchmark 2027 USA cohort screening, English pitch quality and customer discovery readiness.",
+      "sourceTitle": "Bizinfo — Boston accelerator call",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123702",
+      "date": "2026-06-29"
+    },
+    {
+      "title": "Greater Bay Area youth entrepreneurship",
+      "fact": "HKFYG's Oct 27 announcement described its global youth entrepreneur forum and Greater Bay Area activities connecting AI, agility and international business.",
+      "implication": "Research reciprocal young-founder exchanges and potential Mandarin-speaking ecosystem partners; treat the completed event as background.",
+      "sourceTitle": "HKFYG — Global Youth Entrepreneurs Forum",
+      "url": "https://www.hkfyg.org.hk/en/2026/10/27/hkfyg-launches-global-youth-entrepreneurs-forum-2026/",
+      "date": "2026-10-27"
+    }
+  ]
+}
