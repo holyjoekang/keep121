@@ -1,0 +1,119 @@
+/** Run with a local static server, Playwright on NODE_PATH and a Chromium browser. */
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const { chromium } = require('playwright');
+const root = path.resolve(__dirname, '..');
+const base = process.env.QA_BASE_URL || 'http://127.0.0.1:4173';
+const latest = JSON.parse(fs.readFileSync(path.join(root, 'expert/brief/latest.json'), 'utf8'));
+
+async function visit(page, route) {
+  const response = await page.goto(base + route, { waitUntil: 'domcontentloaded' });
+  assert(response && response.ok(), route);
+}
+
+async function layout(page, route) {
+  const width = await page.evaluate(() => [document.documentElement.clientWidth, document.documentElement.scrollWidth]);
+  assert(width[1] <= width[0] + 2, route + ' overflow ' + width);
+}
+
+async function menus(page, route) {
+  const links = await page.locator('header a[href],nav a[href]').evaluateAll(links =>
+    links.map(a => ({url: a.href, label: a.getAttribute('aria-label') || a.textContent.trim()})));
+  for (const link of links) {
+    const dest = new URL(link.url);
+    if (dest.origin !== new URL(base).origin) continue;
+    assert(link.label, route + ' unnamed navigation link');
+    const filename = path.join(root, decodeURIComponent(dest.pathname), dest.pathname.endsWith('/') ? 'index.html' : '');
+    assert(fs.existsSync(filename), route + ' missing ' + dest.pathname);
+    if (dest.hash && !dest.hash.startsWith('#/')) {
+      const id = decodeURIComponent(dest.hash.slice(1));
+      if (dest.pathname === new URL(page.url()).pathname) {
+        assert(await page.evaluate(id => !!document.getElementById(id), id), route + dest.hash);
+      } else if (dest.pathname.startsWith('/expert/')) {
+        const source = fs.readFileSync(filename,'utf8') + (/^\/expert\/(index\.html)?$/.test(dest.pathname) ? fs.readFileSync(path.join(root,'expert/landing.html'),'utf8') : '');
+        assert(source.includes('id="' + id + '"') || source.includes("id='" + id + "'"), dest.pathname + dest.hash);
+      }
+    }
+  }
+}
+
+async function run() {
+  const browser = await chromium.launch(process.env.QA_CHROME ? {executablePath:process.env.QA_CHROME} : {channel:'chrome'});
+  try {
+    const page = await browser.newPage();
+    await page.route('**/*', async route => {
+      const url = new URL(route.request().url());
+      if (url.origin !== new URL(base).origin) return route.abort();
+      if (!process.env.QA_FROM_DISK) return route.continue();
+      const file = path.join(root, decodeURIComponent(url.pathname), url.pathname.endsWith('/') ? 'index.html' : '');
+      if (!file.startsWith(root + path.sep) || !fs.existsSync(file)) return route.fulfill({status:404,body:'Not found'});
+      const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml'};
+      return route.fulfill({path:file,contentType:types[path.extname(file)] || 'application/octet-stream'});
+    });
+    const shared = ['/expert/', '/expert/brief/', '/expert/demos/', '/expert/templates.html', '/home/', '/signal/'];
+    const family = ['/news/', '/trend/', '/guide/'];
+    const changed = process.argv.slice(2).filter(f => /\.html$/.test(f) && !/^(content\/|brand\/)|\/landing\.html$/.test(f)).map(f => '/' + f.replace(/index\.html$/, ''));
+    for (const width of [390,768,1440]) {
+      await page.setViewportSize({width,height:900});
+      for (const route of new Set([...shared, ...family, ...changed])) {
+        await visit(page,route);
+        if (route === '/expert/') {
+          await page.locator('#network a[href="brief/"]').waitFor();
+          const toggle = page.locator('.menu-toggle');
+          if (await toggle.isVisible()) {
+            await toggle.click();
+            assert.equal(await toggle.getAttribute('aria-expanded'),'true');
+            await page.keyboard.press('Escape');
+            assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+          }
+        }
+        if (shared.includes(route) || family.includes(route)) {
+          const logo = page.locator('header .keep-ci').first();
+          assert(await logo.isVisible(), route + ' family logo');
+          assert((await logo.locator('svg').first().boundingBox()).width >= 24);
+        }
+        await layout(page,route);
+        if (width === 1440) await menus(page,route);
+      }
+      for (const p of [...latest.profiles,...latest.showcases]) {
+        const demo = latest.profiles.includes(p);
+        const route = '/expert/' + (demo ? 'demos/' : '') + p.slug + '/';
+        await visit(page,route);
+        const card = page.locator('#daily-brief');
+        await page.waitForFunction(action => document.querySelector('[data-action]')?.textContent.includes(action),p.summary.action);
+        assert.equal(await card.getAttribute('data-person'),p.profileId);
+        assert((await page.locator(p.anchorHref).textContent()).includes(p.anchor), route + ' activity match');
+        assert.equal(await card.locator('[data-signal]').textContent(),p.summary.signal);
+        await layout(page,route);
+        if (demo) {
+          const portrait = await page.locator('.hero-layout .portrait img').boundingBox();
+          assert(portrait.height <= portrait.width * 1.55,route + ' portrait ratio');
+          if (width === 1440) {
+            const copy = await page.locator('.hero-copy').boundingBox();
+            const summary = await card.boundingBox();
+            assert(summary.x >= copy.x + copy.width - 1 && summary.y < copy.y + copy.height, route + ' summary column');
+          }
+        }
+        if (width === 1440) await menus(page,route);
+        await card.locator('a').click();
+        await page.waitForFunction(name => document.querySelector('.issue')?.textContent.includes(name),p.name);
+        assert((await page.locator('h1').textContent()).includes(p.name));
+        assert.equal(await page.locator('.match-note a').textContent(),p.anchor);
+        assert.equal(await page.locator('#profileBack').getAttribute('href'),'./#daily-brief');
+        await layout(page,route+'brief.html');
+      }
+      console.log(width + 'px: service navigation and all 14 personal summary/reader pairs passed');
+    }
+    await visit(page,'/expert/brief/?profile=academic&from=bycho&date='+latest.date);
+    await page.waitForURL('**/bycho/brief.html?date=*');
+    await page.waitForFunction(() => document.querySelector('.issue')?.textContent.includes('조부연'));
+    await page.locator('#date').fill('2000-01-01');
+    await page.locator('#date').dispatchEvent('change');
+    await page.waitForFunction(() => document.querySelector('#status').textContent.includes('현재 판 유지'));
+    assert((await page.locator('.issue').textContent()).includes('조부연'));
+    await page.locator('#latest').click();
+    await page.waitForURL('**/bycho/brief.html');
+  } finally { await browser.close(); }
+}
+run().catch(error => { console.error(error); process.exitCode=1; });

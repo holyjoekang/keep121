@@ -1,15 +1,16 @@
-# KeepExpert Daily Brief
+# KeepExpert 개인 Daily Brief
 
-Independent editorial service inspired by the conclusion-first structure of the President's Daily Brief. Not an official government briefing.
+매일 07:00 KST. 각 개인의 디지털 프로필에서 Executive Summary 두 문장과 개인 상세판을 제공한다. KeepExpert 하단과 /expert/brief/는 서비스와 편집 방식을 소개한다.
 
-## Publication
-Every day at 07:00 Asia/Seoul. Research window: previous 07:00 to current 07:00 KST; label older context and distinguish publication and event dates. 12 independently researched profile briefs, each targeting 19 minutes of reading (4,500–6,500 Korean characters as an initial editorial target, not a guarantee). Six sections in order: Executive Summary, Key Developments, Strategic Intelligence, Opportunity & Risk, Today's Action, Forward Watch. Target section minutes: 2/5/5/3/2/2. Each has at least five verified relevant primary or reliable sources. Distinguish reported facts, analytical judgments, unknowns and actions; do not fabricate sources, dates or opportunities.
+## 편집 기준
 
-## Data contract
-`latest.json` and `archive/YYYY-MM-DD.json` share schemaVersion 1. Root keys: date (KST YYYY-MM-DD), asOf (ISO timestamp), edition (정규판 or 창간 프리뷰), status (regular or preview), targetMinutes (19), note (scope and limitations), sources (object keyed by source ID, each {date,title,url}), profiles (array of exactly 12 objects {slug,role,name,headline,sourceIds,sections}, sections array of six {title,body} objects; body is plain text with newline-separated paragraphs). Preserve profile slugs and order: academic, mentor, executive, founder, author, educator, creative, tech, health, professional, next-chapter, portfolio. Reader accepts ?profile=slug&date=YYYY-MM-DD. Do not put HTML in bodies. No new data means explicitly say so; use verified older context when appropriate.
+- 먼저 demos/profiles.json의 고정 profileId, 이름, 대표 활동과 다음 목표를 읽는다. 경로 slug는 템플릿 분류이며 사람의 신원이 아니다. 소식이 구체적 활동이나 프로젝트 결정에 어떤 영향을 주는지 설명할 수 있어야 채택한다.
+- 실제 인물인 조부연·송명주는 각자의 공개 홈페이지와 활동 기록을 사용해 별도 편집한다. 가상 인물의 이력과 혼합하지 않는다. 공개 프로필로 확인할 수 없는 개인 사정이나 실제 의사결정을 추정하지 않는다.
+- 전날 07시부터 당일 07시까지 공개된 원문을 우선한다. 배경 자료는 날짜를 표시한다. 사실, 해석, 확인할 점과 제안 행동을 구분한다. 홈페이지 요약은 변화와 오늘의 행동 각 한 문장, 두 문장 합계 150자 이내다.
+- 상세 정규판은 인물별 19분 목표(4,500~6,500자), 원문 5건 이상, 6개 섹션(요약·변화·분석·기회와 위험·실행·관찰)을 사용한다. 짧은 판에는 preview를 표시한다.
 
-## Publication QA
-Validate 12 unique slugs, six ordered sections per profile, relevant resolvable HTTP(S) sources, dates, character counts, distinct analysis and action items. Do not mark an abbreviated edition regular. Write dated archive first, then latest.json with identical validated content. On 2026-12-07, replace the existing preview archive with the full regular edition once ready. Preserve existing valid edition on failure and report incomplete work. Do not edit unrelated pages.
+## 데이터와 발행
 
-## Profile-first delivery (2026-12-07)
-KeepExpert's primary product is the digital profile. Daily Brief is a supplementary service reached from each expert profile's existing menu, not from the main homepage or gallery. Fixed reader pages: `/expert/demos/{slug}/brief.html` for all 12 slugs, plus `/expert/bycho/brief.html` (academic) and `/expert/mjsong/brief.html` (mentor). These share `expert/brief/profile.js` and `profile.css` and load the same existing latest/archive JSON. Date selection accepts `?date=YYYY-MM-DD`. Legacy `/expert/brief/?profile=slug` URLs redirect to the corresponding reader (preserving valid date and supported showcase context). Daily publishing must only update JSON and archives; do not regenerate the reader pages or reintroduce homepage promotion.
+schemaVersion 2. latest.json 및 archive/YYYY-MM-DD.json은 같은 판의 동일한 문서다. 기존 date, asOf, edition, status, targetMinutes, note, sources는 유지한다. profiles에는 12개 시연 인물, showcases에는 별도 조부연·송명주를 둔다. 각 항목의 필수 키는 slug, profileId, name, role, anchor(프로필에 실제 있는 활동명), anchorHref(그 활동의 로컬 앵커), headline, summary {signal, action}, sourceIds, sections [{title, body} × 6]이다. 보관판에서도 인물 ID·이름·경로가 맞아야 표시한다. 다른 사람 또는 직군 원고를 대체 노출하지 않는다.
+
+브라우저는 개인 카드와 상세판 모두 같은 발행본을 읽는다. 구형 ?profile= 링크는 고정된 개인 경로로 이동하며 날짜를 보존한다. 오늘 날짜의 아카이브와 latest.json을 단일 커밋에 발행한다. python scripts/qa_personal_briefs.py 및 공통 UI QA를 실행한다. 검증 실패 시 직전 정상판을 유지한다.
