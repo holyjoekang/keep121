@@ -161,6 +161,10 @@
           {
             "href": "expert/",
             "label": "KeepExpert · 전문가 홈페이지"
+          },
+          {
+            "href": "signal/",
+            "label": "KeepSignal · B2B 영업기회"
           }
         ]
       },
@@ -392,6 +396,10 @@
         {
           "href": "expert/",
           "label": "KeepExpert · 전문가 홈페이지"
+        },
+        {
+          "href": "signal/",
+          "label": "KeepSignal · B2B 영업기회"
         }
       ]
     },
