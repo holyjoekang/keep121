@@ -10,18 +10,18 @@ read = lambda path: json.loads(path.read_text(encoding="utf-8"))
 profiles = read(ROOT / "demos/profiles.json")
 assert len(profiles) == 12
 owners = {p["slug"]: (p["profileId"], p["name"]) for p in profiles}
-showcases = {"bycho": ("boo-yun-cho", "조부연"), "mjsong": ("myungjoo-song", "송명주")}
+showcases = {"bycho": ("boo-yun-cho", "조부연"), "mjsong": ("myungjoo-song", "송명주"), "harry": ("harry-kang", "Harry KANG")}
 latest = read(ROOT / "brief/latest.json")
 assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", latest["date"])
 assert latest == read(ROOT / "brief/archive" / (latest["date"] + ".json")), "archive/latest differ"
 assert latest["schemaVersion"] == 2
 assert latest["status"] in {"regular", "preview"}
-assert len({value[0] for value in (owners | showcases).values()}) == 14
+assert len({value[0] for value in (owners | showcases).values()}) == 15
 
 editors = read(ROOT / "brief/editors.json")
 registry = {editor["profileId"]: editor for editor in editors}
-assert len(registry) == len(editors) == 14
-assert len({editor["beat"] for editor in editors}) == 14
+assert len(registry) == len(editors) == 15
+assert len({editor["beat"] for editor in editors}) == 15
 trend_dir = ROOT / "brief/trends" / latest["date"]
 assert {f.stem for f in trend_dir.glob("*.json")} == set(registry), "missing or extra personal trend file"
 all_lists = set()
@@ -55,7 +55,7 @@ for group, roster, folder in [("profiles", owners, ROOT / "demos"), ("showcases"
         sources = frozenset(item["url"] for item in trends)
         assert sources not in all_lists, "reused editorial selection: " + slug
         all_lists.add(sources)
-        heading = p["name"] + "님을 위한 Daily Brief"
+        heading = "Daily Brief for " + p["name"] if editor.get("language") == "en" else p["name"] + "님을 위한 Daily Brief"
         assert heading in page and f"<h1>{heading}</h1>" in reader, slug
         summary = p["summary"]
         assert all(summary[k].strip() for k in ("signal", "action")), slug
@@ -65,6 +65,9 @@ for group, roster, folder in [("profiles", owners, ROOT / "demos"), ("showcases"
         for key in p["sourceIds"]:
             source = latest["sources"][key]
             assert urlsplit(source["url"]).scheme in {"https", "http"} and source["date"] and source["title"], slug
-        if latest["status"] == "regular":
+        assert p.get("status", latest["status"]) in {"regular", "preview"}
+        if editor.get("language") == "en":
+            assert p.get("language") == "en" and 'lang="en"' in page and 'lang="en"' in reader
+        if p.get("status", latest["status"]) == "regular":
             assert len(p["sourceIds"]) >= 5 and sum(len(s["body"]) for s in p["sections"]) >= 4500, slug
-print("12 demo profiles and 2 independent showcases: 140 personal trends, sources, titles, summary, routes and archive passed.")
+print("12 demo profiles and 3 independent showcases: 150 personal trends, sources, titles, summary, routes and archive passed.")
