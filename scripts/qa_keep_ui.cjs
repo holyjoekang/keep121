@@ -83,6 +83,7 @@ async function run() {
         const card = page.locator('#daily-brief');
         await page.waitForFunction(action => document.querySelector('[data-action]')?.textContent.includes(action),p.summary.action);
         assert.equal(await card.getAttribute('data-person'),p.profileId);
+        assert((await page.locator(p.anchorHref).textContent()).includes(p.anchor), route + ' activity match');
         assert.equal(await card.locator('[data-signal]').textContent(),p.summary.signal);
         await layout(page,route);
         if (demo) {

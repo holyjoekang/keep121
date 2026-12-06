@@ -61,3 +61,5 @@
 .keep-product .reader-paper h2,.keep-product .reader-mast h1{font-family:var(--keep-ui-font)}
 @media(max-width:730px){.method-wrap{width:calc(100% - 32px)}.method-board,.method-example{grid-template-columns:1fr}.method-board>div:not(:last-child):after{content:'↓';top:auto;right:24px;bottom:-22px}.method-example{gap:12px}.method-example header br{display:none}}
 @media print{.daily-card{display:none}.method-wrap{width:100%}}
+
+.method-wrap .method-flow-title{font-size:21px;margin:28px 0 12px}
