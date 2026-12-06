@@ -248,5 +248,27 @@
       "선발과 후속지원"
     ],
     "editorialQuestion": "멘토 개인의 영업보다 지원기관의 선발·운영 판단에 연결한다."
+  },
+  {
+    "profileId": "harry-kang",
+    "slug": "harry",
+    "name": "Harry KANG",
+    "profilePath": "expert/harry/index.html",
+    "language": "en",
+    "beat": "Cross-border startup partnership opportunities for Korean, US and Chinese ecosystems",
+    "priority": [
+      "Global accelerator and investor programs",
+      "US and China corporate/startup collaboration",
+      "Open innovation and deep-tech PoC",
+      "Japan, Southeast Asia and emerging markets"
+    ],
+    "sources": [
+      "SCCEI official programs",
+      "MSS/KISED, KOTRA, SBA",
+      "US accelerator and corporate official pages",
+      "China/Hong Kong official innovation agencies and Mandarin original sources",
+      "UNIDO and Asian innovation institutions"
+    ],
+    "editorialQuestion": "What concrete founder-to-partner match, evidence or pilot-readiness step follows? Write all headlines, summaries, trends, source titles and sections in English. Distinguish public program facts from proposed actions; never imply Harry personally participated."
   }
 ]

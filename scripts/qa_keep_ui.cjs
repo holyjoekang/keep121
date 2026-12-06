@@ -60,6 +60,7 @@ async function run() {
         await visit(page,route);
         if (route === '/expert/') {
           await page.locator('#network a[href="brief/"]').waitFor();
+          assert.deepEqual(await page.locator('#showcase .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['bycho/','mjsong/','harry/']);
           const toggle = page.locator('.menu-toggle');
           if (await toggle.isVisible()) {
             await toggle.click();
@@ -133,6 +134,14 @@ async function run() {
         assert((await page.locator(p.anchorHref).textContent()).includes(p.anchor), route + ' activity match');
         assert.equal(await card.locator('[data-signal]').textContent(),p.summary.signal);
         await layout(page,route);
+        if(p.language==='en') {
+          assert.equal(await page.locator('html').getAttribute('lang'),'en');
+          const image=page.locator('.harry-photo img');
+          await image.waitFor();
+          assert(await image.evaluate(i=>i.complete && i.naturalWidth>0));
+          const menu=page.locator('.menu-toggle');
+          if(await menu.isVisible()){await menu.click();assert.equal(await menu.getAttribute('aria-expanded'),'true');await page.keyboard.press('Escape');assert.equal(await menu.getAttribute('aria-expanded'),'false');}
+        }
         if (demo) {
           const portrait = await page.locator('.hero-layout .portrait img').boundingBox();
           assert(portrait.height <= portrait.width * 1.55,route + ' portrait ratio');
@@ -143,7 +152,7 @@ async function run() {
           }
         }
         if (width === 1440) await menus(page,route);
-        assert.equal(await card.locator('h2').textContent(),p.name + '님을 위한 Daily Brief');
+        assert.equal(await card.locator('h2').textContent(),(p.language === 'en' ? 'Daily Brief for ' + p.name : p.name + '님을 위한 Daily Brief'));
         const index = card.locator('.daily-index');
         await index.locator('summary').click();
         assert.equal(await index.locator('li a').count(),10);
@@ -151,7 +160,7 @@ async function run() {
         const tenthTitle = await last.textContent();
         await last.click();
         await page.waitForFunction(name => document.querySelector('.issue')?.textContent.includes(name),p.name);
-        assert.equal(await page.locator('h1').textContent(),p.name + '님을 위한 Daily Brief');
+        assert.equal(await page.locator('h1').textContent(),(p.language === 'en' ? 'Daily Brief for ' + p.name : p.name + '님을 위한 Daily Brief'));
         assert.equal(await page.locator('.trend-row').count(),10);
         assert.equal(await page.locator('.trend-source a[href^="https://"]').count(),10);
         assert.equal(await page.locator('#trend-10 h4').textContent(),tenthTitle);
@@ -161,7 +170,7 @@ async function run() {
         assert.equal(await page.locator('#profileBack').getAttribute('href'),'./#daily-brief');
         await layout(page,route+'brief.html');
       }
-      console.log(width + 'px: service navigation and all 14 personal summary/reader pairs passed');
+      console.log(width + 'px: service navigation and all 15 personal summary/reader pairs passed');
     }
     await visit(page,'/expert/brief/?profile=academic&from=bycho&date='+latest.date);
     await page.waitForURL('**/bycho/brief.html?date=*');

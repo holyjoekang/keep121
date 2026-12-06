@@ -22,3 +22,7 @@
 
 /* Retired homepage promotion: guard against stale cached landing HTML. */
 #main #daily-intelligence,#main .daily-intelligence{display:none!important}
+
+/* Three proposals share the available desktop width without a trailing empty cell. */
+@media(min-width:901px){.study-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.study{grid-template-columns:1fr;gap:14px;padding:18px}.study-portrait{height:200px}.study-portrait img{object-fit:contain}.study h3{overflow-wrap:anywhere}}
+.study[href="harry/"] .study-portrait img{object-fit:contain;object-position:center}
