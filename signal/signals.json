@@ -1,0 +1,91 @@
+{
+  "updatedAt": "2026-12-07",
+  "signals": [
+    {
+      "id": "cj-aam-20261203",
+      "company": "CJ대한통운",
+      "region": "한국",
+      "type": "거점·설비",
+      "date": "2026-12-03",
+      "title": "인천항 해상 특송 통합센터 운영 개시",
+      "evidence": "인천 아암물류2단지에 해상 전자상거래 물류센터를 구축해 운영을 시작했다. 통관·분류·배송을 통합하고 역직구와 복합운송으로 사업 확대를 추진한다.",
+      "source": "CJ Newsroom",
+      "url": "https://newsroom.cj.net/cj-logistics-aam-maritime-express-center/",
+      "tags": [
+        "물류",
+        "자동화",
+        "WMS",
+        "SCM",
+        "전자상거래"
+      ]
+    },
+    {
+      "id": "dhl-q3-20261105",
+      "company": "DHL Group",
+      "region": "아시아",
+      "type": "시장 확장",
+      "date": "2026-11-05",
+      "title": "아시아 태평양 데이터센터 물류 역량 확대",
+      "evidence": "3분기 실적 발표에서 아시아 태평양 데이터센터 물류 용량 확장과 네트워크 디지털화 투자를 언급했다.",
+      "source": "DHL Group",
+      "url": "https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-financial-figures-q3-2026.html",
+      "tags": [
+        "물류",
+        "데이터센터",
+        "SCM",
+        "IT"
+      ]
+    },
+    {
+      "id": "seko-shanghai-20261015",
+      "company": "SEKO Logistics",
+      "region": "중국",
+      "type": "거점·설비",
+      "date": "2026-10-15",
+      "title": "상하이 와이가오차오 보세창고 신규 개설",
+      "evidence": "8,300㎡ 규모 보세시설을 개설해 원자재와 완제품 운영을 통합하고 재고관리와 운영 가시성을 강화한다.",
+      "source": "SEKO Logistics",
+      "url": "https://www.sekologistics.com/en/resource-hub/news/seko-logistics-strengthens-greater-china-footprint-with-new-bonded-warehouse-in-shanghai-waigaoqiao/",
+      "tags": [
+        "물류",
+        "WMS",
+        "재고관리",
+        "SCM"
+      ]
+    },
+    {
+      "id": "schneider-tuas-20260917",
+      "company": "Schneider Electric",
+      "region": "동남아",
+      "type": "거점·설비",
+      "date": "2026-09-17",
+      "title": "싱가포르 Tuas 물류거점 자동화 투자",
+      "evidence": "싱가포르 Hub Asia 물류센터에 2,500만 싱가포르달러를 투자해 자동화·디지털 역량을 강화하고 2027년까지 스마트 물류센터 기능 확장을 추진한다.",
+      "source": "Schneider Electric",
+      "url": "https://www.se.com/sg/en/about-us/newsroom/news/press-releases/Schneider-Electric-upgrades-Tuas-distribution-hub-with-smart-automation-to-strengthen-global-operations-6aaa5089d4baeee81908e0ae/",
+      "tags": [
+        "물류",
+        "자동화",
+        "WMS",
+        "제조 IT",
+        "SCM"
+      ]
+    },
+    {
+      "id": "dhl-shenzhen-20260811",
+      "company": "DHL Express",
+      "region": "중국",
+      "type": "거점·설비",
+      "date": "2026-08-11",
+      "title": "선전 국제 특송 게이트웨이 확장",
+      "evidence": "선전 거점에 1억7,700만 유로를 투자해 국제 특송 인프라를 확장하고 아시아·중동·유럽을 연결하는 화물 노선을 추가했다.",
+      "source": "DHL Group",
+      "url": "https://group.dhl.com/en/media-relations/press-releases/2026/dhl-expands-international-express-logistics-capacity-in-china.html",
+      "tags": [
+        "물류",
+        "SCM",
+        "국제운송"
+      ]
+    }
+  ]
+}
