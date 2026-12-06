@@ -79,7 +79,7 @@ function moveTo(index,{historyEntry=false,focus=false}={}){
     }
   },reduced.matches?50:900);
 }
-function hashIndex(){return chapters.findIndex(chapter=>'#'+chapter.id===location.hash);}
+function hashIndex(){const hash=location.hash==='#myai'?'#requests':location.hash;return chapters.findIndex(chapter=>'#'+chapter.id===hash);}
 document.addEventListener('click',event=>{
   const link=event.target.closest('a[href^="#"]');
   if(!link || event.button!==0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)return;
@@ -104,7 +104,7 @@ function nestedScrollerCanMove(target,dy){
 }
 viewport.addEventListener('wheel',event=>{
   if(!desktop.matches || !paging || event.ctrlKey || event.metaKey || Math.abs(event.deltaX)>Math.abs(event.deltaY) || !event.deltaY)return;
-  if(nestedScrollerCanMove(event.target,event.deltaY))return;
+  if(event.target.closest('input,select,textarea,[contenteditable=true]') || nestedScrollerCanMove(event.target,event.deltaY))return;
   lastWheel=performance.now();clearTimeout(quietTimer);quietTimer=setTimeout(unlock,190);
   if(gestureLocked){event.preventDefault();return;}
   const top=scrollTop(),height=viewportHeight(),direction=Math.sign(event.deltaY);
