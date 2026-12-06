@@ -7,3 +7,12 @@ html[data-reading=jokes] .nav .brand.keep-ci{white-space:nowrap;font-size:18px;g
 html[data-reading=jokes] .nav .brand.keep-ci .keep-ci-label{font-size:16px}
 @media(max-width:380px){.keep-ci .keep-ci-mark{width:26px;height:26px;flex-basis:26px}.keep-ci .keep-ci-word{height:24px;width:calc(24px * var(--ci-ratio))}html[data-reading=jokes] .nav .brand.keep-ci .keep-ci-label{font-size:14px}}
 @media(prefers-color-scheme:dark){.nav-brand.keep-ci{color:var(--label,#fff)}}
+
+/* The same interface type and lockup are used on product navigation and controls. */
+:root{--keep-ui-font:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",Arial,sans-serif}
+html.keep-product{font-family:var(--keep-ui-font);--sans:var(--keep-ui-font)}
+html.keep-product body,html.keep-product header,html.keep-product button,html.keep-product input,html.keep-product select,html.keep-product textarea{font-family:var(--keep-ui-font)}
+.keep-product .brand.keep-ci{gap:5px;font-style:normal}
+.keep-product .brand.keep-ci[data-tone="dark"]{color:white}
+.keep-product .brand.keep-ci .keep-ci-mark,.keep-product .brand.keep-ci .keep-ci-word{background:none;border:0;border-radius:0;padding:0;stroke:none;fill:none}
+.keep-product .site-header .brand.keep-ci,.keep-product .network-map .brand.keep-ci{color:white}

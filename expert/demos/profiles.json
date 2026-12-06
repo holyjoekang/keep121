@@ -133,7 +133,8 @@
         "approach": "가상 주문·재고 데이터 기반 팀 실습",
         "deliverable": "수업 사례집·평가 루브릭"
       }
-    ]
+    ],
+    "profileId": "yoonjae-seo"
   },
   {
     "slug": "mentor",
@@ -269,7 +270,8 @@
         "approach": "리드 분류·제안 메일·상담 역할극",
         "deliverable": "영업 플레이북·후속관리 지표"
       }
-    ]
+    ],
+    "profileId": "yurim-han"
   },
   {
     "slug": "executive",
@@ -405,7 +407,8 @@
         "approach": "업무별 가치·위험·데이터 준비도 평가",
         "deliverable": "우선 과제 목록·단계별 투자 계획"
       }
-    ]
+    ],
+    "profileId": "dohyun-kang"
   },
   {
     "slug": "founder",
@@ -536,7 +539,8 @@
         "approach": "가설 목록·인터뷰·주간 검토",
         "deliverable": "제품 로드맵·검증 기록"
       }
-    ]
+    ],
+    "profileId": "hajin-lee"
   },
   {
     "slug": "author",
@@ -667,7 +671,8 @@
         "approach": "글쓰기 실습·동료 피드백·퇴고",
         "deliverable": "워크숍 교안·참여자 기록 양식"
       }
-    ]
+    ],
+    "profileId": "seoha-moon"
   },
   {
     "slug": "educator",
@@ -803,7 +808,8 @@
         "approach": "목표–활동–평가 기준의 정합성 설계",
         "deliverable": "교육 설계 가이드·측정 지표"
       }
-    ]
+    ],
+    "profileId": "dahyun-jung"
   },
   {
     "slug": "creative",
@@ -934,7 +940,8 @@
         "approach": "공간 시퀀스·인쇄 재료·색면 실험",
         "deliverable": "그래픽 콘셉트·전시물 디자인"
       }
-    ]
+    ],
+    "profileId": "haneul-baek"
   },
   {
     "slug": "tech",
@@ -1065,7 +1072,8 @@
         "approach": "테넌트 경계·최소 권한·접근 테스트",
         "deliverable": "보안 설계 노트·테스트 항목"
       }
-    ]
+    ],
+    "profileId": "eden-choi"
   },
   {
     "slug": "health",
@@ -1201,7 +1209,8 @@
         "approach": "정보 출처 비교·기초 통계 실습",
         "deliverable": "시민 교육 자료·검증 체크리스트"
       }
-    ]
+    ],
+    "profileId": "yeonwoo-oh"
   },
   {
     "slug": "professional",
@@ -1332,7 +1341,8 @@
         "approach": "가상 경영 사례와 현금흐름 구조 비교",
         "deliverable": "경영자 교육 자료·사례 워크시트"
       }
-    ]
+    ],
+    "profileId": "jiho-yoon"
   },
   {
     "slug": "next-chapter",
@@ -1468,7 +1478,8 @@
         "approach": "스마트폰·AI 활용 실습과 반복 학습",
         "deliverable": "생활형 교안·단계별 실습 카드"
       }
-    ]
+    ],
+    "profileId": "onseok-kim"
   },
   {
     "slug": "portfolio",
@@ -1599,6 +1610,7 @@
         "approach": "SQL 쿼리 작성·결과 검증·학습 회고",
         "deliverable": "학습 노트·연습 쿼리 모음"
       }
-    ]
+    ],
+    "profileId": "haram-lim"
   }
 ]
