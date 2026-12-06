@@ -17,7 +17,7 @@ const form = document.getElementById('briefForm');
 let brief = '';
 document.getElementById('previewBrief')?.addEventListener('click', () => {
   const data = new FormData(form);
-  brief = ['KeepHome 제작상담 의뢰', '이름: ' + (data.get('name') || '미입력'), '답변 이메일: ' + (data.get('email') || '미입력'), '홈페이지 이름: ' + (data.get('website') || '상담 후 결정'), '주요 목적: ' + data.get('purpose'), '필요한 공간: ' + (data.getAll('room').join(', ') || '상담 후 결정'), '요청사항: ' + (data.get('request') || '미입력')].join('\n');
+  brief = ['KeepHome 제작상담 의뢰', '이름: ' + (data.get('name') || '미입력'), '답변 이메일: ' + (data.get('email') || '미입력'), '홈페이지 이름: ' + (data.get('website') || '상담 후 결정'), '주요 목적: ' + data.get('purpose'), '선호 템플릿: ' + (data.get('template') || '상담 후 결정'), '희망 운영 방식: ' + (data.get('maintenance') || '미정'), '필요한 공간: ' + (data.getAll('room').join(', ') || '상담 후 결정'), '요청사항: ' + (data.get('request') || '미입력')].join('\n');
   document.getElementById('briefText').textContent = brief;
   document.getElementById('briefResult').hidden = false;
   document.getElementById('briefResult').focus();
