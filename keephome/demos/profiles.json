@@ -94,7 +94,46 @@
     "personal": "논문은 결론이 아니라 현장과 다시 대화하기 위한 시작점입니다.",
     "interest": "제주 오름 걷기, 산업사, 재즈",
     "audience": "연구자·대학원생·산학협력 파트너",
-    "next": "아시아 공급망 공동연구와 대학원 연구 멘토링"
+    "next": "아시아 공급망 공동연구와 대학원 연구 멘토링",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Container cranes at Antwerp harbor.JPG",
+      "creator": "Alf van Beem",
+      "license": "CC0",
+      "description": "컨테이너 항만·공급망 연구 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Container_cranes_at_Antwerp_harbor.JPG",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_cranes_at_Antwerp_harbor.JPG?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "데이터 기반 운영 혁신과 지속가능 공급망",
+      "description": "공급망의 교란을 구조적으로 분석하고, 기업의 조달·재고·생산 의사결정에 연결합니다. 연구 설계부터 현장 인터뷰, 데이터 분석, 교육 자료화까지 이어지는 산학협력 연구를 지향합니다.",
+      "methods": [
+        "실증분석",
+        "공급망 리스크 지도",
+        "산학협력 연구 설계"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "조달 다변화와 회복력의 관계 검토",
+        "approach": "설문 설계·회귀모형·민감도 분석",
+        "deliverable": "연구 원고·변수 정의표·후속 연구 제안"
+      },
+      {
+        "challenge": "회수·재투입 운영의 병목 파악",
+        "approach": "물류 흐름 매핑·시나리오별 비용 비교",
+        "deliverable": "운영 프레임워크·실증 평가 지표"
+      },
+      {
+        "challenge": "SCM 의사결정 역량 강화",
+        "approach": "가상 주문·재고 데이터 기반 팀 실습",
+        "deliverable": "수업 사례집·평가 루브릭"
+      }
+    ]
   },
   {
     "slug": "mentor",
@@ -191,7 +230,46 @@
     "personal": "정답을 알려주는 멘토보다, 창업자가 스스로 답을 발견하도록 돕는 멘토가 되고 싶습니다.",
     "interest": "창업 서적, 커피, 청년 멘토링",
     "audience": "창업자·지원기관·투자 심사자",
-    "next": "지역 창업팀의 첫 유료 고객 확보 프로그램"
+    "next": "지역 창업팀의 첫 유료 고객 확보 프로그램",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Minimalist meeting room (Unsplash).jpg",
+      "creator": "Breather",
+      "license": "CC0",
+      "description": "창업 멘토링과 사업 검토를 위한 회의 공간 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Minimalist_meeting_room_(Unsplash).jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "고객 검증에서 첫 매출까지, 성장의 실행 설계",
+      "description": "창업팀의 사업 단계와 핵심 가설을 진단하고, 고객 인터뷰·시장 검증·GTM을 연결하여 다음 단계의 실행계획을 수립합니다. 조언에 그치지 않고 회차별 과제와 검토 기준을 정리합니다.",
+      "methods": [
+        "문제–솔루션 적합성",
+        "초기 영업 전략",
+        "피칭·실행계획"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "초기 타깃 고객과 구매 장애물 정의",
+        "approach": "인터뷰 질문 설계·고객군 분류·가설 검증",
+        "deliverable": "고객 검증 리포트·실증 계획"
+      },
+      {
+        "challenge": "투자자 관점의 사업 논리 정립",
+        "approach": "시장·경쟁·재무 가설 검토와 피칭 모의 심사",
+        "deliverable": "투자자용 발표 구조·Q&A"
+      },
+      {
+        "challenge": "창업자의 직접 영업 실행력 강화",
+        "approach": "리드 분류·제안 메일·상담 역할극",
+        "deliverable": "영업 플레이북·후속관리 지표"
+      }
+    ]
   },
   {
     "slug": "executive",
@@ -288,7 +366,46 @@
     "personal": "전략의 가치는 발표자료가 아니라 현장에서 달라진 행동으로 판단합니다.",
     "interest": "러닝, 동아시아 산업사, 경영서",
     "audience": "CEO·기업 고객·해외 파트너",
-    "next": "중견기업의 AI 전환과 글로벌 진출 자문"
+    "next": "중견기업의 AI 전환과 글로벌 진출 자문",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Container cranes at Antwerp harbor Close-up.JPG",
+      "creator": "Alf van Beem",
+      "license": "CC0",
+      "description": "글로벌 무역과 물류 운영 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Container_cranes_at_Antwerp_harbor_Close-up.JPG",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_cranes_at_Antwerp_harbor_Close-up.JPG?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "성장 전략과 운영 전환을 하나의 실행체계로",
+      "description": "시장 기회·고객 수요·운영 준비도를 통합해 경영진의 실행 우선순위를 도출합니다. 국가별 GTM, 공급망 운영 개선, 기술 투자 판단을 경영 지표와 연결하는 접근을 적용합니다.",
+      "methods": [
+        "시장 우선순위 분석",
+        "사업성 검토",
+        "프로그램 거버넌스"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "국가별 진입 순서와 고객군 설정",
+        "approach": "시장 매력도·경쟁 구조·실행 준비도 비교",
+        "deliverable": "GTM 로드맵·타깃 계정 계획"
+      },
+      {
+        "challenge": "운영 정보의 분절 문제 해소",
+        "approach": "프로세스 맵·데이터 표준·KPI 정합성 검토",
+        "deliverable": "전환 청사진·경영 대시보드 설계"
+      },
+      {
+        "challenge": "AI 투자와 실제 업무 성과 연결",
+        "approach": "업무별 가치·위험·데이터 준비도 평가",
+        "deliverable": "우선 과제 목록·단계별 투자 계획"
+      }
+    ]
   },
   {
     "slug": "founder",
@@ -380,7 +497,46 @@
     "personal": "작은 실험이 반복될 때 산업의 큰 변화가 시작됩니다.",
     "interest": "제로웨이스트, 바다, 제품 디자인",
     "audience": "고객·투자자·채용 후보자",
-    "next": "지역 단위 회수망과 B2B 플랫폼 확장"
+    "next": "지역 단위 회수망과 B2B 플랫폼 확장",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Cartons and Paper Containers with metal ends recycling bin.jpg",
+      "creator": "Andy Li",
+      "license": "CC0",
+      "description": "순환 자원 및 재사용 체계 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cartons_and_Paper_Containers_with_metal_ends_recycling_bin.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cartons_and_Paper_Containers_with_metal_ends_recycling_bin.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "반복 사용 가능한 물류를 실증하는 사업 설계",
+      "description": "포장재 구매·사용·회수·세척·재투입 전 과정에서 고객 부담과 운영원가를 분석합니다. 고객 실증을 통해 재사용률·회수율·회수 소요시간을 정의하고 서비스 개선에 반영하는 모델입니다.",
+      "methods": [
+        "회수 물류",
+        "고객 PoC",
+        "단위 경제성"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "포장재 흐름과 회수 상태 가시화",
+        "approach": "사용·반납 이벤트 정의와 현장 화면 설계",
+        "deliverable": "서비스 화면·이벤트 데이터 모델"
+      },
+      {
+        "challenge": "소상공인 공동 회수 가능성 검토",
+        "approach": "지역별 수거 밀도·회수 경로·운영비 비교",
+        "deliverable": "실증 운영안·단위 원가 모델"
+      },
+      {
+        "challenge": "고객 의견이 제품 개선으로 연결되게 함",
+        "approach": "가설 목록·인터뷰·주간 검토",
+        "deliverable": "제품 로드맵·검증 기록"
+      }
+    ]
   },
   {
     "slug": "author",
@@ -472,7 +628,46 @@
     "personal": "잘 쓴 글보다 누군가에게 오래 남는 글을 쓰고 싶습니다.",
     "interest": "독립서점, 산책, 수채화",
     "audience": "독자·출판사·문화기관",
-    "next": "시민의 생애 기록을 엮는 공동 집필 프로젝트"
+    "next": "시민의 생애 기록을 엮는 공동 집필 프로젝트",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Escribe.jpg",
+      "creator": "rawpixel",
+      "license": "CC0",
+      "description": "글쓰기와 기록을 상징하는 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Escribe.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Escribe.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "읽기와 쓰기를 연결하는 인문 콘텐츠",
+      "description": "삶의 전환과 관계의 변화를 관찰하고, 인터뷰·독서·일상 기록을 서사로 구성합니다. 출판 콘텐츠와 독자 프로그램이 서로 연결되도록 독서 토론 질문과 글쓰기 실습을 설계합니다.",
+      "methods": [
+        "에세이 기획",
+        "인터뷰 구성",
+        "독서 프로그램"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "삶의 전환을 겪는 독자의 질문 탐색",
+        "approach": "일상 관찰·주제별 원고 구성",
+        "deliverable": "가상 에세이 목차·편집 방향"
+      },
+      {
+        "challenge": "읽은 문장을 개인의 경험과 연결",
+        "approach": "문헌 기록·주제별 산문 구성",
+        "deliverable": "가상 산문집 기획안·독자 질문"
+      },
+      {
+        "challenge": "일상의 관찰을 짧은 글로 표현",
+        "approach": "글쓰기 실습·동료 피드백·퇴고",
+        "deliverable": "워크숍 교안·참여자 기록 양식"
+      }
+    ]
   },
   {
     "slug": "educator",
@@ -569,7 +764,46 @@
     "personal": "학습의 성과는 지식의 양이 아니라 학습 이후의 실천입니다.",
     "interest": "교육심리, 요가, 여행",
     "audience": "기업 인재개발 담당자·교육기관·수강생",
-    "next": "직무별 AI 역량 교육과 중장년 디지털 교육"
+    "next": "직무별 AI 역량 교육과 중장년 디지털 교육",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Lecture hall in university.jpg",
+      "creator": "Fatimah Bello",
+      "license": "CC BY-SA 4.0",
+      "description": "강의와 교육 공간 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lecture_hall_in_university.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lecture_hall_in_university.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "professionalSummary": {
+      "title": "업무 행동의 변화를 설계하는 실습 중심 교육",
+      "description": "학습자의 출발 수준과 현업 과제를 진단한 뒤 실습·피드백·적용 과정을 설계합니다. AI 활용 역량뿐 아니라 정보 검증, 개인정보 보호, 결과물의 품질 평가를 함께 다룹니다.",
+      "methods": [
+        "직무별 학습 설계",
+        "생성형 AI 활용",
+        "성과 평가"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "현업 반복 업무의 실질적 개선",
+        "approach": "직무 사례·프롬프트 실습·검증 체크리스트",
+        "deliverable": "4주 교안·실습 결과물·평가표"
+      },
+      {
+        "challenge": "관리자의 대화와 피드백 역량 강화",
+        "approach": "상황별 롤플레잉·개인 코칭",
+        "deliverable": "행동 계획·후속 점검 양식"
+      },
+      {
+        "challenge": "학습 목표와 실제 업무 성과 연결",
+        "approach": "목표–활동–평가 기준의 정합성 설계",
+        "deliverable": "교육 설계 가이드·측정 지표"
+      }
+    ]
   },
   {
     "slug": "creative",
@@ -661,7 +895,46 @@
     "personal": "좋은 디자인은 시각적인 아름다움과 명확한 목적이 만나는 지점입니다.",
     "interest": "건축, 타이포그래피, 사진",
     "audience": "브랜드 담당자·크리에이티브 팀·전시 기획자",
-    "next": "문화와 기술을 연결하는 공공 디자인"
+    "next": "문화와 기술을 연결하는 공공 디자인",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Minimalistic workspace with tablet.jpg",
+      "creator": "Spnq",
+      "license": "CC0",
+      "description": "디지털 디자인 작업 환경 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minimalistic_workspace_with_tablet.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Minimalistic_workspace_with_tablet.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "브랜드의 핵심 메시지를 일관된 경험으로",
+      "description": "사용자 조사와 시각적 탐색에서 출발해 브랜드 아이덴티티, 디지털 UI, 콘텐츠 표현 규칙을 통합합니다. 디자인 의사결정의 근거를 정리하고 다양한 접점에서 활용 가능한 시스템으로 발전시킵니다.",
+      "methods": [
+        "브랜드 전략",
+        "프로토타이핑",
+        "디자인 시스템"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "지역문화의 고유한 정체성 전달",
+        "approach": "지역 맥락 조사·타입과 그래픽 탐색",
+        "deliverable": "브랜드 가이드·응용 시안"
+      },
+      {
+        "challenge": "콘텐츠 발견과 구독 경험 개선",
+        "approach": "사용자 여정·와이어프레임·컴포넌트 설계",
+        "deliverable": "프로토타입·UI 디자인 시스템"
+      },
+      {
+        "challenge": "전시 주제와 관람 흐름 연결",
+        "approach": "공간 시퀀스·인쇄 재료·색면 실험",
+        "deliverable": "그래픽 콘셉트·전시물 디자인"
+      }
+    ]
   },
   {
     "slug": "tech",
@@ -753,7 +1026,46 @@
     "personal": "좋은 코드는 동료가 이해할 수 있고, 사용자가 믿을 수 있어야 합니다.",
     "interest": "오픈소스, 자전거, 전자책",
     "audience": "엔지니어·CTO·기술 채용 담당자",
-    "next": "개인화 AI 시스템의 평가와 데이터 거버넌스"
+    "next": "개인화 AI 시스템의 평가와 데이터 거버넌스",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Programming code.jpg",
+      "creator": "Martin Vorel",
+      "license": "CC BY-SA 4.0",
+      "description": "소프트웨어 개발 화면 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Programming_code.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Programming_code.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "professionalSummary": {
+      "title": "운영 가능한 AI 제품을 위한 아키텍처",
+      "description": "문서 수집부터 검색·응답·검증까지 데이터 흐름을 설계하고, 접근권한·보안·관측성·비용을 함께 관리하는 제품 아키텍처를 지향합니다. 기술 선택의 근거와 실패 조건을 명시합니다.",
+      "methods": [
+        "RAG 평가 설계",
+        "멀티테넌트 보안",
+        "서비스 관측성"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "개인 지식의 정확한 검색과 근거 제공",
+        "approach": "문서 분할·검색 평가·권한 필터 설계",
+        "deliverable": "아키텍처 명세·평가 데이터 구조"
+      },
+      {
+        "challenge": "서비스 장애 원인의 추적 가능성 확보",
+        "approach": "로그·메트릭·트레이스 연계와 알림 설계",
+        "deliverable": "관측성 청사진·운영 가이드"
+      },
+      {
+        "challenge": "개인 간 데이터 노출 방지",
+        "approach": "테넌트 경계·최소 권한·접근 테스트",
+        "deliverable": "보안 설계 노트·테스트 항목"
+      }
+    ]
   },
   {
     "slug": "health",
@@ -850,7 +1162,46 @@
     "personal": "건강에 관한 정보는 정확하고 이해하기 쉬우며 누구에게나 접근 가능해야 합니다.",
     "interest": "숲길 걷기, 통계 교육, 지역 봉사",
     "audience": "보건 연구자·정책 담당자·교육기관",
-    "next": "지역 건강 데이터 접근성과 예방 교육 연구"
+    "next": "지역 건강 데이터 접근성과 예방 교육 연구",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Laboratory Microscope.jpg",
+      "creator": "Asamoah Daniel Kwame Oware",
+      "license": "CC0",
+      "description": "보건 연구와 실험 환경 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laboratory_Microscope.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Laboratory_Microscope.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "지역 건강 격차를 이해하는 근거 중심 연구",
+      "description": "지역사회 건강정보와 예방 정책을 평가하기 위해 연구 질문, 표본·측정 기준, 데이터 해석의 한계를 명확히 설정합니다. 연구 결과는 전문가와 시민 모두가 이해할 수 있는 형태로 전달하는 데 중점을 둡니다.",
+      "methods": [
+        "역학 연구 설계",
+        "정책 평가",
+        "건강정보 접근성"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "건강정보 접근의 지역 간 차이 탐색",
+        "approach": "자료원 검토·지표 정의·지역 비교 설계",
+        "deliverable": "연구 계획서·데이터 해석 기준"
+      },
+      {
+        "challenge": "생활환경과 걷기 활동의 연관성 검토",
+        "approach": "공간·활동 지표 설정과 교란 요인 고려",
+        "deliverable": "정책 평가 프레임워크"
+      },
+      {
+        "challenge": "건강 통계의 정확한 이해 지원",
+        "approach": "정보 출처 비교·기초 통계 실습",
+        "deliverable": "시민 교육 자료·검증 체크리스트"
+      }
+    ]
   },
   {
     "slug": "professional",
@@ -942,7 +1293,46 @@
     "personal": "숫자를 잘 보는 것만큼 숫자의 맥락을 정확히 설명하는 일이 중요합니다.",
     "interest": "경제사, 클래식 음악, 독서",
     "audience": "기업 경영진·재무팀·협업 전문가",
-    "next": "성장 기업의 관리회계 표준화 및 경영 교육"
+    "next": "성장 기업의 관리회계 표준화 및 경영 교육",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Accounting Calculator.png",
+      "creator": "DoubleCritch",
+      "license": "CC0",
+      "description": "재무 및 회계 분석을 상징하는 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Accounting_Calculator.png",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Accounting_Calculator.png?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "재무 정보가 경영 의사결정으로 이어지도록",
+      "description": "제품·고객·사업 단위의 손익 구조와 현금흐름을 정리하고, 조직의 예산·승인·보고 절차에 적용합니다. 경영진이 이해할 수 있는 지표와 통제 기준을 구축하는 자문 접근입니다.",
+      "methods": [
+        "관리회계",
+        "원가·수익성 분석",
+        "내부통제 설계"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "월별 손익 구조와 관리 지표 정립",
+        "approach": "비용 배부 기준·상품별 손익 검토",
+        "deliverable": "월별 관리회계 모델·보고서 설계"
+      },
+      {
+        "challenge": "구매·비용 승인 과정의 통제 강화",
+        "approach": "권한 분리·승인 한도·증빙 기준 점검",
+        "deliverable": "승인 매트릭스·통제 절차"
+      },
+      {
+        "challenge": "손익과 현금흐름의 차이 교육",
+        "approach": "가상 경영 사례와 현금흐름 구조 비교",
+        "deliverable": "경영자 교육 자료·사례 워크시트"
+      }
+    ]
   },
   {
     "slug": "next-chapter",
@@ -1039,7 +1429,46 @@
     "personal": "내가 배운 것이 다음 사람의 출발점이 된다면 충분히 의미 있는 삶입니다.",
     "interest": "텃밭, 사진, 걷기, 손편지",
     "audience": "청년·동료·지역 커뮤니티",
-    "next": "지역 청년과 중장년을 연결하는 세대 간 배움"
+    "next": "지역 청년과 중장년을 연결하는 세대 간 배움",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Tomatoes in a raised bed garden.jpg",
+      "creator": "Alabama Extension",
+      "license": "CC0",
+      "description": "텃밭과 지역사회 활동 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tomatoes_in_a_raised_bed_garden.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomatoes_in_a_raised_bed_garden.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "산업 현장 경험을 다음 세대의 역량으로",
+      "description": "현장 개선과 조직 운영의 경험을 청년 프로젝트·지역 디지털 교육에 연결합니다. 삶의 경험을 일방적으로 전달하기보다 서로 배우는 활동과 작은 실천을 중심으로 설계합니다.",
+      "methods": [
+        "경험 기반 멘토링",
+        "세대 간 학습",
+        "생활 기록"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "청년의 관심사를 작은 실행과제로 구체화",
+        "approach": "목표 설정·주간 실천·회고 대화",
+        "deliverable": "프로젝트 실행계획·회고 노트"
+      },
+      {
+        "challenge": "지역 공간과 세대 간 관계 기록",
+        "approach": "걷기·인터뷰·사진 기록",
+        "deliverable": "지역 에세이 초안·기록 아카이브"
+      },
+      {
+        "challenge": "중장년의 디지털 생활 자신감 향상",
+        "approach": "스마트폰·AI 활용 실습과 반복 학습",
+        "deliverable": "생활형 교안·단계별 실습 카드"
+      }
+    ]
   },
   {
     "slug": "portfolio",
@@ -1131,6 +1560,45 @@
     "personal": "완벽한 결과보다 배운 점을 설명할 수 있는 사람이 되고 싶습니다.",
     "interest": "데이터 스토리텔링, 러닝, 음악",
     "audience": "채용 담당자·멘토·프로젝트 팀원",
-    "next": "데이터 분석 및 서비스 기획 직무의 실무 경험 확장"
+    "next": "데이터 분석 및 서비스 기획 직무의 실무 경험 확장",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "KoernerFloor1Study.JPG",
+      "creator": "James JA Kruk",
+      "license": "CC0",
+      "description": "대학 도서관 학습 공간 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KoernerFloor1Study.JPG",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/KoernerFloor1Study.JPG?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "문제를 정의하고 데이터로 검증하는 성장형 포트폴리오",
+      "description": "데이터 분석과 서비스 기획의 기초를 팀 프로젝트와 실습으로 적용합니다. 프로젝트의 목적, 맡은 역할, 사용한 도구, 시행착오와 배운 점을 구조적으로 기록하며 성장 과정을 보여 줍니다.",
+      "methods": [
+        "Python·SQL 실습",
+        "분석 결과 전달",
+        "팀 협업"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "통근 이용 패턴의 이해",
+        "approach": "가상 교통 데이터 전처리·시간대별 집계",
+        "deliverable": "시각화 결과·분석 노트"
+      },
+      {
+        "challenge": "지역 문화활동 탐색의 불편함 개선",
+        "approach": "사용자 인터뷰·정보 구조·화면 설계",
+        "deliverable": "프로토타입·사용성 검토"
+      },
+      {
+        "challenge": "재현 가능한 데이터 분석 습관 형성",
+        "approach": "SQL 쿼리 작성·결과 검증·학습 회고",
+        "deliverable": "학습 노트·연습 쿼리 모음"
+      }
+    ]
   }
 ]
