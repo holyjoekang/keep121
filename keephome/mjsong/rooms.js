@@ -7,7 +7,7 @@ const rooms = [
   {name:'나의 서재', category:'BOOKS & WRITING', href:'#library', description:'생각을 쌓고 경험을 나누는 서재. 저서와 창업, 인생설계에 관한 글이 머무는 공간입니다.', x:-4.1,z:1.4},
   {name:'일상의 방', category:'LIFE & MOMENTS', href:'#life', description:'일과 삶 사이, 오래 간직하고 싶은 순간들. 직접 고른 사진과 일상의 기록으로 채워갈 공간입니다.', x:0,z:1.4},
   {name:'미래의 방', category:'VISION & NEXT CHAPTER', href:'#vision', description:'축적된 경험에서 다음 가능성으로. 앞으로의 목표와 나누고 싶은 이야기를 본인의 목소리로 채워갑니다.', x:4.1,z:1.4},
-  {name:'My AI', category:'KNOWLEDGE & CONNECTION', href:'#myai', description:'기록이 새로운 대화로 이어지는 가능성. 승인된 자료를 바탕으로 한 개인 AI 도우미의 확장 구상입니다. 현재는 미연동 상태입니다.', x:0,z:5.4}
+  {name:'개선 요청', category:'DESIGN & IMPROVEMENT', href:'#requests', description:'더 나다운 홈페이지를 위한 제안. 디자인과 콘텐츠, 사진, 기능을 선택하거나 원하는 변경 사항을 자유롭게 남겨 주세요.', x:0,z:5.4}
 ];
 let selected = 1;
 let updateScene = () => {};
