@@ -2,6 +2,43 @@
   "updatedAt": "2026-12-07",
   "signals": [
     {
+      "id": "xinlicheng-liaoning-health-20261206",
+      "company": "心里程控股集团 (Xinlicheng Holdings)",
+      "region": "중국",
+      "type": "시장 확장",
+      "date": "2026-12-06",
+      "title": "랴오닝 스마트의료 사업에 10억 위안 추가 투자 결정",
+      "evidence": "랴오닝성 정부가 12월 6일 게재한 보도에 따르면, 12월 5일 기업인 교류 행사에서 그룹은 기존 스마트교육 투자에 이어 스마트의료 분야에 10억 위안을 추가 투자하기로 했다고 밝혔다. 세부 발주 일정은 공개되지 않았다.",
+      "source": "랴오닝성 인민정부 (랴오닝일보)",
+      "url": "https://www.ln.gov.cn/web/ywdt/jrln/wzxx2018/2026120607533799635/index.shtml",
+      "tags": [
+        "스마트의료",
+        "헬스케어 IT",
+        "시스템 통합",
+        "AI",
+        "의료기기"
+      ]
+    },
+    {
+      "id": "dnp-kuki-tgv-20261203",
+      "company": "DNP (다이닛폰인쇄)",
+      "region": "일본",
+      "type": "거점·설비",
+      "date": "2026-12-03",
+      "title": "TGV 유리코어 기판 양산라인 430억 엔 투자 결정",
+      "evidence": "사이타마현 구키공장에 반도체 패키지용 유리코어 기판 양산라인을 구축하기 위해 2026~2028회계연도에 430억 엔을 투자한다. 약 1만㎡ 규모의 기존 건물을 개조하며 2027년 공사 시작, 2028년 가동을 목표로 한다.",
+      "source": "DNP 공식 뉴스룸",
+      "url": "https://www.dnp.co.jp/news/detail/20178844_1587.html",
+      "tags": [
+        "반도체",
+        "공장 자동화",
+        "제조 IT",
+        "MES",
+        "물류",
+        "설비"
+      ]
+    },
+    {
       "id": "cj-aam-20261203",
       "company": "CJ대한통운",
       "region": "한국",
@@ -17,6 +54,102 @@
         "WMS",
         "SCM",
         "전자상거래"
+      ]
+    },
+    {
+      "id": "toadkk-iwate-factory-20261202",
+      "company": "TOA DKK (이와테 동아DKK)",
+      "region": "일본",
+      "type": "거점·설비",
+      "date": "2026-12-02",
+      "title": "이와테현 신공장 준공 및 생산능력 확대",
+      "evidence": "12월 1일 준공식을 개최한 신규 생산동은 약 15억 엔을 투자했으며 기존 대비 연면적을 약 2.4배로 확대했다. 생산성 개선, DX, 클린룸을 활용한 신제품 대응을 추진한다.",
+      "source": "TOA DKK 공식 뉴스룸",
+      "url": "https://www.toadkk.co.jp/news/2026/20261202.html",
+      "tags": [
+        "공장 자동화",
+        "제조 IT",
+        "클린룸",
+        "MES",
+        "품질관리",
+        "설비"
+      ]
+    },
+    {
+      "id": "kakao-lottemart-grocery-20261202",
+      "company": "카카오 · 롯데마트·슈퍼",
+      "region": "한국",
+      "type": "제품 출시",
+      "date": "2026-12-02",
+      "title": "카카오톡 장보기 서비스 정식 출시",
+      "evidence": "양사의 전략적 업무협약 이후 첫 공동 서비스로 점포별 상품·재고·가격을 실시간 확인하고 배송 시간을 선택할 수 있는 온라인 장보기를 출시했다. 부산·경남 일부 지역은 새벽배송도 제공한다.",
+      "source": "카카오 공식 보도자료",
+      "url": "https://www.kakaocorp.com/page/detail/12212",
+      "tags": [
+        "이커머스",
+        "재고관리",
+        "SCM",
+        "물류",
+        "라스트마일",
+        "OMS"
+      ]
+    },
+    {
+      "id": "miyoshi-johor-plant-20261201",
+      "company": "Miyoshi Oil & Fat",
+      "region": "동남아",
+      "type": "거점·설비",
+      "date": "2026-12-01",
+      "title": "말레이시아 조호르 첫 해외 제조공장 개소",
+      "evidence": "일본 유지·식품 원료 기업이 조호르 탄중랑삿에 1억 3,200만 링깃 규모의 첫 해외 제조시설을 공식 개소했다. 말레이시아 투자개발청이 개소 사실과 투자 규모를 발표했다.",
+      "source": "말레이시아 투자개발청 (MIDA)",
+      "url": "https://www.mida.gov.my/media-release/miyoshi-oil-fat-co-ltd-launches-first-overseas-manufacturing-facility-in-johor-strengthening-malaysia-japan-oleochemical-partnership/",
+      "tags": [
+        "화학",
+        "식품 원료",
+        "제조 IT",
+        "SCM",
+        "물류",
+        "ERP"
+      ]
+    },
+    {
+      "id": "ey-korea-physical-ai-lab-20261201",
+      "company": "EY한영",
+      "region": "한국",
+      "type": "거점·설비",
+      "date": "2026-12-01",
+      "title": "서울 피지컬 AI 실증 랩 개소",
+      "evidence": "EY한영은 여의도에 실물 로봇과 디지털 트윈을 활용한 피지컬 AI 검증 거점을 열었다. 제조·물류 현장 적용 과제 발굴과 PoC를 지원하며 인도에 이어 아시아 두 번째 랩으로 운영한다.",
+      "source": "EY한영 공식 보도자료",
+      "url": "https://www.ey.com/ko_kr/newsroom/2026/12/ey-korea-news-release-2026-12-01",
+      "tags": [
+        "피지컬 AI",
+        "로봇",
+        "자동화",
+        "디지털 트윈",
+        "제조 IT",
+        "물류"
+      ]
+    },
+    {
+      "id": "bpa-smart-logistics-20261130",
+      "company": "부산항만공사 · 디더블유엘글로벌 · 쿨스엔씨",
+      "region": "한국",
+      "type": "거점·설비",
+      "date": "2026-11-30",
+      "title": "부산 신항 스마트물류 전환사업 착수",
+      "evidence": "부산항만공사는 11월 24일과 26일 선정 입주기업 두 곳과 실시협약을 맺고 2028년까지 스마트 랙, 4-Way Shuttle 및 통합 WMS 구축을 지원한다고 발표했다. 도입 비용의 70%인 약 50.9억 원을 국비 지원할 예정이다. 신규 입찰 공고는 아니다.",
+      "source": "부산항만공사 공식 보도자료",
+      "url": "https://busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=37170&menuCd=DOM_000000105002001000&paging=ok&startPage=1",
+      "tags": [
+        "물류",
+        "WMS",
+        "자동화",
+        "스마트 랙",
+        "셔틀",
+        "IoT",
+        "SCM"
       ]
     },
     {
