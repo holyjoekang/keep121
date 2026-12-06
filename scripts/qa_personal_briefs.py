@@ -1,5 +1,6 @@
 """Validate identities and editions independently of the reader UI."""
 import json
+from html import unescape
 import re
 from datetime import date
 from pathlib import Path
@@ -36,7 +37,7 @@ for group, roster, folder in [("profiles", owners, ROOT / "demos"), ("showcases"
         reader = (folder / slug / "brief.html").read_text(encoding="utf-8")
         for html in [page, reader]:
             assert f'data-person="{p["profileId"]}"' in html and f'data-owner="{p["name"]}"' in html, slug
-        assert p["anchor"] in page and re.fullmatch(r"#[\w-]+", p["anchorHref"]), slug
+        assert p["anchor"] in unescape(page) and re.fullmatch(r"#[\w-]+", p["anchorHref"]), slug
         assert f'id="{p["anchorHref"][1:]}"' in page and 'href="brief.html"' in page, slug
         editor = registry[p["profileId"]]
         assert (editor["name"], editor["slug"]) == (p["name"], slug), slug
