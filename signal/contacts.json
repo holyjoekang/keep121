@@ -7,6 +7,12 @@
         "url": "https://www.cjlogistics.com/ko/support/contacts",
         "note": "글로벌, 3PL·W&D, 수송·항만하역 등 사업별 문의 경로. 공급사 제안 가능 여부는 별도 확인.",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "TES 물류기술연구소 포워딩 IT 직무",
+        "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=J20260825039538",
+        "note": "공개 채용 자료에서 포워딩 IT 및 디지털 물류 담당 조직 확인. 채용 채널 자체로 영업 문의하지 말 것.",
+        "checkedAt": "2026-12-07"
       }
     ],
     "vsip-vietnam-network-expansion-20261204": [
@@ -14,6 +20,12 @@
         "label": "VSIP 투자·입주 공식 문의",
         "url": "https://www.vsip.com.vn/en/contact/",
         "note": "산업단지 투자 솔루션·입주 상담 및 현지 사업 문의. 협력 제안 담당 조직 확인.",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "VSIP Vietnam 공개 LinkedIn 회사 페이지",
+        "url": "https://www.linkedin.com/company/vsip-official",
+        "note": "공개 회사 소개 및 직원 직책 탐색; 개별 담당자와 권한은 별도 확인.",
         "checkedAt": "2026-12-07"
       }
     ],
@@ -52,6 +64,30 @@
         "label": "팬스타 그룹 공식 계열사 네트워크",
         "url": "https://www.panstar.co.kr/about/network",
         "note": "외항화물·국제물류·보세창고 등 계열사별 공식 대표 연락처 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "dhl-q3-20261105": [
+      {
+        "label": "DHL Group 공식 공급사 등록·혁신 제안",
+        "url": "https://group.dhl.com/en/about-us/supplier-portal.html",
+        "note": "공급사 지원 양식 및 혁신 제안 플랫폼. 지역별 조달 권한 별도 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "dhl-shenzhen-20260811": [
+      {
+        "label": "DHL Group 공식 공급사 등록·혁신 제안",
+        "url": "https://group.dhl.com/en/about-us/supplier-portal.html",
+        "note": "공급사 지원 양식 및 혁신 제안 플랫폼. 지역별 조달 권한 별도 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "schneider-tuas-20260917": [
+      {
+        "label": "Schneider Electric 공식 조달·공급사 문의",
+        "url": "https://www.se.com/ww/en/about-us/suppliers/become-a-supplier/",
+        "note": "공급사 참여 절차 및 조달 부문 문의 안내. 싱가포르 프로젝트 수요는 별도 확인.",
         "checkedAt": "2026-12-07"
       }
     ]
