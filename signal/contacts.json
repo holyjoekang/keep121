@@ -1,0 +1,59 @@
+{
+  "updatedAt": "2026-12-07",
+  "contacts": {
+    "cj-aam-20261203": [
+      {
+        "label": "CJ대한통운 사업별 공식 문의",
+        "url": "https://www.cjlogistics.com/ko/support/contacts",
+        "note": "글로벌, 3PL·W&D, 수송·항만하역 등 사업별 문의 경로. 공급사 제안 가능 여부는 별도 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "vsip-vietnam-network-expansion-20261204": [
+      {
+        "label": "VSIP 투자·입주 공식 문의",
+        "url": "https://www.vsip.com.vn/en/contact/",
+        "note": "산업단지 투자 솔루션·입주 상담 및 현지 사업 문의. 협력 제안 담당 조직 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "glp-marq-tokai-nawa-20261204": [
+      {
+        "label": "GLP Japan 공식 회사·대표 연락 채널",
+        "url": "https://www.glpjp.com/about/",
+        "note": "도쿄·오사카 법인 대표 연락처. 개발·운영 조직 연결 요청 시 참고.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "dnp-kuki-tgv-20261203": [
+      {
+        "label": "DNP 공식 문의 및 공급사 상품·서비스 제안",
+        "url": "https://www.dnp.co.jp/contact/",
+        "note": "공식 페이지에 기업정보, 제품·서비스, 타사 상품·서비스 제안 경로가 구분되어 있음.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "shenzhen-jlc-digital-headquarters-20261204": [
+      {
+        "label": "嘉立创 공식 플랫폼·공급사 협력",
+        "url": "https://open.jlc.com/notice-platform",
+        "note": "공식 공개 플랫폼의 供应商合作(공급사 협력) 메뉴 참고. 현재 조달 공고 여부는 별도 확인.",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "JLC 그룹 회사 소개",
+        "url": "https://www.jlc.com/portal/2/vcontact.html",
+        "note": "그룹 사업구조·디지털 생산거점 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "panstar-phx-route-20261203": [
+      {
+        "label": "팬스타 그룹 공식 계열사 네트워크",
+        "url": "https://www.panstar.co.kr/about/network",
+        "note": "외항화물·국제물류·보세창고 등 계열사별 공식 대표 연락처 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ]
+  }
+}
