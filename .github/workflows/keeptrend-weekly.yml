@@ -17,7 +17,7 @@ jobs:
       - run: |
           git config user.name "keeptrend-weekly[bot]"
           git config user.email "keeptrend-weekly[bot]@users.noreply.github.com"
-          git add keeptrend/weekly-news.json
+          git add trend/weekly-news.json keeptrend/weekly-news.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh KeepTrend weekly official reading"
             git push

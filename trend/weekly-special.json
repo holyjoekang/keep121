@@ -1,0 +1,111 @@
+{
+  "week": "2026-11-30",
+  "updated": "2026-12-03",
+  "questions": [
+    {
+      "id": 10001,
+      "cat": "ai",
+      "ages": [
+        "all"
+      ],
+      "type": "이번 주 뉴스",
+      "q": "12월 2일 발표된 ‘모두의 AI’ 서비스 추진 내용 중 일상에 직접 연결되는 기능은?",
+      "options": [
+        "대화형 철도 승차권 예매",
+        "실시간 항공권 발권",
+        "시외버스 정기권 결제",
+        "고속도로 통행료 자동 납부"
+      ],
+      "key": 0,
+      "ex": "과기정통부는 12월 15일 출시 예정인 서비스에 철도 예매 기능 개방을 추진한다고 12월 2일 발표했습니다. 실제 출시와 지원 범위는 공식 안내를 확인하세요.",
+      "source": [
+        "과학기술정보통신부 · 2026.12.02",
+        "https://www.korea.kr/news/policyNewsView.do?newsId=148977036"
+      ]
+    },
+    {
+      "id": 10002,
+      "cat": "digital",
+      "ages": [
+        "all"
+      ],
+      "type": "이번 주 뉴스",
+      "q": "11월 27일 과기정통부가 시내·광역버스 공공 무선인터넷에 도입한다고 발표한 기술은?",
+      "options": [
+        "Wi-Fi 7",
+        "Wi-Fi 6E",
+        "Wi-Fi 6",
+        "Wi-Fi 5"
+      ],
+      "key": 0,
+      "ex": "과기정통부는 11월 27일 전국 시내·광역버스 약 3만3000대의 Wi-Fi 7 고도화 완료를 공개했습니다.",
+      "source": [
+        "과학기술정보통신부 · 2026.11.27",
+        "https://m.korea.kr/news/policyNewsView.do?newsId=148976651"
+      ]
+    },
+    {
+      "id": 10003,
+      "cat": "science",
+      "ages": [
+        "all"
+      ],
+      "type": "이번 주 뉴스",
+      "q": "12월 2일 NASA가 소개한 지구 산소 역사 연구에서 과거 대기 변화의 단서를 찾은 대상은?",
+      "options": [
+        "현대 생물의 단백질",
+        "고대 퇴적암의 광물 결정",
+        "극지방 빙하의 기포",
+        "해저 퇴적물의 화석 꽃가루"
+      ],
+      "key": 0,
+      "ex": "NASA 지원 연구는 오랜 지구 대기 변화가 오늘날 생물의 단백질에 단서를 남겼을 가능성을 살펴봤습니다. 연구 결과와 해석을 구분해 읽어보세요.",
+      "source": [
+        "NASA Science · 2026.12.02",
+        "https://science.nasa.gov/blogs/science-news/2026/12/02/signs-of-earths-oxygen-history-in-proteins/"
+      ]
+    },
+    {
+      "id": 10004,
+      "cat": "world",
+      "ages": [
+        "all"
+      ],
+      "type": "이번 주 뉴스",
+      "q": "12월 2일 NASA Earth가 소개한 일본의 계절 변화 사진에서 함께 관찰된 것은?",
+      "options": [
+        "가을 단풍과 초기 적설",
+        "봄철 신록과 잔설",
+        "여름 녹음과 집중호우",
+        "겨울 적설과 해빙"
+      ],
+      "key": 0,
+      "ex": "NASA Earth는 산비탈에 가을 색이 남아 있는 가운데 산 정상에 일찍 눈이 내린 모습을 소개했습니다.",
+      "source": [
+        "NASA Earth · 2026.12.02",
+        "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/"
+      ]
+    },
+    {
+      "id": 10005,
+      "cat": "science",
+      "ages": [
+        "all"
+      ],
+      "type": "이번 주 뉴스",
+      "q": "12월 1일 NASA Earth가 소개한 해양 관측 연구는 어느 해역의 장기 관측 프로그램과 협력했을까?",
+      "options": [
+        "북태평양",
+        "북대서양",
+        "남태평양",
+        "인도양"
+      ],
+      "key": 0,
+      "ex": "PACE 검증 과학팀은 북태평양의 장기 관측 프로그램과 협력했습니다. 위성 자료를 실제 현장 관측과 비교하는 것은 관측 검증에 중요합니다.",
+      "source": [
+        "NASA Earth · 2026.12.01",
+        "https://science.nasa.gov/earth/recent-news/"
+      ]
+    }
+  ]
+}

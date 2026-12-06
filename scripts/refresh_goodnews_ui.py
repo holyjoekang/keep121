@@ -1,9 +1,9 @@
 """Apply the scoped GoodNews visual refresh; leave news data and behavior intact."""
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-page = ROOT / "keepnews/index.html"
+page = ROOT / "news/index.html"
 text = page.read_text(encoding="utf-8")
-if "/* GoodNews: crimson accents" in text and (ROOT / "keepnews/goodnews-art.svg").exists():
+if "/* GoodNews: crimson accents" in text and (ROOT / "news/goodnews-art.svg").exists():
     page.write_text(text.replace("행복 테마 일러스트", "행복 일러스트"), encoding="utf-8")
     print("GoodNews refresh already applied.")
     raise SystemExit(0)
@@ -86,5 +86,5 @@ art = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
 </symbol>
 </svg>
 """
-(ROOT / "keepnews/goodnews-art.svg").write_text(art, encoding="utf-8")
+(ROOT / "news/goodnews-art.svg").write_text(art, encoding="utf-8")
 print("Updated KeepNews GoodNews styles, illustration renderer, and original SVG artwork.")

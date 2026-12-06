@@ -2,7 +2,7 @@
 from pathlib import Path
 import re
 root = Path(__file__).resolve().parents[1]
-page = root / "keepnews/index.html"
+page = root / "news/index.html"
 text = page.read_text(encoding="utf-8")
 old = ".tabs button[data-category=goodnews]{background:var(--good-crimson);color:#fff;font-weight:750;border-bottom-color:var(--good-crimson)}"
 new = "html[data-reading] .tabs button[data-category=goodnews]{align-self:center;margin:6px 4px;border:1px solid var(--good-crimson);border-radius:6px;padding:4px 8px;min-height:30px;font-size:12px;line-height:20px;background:var(--good-crimson);color:#fff;font-weight:750}"

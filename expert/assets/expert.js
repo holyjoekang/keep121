@@ -1,0 +1,14 @@
+const main = document.getElementById('main');
+try {
+  const response = await fetch(new URL('../landing.html', import.meta.url));
+  if (!response.ok) throw new Error('Content unavailable');
+  main.innerHTML = await response.text();
+  await import('./home.js');
+  const template = new URLSearchParams(location.search).get('template');
+  if (template) document.getElementById('preferredTemplate').value = template.slice(0,120);
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+} catch (error) {
+  const status = document.getElementById('loadStatus');
+  if(status) status.textContent = '서비스 소개를 불러오지 못했습니다. 위 링크로 디자인을 확인하거나 이메일로 문의해 주세요.';
+  console.error('KeepExpert content loading failed', error);
+}
