@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "profileId": "myungjoo-song",
+  "slug": "mjsong",
+  "name": "송명주",
+  "trends": [
+    {
+      "title": "정부, 폐업 경험자를 위한 재창업 교육 추진",
+      "fact": "정부가 2027년 실패 원인 분석과 사업모델 재설계를 지원할 재창업 교육 계획을 공개했다.",
+      "implication": "창업성장실 초기 상담표에 실패 원인과 다음 고객검증 과제를 적어 교육 연계 대상을 선별한다.",
+      "sourceTitle": "국가 창업 시대로 전환 가속…소상공인 지원·혁신기업 육성 강화",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977261",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "규제특구 실증 9개 기업, 투자자 연결",
+      "fact": "중기부가 특구 실증기업 9곳을 선발해 IR 자문과 투자자 일대일 상담을 지원했다.",
+      "implication": "투자밸류업 대상 기업의 실증 결과를 투자자 질문에 맞춰 정리하고 후속 실사 요청 건수를 추적한다.",
+      "sourceTitle": "규제자유특구 실증성과, 투자유치로 이어진다",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073037&cbIdx=86",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "창업기획자가 직접 만드는 벤처스튜디오 추진",
+      "fact": "중기부가 창업기획자가 회사 설립과 초기 운영에 참여하는 벤처스튜디오 활성화 방안을 발표했다.",
+      "implication": "재도전 창업자를 파트너에게 추천하기 전 자본·팀 구성·판매 중 어느 역할을 함께 맡을지 확인한다.",
+      "sourceTitle": "창업기획자 중심의 벤처스튜디오 창업 활성화 추진",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792234",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "카카오·제주창조경제혁신센터, 9개사 공동실증 점검",
+      "fact": "카카오와 제주센터가 오픈 그라운드 데모데이에서 9개 스타트업의 실증 경과와 후속 사업화·투자 가능성을 공유했다.",
+      "implication": "창업성장실의 PoC 종료 보고서에 수요 기업 담당자와 후속 구매 결정일을 적어 투자사와 동시 점검한다.",
+      "sourceTitle": "카카오, 제주창조경제혁신센터와 ‘2026 오픈 그라운드 데모데이’ 개최",
+      "url": "https://www.kakaocorp.com/page/detail/12210",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "스케일업 벤처를 위한 IPO 지원 협약",
+      "fact": "벤처주간 개막식에서 성장 기업의 자본시장 진입을 지원하는 IPO 지원 활성화 협약이 체결됐다.",
+      "implication": "창업성장실 투자 상담을 첫 기관투자와 상장 준비로 나누고 후자에는 회계·내부통제 준비도를 묻는다.",
+      "sourceTitle": "법정행사 첫발 떼는 ‘2026 벤처주간’",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072968&cbIdx=86",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "재도전자 IR 패키지, 12월 10일까지 모집",
+      "fact": "동국대 BMC창업보육센터가 ‘모두의 창업’ 재도전자를 대상으로 피치덱 제작·발표 코칭·모의 데모데이 지원을 공고했다.",
+      "implication": "지원 이력을 확인해 신청 자격이 있는 재도전 팀부터 연결하고, 사업모델 변경 증거를 피치덱에 한 장 담는다.",
+      "sourceTitle": "모두의 창업 프로젝트 IR 고도화 패키지 재도전자 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179929",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "창업 권역 오디션에 투자사 40여 곳 참여",
+      "fact": "중기부는 5개 권역의 ‘모두의 창업’ 오디션에 VC·창업기획자 40여 곳과의 일대일 상담을 병행한다고 밝혔다.",
+      "implication": "권역 오디션을 마친 보육팀은 만난 투자자의 추가 자료 요청과 담당 심사역을 기록해 다음 접촉일을 정한다.",
+      "sourceTitle": "중기부, 파이널 진출자 100명 선발하는 ‘1차 모두의 창업’ 권역별 오디션 개최",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791459&pWise=mSub&pWiseSub=C3",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "컴업 2026, 55개국 참여 예고",
+      "fact": "중기부는 12월 9~11일 열리는 컴업에 55개국이 참여하고 463개 기업·기관이 전시한다고 밝혔다.",
+      "implication": "행사 전 투자밸류업 참여사마다 만날 투자자 한 곳과 전할 지표 한 개를 정하고 후속 미팅을 예약한다.",
+      "sourceTitle": "역대 최대 규모 ‘컴업(COMEUP) 2026’의 시작을 알리다",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072803&cbIdx=86",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "재도전 VC가 투자 기준을 설명하는 리버스 IR",
+      "fact": "중기부는 재도전의 날에 재도전펀드 운용사가 투자 방향을 설명하고 재창업자를 만나는 프로그램을 마련했다.",
+      "implication": "송명주의 재도전 상담에서는 전 사업의 실패 가설과 새 사업이 검증한 증거를 한 쌍으로 제시하게 한다.",
+      "sourceTitle": "실패를 넘어 새로운 가능성으로, ‘2026 재도전의 날’ 개최",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072568&cbIdx=86&parentSeq=1072568",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "1~3분기 벤처투자 12.6조 원",
+      "fact": "중기부 집계에서 1~3분기 신규 벤처투자액이 12.6조 원, 벤처펀드 결성액이 13조 원을 기록했다.",
+      "implication": "투자밸류업 상담 때 참여사 단계와 투자자의 실제 투자금액 범위를 대조해 소개 순서를 정한다.",
+      "sourceTitle": "2026년 1~3분기 벤처투자 및 벤처펀드 결성 역대 최대 실적 달성",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072576&cbIdx=86",
+      "date": "2026-11-19"
+    }
+  ]
+}

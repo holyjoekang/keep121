@@ -1,0 +1,32 @@
+const dayPattern = /^\d{4}-\d{2}-\d{2}$/;
+export const firstTrendDay = '2026-12-07';
+
+function validItem(item, day) {
+  if (!item || !['title','fact','implication','sourceTitle','url','date'].every(key => typeof item[key] === 'string' && item[key].trim())) return false;
+  try {
+    return new URL(item.url).protocol === 'https:' && dayPattern.test(item.date) && item.date <= day;
+  } catch {
+    return false;
+  }
+}
+
+export async function readTrends(day, owner) {
+  if (!dayPattern.test(day) || !/^[a-z0-9-]+$/.test(owner.person)) throw Error('Invalid trend edition');
+  if (day < firstTrendDay) return null;
+  const url = new URL('./trends/' + day + '/' + owner.person + '.json', import.meta.url);
+  const response = await fetch(url, {cache:'no-cache'});
+  if (!response.ok) throw Error('Trend edition unavailable');
+  const edition = await response.json();
+  const items = edition.trends;
+  if (edition.date !== day || edition.profileId !== owner.person || edition.slug !== owner.slug ||
+      edition.name !== owner.owner || !Array.isArray(items) || items.length !== 10 ||
+      !items.every(item => validItem(item, day)) || new Set(items.map(item => item.title)).size !== 10 ||
+      new Set(items.map(item => item.url)).size !== 10) throw Error('Trend edition mismatch');
+  return items;
+}
+
+export function sourceLabel(published, edition) {
+  const days = (Date.parse(edition + 'T00:00:00Z') - Date.parse(published + 'T00:00:00Z')) / 86400000;
+  const label = days <= 1 ? '최근 공개' : days <= 6 ? '지난 7일 공개' : '배경 자료';
+  return label + ' · ' + published;
+}

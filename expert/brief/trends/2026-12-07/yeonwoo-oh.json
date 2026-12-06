@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "profileId": "yeonwoo-oh",
+  "slug": "health",
+  "name": "오연우",
+  "trends": [
+    {
+      "title": "희귀질환 진단지원 상시 운영 계획",
+      "fact": "질병관리청은 2027년 희귀질환 진단지원을 연중 운영하고 의료비 지원의 부양의무자 기준을 단계적으로 폐지할 계획을 공유했다.",
+      "implication": "지역 보건소 안내에서 신청 시기와 문의처까지 필요한 클릭 수를 재고, 예정된 변경과 현재 신청 요건을 구분해 표시한다.",
+      "sourceTitle": "질병관리청 · 2026 희귀질환관리 심포지엄",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792331",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "일반인 심폐소생술 시행률 33.8%",
+      "fact": "119가 이송한 2025년 급성심장정지 환자 중 일반인이 심폐소생술을 시행한 비율은 전년보다 3.5%p 높아졌다.",
+      "implication": "워크숍 지도에 시군구별 시행률과 주민 교육 장소를 함께 표시해, 교육 안내를 찾기 어려운 생활권부터 점검한다.",
+      "sourceTitle": "질병관리청·소방청 · 2025년 급성심장정지조사 통계",
+      "url": "https://www.kdca.go.kr/kdca/2848/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa2RjYSUyRjQyJTJGMzEzNjcwJTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "통합돌봄 취약지 가산에 동두천·통영 추가",
+      "fact": "2027년 보건복지부 예산에 동두천과 통영의 통합돌봄 지역특화서비스 취약지 가산이 반영됐다.",
+      "implication": "두 도시의 주민 안내에서 대상 확인부터 담당 창구 연결까지 걸리는 시간을 같은 과제로 측정한다.",
+      "sourceTitle": "보건복지부 · 2027년 예산 153조 3,397억 원 확정",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792116",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "유럽 도시 96%가 초미세먼지 연평균 권고치 초과",
+      "fact": "WHO 유럽지역 기술보고서는 해당 지역 도시와 소도시의 96%가 WHO 초미세먼지 연평균 권고치를 초과한다고 밝혔다.",
+      "implication": "주민 실습용 국내 대기질 지도에서는 연평균과 일평균을 구분하고 관측소가 없는 생활권을 별도로 표시한다.",
+      "sourceTitle": "WHO 유럽사무소 · Regional perspectives on air quality and health",
+      "url": "https://www.who.int/publications/i/item/B09568",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "주민 식생활을 평가하는 국제 조사 지침 발간",
+      "fact": "FAO·UNICEF·WHO는 2세 이상 인구의 식생활을 평가하는 지표와 응답 부담이 낮은 조사 방법을 제시했다.",
+      "implication": "지역 워크숍 식생활 설문의 각 문항에 측정 지표를 연결하고, 주민이 기억해야 하는 기간을 안내문에 적는다.",
+      "sourceTitle": "FAO·UNICEF·WHO · Guidance for national and global assessment of the healthiness of diets",
+      "url": "https://www.who.int/publications/i/item/9789240125360",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "WHO 장애 자료에서 의료정보 접근 장벽 재조명",
+      "fact": "WHO는 전 세계 약 6명 중 1명이 상당한 수준의 장애를 경험한다고 추정하고 접근하기 어려운 보건 정보를 장벽으로 지목했다.",
+      "implication": "보건소 예약 페이지에서 화면낭독기로 운영 시간과 신청 버튼을 찾는 과정을 기록해 워크숍의 접근성 평가표에 반영한다.",
+      "sourceTitle": "WHO · Disability and health",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/disability-and-health",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "세계 에이즈의 날, 검사 접근성을 의제로 채택",
+      "fact": "WHO의 2026년 세계 에이즈의 날 캠페인은 예방·검사·치료에 대한 공평한 접근을 강조했다.",
+      "implication": "관할 보건소 홈페이지에서 익명검사 여부, 운영 시간, 문의처를 개인정보 입력 없이 찾을 수 있는지 확인한다.",
+      "sourceTitle": "WHO · World AIDS Day 2026 – Ending AIDS starts with access",
+      "url": "https://www.who.int/news-room/events/detail/2026/12/01/default-calendar/world-aids-day-2026---ending-aids-starts-with-access",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "청소년 신체활동, 지표별로 다른 격차",
+      "fact": "2026년 청소년건강행태조사에서 주 3일 이상 고강도 활동 실천율은 38.3%에서 41.3%로 높아졌고, 하루 60분씩 주 5일 활동한 비율은 남학생 25.4%, 여학생 9.4%였다.",
+      "implication": "지역 체육 프로그램 지도로 주민 실습을 구성할 때 여학생이 방과 후 이용 가능한 시간과 신청 경로를 따로 표시한다.",
+      "sourceTitle": "질병관리청 · 2026년 청소년건강행태조사 결과",
+      "url": "https://www.kdca.go.kr/bbs/kdca/42/311004/download.do",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "유럽 보건 지표 보고서와 시각화 도구 공개",
+      "fact": "OECD와 유럽연합 집행위원회가 유럽 국가의 건강 상태와 보건의료체계 성과를 비교하는 2026년판 보고서와 시각화 도구를 공개했다.",
+      "implication": "지역 대시보드에서도 서비스 신청률과 실제 이용률을 구분하고 각 지표의 분모를 범례에 적는다.",
+      "sourceTitle": "OECD·유럽연합 집행위원회 · Health at a Glance: Europe 2026 발표",
+      "url": "https://www.oecd.org/en/events/2026/11/health-at-a-glance-europe-2026.html",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "전국 59개 시군구에서 돌봄 수요 대비 공급 부족",
+      "fact": "첫 통합돌봄 실태조사에서 전국 229개 시군구 중 59곳이 고수요·저공급 지역이었고 이 중 40곳은 인구감소지역이었다.",
+      "implication": "접근성 연구 표본을 설계할 때 공급 자체가 부족한 지역과 서비스가 있어도 주민 안내가 부족한 지역을 구분한다.",
+      "sourceTitle": "보건복지부 · 첫 통합돌봄 실태조사 결과",
+      "url": "https://www.korea.kr/news/policyNewsView.do?call_from=openData&newsId=148973391",
+      "date": "2026-10-13"
+    }
+  ]
+}

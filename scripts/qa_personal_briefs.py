@@ -1,6 +1,7 @@
 """Validate identities and editions independently of the reader UI."""
 import json
 import re
+from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -17,6 +18,13 @@ assert latest["schemaVersion"] == 2
 assert latest["status"] in {"regular", "preview"}
 assert len({value[0] for value in (owners | showcases).values()}) == 14
 
+editors = read(ROOT / "brief/editors.json")
+registry = {editor["profileId"]: editor for editor in editors}
+assert len(registry) == len(editors) == 14
+assert len({editor["beat"] for editor in editors}) == 14
+trend_dir = ROOT / "brief/trends" / latest["date"]
+assert {f.stem for f in trend_dir.glob("*.json")} == set(registry), "missing or extra personal trend file"
+all_lists = set()
 for group, roster, folder in [("profiles", owners, ROOT / "demos"), ("showcases", showcases, ROOT)]:
     briefs = latest[group]
     assert {p["slug"] for p in briefs} == set(roster) and len(briefs) == len(roster)
@@ -30,6 +38,25 @@ for group, roster, folder in [("profiles", owners, ROOT / "demos"), ("showcases"
             assert f'data-person="{p["profileId"]}"' in html and f'data-owner="{p["name"]}"' in html, slug
         assert p["anchor"] in page and re.fullmatch(r"#[\w-]+", p["anchorHref"]), slug
         assert f'id="{p["anchorHref"][1:]}"' in page and 'href="brief.html"' in page, slug
+        editor = registry[p["profileId"]]
+        assert (editor["name"], editor["slug"]) == (p["name"], slug), slug
+        issue = read(trend_dir / (p["profileId"] + ".json"))
+        assert issue["date"] == latest["date"] and issue["schemaVersion"] == 1, slug
+        assert all(issue[key] == p[key] for key in ("profileId", "slug", "name")), slug
+        trends = issue["trends"]
+        assert len(trends) == 10, slug
+        for key in ("title", "url", "fact", "implication"):
+            assert len({item[key].strip() for item in trends}) == 10, (slug, key)
+        for item in trends:
+            assert all(isinstance(item.get(key), str) and item[key].strip() for key in ("title","fact","implication","sourceTitle","url","date")), slug
+            parsed = urlsplit(item["url"])
+            assert parsed.scheme == "https" and parsed.hostname, slug
+            assert date.fromisoformat(item["date"]) <= date.fromisoformat(issue["date"]), (slug, item["date"])
+        sources = frozenset(item["url"] for item in trends)
+        assert sources not in all_lists, "reused editorial selection: " + slug
+        all_lists.add(sources)
+        heading = p["name"] + "님을 위한 Daily Brief"
+        assert heading in page and f"<h1>{heading}</h1>" in reader, slug
         summary = p["summary"]
         assert all(summary[k].strip() for k in ("signal", "action")), slug
         assert len(summary["signal"]) + len(summary["action"]) <= 150, slug
@@ -40,4 +67,4 @@ for group, roster, folder in [("profiles", owners, ROOT / "demos"), ("showcases"
             assert urlsplit(source["url"]).scheme in {"https", "http"} and source["date"] and source["title"], slug
         if latest["status"] == "regular":
             assert len(p["sourceIds"]) >= 5 and sum(len(s["body"]) for s in p["sections"]) >= 4500, slug
-print("12 demo profiles and 2 independent showcases: identity, summary, evidence, routes and archive passed.")
+print("12 demo profiles and 2 independent showcases: 140 personal trends, sources, titles, summary, routes and archive passed.")

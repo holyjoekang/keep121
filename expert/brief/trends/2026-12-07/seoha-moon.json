@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "profileId": "seoha-moon",
+  "slug": "author",
+  "name": "문서하",
+  "trends": [
+    {
+      "title": "세대가 함께 읽는 열아홉의 겨울",
+      "fact": "동대전도서관은 12월에 열아홉과 스물 사이 독자를 위한 책 10권을 골랐다.",
+      "implication": "청년과 노년의 구술자에게 ‘열아홉 겨울에 어떤 선택을 했나요?’라고 묻고 두 장면을 나란히 편집할 만하다.",
+      "sourceTitle": "‘한 해의 끝자락에 전하는 위로’…동대전도서관 12월 주제별 북큐레이션 선봬",
+      "url": "https://www.daejeontoday.com/news/articleView.html?idxno=758184",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "한 소설이 다룬 증언의 빈자리",
+      "fact": "김임선의 『흰소』가 198편이 응모한 제4회 연세-박은관 문학상을 받았다. 심사평은 증언이 닿기 어려운 자리를 다루는 서술 방식에 주목했다.",
+      "implication": "생애 에세이 초고에서 직접 들은 말, 전해 들은 말, 기억이 비는 대목을 표시하면 독자가 각 장면의 근거를 알 수 있다.",
+      "sourceTitle": "연세대 인문예술진흥사업단, 제4회 연세-박은관 문학상 시상식 성료",
+      "url": "https://bce.yonsei.ac.kr/libart/rsvp/notice.do?articleNo=486361&mode=view",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "직물공장과 갯벌에서 만난 강화의 직업사",
+      "fact": "강화군 두 번째 주민 구술집은 13개 읍·면 주민 13명을 기록했다. 두 권에 담긴 주민은 28명으로 늘었다.",
+      "implication": "같은 직물공장을 일한 사람과 운영한 사람의 목소리로 각각 읽으면 한 장소 안에서도 달랐던 일상을 드러낼 수 있다.",
+      "sourceTitle": "직물공장부터 논밭·갯벌까지…강화군, 어르신 28명의 생애 기록으로 지역 생활사 보존",
+      "url": "https://www.jachiuijeong.co.kr/ko-kr/articles/7531",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "그림책 원화와 함께 읽는 이야기",
+      "fact": "부산국제아동도서전 한국삐아제 부스는 아동도서 400여 권, 원화 60여 점과 체험 프로그램을 소개했다.",
+      "implication": "손주와 읽을 구술 에세이라면 어르신이 기억하는 물건 하나를 고르고 그림 한 장과 짧은 대화를 짝지어 볼 수 있다.",
+      "sourceTitle": "2026 부산국제아동도서전 개막, 한국삐아제 부스단 운영",
+      "url": "https://bookstar.piaget.co.kr/post/670",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "개인의 회고록이 전시가 되는 과정",
+      "fact": "전국민 회고록 쓰기 성과전시와 특별 대담이 12월 12~20일 서울 성수 언더스탠드에비뉴에서 열릴 예정이다.",
+      "implication": "구술자가 가족에게 남길 원고에서 관람객과 나누고 싶은 한 단락을 직접 고르게 하면 공개 범위와 말투를 함께 지킬 수 있다.",
+      "sourceTitle": "2026 전국민 회고록 쓰기 성과전시 및 특별 대담 프로그램 안내",
+      "url": "https://inmun360.culture.go.kr/content/636.do?cid=2398273&mode=view&page=",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "추모 퀼트 한 조각에 남은 편지",
+      "fact": "미 의회도서관은 에이즈 추모 퀼트 기록에서 직접 만난 적 없는 이를 위해 패널을 만든 사람의 편지를 소개했다.",
+      "implication": "주민이 맡긴 유품에는 고인과 물건의 관계에 더해, 기증자가 왜 지금 그 물건을 꺼냈는지도 한 문장 남길 만하다.",
+      "sourceTitle": "Stories from the AIDS Memorial Quilt Records Collection",
+      "url": "https://blogs.loc.gov/folklife/2026/12/stories-from-the-aids-memorial-quilt-records-collection/",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "요약으로 놓치는 말 한마디",
+      "fact": "국립중앙도서관 12월 사서추천도서 8권에는 AI가 글을 요약하는 시대의 읽기를 다룬 『읽지 않는 사람들』이 포함됐다.",
+      "implication": "구술 워크숍에서 원문 한 단락과 그 요약을 읽고, 요약에서 사라진 구술자 특유의 단어를 한 개씩 찾아볼 수 있다.",
+      "sourceTitle": "한 해의 마무리는 책과 함께, 12월 사서추천도서",
+      "url": "https://www.nl.go.kr/NL/contents/N50603000000.do?id=60134&schBcid=normal0302&schM=view",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "오래된 신문에 함께 남은 기증 메모",
+      "fact": "국립중앙도서관이 미주 한인 신문 『신한민보』를 복원하며 기증자의 손글씨 등 신문과 함께 남은 흔적을 소개했다.",
+      "implication": "가족사진을 기록할 때 앞면과 뒷면을 함께 촬영하고, 누가 언제 설명을 적었는지 구술자에게 물어볼 만하다.",
+      "sourceTitle": "국립중앙도서관, 117년 된 고신문 복원··· 미주 한인 독립운동 기록 되살렸다",
+      "url": "https://www.nl.go.kr/NL/contents/N50603000000.do?id=60107&page=1&schBdcode=&schGroupCode=&schM=view&viewCount=9",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "작가의 이름과 작품을 잇는 기록",
+      "fact": "국립중앙도서관과 한국예술인복지재단이 국제표준이름식별자(ISNI)를 활용해 예술인 정보를 연결하기로 했다.",
+      "implication": "공동 집필 에세이의 목록에 필명과 본명 공개 여부, 구술·채록·편집 역할을 따로 기록하면 같은 이름으로 인한 혼동을 줄일 수 있다.",
+      "sourceTitle": "예술인 정보, 국제표준이름식별자(ISNI)로 연결한다",
+      "url": "https://nl.go.kr/NL/contents/N50603000000.do?id=60073&schBcid=normal0302&schM=view",
+      "date": "2026-11-23"
+    },
+    {
+      "title": "엄궁동 여덟 사람의 말로 읽는 부산",
+      "fact": "12월 6일까지 열린 부산근현대역사관 전시는 시민기록가가 만난 엄궁동 어민·목수·재첩국 판매자 등의 구술과 옛 사진을 함께 보여줬다.",
+      "implication": "동네 생애기록을 편집할 때 구술자가 일했던 장소의 옛 사진 한 장을 펼치고, 사진 바깥의 소리와 냄새를 물어볼 만하다.",
+      "sourceTitle": "삶의 문을 여는 기록의 세계, 부산근현대역사관 《2026 기록, 부산》 개최",
+      "url": "https://www.busan.go.kr/mmch/mdboard002/1763246",
+      "date": "2026-11-11"
+    }
+  ]
+}

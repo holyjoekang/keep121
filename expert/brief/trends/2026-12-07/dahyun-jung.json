@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "profileId": "dahyun-jung",
+  "slug": "educator",
+  "name": "정다현",
+  "trends": [
+    {
+      "title": "대학생 AI 구독 지원, 실습 환경 설계",
+      "fact": "교육부가 2027년 3월부터 대학 단위 AI 서비스 공동구독을 지원할 계획을 발표했다.",
+      "implication": "4주 AI 실습의 첫 과제를 무료 계정으로도 끝낼 수 있는지 점검하고 유료 기능이 필요한 단계를 표시해 보세요.",
+      "sourceTitle": "교육부 발표 · 대학생, 내년부터 구독료 부담 없이 인공지능 활용",
+      "url": "https://www.yna.co.kr/view/AKR20261204155200530",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "학교 생성형 AI 활용 지침 마련 착수",
+      "fact": "교육부와 과기정통부가 다음 학기 적용을 목표로 초중고 생성형 AI 활용 지침 마련을 논의했다.",
+      "implication": "첫 수업에서 교육생과 함께 업무 자료의 입력 허용 범위와 결과 검토자를 한 장에 정해 보세요.",
+      "sourceTitle": "교육부·과기정통부 · 학교에서 대학까지 인공지능 인재양성",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792347",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "OECD, 직무 안에서 달라지는 업무에 주목",
+      "fact": "OECD는 기업·근로자 조사에서 광범위한 AI발 고용 감소가 아직 드러나지 않았으며 직무 내 변화는 추적할 필요가 있다고 분석했다.",
+      "implication": "리더십 코칭 때 팀장과 한 직무를 골라 초안 작성·검토·최종 승인 중 누가 무엇을 맡을지 다시 그려 보세요.",
+      "sourceTitle": "OECD · Adopting artificial intelligence: From technological promise to economic gains",
+      "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "장애 유형에 맞춘 AI 수업 설계 사례 공유",
+      "fact": "국립특수교육원과 네이버 커넥트재단이 장애 유형별 AI 수업 사례와 교수·학습 자료를 담은 12월 5일 발표회를 안내했다.",
+      "implication": "4주 과정의 화면 따라 하기 과제 한 개를 텍스트로도 완수할 수 있게 바꾸고 두 방식의 제출 기준을 맞춰 보세요.",
+      "sourceTitle": "국립특수교육원 · 모두를 위한 인공지능 특수교육 발표회",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792289",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "교사의 기술 스트레스와 수업 혁신의 관계",
+      "fact": "교사 대상 연구에서 자기효능감은 수업 혁신과 정적 연관을, 기술 스트레스는 부적 연관을 보였다.",
+      "implication": "4주 과정 시작과 끝에 ‘혼자 다시 할 수 있는 업무’와 ‘도움이 필요한 단계’를 같은 문항으로 물어보세요.",
+      "sourceTitle": "Frontiers in Psychology · Xie·Zhao 교사 기술 스트레스 연구",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1945994/full",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "예비교사 글에서 드러난 AI 판단 역량",
+      "fact": "예비교사 한 과정의 글을 분석한 결과 상위 성취 집단에서 AI 인식·사고·적용·창의성 관련 내용이 더 자주 나타났다.",
+      "implication": "2주차 결과물에 AI 답변 한 부분을 채택하거나 고친 이유를 붙여 판단 근거까지 평가해 보세요.",
+      "sourceTitle": "Frontiers in Psychology · Huang 외 예비교사 AI 리터러시 연구",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2013477/full",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "국립종자원, 업무 도구로 처리시간 약 45% 단축",
+      "fact": "국립종자원은 직원이 파이썬으로 만든 업무 도구를 적용해 해당 작업의 처리시간을 약 45% 줄였다고 밝혔다.",
+      "implication": "교육생이 반복 업무 하나를 골라 수작업과 AI 보조 작업의 처리시간·수정 횟수를 같은 조건에서 재게 해 보세요.",
+      "sourceTitle": "국립종자원 · 공직 AI 실무인재 AI챔피언 4명 배출",
+      "url": "https://www.mafra.go.kr/bbs/home/792/611878/download.do",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "AI 리터러시 연구 214편이 본 학습 성과",
+      "fact": "체계적 문헌검토가 AI 리터러시 연구 214편을 학습의 선행 조건, 학습자가 내린 결정과 결과로 나눠 분석했다.",
+      "implication": "4주차 회고지에 ‘시작할 때 알던 점·실습에서 바꾼 선택·업무에 적용한 결과’를 한 줄씩 받으세요.",
+      "sourceTitle": "Journal of Computer Assisted Learning · What Do We Know About AI Literacy?",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70378",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "교원 연수에 세 기술기업 참여",
+      "fact": "교육부가 마이크로소프트·구글·AWS와 협력한 교원 연수를 11월 21일·28일과 12월 5일에 운영한다고 발표했다.",
+      "implication": "동일한 회의록을 서로 다른 도구로 요약한 뒤 팀별로 누락된 결정사항을 대조하는 실습을 구성해 보세요.",
+      "sourceTitle": "교육부 · 글로벌 기업 협력 교원 인공지능 연수",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790063",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "직업훈련, 가상 실습에서 직접 설계까지",
+      "fact": "한국기술교육대가 스마트 제조 훈련을 기초·가상 실습·현장 실습·과제 설계로 연결하는 단계형 모델을 소개했다.",
+      "implication": "같은 업무를 예제 데이터로 풀고, 현업 자료에 적용한 다음 동료용 실습 문제로 재설계하게 해 보세요.",
+      "sourceTitle": "고용노동부 · 한국기술교육대 고용·평생직업능력개발 발전 전략 포럼",
+      "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20272",
+      "date": "2026-11-18"
+    }
+  ]
+}

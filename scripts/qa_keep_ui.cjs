@@ -70,7 +70,7 @@ async function run() {
         }
         if (shared.includes(route) || family.includes(route)) {
           const logo = page.locator('header .keep-ci').first();
-          assert(await logo.isVisible(), route + ' family logo');
+          await logo.waitFor({state:'visible'});
           assert((await logo.locator('svg').first().boundingBox()).width >= 24);
         }
         await layout(page,route);
@@ -96,9 +96,20 @@ async function run() {
           }
         }
         if (width === 1440) await menus(page,route);
-        await card.locator('a').click();
+        assert.equal(await card.locator('h2').textContent(),p.name + '님을 위한 Daily Brief');
+        const index = card.locator('.daily-index');
+        await index.locator('summary').click();
+        assert.equal(await index.locator('li a').count(),10);
+        const last = index.locator('li a').last();
+        const tenthTitle = await last.textContent();
+        await last.click();
         await page.waitForFunction(name => document.querySelector('.issue')?.textContent.includes(name),p.name);
-        assert((await page.locator('h1').textContent()).includes(p.name));
+        assert.equal(await page.locator('h1').textContent(),p.name + '님을 위한 Daily Brief');
+        assert.equal(await page.locator('.trend-row').count(),10);
+        assert.equal(await page.locator('.trend-source a[href^="https://"]').count(),10);
+        assert.equal(await page.locator('#trend-10 h4').textContent(),tenthTitle);
+        assert(new URL(page.url()).hash === '#trend-10');
+        await page.waitForFunction(() => { const r=document.getElementById('trend-10').getBoundingClientRect(); return r.top >= 0 && r.top < innerHeight; });
         assert.equal(await page.locator('.match-note a').textContent(),p.anchor);
         assert.equal(await page.locator('#profileBack').getAttribute('href'),'./#daily-brief');
         await layout(page,route+'brief.html');

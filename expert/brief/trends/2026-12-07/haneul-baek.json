@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "profileId": "haneul-baek",
+  "slug": "creative",
+  "name": "백하늘",
+  "trends": [
+    {
+      "title": "도서관에서 로봇을 조립하고 조종하는 전시 체험",
+      "fact": "서초구 우면도서관은 개관 1주년을 맞아 12월 12~13일 웹툰놀이존에서 로봇 축구와 스마트 운전 체험을 운영한다고 밝혔다.",
+      "implication": "지역 전시의 참여 코너에서도 관람객이 맡을 역할과 첫 동작을 그림으로 제시하고, 안내자 없이 시작할 수 있는지 시험할 만하다.",
+      "sourceTitle": "‘AI 특화도서관’ 우면도서관, 개관 1주년 특별 송년 행사",
+      "url": "https://mobile.newsis.com/view/NISX20261206_0003897353",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "한지 제작 지식과 삶의 방식이 인류무형유산으로",
+      "fact": "유네스코 무형유산보호협약 정부간위원회에서 한국의 한지 전통 제작 지식·기술 및 문화적 실천의 대표목록 등재가 결정됐다.",
+      "implication": "지역문화 포스터를 한지에 인쇄할 때 종이를 만든 지역과 제작자를 표기하고, 섬유 결 위에서 작은 활자가 어떻게 읽히는지 확인할 만하다.",
+      "sourceTitle": "제21차 유네스코 무형유산보호협약 정부간위원회 폐막",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792431",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "공예·디자인 전시 심사가 보는 세 가지 유형",
+      "fact": "한국공예·디자인문화진흥원이 2027 공모전시 1차 심사에서 신진 12팀, 중견·그룹 8팀, 기획 3팀을 선정하고 2차 심사를 예고했다.",
+      "implication": "지역문화 전시를 제안할 때 작품 사진과 별도로, 관람 동선이 기획 의도를 어떻게 보여주는지 평면도 한 장으로 정리할 만하다.",
+      "sourceTitle": "2027 KCDF 공예·디자인 공모전시 1차 심사 결과",
+      "url": "https://kcdf.or.kr/brd/board/338/L/menu/285?bbIdx=9275&brdType=R",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "DDP 외벽을 무대로 쓰는 겨울 축제",
+      "fact": "서울윈터페스티벌 안내에 따르면 DDP 미디어파사드는 12월 17~31일, 후속 365라이트쇼는 2027년 1월에 예정돼 있다.",
+      "implication": "야간 행사 그래픽은 낮 포스터 시안과 별도로 보행자 시점의 짧은 영상으로 만들어 이동 중 읽을 수 있는 글자 수를 점검할 만하다.",
+      "sourceTitle": "2026 서울윈터페스티벌",
+      "url": "https://news.seoul.go.kr/culture/archives/535603?listPage=1",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "서울색에 주조색과 보조색 도입",
+      "fact": "서울시는 2027년 서울색으로 ‘블룸레드’를 발표하면서 보조색 ‘서울화이트’를 함께 선정했다.",
+      "implication": "지역 브랜드 가이드에 두 색의 역할과 배경별 조합을 실제 지도, 입간판, 행사 배너 시안으로 보여줄 만하다.",
+      "sourceTitle": "2027년 서울색은 ‘블룸레드’…사람 사이 따뜻한 연결 상징",
+      "url": "https://www.yna.co.kr/view/AKR20261201051600004",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "같은 책 표지가 서로 다른 파랑이 된 이유",
+      "fact": "미 의회도서관은 『율리시스』 초판 표지의 파란색이 소장본마다 달라진 배경을 빛 노출과 보존과학 관점에서 살폈다.",
+      "implication": "전시 주조색의 실물 견본은 출력 용지와 함께 보관하고 현장 조명 아래에서 비교해야 재인쇄 때 색 차이를 판단할 수 있다.",
+      "sourceTitle": "What Shades of Blue is ‘Ulysses’?",
+      "url": "https://blogs.loc.gov/loc/2026/12/what-shades-of-blue-is-ulysses/",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "재현한 관제실로 들어가는 디자인 전시",
+      "fact": "프랑크푸르트 응용미술관이 칠레 디자인 전시에서 작품과 재현물 약 500점, 사이버신 관제실 재현 공간을 소개했다.",
+      "implication": "지역 산업유산 전시에서 원본과 재현물을 각각 표시하고 관람객이 당시 작업자 위치에서 보게 될 시야를 도면에 그려볼 만하다.",
+      "sourceTitle": "How to Design a Revolution: The Chilean Road to Design",
+      "url": "https://www.museumangewandtekunst.de/media/pr_how_to_design_a_revolution_the_chilean_road_to_design.pdf",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "서로 다른 분야의 신진 디자인을 한 공간에",
+      "fact": "디자인 관련 단체가 공지한 ‘2026 내일을 여는 디자인전’은 12월 1~5일 DDP에서 신진 디자이너의 분야별 작업을 소개했다.",
+      "implication": "다분야 합동전에서는 작품 소개 카드의 제목·재료·제작자 위치를 통일하고, 분야 구분은 색과 문자로 함께 보여줄 수 있다.",
+      "sourceTitle": "[DDP] 2026 내일을 여는 디자인전 개최 안내",
+      "url": "https://www.sdak.or.kr/post/ddp-2026-%EB%82%B4%EC%9D%BC%EC%9D%84-%EC%97%AC%EB%8A%94-%EB%94%94%EC%9E%90%EC%9D%B8%EC%A0%84-%EA%B0%9C%EC%B5%9C-%EC%95%88%EB%82%B4",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "전시장 밖으로 번지는 홍콩 디자인 행사",
+      "fact": "홍콩디자인센터는 ‘DESIGN@HKG’에 약 80개 파트너가 참여하며 지역 가이드 투어 등 40여 프로그램을 선보인다고 밝혔다.",
+      "implication": "지역 상권 전시에는 상점 유리창, 보행 지도, 골목 표지에 같은 방향 기호를 쓰고 상점 사이 실제 도보 시간을 적을 만하다.",
+      "sourceTitle": "DESIGN@HKG 2026",
+      "url": "https://www.hkdesigncentre.org/uploads/page_file/2026-11/002960_Roi2qAbx.pdf",
+      "date": "2026-11-10"
+    },
+    {
+      "title": "훈맹정음 100주년을 다룬 전시",
+      "fact": "국립한글박물관은 한글 점자 훈맹정음 반포 100주년 기념 특별전 ‘점에서 세상으로’를 2027년 2월 14일까지 연다고 안내했다.",
+      "implication": "공공전시 안내판 시안에서는 첫 갈림길의 점자·촉각 안내 위치를 정하고, 방문자가 입구부터 실제로 찾을 수 있는지 확인할 만하다.",
+      "sourceTitle": "점에서 세상으로: 훈맹정음 100주년",
+      "url": "https://www.hangeul.go.kr/news/newsDetail.do?bbs_id=2&bbs_no=567&curr_menu_cd=0106010700",
+      "date": "2026-10-07"
+    }
+  ]
+}
