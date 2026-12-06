@@ -49,7 +49,7 @@ else if(s.type==='입찰·RFP'){org='구매·조달 / 입찰 담당';role='Procu
 else if(q.companyType==='IT·솔루션'||q.role==='솔루션 영업'){org='IT·DX / 제조혁신 / 구매';role='CIO / Digital Transformation / Manufacturing IT';act='기존 시스템·신규 투자 범위 및 IT/DX 기술 검토 절차를 확인하세요.';angle='IT 시스템 요구사항 및 기존 공급사 검증'}
 else if(q.companyType==='물류·포워딩'){org='SCM / 물류운영 / 구매';role='Head of Logistics / Supply Chain / Procurement';act='운송·창고·통관 운영 범위와 외주 여부, 물동량, 구매 일정 및 경쟁·협력 관계를 확인하세요.';angle='물류 수요 가설: 직접 운영과 외주 가능성 검증'}
 if(x.own&&q.purpose==='sales'){act='자사 신호: 외부 고객으로 분류하지 말고 관련 공급망 기업을 조사하세요.';angle='자사 신호 25점 차감'}
-else if(!x.hits.length&&!x.sectors.length){act='상품과 목표 업종의 일치 근거가 부족합니다. 연락보다 추가 조사 우선.';angle='적합성 근거 부족'}
+else if(!x.hits.length&&!x.sectors.length){act='상품과 목표 업종의 일치 근거가 부족합니다. 연락보다 추가 조사 우선.';angle+=' · 적합성 근거 부족'}
 return {org,role,act,angle}}
 let contactData={};
 function google(q){return 'https://www.google.com/search?q='+encodeURIComponent(q)}
