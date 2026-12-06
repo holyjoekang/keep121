@@ -2,6 +2,25 @@
   "updatedAt": "2026-12-07",
   "signals": [
     {
+      "id": "hema-changde-fulfillment-20261206",
+      "company": "허마셴셩 (盒马鲜生) · 常德城发商管",
+      "region": "중국",
+      "type": "거점·설비",
+      "date": "2026-12-06",
+      "title": "창더시 도심형 신선식품 물류거점 입점 협약",
+      "evidence": "창더시 정부가 12월 6일 게시한 자료에 따르면 12월 2일 허마와 현지 상업자산 운영사가 979.6㎡ 규모의 전진 물류창고 입점 협약을 맺었다. 12월 말 운영 개시를 목표로 보관·분류·즉시배송 기능을 제공할 예정이다.",
+      "source": "창더시 인민정부 (창더일보)",
+      "url": "https://www.changde.gov.cn/cdzx/qxdt/content_78230486",
+      "tags": [
+        "물류",
+        "WMS",
+        "콜드체인",
+        "라스트마일",
+        "재고관리",
+        "이커머스"
+      ]
+    },
+    {
       "id": "boe-shenyang-terminal-base-20261206",
       "company": "BOE (京东方)",
       "region": "중국",
@@ -59,6 +78,44 @@
       ]
     },
     {
+      "id": "eml-saemangeum-phase2-20261204",
+      "company": "이엠엘 (EML)",
+      "region": "한국",
+      "type": "거점·설비",
+      "date": "2026-12-04",
+      "title": "새만금 첨단 금속소재 생산시설 800억 원 투자협약",
+      "evidence": "새만금개발청은 12월 4일 이엠엘과 2차 투자협약을 체결했다. 국가산단 6공구에 첨단 금속분말·적층제조 부품 제조시설을 건립할 계획이며 2027년 하반기 착공, 2030년 생산, 신규 고용 약 90명을 목표로 한다.",
+      "source": "새만금개발청 공식 보도자료",
+      "url": "https://www.saemangeum.go.kr/sda/cn/brd/view.do?key=2010214966678&nttSn=11805",
+      "tags": [
+        "금속소재",
+        "3D 프린팅",
+        "제조 IT",
+        "MES",
+        "공장 자동화",
+        "물류"
+      ]
+    },
+    {
+      "id": "vsip-vietnam-network-expansion-20261204",
+      "company": "VSIP (Vietnam Singapore Industrial Park)",
+      "region": "동남아",
+      "type": "시장 확장",
+      "date": "2026-12-04",
+      "title": "베트남·싱가포르 산업단지 네트워크 전국 확대 방향 합의",
+      "evidence": "베트남 정부 물류정보 포털은 12월 3일 VSIP 30주년 행사에서 양국이 아직 VSIP가 없는 15개 성·시로 산업단지 네트워크를 확대하는 방향에 합의했다고 12월 4일 공개했다. 개별 신규 단지의 인허가나 발주가 확정됐다는 의미는 아니다.",
+      "source": "베트남 정부 물류정보 포털",
+      "url": "https://www.logistics.gov.vn/viet-nam-singapore-thong-nhat-dua-cac-khu-cong-nghiep-vsip-hien-dien-tai-toan-bo-34-tinh-thanh-pho/",
+      "tags": [
+        "산업단지",
+        "물류",
+        "SCM",
+        "스마트팩토리",
+        "인프라",
+        "IT"
+      ]
+    },
+    {
       "id": "shenzhen-jlc-digital-headquarters-20261204",
       "company": "深圳嘉立创科技集团 (JLC Group)",
       "region": "중국",
@@ -75,6 +132,26 @@
         "ERP",
         "IT",
         "시설"
+      ]
+    },
+    {
+      "id": "starmason-hcmc-datacenter-20261203",
+      "company": "STARMASON (Sembcorp Development · BB Holding 합작)",
+      "region": "동남아",
+      "type": "거점·설비",
+      "date": "2026-12-03",
+      "title": "호찌민 4억 8천만 달러 이상 규모 데이터센터 착공",
+      "evidence": "베트남 정부는 12월 3일 호찌민 하이테크파크에서 STARMASON 데이터센터 착공 행사가 열렸다고 발표했다. 약 4.5ha에 IT 부하 기준 60MW, 향후 90MW까지 확장 가능한 시설을 단계적으로 조성하며 2029년 상반기 첫 단계 운영을 목표로 한다.",
+      "source": "베트남 정부 전자신문 호찌민 채널",
+      "url": "https://tphcm.chinhphu.vn/dong-tho-du-an-trung-tam-du-lieu-quy-mo-sieu-lon-101261203172201341.htm",
+      "tags": [
+        "데이터센터",
+        "클라우드",
+        "AI",
+        "전력설비",
+        "냉각설비",
+        "IT",
+        "물류"
       ]
     },
     {
@@ -154,6 +231,25 @@
       ]
     },
     {
+      "id": "izumi-chouei-logistics-acquisition-20261202",
+      "company": "다이세이그룹 · 이즈미물류 (イズミ物流)",
+      "region": "일본",
+      "type": "시장 확장",
+      "date": "2026-12-02",
+      "title": "조에이 운송점 인수로 간사이 물류 네트워크 확대",
+      "evidence": "다이세이그룹은 이즈미물류가 11월 30일 오사카 소재 조에이 운송점의 지분 전부를 취득했다고 12월 2일 밝혔다. 식품 저온배송과 백화점 배송 역량을 기존 물류 네트워크와 연계해 간사이 사업 기반을 확대할 방침이다.",
+      "source": "다이세이그룹 공식 뉴스룸",
+      "url": "https://www.daiseihd.co.jp/news/detail/post-6243/",
+      "tags": [
+        "물류",
+        "콜드체인",
+        "TMS",
+        "SCM",
+        "운송관리",
+        "식품"
+      ]
+    },
+    {
       "id": "jiangsu-lvfa-lithium-capacitor-20261202",
       "company": "北京绿发中科锂电容科技 (중국뤼파 계열)",
       "region": "중국",
@@ -208,6 +304,25 @@
         "물류",
         "라스트마일",
         "OMS"
+      ]
+    },
+    {
+      "id": "korloy-cheongju-plant2-20261201",
+      "company": "코오로이 (KORLOY)",
+      "region": "한국",
+      "type": "거점·설비",
+      "date": "2026-12-01",
+      "title": "청주 제2공장 1,400억 원 규모 스마트 생산 투자계획",
+      "evidence": "코오로이는 11월 17일 충청북도와 체결한 청주 제2공장 투자협약을 12월 1일 공개했다. 2026~2035년 1,400억 원을 투자해 초경 절삭공구 생산시설을 조성하고 자동화·데이터·스마트 물류 기반 생산체계를 구축할 계획이다.",
+      "source": "코오로이 공식 홍보센터",
+      "url": "https://korloy.com/ko/prcenter/medianews_view.do?id_boards=13438",
+      "tags": [
+        "절삭공구",
+        "공장 자동화",
+        "제조 IT",
+        "MES",
+        "스마트 물류",
+        "WMS"
       ]
     },
     {
