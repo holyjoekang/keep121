@@ -35,17 +35,3 @@ if (stage) {
   });
 }
 
-const dailyGrid = document.querySelector('.daily-role-grid');
-if (dailyGrid) {
-  const label = document.getElementById('daily-edition-label');
-  fetch(new URL('../brief/latest.json', import.meta.url), {cache:'no-store'}).then(r => {
-    if (!r.ok) throw Error('edition unavailable'); return r.json();
-  }).then(data => {
-    if (!Array.isArray(data.profiles) || data.profiles.length !== 12) throw Error('invalid edition');
-    label.textContent = data.date + ' · ' + data.edition;
-    for (const p of data.profiles) {
-      const card = [...dailyGrid.children].find(x => x.dataset.briefProfile === p.slug);
-      if (card && typeof p.headline === 'string') card.querySelector('.daily-headline').textContent = p.headline;
-    }
-  }).catch(() => {label.textContent = '최신판은 브리핑에서 확인해 주세요';});
-}
