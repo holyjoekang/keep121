@@ -1,0 +1,15 @@
+/* Photographic assets only; shared quiz styles and behavior remain intact. */
+.hero{grid-template-columns:1.04fr 1fr;min-height:550px}
+.hero-copy{padding:54px 40px;align-self:center}
+.trend-hero-photo{position:relative;margin:0;min-width:0;min-height:550px;background:#18223d}
+.trend-hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 52%}
+.trend-hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#18223d55,transparent 25%,transparent 85%,#18223d22);pointer-events:none}
+.trend-discovery{margin:52px 0 0;position:relative;border-radius:24px;overflow:hidden;background:#18223d}
+.trend-discovery img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.trend-discovery figcaption{position:absolute;bottom:0;left:0;right:0;padding:50px 28px 24px;background:linear-gradient(transparent,#111a30ed);color:white;font-size:clamp(17px,2.2vw,27px);font-weight:750;letter-spacing:-.04em}
+@media(max-width:1000px) and (min-width:761px){.hero-copy{padding:38px 26px}.hero h1{font-size:48px}.hero p{font-size:15px}.hero .primary{font-size:14px;padding:14px}.trend-hero-photo{min-height:510px}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0}.hero-copy{padding:34px 24px 28px}.trend-hero-photo{min-height:0;aspect-ratio:6/5}.trend-hero-photo img{object-position:50% 51%}.trend-hero-photo:after{background:linear-gradient(#18223d33,transparent 25%)}.trend-discovery{border-radius:18px;margin-top:36px}.trend-discovery img{aspect-ratio:4/3;object-position:45% 50%}.trend-discovery figcaption{padding:42px 18px 18px}}
+
+.hero h1{font-size:clamp(38px,4.3vw,60px);word-break:keep-all}.hero p{word-break:keep-all;overflow-wrap:break-word}
+@media(min-width:761px){.hero h1 em{display:block}}
+@media(max-width:760px){.hero h1{font-size:clamp(32px,9.6vw,48px)}}

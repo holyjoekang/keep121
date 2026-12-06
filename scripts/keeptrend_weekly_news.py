@@ -24,4 +24,7 @@ for name,url,domain in feeds:
         print(name, str(exc))
 if not items:
     raise SystemExit("No verified recent items; existing file kept")
-Path("keeptrend/weekly-news.json").write_text(json.dumps({"updated":now.date().isoformat(),"items":items[:5]},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+payload=json.dumps({"updated":now.date().isoformat(),"items":items[:5]},ensure_ascii=False,indent=2)+"\n"
+# The short route is canonical. Keep the former data endpoint compatible.
+for output in ("trend/weekly-news.json", "keeptrend/weekly-news.json"):
+    Path(output).write_text(payload,encoding="utf-8")

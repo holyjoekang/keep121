@@ -1,0 +1,1604 @@
+[
+  {
+    "slug": "academic",
+    "category": "교수·연구자",
+    "name": "서윤재",
+    "en": "Yoonjae Seo",
+    "initial": "YS",
+    "role": "공급망 혁신 및 지속가능경영 교수",
+    "org": "가상 해온대학교 경영대학",
+    "tag": "ACADEMIC / RESEARCH",
+    "headline": "복잡한 공급망에서 지속가능한 해답을 찾다",
+    "intro": "산업 현장의 질문을 데이터와 연구로 풀어내는 경영학자입니다. 생산운영관리, 공급망 회복력, 순환경제를 연구하고 연구 결과를 기업과 학생의 실제 문제에 연결합니다.",
+    "theme": [
+      "#173e37",
+      "#e9eee5",
+      "#b58d50"
+    ],
+    "layout": "academic",
+    "focus": "연구 분야",
+    "skills": [
+      "공급망 회복력",
+      "ESG 운영전략",
+      "실증연구",
+      "산학협력"
+    ],
+    "metrics": [
+      [
+        "18년",
+        "연구·교육 경력"
+      ],
+      [
+        "42편",
+        "연구 논문 예시"
+      ],
+      [
+        "12건",
+        "산학 프로젝트 예시"
+      ]
+    ],
+    "career": [
+      [
+        "2020–현재",
+        "정교수 · 가상 해온대학교",
+        "지속가능 공급망 연구실 운영, 대학원 지도 및 국제공동연구 기획"
+      ],
+      [
+        "2014–2020",
+        "부교수 · 가상 미래산업대",
+        "생산운영·서비스 혁신 연구, 기업 공동 프로젝트"
+      ],
+      [
+        "2008–2014",
+        "선임연구원 · 가상 순환산업연구소",
+        "글로벌 공급망 데이터와 산업 정책 연구"
+      ]
+    ],
+    "education": [
+      [
+        "2008",
+        "경영학 박사",
+        "가상 북해경영대 · 생산운영관리"
+      ],
+      [
+        "2003",
+        "경영학 석사",
+        "가상 해온대학교 · 경영과학"
+      ],
+      [
+        "2001",
+        "산업공학 학사",
+        "가상 동림공과대"
+      ]
+    ],
+    "works": [
+      [
+        "연구 논문",
+        "2026",
+        "지역 제조기업 공급망의 회복력 측정",
+        "기업 간 협력과 조달 다변화가 운영 안정성에 미치는 영향 분석 예시"
+      ],
+      [
+        "산학협력",
+        "2025",
+        "순환형 공급망 전환 프레임워크",
+        "재사용 포장재의 회수·재투입 과정에 대한 운영 모델 설계"
+      ],
+      [
+        "교육",
+        "2024",
+        "데이터 기반 Operations Lab",
+        "수업에서 실제와 유사한 SCM 의사결정 문제를 팀 프로젝트로 해결"
+      ]
+    ],
+    "personal": "논문은 결론이 아니라 현장과 다시 대화하기 위한 시작점입니다.",
+    "interest": "제주 오름 걷기, 산업사, 재즈",
+    "audience": "연구자·대학원생·산학협력 파트너",
+    "next": "아시아 공급망 공동연구와 대학원 연구 멘토링",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Container cranes at Antwerp harbor.JPG",
+      "creator": "Alf van Beem",
+      "license": "CC0",
+      "description": "컨테이너 항만·공급망 연구 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Container_cranes_at_Antwerp_harbor.JPG",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_cranes_at_Antwerp_harbor.JPG?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "데이터 기반 운영 혁신과 지속가능 공급망",
+      "description": "공급망의 교란을 구조적으로 분석하고, 기업의 조달·재고·생산 의사결정에 연결합니다. 연구 설계부터 현장 인터뷰, 데이터 분석, 교육 자료화까지 이어지는 산학협력 연구를 지향합니다.",
+      "methods": [
+        "실증분석",
+        "공급망 리스크 지도",
+        "산학협력 연구 설계"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "조달 다변화와 회복력의 관계 검토",
+        "approach": "설문 설계·회귀모형·민감도 분석",
+        "deliverable": "연구 원고·변수 정의표·후속 연구 제안"
+      },
+      {
+        "challenge": "회수·재투입 운영의 병목 파악",
+        "approach": "물류 흐름 매핑·시나리오별 비용 비교",
+        "deliverable": "운영 프레임워크·실증 평가 지표"
+      },
+      {
+        "challenge": "SCM 의사결정 역량 강화",
+        "approach": "가상 주문·재고 데이터 기반 팀 실습",
+        "deliverable": "수업 사례집·평가 루브릭"
+      }
+    ]
+  },
+  {
+    "slug": "mentor",
+    "category": "창업지원·멘토",
+    "name": "한유림",
+    "en": "Yurim Han",
+    "initial": "YH",
+    "role": "스타트업 성장 전략 멘토",
+    "org": "가상 브릿지시드 창업지원센터",
+    "tag": "VENTURE / MENTORING",
+    "headline": "창업자의 가능성을 검증 가능한 성장으로",
+    "intro": "초기 창업팀이 고객 문제를 정의하고 시장에서 검증하도록 돕습니다. 기술사업화, 투자 준비, B2B 고객 개발을 연결하며 창업자의 장기적인 성장 역량을 키우는 데 집중합니다.",
+    "theme": [
+      "#714b37",
+      "#f5e9d9",
+      "#ba8051"
+    ],
+    "layout": "mentor",
+    "focus": "멘토링 영역",
+    "skills": [
+      "PSST 사업계획",
+      "시장 검증",
+      "GTM·B2B 영업",
+      "투자 피칭"
+    ],
+    "metrics": [
+      [
+        "16년",
+        "창업 생태계 경력"
+      ],
+      [
+        "180팀",
+        "멘토링 사례 설정"
+      ],
+      [
+        "35회",
+        "교육 프로그램 예시"
+      ]
+    ],
+    "career": [
+      [
+        "2021–현재",
+        "성장지원 총괄 · 가상 브릿지시드",
+        "초기·재도전 창업 프로그램 설계 및 멘토링"
+      ],
+      [
+        "2015–2021",
+        "사업개발 리더 · 가상 오르다벤처스",
+        "B2B 세일즈, 파트너십 및 성장 지표 구축"
+      ],
+      [
+        "2010–2015",
+        "프로그램 매니저 · 가상 스타트업랩",
+        "예비창업자 교육 및 액셀러레이팅 운영"
+      ]
+    ],
+    "education": [
+      [
+        "2015",
+        "MBA",
+        "가상 한빛경영대학원 · 전략"
+      ],
+      [
+        "2010",
+        "경제학 학사",
+        "가상 남해대학교"
+      ],
+      [
+        "2023",
+        "창업 멘토 전문 과정",
+        "가상 벤처교육원"
+      ]
+    ],
+    "works": [
+      [
+        "멘토링 사례",
+        "2026",
+        "제조 SaaS 고객 검증 프로그램",
+        "초기 고객 인터뷰와 문제–솔루션 적합성 검증을 설계한 가상 사례"
+      ],
+      [
+        "투자 준비",
+        "2025",
+        "첫 투자 미팅을 위한 스토리라인",
+        "시장 규모, 경쟁 우위, 초기 매출 가설을 피칭 구조로 정리"
+      ],
+      [
+        "강의",
+        "2024",
+        "창업자의 B2B 영업 실전",
+        "첫 고객 발굴, 제안서, 후속 미팅의 흐름을 실습"
+      ]
+    ],
+    "personal": "정답을 알려주는 멘토보다, 창업자가 스스로 답을 발견하도록 돕는 멘토가 되고 싶습니다.",
+    "interest": "창업 서적, 커피, 청년 멘토링",
+    "audience": "창업자·지원기관·투자 심사자",
+    "next": "지역 창업팀의 첫 유료 고객 확보 프로그램",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Minimalist meeting room (Unsplash).jpg",
+      "creator": "Breather",
+      "license": "CC0",
+      "description": "창업 멘토링과 사업 검토를 위한 회의 공간 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Minimalist_meeting_room_(Unsplash).jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "고객 검증에서 첫 매출까지, 성장의 실행 설계",
+      "description": "창업팀의 사업 단계와 핵심 가설을 진단하고, 고객 인터뷰·시장 검증·GTM을 연결하여 다음 단계의 실행계획을 수립합니다. 조언에 그치지 않고 회차별 과제와 검토 기준을 정리합니다.",
+      "methods": [
+        "문제–솔루션 적합성",
+        "초기 영업 전략",
+        "피칭·실행계획"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "초기 타깃 고객과 구매 장애물 정의",
+        "approach": "인터뷰 질문 설계·고객군 분류·가설 검증",
+        "deliverable": "고객 검증 리포트·실증 계획"
+      },
+      {
+        "challenge": "투자자 관점의 사업 논리 정립",
+        "approach": "시장·경쟁·재무 가설 검토와 피칭 모의 심사",
+        "deliverable": "투자자용 발표 구조·Q&A"
+      },
+      {
+        "challenge": "창업자의 직접 영업 실행력 강화",
+        "approach": "리드 분류·제안 메일·상담 역할극",
+        "deliverable": "영업 플레이북·후속관리 지표"
+      }
+    ]
+  },
+  {
+    "slug": "executive",
+    "category": "기업 임원·컨설턴트",
+    "name": "강도현",
+    "en": "Dohyun Kang",
+    "initial": "DK",
+    "role": "글로벌 사업전략 및 디지털전환 자문",
+    "org": "가상 노스웨이 전략파트너스",
+    "tag": "STRATEGY / LEADERSHIP",
+    "headline": "전략을 시장과 실행으로 연결하다",
+    "intro": "글로벌 사업과 디지털 전환을 경험한 전략 자문가입니다. 제조·물류·서비스 기업의 성장 기회를 정의하고, 기술 도입을 실제 운영 변화와 성과 지표로 연결하는 프로젝트에 집중합니다.",
+    "theme": [
+      "#273f52",
+      "#e8edf0",
+      "#ad8655"
+    ],
+    "layout": "executive",
+    "focus": "핵심 전문 영역",
+    "skills": [
+      "글로벌 GTM",
+      "SCM·물류 혁신",
+      "DX·AX 전략",
+      "조직 변화관리"
+    ],
+    "metrics": [
+      [
+        "27년",
+        "사업·전략 경력"
+      ],
+      [
+        "14개",
+        "시장 경험 설정"
+      ],
+      [
+        "25건",
+        "전환 프로젝트 예시"
+      ]
+    ],
+    "career": [
+      [
+        "2022–현재",
+        "대표 파트너 · 가상 노스웨이 전략파트너스",
+        "글로벌 성장·디지털 전환 자문 및 경영진 워크숍"
+      ],
+      [
+        "2014–2022",
+        "글로벌 사업부문 부사장 · 가상 아크라인",
+        "아시아 지역 사업개발 및 전략 고객 운영"
+      ],
+      [
+        "1999–2014",
+        "사업기획·해외영업 · 가상 이노링크",
+        "제조 IT, 신규 시장 진입, 현지 파트너 구축"
+      ]
+    ],
+    "education": [
+      [
+        "2012",
+        "Executive MBA",
+        "가상 서린경영대학원"
+      ],
+      [
+        "1999",
+        "경영정보학 학사",
+        "가상 중앙해대학교"
+      ],
+      [
+        "2024",
+        "지속가능경영 리더 과정",
+        "가상 국제전략연구원"
+      ]
+    ],
+    "works": [
+      [
+        "전략 프로젝트",
+        "2026",
+        "아시아 시장 진입 GTM",
+        "국가별 산업 수요와 채널 구조를 검토해 우선순위 및 실행안 설계"
+      ],
+      [
+        "디지털 전환",
+        "2025",
+        "물류 운영 데이터 통합",
+        "가상 물류사의 업무 흐름·KPI·데이터 표준 정립"
+      ],
+      [
+        "인사이트",
+        "2024",
+        "경영진의 AI 도입 의사결정",
+        "투자 우선순위, 데이터 준비도, 조직 변화의 균형 제시"
+      ]
+    ],
+    "personal": "전략의 가치는 발표자료가 아니라 현장에서 달라진 행동으로 판단합니다.",
+    "interest": "러닝, 동아시아 산업사, 경영서",
+    "audience": "CEO·기업 고객·해외 파트너",
+    "next": "중견기업의 AI 전환과 글로벌 진출 자문",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Container cranes at Antwerp harbor Close-up.JPG",
+      "creator": "Alf van Beem",
+      "license": "CC0",
+      "description": "글로벌 무역과 물류 운영 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Container_cranes_at_Antwerp_harbor_Close-up.JPG",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_cranes_at_Antwerp_harbor_Close-up.JPG?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "성장 전략과 운영 전환을 하나의 실행체계로",
+      "description": "시장 기회·고객 수요·운영 준비도를 통합해 경영진의 실행 우선순위를 도출합니다. 국가별 GTM, 공급망 운영 개선, 기술 투자 판단을 경영 지표와 연결하는 접근을 적용합니다.",
+      "methods": [
+        "시장 우선순위 분석",
+        "사업성 검토",
+        "프로그램 거버넌스"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "국가별 진입 순서와 고객군 설정",
+        "approach": "시장 매력도·경쟁 구조·실행 준비도 비교",
+        "deliverable": "GTM 로드맵·타깃 계정 계획"
+      },
+      {
+        "challenge": "운영 정보의 분절 문제 해소",
+        "approach": "프로세스 맵·데이터 표준·KPI 정합성 검토",
+        "deliverable": "전환 청사진·경영 대시보드 설계"
+      },
+      {
+        "challenge": "AI 투자와 실제 업무 성과 연결",
+        "approach": "업무별 가치·위험·데이터 준비도 평가",
+        "deliverable": "우선 과제 목록·단계별 투자 계획"
+      }
+    ]
+  },
+  {
+    "slug": "founder",
+    "category": "창업가·대표",
+    "name": "이하진",
+    "en": "Hajin Lee",
+    "initial": "HL",
+    "role": "친환경 순환물류 스타트업 CEO",
+    "org": "가상 루프오션",
+    "tag": "FOUNDER / IMPACT",
+    "headline": "버려지는 자원을 새로운 물류의 시작으로",
+    "intro": "반복 사용 포장재와 회수 물류의 운영 문제를 해결하는 창업가입니다. 초기 고객의 목소리에서 제품을 개선하고, 환경성과와 사업성을 함께 측정하는 비즈니스를 만들고 있습니다.",
+    "theme": [
+      "#075b59",
+      "#e0f0e9",
+      "#e6a63f"
+    ],
+    "layout": "founder",
+    "focus": "사업 및 창업 역량",
+    "skills": [
+      "제품 전략",
+      "고객 개발",
+      "순환경제",
+      "팀 빌딩"
+    ],
+    "metrics": [
+      [
+        "8년",
+        "사업개발 경력"
+      ],
+      [
+        "30곳",
+        "고객 실증 설정"
+      ],
+      [
+        "3종",
+        "제품 모듈 예시"
+      ]
+    ],
+    "career": [
+      [
+        "2022–현재",
+        "창업자·CEO · 가상 루프오션",
+        "다회용 포장재 회수 및 운영관리 서비스 기획"
+      ],
+      [
+        "2018–2022",
+        "신사업 PM · 가상 그린웨이브",
+        "친환경 서비스의 고객 검증과 파트너십"
+      ],
+      [
+        "2016–2018",
+        "제품 기획 · 가상 리빙랩",
+        "사용자 리서치와 MVP 기획"
+      ]
+    ],
+    "education": [
+      [
+        "2018",
+        "기술경영 석사",
+        "가상 미래기술대학원"
+      ],
+      [
+        "2016",
+        "환경공학 학사",
+        "가상 청림공과대"
+      ]
+    ],
+    "works": [
+      [
+        "제품",
+        "2026",
+        "LoopTrack 회수 운영 대시보드",
+        "포장재 재사용 횟수 및 회수 흐름을 관리하는 가상 서비스"
+      ],
+      [
+        "고객 사례",
+        "2025",
+        "지역 소상공인 순환 배송 실증",
+        "사업장 공동 회수 모델의 운영성과 검증 예시"
+      ],
+      [
+        "팀 문화",
+        "2024",
+        "실험을 중심으로 한 제품팀 운영",
+        "주간 고객 인터뷰와 제품 가설 검토 체계 구축"
+      ]
+    ],
+    "personal": "작은 실험이 반복될 때 산업의 큰 변화가 시작됩니다.",
+    "interest": "제로웨이스트, 바다, 제품 디자인",
+    "audience": "고객·투자자·채용 후보자",
+    "next": "지역 단위 회수망과 B2B 플랫폼 확장",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Cartons and Paper Containers with metal ends recycling bin.jpg",
+      "creator": "Andy Li",
+      "license": "CC0",
+      "description": "순환 자원 및 재사용 체계 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cartons_and_Paper_Containers_with_metal_ends_recycling_bin.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cartons_and_Paper_Containers_with_metal_ends_recycling_bin.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "반복 사용 가능한 물류를 실증하는 사업 설계",
+      "description": "포장재 구매·사용·회수·세척·재투입 전 과정에서 고객 부담과 운영원가를 분석합니다. 고객 실증을 통해 재사용률·회수율·회수 소요시간을 정의하고 서비스 개선에 반영하는 모델입니다.",
+      "methods": [
+        "회수 물류",
+        "고객 PoC",
+        "단위 경제성"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "포장재 흐름과 회수 상태 가시화",
+        "approach": "사용·반납 이벤트 정의와 현장 화면 설계",
+        "deliverable": "서비스 화면·이벤트 데이터 모델"
+      },
+      {
+        "challenge": "소상공인 공동 회수 가능성 검토",
+        "approach": "지역별 수거 밀도·회수 경로·운영비 비교",
+        "deliverable": "실증 운영안·단위 원가 모델"
+      },
+      {
+        "challenge": "고객 의견이 제품 개선으로 연결되게 함",
+        "approach": "가설 목록·인터뷰·주간 검토",
+        "deliverable": "제품 로드맵·검증 기록"
+      }
+    ]
+  },
+  {
+    "slug": "author",
+    "category": "작가·저자",
+    "name": "문서하",
+    "en": "Seoha Moon",
+    "initial": "SM",
+    "role": "인문 에세이 작가 · 독서문화 기획자",
+    "org": "가상 문장정원 스튜디오",
+    "tag": "WRITING / LITERATURE",
+    "headline": "한 문장이 한 사람의 하루를 바꿀 수 있다면",
+    "intro": "일상 속 관계와 성장, 삶의 전환을 기록합니다. 에세이 집필, 독서 모임, 글쓰기 강의를 통해 독자가 자신의 이야기를 발견하도록 돕는 작가입니다.",
+    "theme": [
+      "#574236",
+      "#f1e7d7",
+      "#aa6e48"
+    ],
+    "layout": "author",
+    "focus": "글쓰기와 출판",
+    "skills": [
+      "에세이",
+      "인터뷰 집필",
+      "독서 모임",
+      "스토리텔링"
+    ],
+    "metrics": [
+      [
+        "15년",
+        "집필 경력"
+      ],
+      [
+        "7권",
+        "저서 설정"
+      ],
+      [
+        "90회",
+        "독자 만남 예시"
+      ]
+    ],
+    "career": [
+      [
+        "2019–현재",
+        "독립 작가 · 가상 문장정원",
+        "에세이 집필과 독서문화 프로그램 운영"
+      ],
+      [
+        "2013–2019",
+        "편집 기획자 · 가상 페이지하우스",
+        "인문서 기획, 작가 인터뷰, 출판 콘텐츠"
+      ],
+      [
+        "2011–2013",
+        "문화 칼럼 필자 · 가상 계절잡지",
+        "도시와 사람의 이야기를 연재"
+      ]
+    ],
+    "education": [
+      [
+        "2013",
+        "문예창작 석사",
+        "가상 솔빛예술대학원"
+      ],
+      [
+        "2011",
+        "국어국문학 학사",
+        "가상 다온대학교"
+      ]
+    ],
+    "works": [
+      [
+        "저서",
+        "2026",
+        "《오늘의 나에게 말을 건네다》",
+        "삶의 전환을 마주한 사람의 작은 일상을 담은 가상 에세이"
+      ],
+      [
+        "저서",
+        "2024",
+        "《오래 남는 문장들》",
+        "독서 경험과 삶의 장면을 연결한 가상 산문집"
+      ],
+      [
+        "강연",
+        "2025",
+        "나를 위한 기록의 기술",
+        "하루의 관찰을 한 문단으로 옮기는 글쓰기 워크숍"
+      ]
+    ],
+    "personal": "잘 쓴 글보다 누군가에게 오래 남는 글을 쓰고 싶습니다.",
+    "interest": "독립서점, 산책, 수채화",
+    "audience": "독자·출판사·문화기관",
+    "next": "시민의 생애 기록을 엮는 공동 집필 프로젝트",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Escribe.jpg",
+      "creator": "rawpixel",
+      "license": "CC0",
+      "description": "글쓰기와 기록을 상징하는 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Escribe.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Escribe.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "읽기와 쓰기를 연결하는 인문 콘텐츠",
+      "description": "삶의 전환과 관계의 변화를 관찰하고, 인터뷰·독서·일상 기록을 서사로 구성합니다. 출판 콘텐츠와 독자 프로그램이 서로 연결되도록 독서 토론 질문과 글쓰기 실습을 설계합니다.",
+      "methods": [
+        "에세이 기획",
+        "인터뷰 구성",
+        "독서 프로그램"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "삶의 전환을 겪는 독자의 질문 탐색",
+        "approach": "일상 관찰·주제별 원고 구성",
+        "deliverable": "가상 에세이 목차·편집 방향"
+      },
+      {
+        "challenge": "읽은 문장을 개인의 경험과 연결",
+        "approach": "문헌 기록·주제별 산문 구성",
+        "deliverable": "가상 산문집 기획안·독자 질문"
+      },
+      {
+        "challenge": "일상의 관찰을 짧은 글로 표현",
+        "approach": "글쓰기 실습·동료 피드백·퇴고",
+        "deliverable": "워크숍 교안·참여자 기록 양식"
+      }
+    ]
+  },
+  {
+    "slug": "educator",
+    "category": "강사·코치",
+    "name": "정다현",
+    "en": "Dahyun Jung",
+    "initial": "DJ",
+    "role": "AI 실무교육 및 리더십 코치",
+    "org": "가상 배움웨이 아카데미",
+    "tag": "LEARNING / COACHING",
+    "headline": "배운 것을 내일의 행동으로 바꾸는 교육",
+    "intro": "성인 학습자와 조직 구성원이 기술과 변화에 적응하도록 돕습니다. 실제 업무 상황을 반영한 실습형 AI 교육, 리더십 코칭과 학습 성과 설계에 전문성을 쌓았습니다.",
+    "theme": [
+      "#683b32",
+      "#f9e7de",
+      "#be785b"
+    ],
+    "layout": "educator",
+    "focus": "강의·코칭 주제",
+    "skills": [
+      "생성형 AI 실습",
+      "리더십 코칭",
+      "교육 설계",
+      "학습 평가"
+    ],
+    "metrics": [
+      [
+        "13년",
+        "교육 경력"
+      ],
+      [
+        "240회",
+        "강의 설정"
+      ],
+      [
+        "60팀",
+        "코칭 예시"
+      ]
+    ],
+    "career": [
+      [
+        "2020–현재",
+        "교육 책임자 · 가상 배움웨이",
+        "직무별 AI 교육 및 리더십 프로그램 운영"
+      ],
+      [
+        "2015–2020",
+        "L&D 매니저 · 가상 넥스트피플",
+        "조직 인재개발, 사내 강사 양성과정"
+      ],
+      [
+        "2013–2015",
+        "교육 컨설턴트 · 가상 러닝포럼",
+        "성인학습 프로그램 기획 및 평가"
+      ]
+    ],
+    "education": [
+      [
+        "2015",
+        "교육공학 석사",
+        "가상 은하교육대학원"
+      ],
+      [
+        "2013",
+        "심리학 학사",
+        "가상 누리대학교"
+      ],
+      [
+        "2022",
+        "코칭 전문 교육",
+        "가상 리더십연구소"
+      ]
+    ],
+    "works": [
+      [
+        "교육 프로그램",
+        "2026",
+        "업무에 바로 쓰는 AI 4주 과정",
+        "문서 작성, 데이터 정리, 회의 기록의 실습형 커리큘럼"
+      ],
+      [
+        "리더십",
+        "2025",
+        "중간관리자의 대화와 피드백",
+        "현업 사례 기반의 1:1 코칭 및 그룹 워크숍"
+      ],
+      [
+        "교육 자료",
+        "2024",
+        "실행을 이끄는 학습 설계 노트",
+        "교육 목표–실습–성과 지표 연결 가이드 예시"
+      ]
+    ],
+    "personal": "학습의 성과는 지식의 양이 아니라 학습 이후의 실천입니다.",
+    "interest": "교육심리, 요가, 여행",
+    "audience": "기업 인재개발 담당자·교육기관·수강생",
+    "next": "직무별 AI 역량 교육과 중장년 디지털 교육",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Lecture hall in university.jpg",
+      "creator": "Fatimah Bello",
+      "license": "CC BY-SA 4.0",
+      "description": "강의와 교육 공간 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lecture_hall_in_university.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lecture_hall_in_university.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "professionalSummary": {
+      "title": "업무 행동의 변화를 설계하는 실습 중심 교육",
+      "description": "학습자의 출발 수준과 현업 과제를 진단한 뒤 실습·피드백·적용 과정을 설계합니다. AI 활용 역량뿐 아니라 정보 검증, 개인정보 보호, 결과물의 품질 평가를 함께 다룹니다.",
+      "methods": [
+        "직무별 학습 설계",
+        "생성형 AI 활용",
+        "성과 평가"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "현업 반복 업무의 실질적 개선",
+        "approach": "직무 사례·프롬프트 실습·검증 체크리스트",
+        "deliverable": "4주 교안·실습 결과물·평가표"
+      },
+      {
+        "challenge": "관리자의 대화와 피드백 역량 강화",
+        "approach": "상황별 롤플레잉·개인 코칭",
+        "deliverable": "행동 계획·후속 점검 양식"
+      },
+      {
+        "challenge": "학습 목표와 실제 업무 성과 연결",
+        "approach": "목표–활동–평가 기준의 정합성 설계",
+        "deliverable": "교육 설계 가이드·측정 지표"
+      }
+    ]
+  },
+  {
+    "slug": "creative",
+    "category": "디자이너·크리에이터",
+    "name": "백하늘",
+    "en": "Haneul Baek",
+    "initial": "HB",
+    "role": "브랜드 경험 및 디지털 디자인 디렉터",
+    "org": "가상 스튜디오 라일락",
+    "tag": "DESIGN / CREATIVE",
+    "headline": "브랜드의 생각을 사람의 경험으로",
+    "intro": "시각 정체성, 디지털 서비스, 공간 경험을 연결하는 디자이너입니다. 브랜드의 본질을 발견하고 고객이 만나는 여러 접점에서 일관된 경험을 설계합니다.",
+    "theme": [
+      "#35365f",
+      "#ece9fa",
+      "#a791dc"
+    ],
+    "layout": "creative",
+    "focus": "디자인 역량",
+    "skills": [
+      "브랜드 아이덴티티",
+      "UX/UI",
+      "디자인 시스템",
+      "전시 그래픽"
+    ],
+    "metrics": [
+      [
+        "14년",
+        "디자인 경력"
+      ],
+      [
+        "32개",
+        "브랜드 프로젝트 설정"
+      ],
+      [
+        "6회",
+        "전시 예시"
+      ]
+    ],
+    "career": [
+      [
+        "2021–현재",
+        "크리에이티브 디렉터 · 가상 스튜디오 라일락",
+        "브랜드 및 디지털 경험 프로젝트 총괄"
+      ],
+      [
+        "2016–2021",
+        "디자인 리드 · 가상 오브젝트랩",
+        "서비스 UI와 디자인 시스템 개발"
+      ],
+      [
+        "2012–2016",
+        "그래픽 디자이너 · 가상 페이퍼앤폼",
+        "편집·브랜드·전시 그래픽"
+      ]
+    ],
+    "education": [
+      [
+        "2012",
+        "시각디자인 학사",
+        "가상 아람예술대"
+      ],
+      [
+        "2019",
+        "인터랙션 디자인 과정",
+        "가상 디지털디자인스쿨"
+      ]
+    ],
+    "works": [
+      [
+        "브랜드",
+        "2026",
+        "물결의 도시 — 지역문화 브랜드",
+        "유연한 타이포그래피와 파동 패턴으로 지역 정체성을 표현한 가상 작업"
+      ],
+      [
+        "디지털",
+        "2025",
+        "Morrow — 문화 구독 앱",
+        "콘텐츠 탐색과 이용 경험 중심의 디자인 시스템 예시"
+      ],
+      [
+        "전시",
+        "2024",
+        "빛과 종이 사이",
+        "종이의 질감과 색면을 활용한 가상 전시 그래픽"
+      ]
+    ],
+    "personal": "좋은 디자인은 시각적인 아름다움과 명확한 목적이 만나는 지점입니다.",
+    "interest": "건축, 타이포그래피, 사진",
+    "audience": "브랜드 담당자·크리에이티브 팀·전시 기획자",
+    "next": "문화와 기술을 연결하는 공공 디자인",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Minimalistic workspace with tablet.jpg",
+      "creator": "Spnq",
+      "license": "CC0",
+      "description": "디지털 디자인 작업 환경 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minimalistic_workspace_with_tablet.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Minimalistic_workspace_with_tablet.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "브랜드의 핵심 메시지를 일관된 경험으로",
+      "description": "사용자 조사와 시각적 탐색에서 출발해 브랜드 아이덴티티, 디지털 UI, 콘텐츠 표현 규칙을 통합합니다. 디자인 의사결정의 근거를 정리하고 다양한 접점에서 활용 가능한 시스템으로 발전시킵니다.",
+      "methods": [
+        "브랜드 전략",
+        "프로토타이핑",
+        "디자인 시스템"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "지역문화의 고유한 정체성 전달",
+        "approach": "지역 맥락 조사·타입과 그래픽 탐색",
+        "deliverable": "브랜드 가이드·응용 시안"
+      },
+      {
+        "challenge": "콘텐츠 발견과 구독 경험 개선",
+        "approach": "사용자 여정·와이어프레임·컴포넌트 설계",
+        "deliverable": "프로토타입·UI 디자인 시스템"
+      },
+      {
+        "challenge": "전시 주제와 관람 흐름 연결",
+        "approach": "공간 시퀀스·인쇄 재료·색면 실험",
+        "deliverable": "그래픽 콘셉트·전시물 디자인"
+      }
+    ]
+  },
+  {
+    "slug": "tech",
+    "category": "개발자·기술전문가",
+    "name": "최이든",
+    "en": "Eden Choi",
+    "initial": "EC",
+    "role": "AI 플랫폼 아키텍트 · 소프트웨어 엔지니어",
+    "org": "가상 코어브릿지 테크",
+    "tag": "ENGINEERING / AI",
+    "headline": "복잡한 기술을 신뢰할 수 있는 제품으로",
+    "intro": "AI 애플리케이션, 데이터 플랫폼, 클라우드 아키텍처를 설계하는 엔지니어입니다. 시스템의 안정성과 보안, 비용 효율성을 고려해 실험 단계의 기술을 운영 가능한 제품으로 구현합니다.",
+    "theme": [
+      "#162e44",
+      "#e4edf3",
+      "#3eaaa3"
+    ],
+    "layout": "tech",
+    "focus": "기술 스택",
+    "skills": [
+      "Python·TypeScript",
+      "RAG·LLM 평가",
+      "PostgreSQL",
+      "Cloud·CI/CD"
+    ],
+    "metrics": [
+      [
+        "12년",
+        "개발 경력"
+      ],
+      [
+        "18개",
+        "프로젝트 설정"
+      ],
+      [
+        "9개",
+        "기술 글 예시"
+      ]
+    ],
+    "career": [
+      [
+        "2022–현재",
+        "Principal Engineer · 가상 코어브릿지",
+        "AI 서비스 아키텍처와 운영 플랫폼 설계"
+      ],
+      [
+        "2017–2022",
+        "Tech Lead · 가상 데이터웨이",
+        "데이터 파이프라인과 클라우드 마이그레이션"
+      ],
+      [
+        "2014–2017",
+        "Software Engineer · 가상 앱포지",
+        "웹 서비스 개발 및 자동화"
+      ]
+    ],
+    "education": [
+      [
+        "2017",
+        "컴퓨터공학 석사",
+        "가상 네오공과대학원"
+      ],
+      [
+        "2014",
+        "컴퓨터공학 학사",
+        "가상 한결공과대"
+      ]
+    ],
+    "works": [
+      [
+        "AI 프로젝트",
+        "2026",
+        "개인 지식 검색 엔진",
+        "문서 수집, 검색, 답변 평가를 연결한 가상 RAG 아키텍처"
+      ],
+      [
+        "플랫폼",
+        "2025",
+        "서비스 운영 관측성 개선",
+        "가상 서비스의 로그·트레이스·알림 통합 설계"
+      ],
+      [
+        "기술 글",
+        "2024",
+        "개인 데이터 격리와 접근 제어",
+        "멀티테넌트 플랫폼에서 최소 권한 원칙을 적용한 설계 예시"
+      ]
+    ],
+    "personal": "좋은 코드는 동료가 이해할 수 있고, 사용자가 믿을 수 있어야 합니다.",
+    "interest": "오픈소스, 자전거, 전자책",
+    "audience": "엔지니어·CTO·기술 채용 담당자",
+    "next": "개인화 AI 시스템의 평가와 데이터 거버넌스",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Programming code.jpg",
+      "creator": "Martin Vorel",
+      "license": "CC BY-SA 4.0",
+      "description": "소프트웨어 개발 화면 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Programming_code.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Programming_code.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "professionalSummary": {
+      "title": "운영 가능한 AI 제품을 위한 아키텍처",
+      "description": "문서 수집부터 검색·응답·검증까지 데이터 흐름을 설계하고, 접근권한·보안·관측성·비용을 함께 관리하는 제품 아키텍처를 지향합니다. 기술 선택의 근거와 실패 조건을 명시합니다.",
+      "methods": [
+        "RAG 평가 설계",
+        "멀티테넌트 보안",
+        "서비스 관측성"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "개인 지식의 정확한 검색과 근거 제공",
+        "approach": "문서 분할·검색 평가·권한 필터 설계",
+        "deliverable": "아키텍처 명세·평가 데이터 구조"
+      },
+      {
+        "challenge": "서비스 장애 원인의 추적 가능성 확보",
+        "approach": "로그·메트릭·트레이스 연계와 알림 설계",
+        "deliverable": "관측성 청사진·운영 가이드"
+      },
+      {
+        "challenge": "개인 간 데이터 노출 방지",
+        "approach": "테넌트 경계·최소 권한·접근 테스트",
+        "deliverable": "보안 설계 노트·테스트 항목"
+      }
+    ]
+  },
+  {
+    "slug": "health",
+    "category": "의료·보건 전문가",
+    "name": "오연우",
+    "en": "Yeonwoo Oh",
+    "initial": "YO",
+    "role": "예방의학·공중보건 연구 전문가",
+    "org": "가상 청연공중보건연구소",
+    "tag": "HEALTH / RESEARCH",
+    "headline": "근거 중심의 연구로 더 건강한 사회를",
+    "intro": "지역사회 건강 격차와 예방 중심 보건 정책을 연구하는 전문가입니다. 건강 데이터의 해석과 정책 평가, 시민 대상 보건 교육을 연결해 접근성 높은 건강 환경을 만드는 데 관심이 있습니다.",
+    "theme": [
+      "#26564e",
+      "#e4f0e9",
+      "#84a98d"
+    ],
+    "layout": "health",
+    "focus": "보건 전문 분야",
+    "skills": [
+      "역학 연구",
+      "지역사회 건강",
+      "보건 정책 평가",
+      "건강 데이터"
+    ],
+    "metrics": [
+      [
+        "17년",
+        "보건 연구 경력"
+      ],
+      [
+        "24편",
+        "연구 논문 설정"
+      ],
+      [
+        "11건",
+        "정책 과제 예시"
+      ]
+    ],
+    "career": [
+      [
+        "2020–현재",
+        "연구부장 · 가상 청연공중보건연구소",
+        "지역 건강 격차 및 예방 정책 평가 연구"
+      ],
+      [
+        "2014–2020",
+        "선임연구원 · 가상 건강사회센터",
+        "지역사회 보건 데이터 분석 및 평가"
+      ],
+      [
+        "2009–2014",
+        "연구원 · 가상 시민건강연구원",
+        "예방 교육 및 공중보건 조사"
+      ]
+    ],
+    "education": [
+      [
+        "2014",
+        "보건학 박사",
+        "가상 푸른빛보건대학원"
+      ],
+      [
+        "2009",
+        "보건학 석사",
+        "가상 온유대학교"
+      ],
+      [
+        "2007",
+        "생명과학 학사",
+        "가상 나래대학교"
+      ]
+    ],
+    "works": [
+      [
+        "정책 연구",
+        "2026",
+        "지역 건강정보 접근성 연구",
+        "지역 간 정보 격차와 건강 서비스 접근성을 분석하는 가상 연구"
+      ],
+      [
+        "공중보건",
+        "2025",
+        "걷기 친화 지역환경 평가",
+        "생활환경과 시민 활동의 연관성을 분석한 연구 설계 예시"
+      ],
+      [
+        "교육",
+        "2024",
+        "건강 데이터 읽기 시민 워크숍",
+        "통계 해석과 정보 출처 확인을 위한 교육 프로그램"
+      ]
+    ],
+    "personal": "건강에 관한 정보는 정확하고 이해하기 쉬우며 누구에게나 접근 가능해야 합니다.",
+    "interest": "숲길 걷기, 통계 교육, 지역 봉사",
+    "audience": "보건 연구자·정책 담당자·교육기관",
+    "next": "지역 건강 데이터 접근성과 예방 교육 연구",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Laboratory Microscope.jpg",
+      "creator": "Asamoah Daniel Kwame Oware",
+      "license": "CC0",
+      "description": "보건 연구와 실험 환경 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laboratory_Microscope.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Laboratory_Microscope.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "지역 건강 격차를 이해하는 근거 중심 연구",
+      "description": "지역사회 건강정보와 예방 정책을 평가하기 위해 연구 질문, 표본·측정 기준, 데이터 해석의 한계를 명확히 설정합니다. 연구 결과는 전문가와 시민 모두가 이해할 수 있는 형태로 전달하는 데 중점을 둡니다.",
+      "methods": [
+        "역학 연구 설계",
+        "정책 평가",
+        "건강정보 접근성"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "건강정보 접근의 지역 간 차이 탐색",
+        "approach": "자료원 검토·지표 정의·지역 비교 설계",
+        "deliverable": "연구 계획서·데이터 해석 기준"
+      },
+      {
+        "challenge": "생활환경과 걷기 활동의 연관성 검토",
+        "approach": "공간·활동 지표 설정과 교란 요인 고려",
+        "deliverable": "정책 평가 프레임워크"
+      },
+      {
+        "challenge": "건강 통계의 정확한 이해 지원",
+        "approach": "정보 출처 비교·기초 통계 실습",
+        "deliverable": "시민 교육 자료·검증 체크리스트"
+      }
+    ]
+  },
+  {
+    "slug": "professional",
+    "category": "법률·회계 전문직",
+    "name": "윤지호",
+    "en": "Jiho Yoon",
+    "initial": "JY",
+    "role": "기업 재무·회계 및 내부통제 자문 전문가",
+    "org": "가상 정연 어드바이저리",
+    "tag": "FINANCE / GOVERNANCE",
+    "headline": "숫자와 원칙이 신뢰로 이어지는 경영",
+    "intro": "성장 기업의 재무 구조, 관리회계, 내부통제 체계를 설계하는 자문 전문가입니다. 복잡한 재무 정보를 경영진이 이해하고 활용할 수 있도록 구조화하는 데 집중합니다.",
+    "theme": [
+      "#373b42",
+      "#efede7",
+      "#ad945b"
+    ],
+    "layout": "professional",
+    "focus": "자문 전문 분야",
+    "skills": [
+      "관리회계",
+      "재무 전략",
+      "내부통제",
+      "기업 가치 분석"
+    ],
+    "metrics": [
+      [
+        "20년",
+        "재무 자문 경력"
+      ],
+      [
+        "40건",
+        "자문 프로젝트 설정"
+      ],
+      [
+        "15회",
+        "기업 교육 예시"
+      ]
+    ],
+    "career": [
+      [
+        "2020–현재",
+        "대표 자문역 · 가상 정연 어드바이저리",
+        "중견·성장 기업의 관리회계 및 내부통제 자문"
+      ],
+      [
+        "2012–2020",
+        "재무 담당 임원 · 가상 세온그룹",
+        "예산, 경영성과 관리 및 재무 시스템 개선"
+      ],
+      [
+        "2006–2012",
+        "회계·재무 분석역 · 가상 프라임컨설팅",
+        "재무 데이터 분석 및 기업 진단"
+      ]
+    ],
+    "education": [
+      [
+        "2012",
+        "회계학 석사",
+        "가상 동우경영대학원"
+      ],
+      [
+        "2006",
+        "경영학 학사",
+        "가상 솔원대학교"
+      ]
+    ],
+    "works": [
+      [
+        "재무 자문",
+        "2026",
+        "성장 기업의 월별 손익 관리",
+        "제품·고객별 손익 구조와 경영 보고 체계를 정리한 가상 사례"
+      ],
+      [
+        "내부통제",
+        "2025",
+        "구매 및 비용 승인 프로세스",
+        "역할·승인 기준·증빙 관리 절차를 구조화"
+      ],
+      [
+        "칼럼",
+        "2024",
+        "경영자가 이해해야 할 현금흐름",
+        "손익과 현금흐름을 구분하여 의사결정하는 교육 글 예시"
+      ]
+    ],
+    "personal": "숫자를 잘 보는 것만큼 숫자의 맥락을 정확히 설명하는 일이 중요합니다.",
+    "interest": "경제사, 클래식 음악, 독서",
+    "audience": "기업 경영진·재무팀·협업 전문가",
+    "next": "성장 기업의 관리회계 표준화 및 경영 교육",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Accounting Calculator.png",
+      "creator": "DoubleCritch",
+      "license": "CC0",
+      "description": "재무 및 회계 분석을 상징하는 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Accounting_Calculator.png",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Accounting_Calculator.png?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "재무 정보가 경영 의사결정으로 이어지도록",
+      "description": "제품·고객·사업 단위의 손익 구조와 현금흐름을 정리하고, 조직의 예산·승인·보고 절차에 적용합니다. 경영진이 이해할 수 있는 지표와 통제 기준을 구축하는 자문 접근입니다.",
+      "methods": [
+        "관리회계",
+        "원가·수익성 분석",
+        "내부통제 설계"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "월별 손익 구조와 관리 지표 정립",
+        "approach": "비용 배부 기준·상품별 손익 검토",
+        "deliverable": "월별 관리회계 모델·보고서 설계"
+      },
+      {
+        "challenge": "구매·비용 승인 과정의 통제 강화",
+        "approach": "권한 분리·승인 한도·증빙 기준 점검",
+        "deliverable": "승인 매트릭스·통제 절차"
+      },
+      {
+        "challenge": "손익과 현금흐름의 차이 교육",
+        "approach": "가상 경영 사례와 현금흐름 구조 비교",
+        "deliverable": "경영자 교육 자료·사례 워크시트"
+      }
+    ]
+  },
+  {
+    "slug": "next-chapter",
+    "category": "은퇴·인생 2막",
+    "name": "김온석",
+    "en": "Onseok Kim",
+    "initial": "OK",
+    "role": "전직 산업기술 임원 · 지역사회 멘토",
+    "org": "가상 온마을 배움공방",
+    "tag": "LIFE / NEXT CHAPTER",
+    "headline": "쌓아 온 경험을 다음 세대의 가능성으로",
+    "intro": "산업기술과 조직 운영의 경험을 바탕으로 퇴직 이후 청년 멘토링, 지역 교육, 생활 속 배움을 이어가고 있습니다. 새로운 일과 관계를 만나며 인생의 두 번째 여정을 기록합니다.",
+    "theme": [
+      "#694e34",
+      "#f2e7d5",
+      "#a17c46"
+    ],
+    "layout": "life",
+    "focus": "경험과 새로운 활동",
+    "skills": [
+      "산업기술",
+      "조직 운영",
+      "청년 멘토링",
+      "지역 봉사"
+    ],
+    "metrics": [
+      [
+        "31년",
+        "산업 현장 경력"
+      ],
+      [
+        "5년",
+        "사회활동 설정"
+      ],
+      [
+        "20회",
+        "공개 교육 예시"
+      ]
+    ],
+    "career": [
+      [
+        "2021–현재",
+        "지역사회 멘토 · 가상 온마을 배움공방",
+        "청년 진로 상담과 중장년 디지털 학습 지원"
+      ],
+      [
+        "2008–2021",
+        "기술본부 임원 · 가상 한솔빛산업",
+        "생산혁신·조직 운영 및 인재 육성"
+      ],
+      [
+        "1990–2008",
+        "엔지니어·팀장 · 가상 새봄기술",
+        "제조 공정 개선과 현장 프로젝트"
+      ]
+    ],
+    "education": [
+      [
+        "1998",
+        "산업공학 석사",
+        "가상 그루공과대학원"
+      ],
+      [
+        "1990",
+        "기계공학 학사",
+        "가상 서해공과대"
+      ],
+      [
+        "2023",
+        "지역 교육활동가 과정",
+        "가상 온마을학교"
+      ]
+    ],
+    "works": [
+      [
+        "사회활동",
+        "2026",
+        "청년의 첫 프로젝트 멘토링",
+        "청년들이 자신의 경험을 작은 프로젝트로 구체화하도록 지원"
+      ],
+      [
+        "생활 기록",
+        "2025",
+        "골목을 걷고 사람을 만나는 기록",
+        "지역사회 산책과 세대 간 대화를 담은 가상 에세이"
+      ],
+      [
+        "배움",
+        "2024",
+        "중장년 디지털 생활 교실",
+        "스마트폰과 AI 도구 활용을 돕는 학습 프로그램"
+      ]
+    ],
+    "personal": "내가 배운 것이 다음 사람의 출발점이 된다면 충분히 의미 있는 삶입니다.",
+    "interest": "텃밭, 사진, 걷기, 손편지",
+    "audience": "청년·동료·지역 커뮤니티",
+    "next": "지역 청년과 중장년을 연결하는 세대 간 배움",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "Tomatoes in a raised bed garden.jpg",
+      "creator": "Alabama Extension",
+      "license": "CC0",
+      "description": "텃밭과 지역사회 활동 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tomatoes_in_a_raised_bed_garden.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomatoes_in_a_raised_bed_garden.jpg?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "산업 현장 경험을 다음 세대의 역량으로",
+      "description": "현장 개선과 조직 운영의 경험을 청년 프로젝트·지역 디지털 교육에 연결합니다. 삶의 경험을 일방적으로 전달하기보다 서로 배우는 활동과 작은 실천을 중심으로 설계합니다.",
+      "methods": [
+        "경험 기반 멘토링",
+        "세대 간 학습",
+        "생활 기록"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "청년의 관심사를 작은 실행과제로 구체화",
+        "approach": "목표 설정·주간 실천·회고 대화",
+        "deliverable": "프로젝트 실행계획·회고 노트"
+      },
+      {
+        "challenge": "지역 공간과 세대 간 관계 기록",
+        "approach": "걷기·인터뷰·사진 기록",
+        "deliverable": "지역 에세이 초안·기록 아카이브"
+      },
+      {
+        "challenge": "중장년의 디지털 생활 자신감 향상",
+        "approach": "스마트폰·AI 활용 실습과 반복 학습",
+        "deliverable": "생활형 교안·단계별 실습 카드"
+      }
+    ]
+  },
+  {
+    "slug": "portfolio",
+    "category": "학생·취업준비생",
+    "name": "임하람",
+    "en": "Haram Lim",
+    "initial": "HL",
+    "role": "데이터 분석·서비스 기획 인재",
+    "org": "가상 별숲대학교 데이터사이언스학과",
+    "tag": "STUDENT / PORTFOLIO",
+    "headline": "호기심을 데이터로, 데이터를 변화로",
+    "intro": "데이터 분석과 사용자 문제 해결에 관심이 많은 대학생입니다. 팀 프로젝트, 현장 실습, 학습 과정에서 얻은 결과와 시행착오를 기록하며 데이터 기반 서비스 기획자로 성장하고자 합니다.",
+    "theme": [
+      "#244d68",
+      "#e2eff5",
+      "#51a4af"
+    ],
+    "layout": "student",
+    "focus": "핵심 역량",
+    "skills": [
+      "Python·SQL",
+      "데이터 시각화",
+      "사용자 조사",
+      "팀 프로젝트"
+    ],
+    "metrics": [
+      [
+        "4년",
+        "전공 학습 설정"
+      ],
+      [
+        "6건",
+        "프로젝트 예시"
+      ],
+      [
+        "2회",
+        "가상 경진대회 참가"
+      ]
+    ],
+    "career": [
+      [
+        "2025–2026",
+        "서비스 분석 인턴 · 가상 스텝업랩",
+        "사용자 피드백 및 서비스 지표 분석 보조"
+      ],
+      [
+        "2024–2026",
+        "데이터 동아리 운영진 · 가상 별숲대학교",
+        "학습 세미나와 팀 프로젝트 운영"
+      ],
+      [
+        "2023–2024",
+        "학부 연구 보조 · 가상 데이터랩",
+        "공개 데이터 정리 및 시각화"
+      ]
+    ],
+    "education": [
+      [
+        "2023–2027 예정",
+        "데이터사이언스 학사 과정",
+        "가상 별숲대학교"
+      ],
+      [
+        "2025",
+        "서비스 기획 실습 과정",
+        "가상 스킬업캠퍼스"
+      ]
+    ],
+    "works": [
+      [
+        "팀 프로젝트",
+        "2026",
+        "대중교통 혼잡도 시각화",
+        "가상 교통 데이터로 통근 이용 패턴을 분석하고 시각화"
+      ],
+      [
+        "프로젝트",
+        "2025",
+        "동네 문화활동 추천 서비스",
+        "사용자 인터뷰와 콘텐츠 분류 기준을 기반으로 프로토타입 기획"
+      ],
+      [
+        "학습 기록",
+        "2024",
+        "SQL과 데이터 분석 학습 노트",
+        "쿼리 설계와 시각화의 학습 과정 정리"
+      ]
+    ],
+    "personal": "완벽한 결과보다 배운 점을 설명할 수 있는 사람이 되고 싶습니다.",
+    "interest": "데이터 스토리텔링, 러닝, 음악",
+    "audience": "채용 담당자·멘토·프로젝트 팀원",
+    "next": "데이터 분석 및 서비스 기획 직무의 실무 경험 확장",
+    "portrait": {
+      "path": "portrait.svg",
+      "source": "AI-generated fictional persona"
+    },
+    "contextImage": {
+      "file": "KoernerFloor1Study.JPG",
+      "creator": "James JA Kruk",
+      "license": "CC0",
+      "description": "대학 도서관 학습 공간 참고 이미지",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KoernerFloor1Study.JPG",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/KoernerFloor1Study.JPG?width=960",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "professionalSummary": {
+      "title": "문제를 정의하고 데이터로 검증하는 성장형 포트폴리오",
+      "description": "데이터 분석과 서비스 기획의 기초를 팀 프로젝트와 실습으로 적용합니다. 프로젝트의 목적, 맡은 역할, 사용한 도구, 시행착오와 배운 점을 구조적으로 기록하며 성장 과정을 보여 줍니다.",
+      "methods": [
+        "Python·SQL 실습",
+        "분석 결과 전달",
+        "팀 협업"
+      ]
+    },
+    "workDetails": [
+      {
+        "challenge": "통근 이용 패턴의 이해",
+        "approach": "가상 교통 데이터 전처리·시간대별 집계",
+        "deliverable": "시각화 결과·분석 노트"
+      },
+      {
+        "challenge": "지역 문화활동 탐색의 불편함 개선",
+        "approach": "사용자 인터뷰·정보 구조·화면 설계",
+        "deliverable": "프로토타입·사용성 검토"
+      },
+      {
+        "challenge": "재현 가능한 데이터 분석 습관 형성",
+        "approach": "SQL 쿼리 작성·결과 검증·학습 회고",
+        "deliverable": "학습 노트·연습 쿼리 모음"
+      }
+    ]
+  }
+]

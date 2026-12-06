@@ -68,7 +68,7 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 
 ## 2026-12-03 KeepTrend
 
-- [KeepTrend](https://keep121.co.kr/keeptrend/) — 세대별 트렌드 학습 퀴즈 자매 서비스. [설계 및 변경 기록](docs/keeptrend-v1.md)
+- [KeepTrend](https://keep121.co.kr/trend/) — 세대별 트렌드 학습 퀴즈 자매 서비스. [설계 및 변경 기록](docs/keeptrend-v1.md)
 
 ## 2026-12-03 Keep Family 관련 사이트
 
@@ -76,3 +76,12 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 
 ## KeepTrend v2.0 (2026-12-03)
 100문제·10분야·주간 챌린지·일일 퀴즈·개인 XP·연속 정답·공용 랭킹 연결 준비. [운영 및 연결 안내](docs/keeptrend-v2.md)
+
+## 2026-12-06 서비스 분리와 주소 정리
+
+- [KeepHome](https://keep121.co.kr/home/) — Joyhouse처럼 취향과 삶을 자유롭게 담는 맞춤 개인 홈페이지.
+- [KeepExpert](https://keep121.co.kr/expert/) — 디지털 이력서 기반 전문가 홈페이지, 12개 디자인·편집 체험. 네트워크 연계는 계획 단계.
+- [KeepTrend](https://keep121.co.kr/trend/), [KeepNews](https://keep121.co.kr/news/) — 주소에서 Keep 접두어만 제거, 화면 브랜드 유지.
+- 이전 HTML 주소는 query/hash를 보존하며 새 주소로 이동합니다. 기존 자산 주소는 호환성을 위해 유지합니다. GitHub Pages 정적 호스팅이므로 HTTP 301 대신 HTML/JavaScript 리디렉션입니다.
+- `/home/`는 `/home/`으로, 기존 전문가 샘플·템플릿·개별 프로필은 `/expert/` 하위로 연결합니다.
+- 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.

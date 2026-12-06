@@ -147,16 +147,20 @@
             "label": "KeepMentor · 멘토링"
           },
           {
-            "href": "related.html#keeptrend",
+            "href": "trend/",
             "label": "KeepTrend · 트렌드"
           },
           {
-            "href": "keepnews/",
+            "href": "news/",
             "label": "KeepNews · 데일리 뉴스"
           },
           {
-            "href": "keephome/",
+            "href": "home/",
             "label": "KeepHome · 개인 홈페이지"
+          },
+          {
+            "href": "expert/",
+            "label": "KeepExpert · 전문가 홈페이지"
           }
         ]
       },
@@ -374,16 +378,20 @@
           "label": "KeepMentor · 멘토링"
         },
         {
-          "href": "related.html#keeptrend",
+          "href": "trend/",
           "label": "KeepTrend · 트렌드"
         },
         {
-          "href": "keepnews/",
+          "href": "news/",
           "label": "KeepNews · 데일리 뉴스"
         },
         {
-          "href": "keephome/",
+          "href": "home/",
           "label": "KeepHome · 개인 홈페이지"
+        },
+        {
+          "href": "expert/",
+          "label": "KeepExpert · 전문가 홈페이지"
         }
       ]
     },
