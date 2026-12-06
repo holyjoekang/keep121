@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "profileId": "eden-choi",
+  "slug": "tech",
+  "name": "최이든",
+  "trends": [
+    {
+      "title": "장기 보관 문서의 암호 전환 점검",
+      "fact": "앤트로픽과 오픈AI는 일부 기존 암호의 수학적 약점을 발견해 미국 정부에 알렸다고 12월 5일 밝혔다. NIST의 양자내성 표준은 이번 발견의 영향을 받지 않는다고 설명했다.",
+      "implication": "개인 지식검색의 원문 보관소·벡터 백업·전송 경로별로 보존기간과 교체 가능한 암호 구성을 한 표에 기록한다.",
+      "sourceTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "영상 답변에 근거 장면을 함께 채점",
+      "fact": "12월 2일 발표된 ANCHOR 연구는 답의 정확성과 근거 영상 구간을 함께 평가해, 비슷한 장면이 섞인 실험에서 두 모델의 정확도를 개선했다고 보고했다.",
+      "implication": "회의 녹화 검색 평가에서 정답 문장과 실제 발언 타임스탬프를 각각 채점한다.",
+      "sourceTitle": "Calibrating Answer Preferences with Evidence-Aware Rewards in Video Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.03246",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "PDF 청크에 페이지 범위 보존",
+      "fact": "구글은 BigQuery에서 문서 레이아웃 분석과 청크 분할 함수를 정식 제공한다고 발표했다. 제목·표 등 구조에 맞춘 조각마다 시작·종료 페이지를 기록한다.",
+      "implication": "개인 자료의 표를 질문하는 세 사례에서 고정 길이 분할과 페이지 보존 분할의 인용 정확도를 비교한다.",
+      "sourceTitle": "Document intelligence in BigQuery with parse, chunk, and search",
+      "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "고유명사 검색의 희소 색인 비용 재측정",
+      "fact": "Qdrant 1.20.3은 희소 벡터 검색과 BM25 스캔을 개선했다. 릴리스 노트는 자체 시험에서 희소 벡터 검색이 1.7~4.9배 빨라졌다고 보고한다.",
+      "implication": "사내 약어·한글 이름을 묻는 질의로 하이브리드 검색의 상위 5건 적중률과 95백분위 지연을 다시 측정한다.",
+      "sourceTitle": "Qdrant v1.20.3 release notes",
+      "url": "https://github.com/qdrant/qdrant/releases/tag/v1.20.3",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "그림과 텍스트를 같은 공간에서 검색",
+      "fact": "미스트랄이 이미지·영상·다국어 문장을 같은 벡터 공간에 넣는 공개 가중치 모델 Clipstral을 발표했다.",
+      "implication": "한국어 질문으로 스캔한 표와 슬라이드를 찾을 때 기존 OCR 텍스트 검색이 놓친 자료를 실제로 더 찾는지 측정한다.",
+      "sourceTitle": "Mistral Multimodal Embed, aka Clipstral",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "문서 재평가 한 번의 효율",
+      "fact": "11월 27일 공개된 연구는 검색 후보와 생성 모델을 고정했을 때, 문서당 한 번의 관련성 판단에 판단 횟수를 더해도 추가 개선이 일관되지 않았다고 보고했다.",
+      "implication": "개인 문서 평가셋에서 재평가 1회와 3회의 답변 정확도·호출 비용을 같은 표에 둔다.",
+      "sourceTitle": "A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2611.37839",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "AI 개발용 개인정보 특례 시행령안 공개",
+      "fact": "개인정보보호위원회는 AI 기술개발을 위한 개인정보 처리 특례의 안전장치와 위험요인평가 절차를 담은 시행령안을 입법예고했다.",
+      "implication": "개인 문서를 검색하는 용도와 별도로 모델 개선에 재사용하려는 데이터를 구분해 설계 기록에 남긴다. 이번 자료는 입법예고안이다.",
+      "sourceTitle": "개인정보 보호법 인공지능 특례 세부 기준 마련 · 개인정보 보호법 시행령 개정안 입법예고",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790321",
+      "date": "2026-11-23"
+    },
+    {
+      "title": "답변을 작은 주장과 인용으로 분해",
+      "fact": "TREC 2026 RAG 참가팀 DM-Lab은 원문과 연결된 짧은 주장을 먼저 추출하고 답변을 조립한 뒤 인용 근거를 점검한 평가 결과를 공개했다.",
+      "implication": "서로 다른 문서에서 합쳐진 답변은 문장별로 지지하는 출처가 있는지 검사해 인용 누락률을 기록한다.",
+      "sourceTitle": "DM-Lab at TREC 2026 RAG: Multi-Query Retrieval, Ensemble Judging, and Claim-Pack Generation",
+      "url": "https://arxiv.org/abs/2611.28233",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "출처를 충실히 따라도 답은 틀릴 수 있다",
+      "fact": "11월 17일 공개된 프리프린트는 잘못된 문맥을 넣은 뒤 근거 충실성·정확성·답변 유보를 나눠 측정하고, 자동 평가를 두 명의 사람이 재검토했다.",
+      "implication": "옛 규정과 개정 규정이 함께 있는 질문을 추가해 ‘문서대로 답함’과 ‘최신 사실에 맞음’을 다른 지표로 표시한다.",
+      "sourceTitle": "Faithful but Wrong: Validating LLM Faithfulness Judges for Retrieval-Augmented Generation Under Corrupted Context",
+      "url": "https://www.preprints.org/manuscript/202611.1682",
+      "date": "2026-11-17"
+    },
+    {
+      "title": "삭제한 기억과 남겨야 할 기억을 함께 검증",
+      "fact": "Bemula 연구진은 다회차 대화 50건과 삭제 요청 135건을 이용해, 삭제 대상의 제거와 무관한 기억의 보존을 따로 측정하는 평가셋을 공개했다.",
+      "implication": "고객사 이름 하나를 지운 뒤 그 이름의 검색 결과와 같은 회의에서 남겨야 할 결정사항을 함께 확인한다.",
+      "sourceTitle": "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents",
+      "url": "https://arxiv.org/abs/2610.18052",
+      "date": "2026-10-13"
+    }
+  ]
+}

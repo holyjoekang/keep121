@@ -63,3 +63,24 @@
 @media print{.daily-card{display:none}.method-wrap{width:100%}}
 
 .method-wrap .method-flow-title{font-size:21px;margin:28px 0 12px}
+
+/* The home summary stays compact; the reader carries the sourced ten-item edition. */
+.daily-index{border-top:1px solid #dbe2ec;border-bottom:1px solid #dbe2ec;margin-top:14px;font:500 14px/1.55 var(--keep-ui-font)}
+.daily-index summary,.lead-context summary{cursor:pointer;color:#23306b;font-weight:700;padding:9px 0}
+.daily-index ol{padding:0 0 0 1.55em;margin:4px 0 12px}
+.daily-index li{padding:4px 0}.daily-index li::marker{color:#536789;font-size:12px}
+.daily-card .daily-index a{color:#243753;text-decoration:underline;text-underline-offset:3px}
+.trend-list{list-style:none;margin:16px 0 0;padding:0}
+.trend-row{display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:6px 14px;align-items:baseline;border-top:1px solid #d9e2ec;padding:19px 0;scroll-margin-top:6rem}
+.trend-row>:not(.trend-number){grid-column:2}.trend-number{grid-column:1;grid-row:1;color:#58698d;font:700 17px/1.4 var(--keep-ui-font);font-variant-numeric:tabular-nums}
+.trend-row h4{margin:0;color:#172c48;font:700 21px/1.5 var(--keep-ui-font);letter-spacing:-.035em}
+.reader-section .trend-row p{font:400 16px/1.7 var(--keep-ui-font);margin:0}
+.trend-meaning strong{margin-right:8px;font-size:13px;color:#344a70}
+.trend-source{display:flex;gap:4px 10px;flex-wrap:wrap;align-items:baseline;font:400 13px/1.6 var(--keep-ui-font);color:#54677c}
+.trend-source time{flex-shrink:0;font-variant-numeric:tabular-nums}.trend-source a{color:#244d72;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.lead-context{border-block:1px solid #d9e2ec}.lead-context p{padding-bottom:12px}
+@media(max-width:600px){.trend-row{grid-template-columns:1.5rem minmax(0,1fr);gap:6px 7px;padding:15px 0}.trend-row h4{font-size:19px}}
+@media print{.trend-row{break-inside:avoid}.daily-index{display:none}}
+
+@media(min-width:1100px){.reader-layout,.reader-controls{max-width:1120px}.reader-section>p{max-width:78ch}.trend-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}.trend-row{align-content:start}}
+.reader-section p.trend-cutoff{font-size:14px;color:#536579;margin:4px 0 0}

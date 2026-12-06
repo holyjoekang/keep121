@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "profileId": "hajin-lee",
+  "slug": "founder",
+  "name": "이하진",
+  "trends": [
+    {
+      "title": "온라인 음식서비스 거래액 6.2% 증가",
+      "fact": "국가데이터처의 10월 조사에서 음식서비스 온라인 거래액이 전년 같은 달보다 6.2% 증가했다.",
+      "implication": "LoopTrack 참여 음식점에서 주문 건수와 다회용기 선택 건수를 함께 받아 회수 차량을 보낼 최소 물량을 계산한다.",
+      "sourceTitle": "2026년 10월 온라인쇼핑동향",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791690",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "EU, 역내 포장 생산자 대리인 의무 유예에 잠정 합의",
+      "fact": "EU 이사회와 의회는 역내 생산자가 판매 국가마다 대리인을 선임할 의무를 일정 기간 유예하는 데 잠정 합의했다.",
+      "implication": "유럽 파트너 견적에서 대리인 수수료와 회수·세척비를 분리해 제도 변경이 운영 원가에 미치는 영향을 확인한다.",
+      "sourceTitle": "Simplification: Council and Parliament strike deal to cut red tape for small packaging producers",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "글로벌 브랜드의 신규 플라스틱 사용 13% 감소",
+      "fact": "글로벌 협약에 참여한 브랜드·유통사의 신규 플라스틱 사용량이 2018~2025년에 13% 줄었다.",
+      "implication": "LoopTrack 실증의 환경 지표에 파손 교체분까지 반영한 신규 플라스틱 순절감량을 넣는다.",
+      "sourceTitle": "One year in, the 2030 Plastics Agenda is in motion",
+      "url": "https://www.ellenmacarthurfoundation.org/2026-progress-report",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "영국, 비표준 용기 자동 반납 테스트 개시",
+      "fact": "영국 보증금 반환제도 운영기관이 비표준 음료 용기를 여러 무인 반납기에서 시험해 거절 원인을 찾아주는 서비스를 열었다.",
+      "implication": "LoopTrack의 반환 화면에는 실패 건도 기록하고 용기 형태·라벨 손상·기기별로 나눠 재시도율을 본다.",
+      "sourceTitle": "Testing service launched for Deposit Return Scheme drinks containers",
+      "url": "https://exchangeforchange.co.uk/news/testing-service-launched-for-deposit-return-scheme-drinks-containers",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "국내 다회용기 접점 약 2만4천 곳 확보",
+      "fact": "기후부는 약 2만4천 곳의 다회용기 접점을 확보했고 잇그린의 공급 누계가 약 513만 개라고 발표했다.",
+      "implication": "LoopTrack의 첫 세척 권역을 정할 때 제휴처 수와 함께 차량 한 대가 한 번에 회수할 수량을 계산한다.",
+      "sourceTitle": "다회용기 지원 성과 공유하고, 일상 속 재사용 확산 방안 모색",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791279",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "PR3, 재사용 운영 표준 개정 착수",
+      "fact": "PR3 표준 패널이 회수·재사용 시스템 운영 표준 RES-007의 개정 절차를 시작했다.",
+      "implication": "매장·수거 기사·세척 파트너 간 용기 인계 시점과 분실 책임을 LoopTrack 실증 계약서에 적는다.",
+      "sourceTitle": "PR3 Reusable Packaging System Standards Panel — RES-007 project initiation",
+      "url": "https://www.pr3standards.org/",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "국내 보증금 반환 상담센터 운영 입찰",
+      "fact": "자원순환보증금관리센터가 2027년 자원순환보증금 상담센터 운영을 위한 위탁 입찰을 공고했다.",
+      "implication": "LoopTrack 실증에서는 반납 거절·환급 지연 문의를 용기 ID에 연결해 문의 해결에 드는 건당 비용도 계산한다.",
+      "sourceTitle": "2027년 자원순환보증금 상담센터 운영 위탁 용역 입찰 공고",
+      "url": "https://www.cosmo.or.kr/board.es?act=view&bid=0001&list_no=61007&mid=a10401000000",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "독일 철도역·공항에 공동 반납 거점 97곳 추가",
+      "fact": "RECUP은 외식 체인 YORMA’S·Haferkater가 참여해 컵 등을 빌리거나 반납할 수 있는 거점 97곳이 늘었다고 발표했다.",
+      "implication": "지역 상점 한 곳에서 받은 용기를 다른 상점에 돌려주는 실증을 설계하고 매장 간 정산 건수를 집계한다.",
+      "sourceTitle": "RECUP gewinnt YORMA’S und Haferkater als Key Accounts an Verkehrsknotenpunkten",
+      "url": "https://recup.de/presse/",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "천안 다회용기 세척센터, RFID로 용기 이력 관리",
+      "fact": "천안시가 AI로 이물질·파손을 검사하고 RFID로 세척·사용 이력을 기록하는 배달 다회용기 세척센터를 열었다.",
+      "implication": "LoopTrack 대시보드에서 세척 완료와 검수 통과를 구분해 수거분 중 재출고 가능한 비율을 표시한다.",
+      "sourceTitle": "천안시, 충청권 첫 다회용기 스마트 세척센터 개소",
+      "url": "https://news.tf.co.kr/read/releasecopy/2392346.htm",
+      "date": "2026-11-23"
+    },
+    {
+      "title": "유럽 재사용 기업 77%가 사업 확장·시장 운영 단계",
+      "fact": "113개사 조사에서 응답사의 77%가 사업 확장 단계이거나 이미 시장에서 서비스를 운영 중이었다.",
+      "implication": "LoopTrack의 다음 권역 확장은 기존 권역의 회수율·평균 회전일·건당 비용을 함께 보고 결정한다.",
+      "sourceTitle": "European Reuse Barometer 2026",
+      "url": "https://zerowasteeurope.eu/library/european-reuse-barometer-2026/",
+      "date": "2026-11-12"
+    }
+  ]
+}

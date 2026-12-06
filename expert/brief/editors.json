@@ -1,0 +1,252 @@
+[
+  {
+    "profileId": "yoonjae-seo",
+    "slug": "academic",
+    "name": "서윤재",
+    "profilePath": "expert/demos/academic/index.html",
+    "beat": "지역 제조기업의 공급망 회복력",
+    "priority": [
+      "조달 다변화와 납기 복원 측정"
+    ],
+    "sources": [
+      "제조업 패널",
+      "운송 지표",
+      "산학 실증"
+    ],
+    "editorialQuestion": "지표마다 관측 단위와 비교군을 짚는다."
+  },
+  {
+    "profileId": "yurim-han",
+    "slug": "mentor",
+    "name": "한유림",
+    "profilePath": "expert/demos/mentor/index.html",
+    "beat": "제조 SaaS의 첫 유료 고객",
+    "priority": [
+      "현장 사용자",
+      "구매 승인자",
+      "조달 검증"
+    ],
+    "sources": [
+      "산업 소프트웨어 도입",
+      "유료 실증",
+      "B2B 세일즈"
+    ],
+    "editorialQuestion": "고객 인터뷰나 구매 검증표에 옮길 질문을 남긴다."
+  },
+  {
+    "profileId": "dohyun-kang",
+    "slug": "executive",
+    "name": "강도현",
+    "profilePath": "expert/demos/executive/index.html",
+    "beat": "아시아 시장 진입과 물류 데이터 통합",
+    "priority": [
+      "국가별 채널 선택",
+      "운영 통제",
+      "데이터 계약"
+    ],
+    "sources": [
+      "역내 교역",
+      "물류 표준",
+      "기업용 AI 도입"
+    ],
+    "editorialQuestion": "경영진이 어느 시장·파트너·투자부터 검토할지 밝힌다."
+  },
+  {
+    "profileId": "hajin-lee",
+    "slug": "founder",
+    "name": "이하진",
+    "profilePath": "expert/demos/founder/index.html",
+    "beat": "LoopTrack의 재사용 포장 회수 사업",
+    "priority": [
+      "반납률",
+      "회수 건당 원가",
+      "매장 운영"
+    ],
+    "sources": [
+      "다회용기 실증",
+      "포장 규격",
+      "역물류 파트너"
+    ],
+    "editorialQuestion": "지역 상점에서 검증할 원가 또는 현장 가설로 옮긴다."
+  },
+  {
+    "profileId": "seoha-moon",
+    "slug": "author",
+    "name": "문서하",
+    "profilePath": "expert/demos/author/index.html",
+    "beat": "시민 생애 기록의 인터뷰와 공동 집필",
+    "priority": [
+      "구술 채록",
+      "편집 윤리",
+      "당사자 동의"
+    ],
+    "sources": [
+      "구술 아카이브",
+      "지역 기록",
+      "독자 참여 출판"
+    ],
+    "editorialQuestion": "다음 인터뷰 질문이나 원고 편집 결정으로 연결한다."
+  },
+  {
+    "profileId": "dahyun-jung",
+    "slug": "educator",
+    "name": "정다현",
+    "profilePath": "expert/demos/educator/index.html",
+    "beat": "AI 실무교육의 학습 성과",
+    "priority": [
+      "4주 실습 과정",
+      "현업 전이",
+      "리더십 피드백"
+    ],
+    "sources": [
+      "직장 AI 실험",
+      "성인교육 연구",
+      "평가 도구"
+    ],
+    "editorialQuestion": "다음 수업에서 쓸 과제와 평가 지표로 바꾼다."
+  },
+  {
+    "profileId": "haneul-baek",
+    "slug": "creative",
+    "name": "백하늘",
+    "profilePath": "expert/demos/creative/index.html",
+    "beat": "지역 문화 브랜드와 공공 디자인",
+    "priority": [
+      "인쇄 가독성",
+      "전시 접근성",
+      "브랜드 응용 규칙"
+    ],
+    "sources": [
+      "디자인 표준",
+      "재료 실험",
+      "문화시설 사례"
+    ],
+    "editorialQuestion": "실물 견본이나 접근성 테스트의 관찰점을 제안한다."
+  },
+  {
+    "profileId": "eden-choi",
+    "slug": "tech",
+    "name": "최이든",
+    "profilePath": "expert/demos/tech/index.html",
+    "beat": "개인 지식 검색 엔진의 신뢰성",
+    "priority": [
+      "검색 평가",
+      "출처 추적",
+      "테넌트별 데이터 관리"
+    ],
+    "sources": [
+      "검색 평가셋",
+      "DB 릴리스",
+      "데이터 수명주기"
+    ],
+    "editorialQuestion": "새 기능의 실제 검증 사례와 평가 단위를 적는다."
+  },
+  {
+    "profileId": "yeonwoo-oh",
+    "slug": "health",
+    "name": "오연우",
+    "profilePath": "expert/demos/health/index.html",
+    "beat": "지역 건강정보의 접근성",
+    "priority": [
+      "지역 간 정보 격차",
+      "예방 교육",
+      "주민 데이터 활용"
+    ],
+    "sources": [
+      "지역 보건지표",
+      "조사 설계",
+      "공공 보건 데이터"
+    ],
+    "editorialQuestion": "자료의 모집단과 현장 조사에서 확인할 점을 밝힌다."
+  },
+  {
+    "profileId": "jiho-yoon",
+    "slug": "professional",
+    "name": "윤지호",
+    "profilePath": "expert/demos/professional/index.html",
+    "beat": "성장기업 관리회계와 내부통제",
+    "priority": [
+      "제품별 손익",
+      "승인 절차",
+      "현금흐름 가정"
+    ],
+    "sources": [
+      "회계 기준",
+      "중소기업 결제 동향",
+      "공개 실무 사례"
+    ],
+    "editorialQuestion": "월별 경영 보고서의 지표와 증빙으로 옮긴다."
+  },
+  {
+    "profileId": "onseok-kim",
+    "slug": "next-chapter",
+    "name": "김온석",
+    "profilePath": "expert/demos/next-chapter/index.html",
+    "beat": "중장년 디지털 교실과 세대 간 배움",
+    "priority": [
+      "디지털 접근성",
+      "청년 멘토링",
+      "지역 봉사"
+    ],
+    "sources": [
+      "평생교육",
+      "고령층 이용 조사",
+      "세대연결 프로그램"
+    ],
+    "editorialQuestion": "다음 교실의 실습 과제나 멘토 질문으로 연결한다."
+  },
+  {
+    "profileId": "haram-lim",
+    "slug": "portfolio",
+    "name": "임하람",
+    "profilePath": "expert/demos/portfolio/index.html",
+    "beat": "교통 데이터 포트폴리오",
+    "priority": [
+      "대중교통 혼잡도",
+      "SQL 재현성",
+      "사용자 조사"
+    ],
+    "sources": [
+      "도시 열린데이터",
+      "통행량 자료",
+      "시각화 사례"
+    ],
+    "editorialQuestion": "채용 담당자에게 보여줄 코드·차트·검증 절차를 적는다."
+  },
+  {
+    "profileId": "boo-yun-cho",
+    "slug": "bycho",
+    "name": "조부연",
+    "profilePath": "expert/bycho/index.html",
+    "beat": "제주 산업의 서비스 운영과 회복",
+    "priority": [
+      "서비스 생산성",
+      "제주 산업의 계절성",
+      "지역 공급망"
+    ],
+    "sources": [
+      "제주 지역 통계",
+      "관광 수요",
+      "서비스 운영 실증연구"
+    ],
+    "editorialQuestion": "공개된 연구 활동에 연결해 비교 지역·시기·변수를 제안한다."
+  },
+  {
+    "profileId": "myungjoo-song",
+    "slug": "mjsong",
+    "name": "송명주",
+    "profilePath": "expert/mjsong/index.html",
+    "beat": "재도전 창업기업의 성장 지원",
+    "priority": [
+      "재창업 검증",
+      "투자 밸류업",
+      "기관 연계"
+    ],
+    "sources": [
+      "재도전 사업 공고",
+      "투자 연계 프로그램",
+      "선발과 후속지원"
+    ],
+    "editorialQuestion": "멘토 개인의 영업보다 지원기관의 선발·운영 판단에 연결한다."
+  }
+]
