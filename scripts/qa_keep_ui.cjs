@@ -68,6 +68,53 @@ async function run() {
             assert.equal(await toggle.getAttribute('aria-expanded'),'false');
           }
         }
+        if (route === '/signal/') {
+          await page.locator('#cards [data-view]').first().waitFor();
+          const menu = page.locator('.menu-toggle');
+          if (await menu.isVisible()) {
+            await menu.click();
+            assert.equal(await menu.getAttribute('aria-expanded'),'true');
+            await page.keyboard.press('Escape');
+            assert.equal(await menu.getAttribute('aria-expanded'),'false');
+            await menu.click();
+            await page.locator('#site-nav a[href="#myprofile"]').click();
+            assert.equal(await menu.getAttribute('aria-expanded'),'false');
+          }
+          await page.locator('[data-preset="logistics"]').click();
+          const logistics = await page.locator('#cards .score b').allTextContents();
+          await page.locator('[data-preset="it"]').click();
+          assert((await page.locator('#activeProfile').textContent()).includes('솔루션 영업'));
+          assert.notDeepEqual(await page.locator('#cards .score b').allTextContents(),logistics);
+          await page.locator('[data-preset="buy"]').click();
+          assert((await page.locator('#activeProfile').textContent()).includes('공급사·조달'));
+          const last = page.locator('#cards [data-view]').last();
+          await last.click();
+          const dialog = page.locator('#briefDialog');
+          assert(await dialog.isVisible());
+          assert(await dialog.evaluate(el => el.open && el.matches(':modal')));
+          const bounds = await dialog.boundingBox();
+          assert(bounds.x >= -1 && bounds.y >= -1 && bounds.x + bounds.width <= width + 1);
+          assert(bounds.y < 450, 'brief must appear in the current viewport');
+          assert((await dialog.textContent()).includes('구매·SCM'));
+          assert((await dialog.textContent()).includes('공급사 후보'));
+          assert(await dialog.locator('a[href*="linkedin.com"]').count() >= 1);
+          assert(await dialog.locator('a[href*="google.com/search"]').count() >= 2);
+          const dw = await dialog.evaluate(el => [el.clientWidth,el.scrollWidth]);
+          assert(dw[1] <= dw[0] + 2, 'brief horizontal overflow ' + dw);
+          await page.keyboard.press('Escape');
+          assert(!(await dialog.isVisible()));
+          assert(await last.evaluate(el => document.activeElement === el), 'restore brief trigger focus');
+          await page.locator('[data-preset="strategy"]').click();
+          await page.locator('#cards [data-view]').first().click();
+          assert((await dialog.textContent()).includes('시장조사'));
+          await dialog.locator('#closeBrief').click();
+          assert(!(await dialog.isVisible()));
+          await page.locator('[data-preset="logistics"]').click();
+          await page.reload();
+          await page.locator('#cards [data-view]').first().waitFor();
+          assert((await page.locator('#activeProfile').textContent()).includes('한빛 글로벌로지스'));
+          console.log(width + 'px: Signal persona, menu, brief modal, contact search and persistence passed');
+        }
         if (shared.includes(route) || family.includes(route)) {
           const logo = page.locator('header .keep-ci').first();
           await logo.waitFor({state:'visible'});

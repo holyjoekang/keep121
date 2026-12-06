@@ -1,0 +1,138 @@
+{
+  "updatedAt": "2026-12-07",
+  "contacts": {
+    "cj-aam-20261203": [
+      {
+        "label": "CJ대한통운 사업별 공식 문의",
+        "url": "https://www.cjlogistics.com/ko/support/contacts",
+        "note": "글로벌, 3PL·W&D, 수송·항만하역 등 사업별 문의 경로. 공급사 제안 가능 여부는 별도 확인.",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "TES 물류기술연구소 포워딩 IT 직무",
+        "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=J20260825039538",
+        "note": "공개 채용 자료에서 포워딩 IT 및 디지털 물류 담당 조직 확인. 채용 채널 자체로 영업 문의하지 말 것.",
+        "checkedAt": "2026-12-07",
+        "kind": "공식 조직 근거"
+      }
+    ],
+    "vsip-vietnam-network-expansion-20261204": [
+      {
+        "label": "VSIP 투자·입주 공식 문의",
+        "url": "https://www.vsip.com.vn/en/contact/",
+        "note": "산업단지 투자 솔루션·입주 상담 및 현지 사업 문의. 협력 제안 담당 조직 확인.",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "VSIP Vietnam 공개 LinkedIn 회사 페이지",
+        "url": "https://www.linkedin.com/company/vsip-official",
+        "note": "공개 회사 소개 및 직원 직책 탐색; 개별 담당자와 권한은 별도 확인.",
+        "checkedAt": "2026-12-07",
+        "kind": "공개 LinkedIn 회사 페이지"
+      }
+    ],
+    "glp-marq-tokai-nawa-20261204": [
+      {
+        "label": "GLP Japan 공식 회사·대표 연락 채널",
+        "url": "https://www.glpjp.com/about/",
+        "note": "도쿄·오사카 법인 대표 연락처. 개발·운영 조직 연결 요청 시 참고.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "dnp-kuki-tgv-20261203": [
+      {
+        "label": "DNP 공식 문의 및 공급사 상품·서비스 제안",
+        "url": "https://www.dnp.co.jp/contact/",
+        "note": "공식 페이지에 기업정보, 제품·서비스, 타사 상품·서비스 제안 경로가 구분되어 있음.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "shenzhen-jlc-digital-headquarters-20261204": [
+      {
+        "label": "嘉立创 공식 플랫폼·공급사 협력",
+        "url": "https://open.jlc.com/notice-platform",
+        "note": "공식 공개 플랫폼의 供应商合作(공급사 협력) 메뉴 참고. 현재 조달 공고 여부는 별도 확인.",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "JLC 그룹 회사 소개",
+        "url": "https://www.jlc.com/portal/2/vcontact.html",
+        "note": "그룹 사업구조·디지털 생산거점 확인.",
+        "checkedAt": "2026-12-07",
+        "kind": "공식 조직 근거"
+      }
+    ],
+    "panstar-phx-route-20261203": [
+      {
+        "label": "팬스타 그룹 공식 계열사 네트워크",
+        "url": "https://www.panstar.co.kr/about/network",
+        "note": "외항화물·국제물류·보세창고 등 계열사별 공식 대표 연락처 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "dhl-q3-20261105": [
+      {
+        "label": "DHL Group 공식 공급사 등록·혁신 제안",
+        "url": "https://group.dhl.com/en/about-us/supplier-portal.html",
+        "note": "공급사 지원 양식 및 혁신 제안 플랫폼. 지역별 조달 권한 별도 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "dhl-shenzhen-20260811": [
+      {
+        "label": "DHL Group 공식 공급사 등록·혁신 제안",
+        "url": "https://group.dhl.com/en/about-us/supplier-portal.html",
+        "note": "공급사 지원 양식 및 혁신 제안 플랫폼. 지역별 조달 권한 별도 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "schneider-tuas-20260917": [
+      {
+        "label": "Schneider Electric 공식 조달·공급사 문의",
+        "url": "https://www.se.com/ww/en/about-us/suppliers/become-a-supplier/",
+        "note": "공급사 참여 절차 및 조달 부문 문의 안내. 싱가포르 프로젝트 수요는 별도 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "boe-shenyang-terminal-base-20261206": [
+      {
+        "label": "BOE 공식 공급사 협업·등록 포털",
+        "url": "https://supply.boe.com/",
+        "note": "공급사 등록, 구매 정책 및 공급사 행동규범 안내. 선양 프로젝트 담당 구매 조직 확인 필요.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "hema-changde-fulfillment-20261206": [
+      {
+        "label": "허마 공식 협력·입점 플랫폼",
+        "url": "https://marketplace.hemaos.com/login?merchantCode=HM",
+        "note": "상품 공급사·공동 운영·창고 임대 운영 협력 경로. 물류 외주 계약 접수 여부는 별도 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "heyuan-wuhan-biopharma-smart-plant-20261206": [
+      {
+        "label": "허위안바이오 공식 기업 문의",
+        "url": "https://www.oryzogen.com/",
+        "note": "기업 대표번호·공용 문의 이메일 및 사업부 문의 경로가 공개되어 있음. 제조·구매 조직 연결 요청.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "lingang-bci-data-center-20261206": [
+      {
+        "label": "린강실험실 공식 사이트·조달 공고",
+        "url": "https://www.lglab.ac.cn/",
+        "note": "공식 조달 공고·대표 문의 채널 확인. 데이터센터 별도 발주 공고 여부는 확인 필요.",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "korloy-cheongju-plant2-20261201": [
+      {
+        "label": "KORLOY 본사·청주공장 공식 연락 채널",
+        "url": "https://www.korloy.com/ko/intro/map_kr.do",
+        "note": "공장·연구개발본부·영업소별 회사 연락처. 신규 공장 프로젝트 담당자 연결 여부는 별도 확인.",
+        "checkedAt": "2026-12-07"
+      }
+    ]
+  }
+}
