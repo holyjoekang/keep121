@@ -221,6 +221,56 @@
       "date": "2026-12-07 (열람; 개정일 미확인)",
       "title": "GTFS Schedule Reference",
       "url": "https://gtfs.org/documentation/schedule/reference/"
+    },
+    "harry-1": {
+      "title": "The Herald Business — K-Venture Investment Connect",
+      "date": "2026-12-06",
+      "url": "https://biz.heraldcorp.com/article/10960252"
+    },
+    "harry-2": {
+      "title": "Korean government policy news — 2027 SME budget",
+      "date": "2026-12-04",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977261"
+    },
+    "harry-3": {
+      "title": "Hong Kong ITIB — cross-boundary research flows",
+      "date": "2026-12-02",
+      "url": "https://www.itib.gov.hk/en/legislative_council_business/questions/2026/pr_20261202a.html"
+    },
+    "harry-4": {
+      "title": "Hong Kong Government — Advanced Packaging Developer Conference",
+      "date": "2026-12-03",
+      "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120200194.htm"
+    },
+    "harry-5": {
+      "title": "Korea University Global Service Center — OASIS-6",
+      "date": "2026-11-27",
+      "url": "https://gsc.korea.ac.kr/gsc/Life/Career/Career.do?article.offset=0&articleLimit=10&articleNo=1589654&mode=view&totalBoardNo=&totalNoticeYn=N"
+    },
+    "harry-6": {
+      "title": "Hong Kong ITIB — AI development",
+      "date": "2026-12-02",
+      "url": "https://www.itib.gov.hk/en/legislative_council_business/questions/2026/pr_20261202b.html"
+    },
+    "harry-7": {
+      "title": "Korean government — venture studio policy",
+      "date": "2026-12-03",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792234"
+    },
+    "harry-8": {
+      "title": "UNIDO ITPO Korea — SCCEI discussion",
+      "date": "2026-07-07",
+      "url": "https://itpo-seoul.unido.org/bbs/board.php?bo_table=m05_01&wr_id=798"
+    },
+    "harry-9": {
+      "title": "Bizinfo — Boston accelerator call",
+      "date": "2026-06-29",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123702"
+    },
+    "harry-10": {
+      "title": "HKFYG — Global Youth Entrepreneurs Forum",
+      "date": "2026-10-27",
+      "url": "https://www.hkfyg.org.hk/en/2026/10/27/hkfyg-launches-global-youth-entrepreneurs-forum-2026/"
     }
   },
   "profiles": [
@@ -881,6 +931,59 @@
         {
           "title": "다음 관찰 | 후속 공고와 교육 연결",
           "body": "12월 6일 교육부 발표와 관련해서는 대학생 AI 지원의 대상과 구독 방식, 시행 일정이 공식적으로 상세화되는지를 관찰합니다. 교육 기회와 창업지원의 접점을 검토할 수 있더라도 기관 간 협력이나 자원 제공이 발표된 것은 아닙니다. 이후 대학의 공식 안내에서 창업 프로그램 또는 프로젝트형 교육과 연결하는 사례가 확인될 때 그 범위만 기록할 필요가 있습니다.\n\n중기부의 2027년 창업지원 통합공고와 재도전 관련 세부 모집공고가 나오면 작년 공고와 지원 대상, 사업 기간, 성과 보고 방식의 차이를 확인할 수 있습니다. 벤처스튜디오 정책의 후속 자료 역시 실제 공모와 운영 요건이 있는지 보는 것이 중요합니다. 해당 정책의 지원 규모를 서울센터의 배정액이나 특정 기업의 기회로 바꿔 해석하지 않습니다. OECD 조사에서 지적한 업무 적합성, 비용 및 보안 과제를 참고하여 지원기업이 실제 사용을 설계할 때 무엇이 어려운지도 관찰 후보로 삼을 수 있습니다.\n\n퇴직 준비 교육 측면에서는 공개된 기존 강좌의 안내와 별도로, 중장년 대상 AI 또는 창업 교육의 새 공고가 확인되면 내용과 대상, 모집 상태를 구분해 소개할 수 있습니다. 기존 2026년 7~8월 강좌를 현재 모집 중인 과정으로 표시하지 않습니다. 새 자료가 없을 때는 과거 공개 활동이라는 날짜를 유지하고, 현재 직책이나 새로운 강의 계획을 단정하지 않는 것이 중요합니다. 이 브리프의 목적은 디지털 프로필에 이미 확인된 경험을 바탕으로 다음에 읽을 공개 자료와 실행 질문을 제안하는 것입니다. 실제 송명주의 발언, 기관의 공식 입장, 창업팀의 비공개 상담 내용을 대신하지 않습니다."
+        }
+      ]
+    },
+    {
+      "slug": "harry",
+      "profileId": "harry-kang",
+      "name": "Harry KANG",
+      "language": "en",
+      "status": "preview",
+      "role": "Global Business Team Manager · SCCEI",
+      "anchor": "Global startup partnerships & open innovation",
+      "anchorHref": "#expertise",
+      "headline": "From investor introductions to cross-border pilot opportunities",
+      "summary": {
+        "signal": "Seoul investor meetings and China-facing R&D initiatives offer new leads.",
+        "action": "Prioritize bilingual founder-to-partner matching and pilot readiness."
+      },
+      "sourceIds": [
+        "harry-1",
+        "harry-2",
+        "harry-3",
+        "harry-4",
+        "harry-5",
+        "harry-6",
+        "harry-7",
+        "harry-8",
+        "harry-9",
+        "harry-10"
+      ],
+      "sections": [
+        {
+          "title": "Executive Summary",
+          "body": "The highest-priority signal is the reported K-Venture Investment Connect event in Seoul on December 8–9. Combine that opportunity with the Hong Kong–Shenzhen R&D policy update and Korean startup policy developments to identify potential partner conversations. The suggested action is to create a bilingual opportunity matrix before arranging any introductions. This is an editorial proposal, not an official SCCEI plan."
+        },
+        {
+          "title": "Ten key developments",
+          "body": "The ten selected items distinguish recently published information from older context. The OASIS challenge is scheduled today, but its registration deadline has passed. Boston and the Greater Bay Area forum are historical benchmarks rather than live calls. The Hong Kong policy proposals still require implementation checks."
+        },
+        {
+          "title": "Implications for global business",
+          "body": "For a manager with Korean, English and Mandarin communication strengths, technical understanding can bridge a founder's product description and a prospective partner's operational problem. US conversations should emphasize evidence of customer demand, market-entry assumptions and technical readiness. China-facing conversations should clarify local decision processes, data access and intellectual property boundaries. These are suggested role applications, not confirmed personal activities."
+        },
+        {
+          "title": "Opportunities and risks",
+          "body": "Use public announcements to identify institutions and program models, then verify the current application status and official contact channels. An introduction is not a signed partnership; a demonstration is not evidence of paid deployment. For engineering-led startups, screen interoperability, testing capacity, export controls, data handling and pilot ownership before proposing cross-border collaboration."
+        },
+        {
+          "title": "Action for today",
+          "body": "Build a short partner matrix with country, organization, demand area, founder fit, language, source, current status and next step. Draft one English and one Mandarin introduction template that asks for a concrete validation conversation. Mark whether each opportunity is an event, an active call, a policy announcement or background. Prioritize the December 8–9 investor meetings for research and verify participation rules."
+        },
+        {
+          "title": "Watchlist",
+          "body": "Watch for the official outcome of the OASIS challenge, follow-up notices from K-Venture Investment Connect, detailed 2027 Korean startup support calls, and operational updates on the Hong Kong research-data pilots and packaging facilities. For subsequent briefs, monitor official programs in the US, China, Japan, Singapore and Southeast Asia; avoid inferring Harry's personal activities from institutional news."
         }
       ]
     }
