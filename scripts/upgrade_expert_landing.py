@@ -16,7 +16,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 EX = ROOT / 'expert'
 SCREENS = EX / 'assets' / 'screens'
-VER = '20261207-keep121'
+VER = '20261207-network'
 
 SHOTS = [
     # key, path, device, label, caption
@@ -125,6 +125,44 @@ def patch_landing():
     p.write_text(s, encoding='utf-8')
 
 
+NETWORK = [
+    ('connect-research', '공동연구 · 산학협력', 'RESEARCH × INDUSTRY',
+     '교수·연구자, 창업가, 의료 전문가가 서로의 연구와 현장 경험을 프로필로 확인하고 공동 과제를 시작합니다.',
+     '서윤재 교수, 이하진 대표, 오연우 연구자 가상 인물이 점선으로 연결된 네트워크 이미지'),
+    ('connect-advisory', '자문 · 프로젝트 팀', 'ADVISORY × PROJECT',
+     '임원, 기술 전문가, 회계 전문가가 경력과 대표 실적을 근거로 자문을 주고받고 프로젝트 팀을 꾸립니다.',
+     '강도현 임원, 최이든 엔지니어, 윤지호 회계 전문가 가상 인물이 연결된 네트워크 이미지'),
+    ('connect-mentoring', '강연 · 멘토링', 'MENTOR × NEXT GENERATION',
+     '인생 2막 전문가와 멘토, 코치가 다음 세대를 만나 강연과 멘토링으로 경험을 나눕니다.',
+     '김온석 전 임원, 한유림 멘토, 정다현 코치, 임하람 학생 가상 인물이 연결된 네트워크 이미지'),
+]
+
+
+def patch_network():
+    p = EX / 'landing.html'
+    s = p.read_text(encoding='utf-8')
+    if 'id="connect"' in s:
+        print('network section present'); return
+    cards = ''.join(
+        f'<article class="kx-connect-card"><figure><img src="assets/network/{k}.webp" width="1200" height="760" loading="lazy" decoding="async" alt="{alt}"></figure>'
+        f'<div><span class="value-label">{en}</span><h3>{title}</h3><p>{desc}</p></div></article>'
+        for k, title, en, desc, alt in NETWORK)
+    sec = ('<section class="section kx-network" id="connect"><div class="wrap"><div class="section-head"><div>'
+           '<p class="eyebrow">PROFESSIONAL NETWORK</p><h2>한 사람의 홈페이지가,<br>전문가 네트워크의 시작으로.</h2></div>'
+           '<p>신뢰할 수 있는 프로필은 연결의 출발점입니다. KeepExpert는 전문가 홈페이지를 바탕으로 '
+           '분야를 넘어 협업하는 전문가 네트워크를 준비하고 있습니다. <span class="kx-plan">확장 계획</span></p></div>'
+           '<figure class="kx-map" data-network-map><img src="assets/network/network-map.webp" width="1600" height="900" loading="lazy" decoding="async" '
+           'alt="Keep121 로고를 중심으로 12개 직업의 가상 전문가가 서로 연결된 네트워크 지도"><div class="kx-map-tags" aria-hidden="true"></div>'
+           '<figcaption>12개 직업 · 12명의 가상 전문가 · 서로를 잇는 협업 경로</figcaption></figure>'
+           f'<div class="kx-connect-grid">{cards}</div>'
+           '<p class="fine">인물은 모두 AI로 생성한 가상 인물이며, 네트워크 이미지는 KeepExpert가 직접 합성했습니다. 전문가 교류·매칭 기능은 확장 계획 단계입니다.</p>'
+           '</div></section>')
+    marker = '<section class="section value-section" id="service">'
+    assert marker in s
+    s = s.replace(marker, sec + marker, 1)
+    p.write_text(s, encoding='utf-8')
+
+
 def patch_shell():
     p = EX / 'index.html'
     s = p.read_text(encoding='utf-8')
@@ -132,6 +170,7 @@ def patch_shell():
         s = s.replace('<link rel="stylesheet" href="/expert/brief/personal.css?v=1">',
                       f'<link rel="stylesheet" href="/expert/brief/personal.css?v=1"><link rel="stylesheet" href="keep121-look.css?v={VER}">', 1)
     s = re.sub(r'assets/expert\.js\?v=[\w-]+', f'assets/expert.js?v={VER}', s)
+    s = re.sub(r'keep121-look\.css\?v=[\w-]+', f'keep121-look.css?v={VER}', s)
     s = s.replace('<meta name="theme-color" content="#142538">', '<meta name="theme-color" content="#0E1226">')
     p.write_text(s, encoding='utf-8')
     j = EX / 'assets' / 'expert.js'
@@ -140,6 +179,7 @@ def patch_shell():
     if 'landing-media.js' not in t:
         t = t.replace("  await import('./home.js",
                       f"  import('./landing-media.js?v={VER}').then(m => m.mountLandingMedia(main)).catch(error => console.warn('KeepExpert media fallback', error));\n  await import('./home.js", 1)
+    t = re.sub(r'landing-media\.js\?v=[\w-]+', f'landing-media.js?v={VER}', t)
     j.write_text(t, encoding='utf-8')
 
 
@@ -186,9 +226,18 @@ function screens(root, data) {
   el.querySelector('.kx-phones').innerHTML = data.mobile.map(k => byKey[k]).map(s => `<a class="kx-phone" href="${esc(s.href)}"><img src="${esc(s.src)}" width="390" height="780" loading="lazy" decoding="async" alt="${esc(s.caption)} 화면"><span>${esc(s.label)}</span></a>`).join('');
 }
 
+function networkTags(root, people, net) {
+  const el = root.querySelector('[data-network-map] .kx-map-tags');
+  if (!el) return;
+  el.innerHTML = people.filter(p => net.map[p.slug]).map(p => {
+    const [x, y] = net.map[p.slug];
+    return `<span style="left:${x}%;top:${(y + 8.2).toFixed(2)}%;--accent:${esc(p.theme[2])}">${esc(p.category)}</span>`;
+  }).join('');
+}
+
 export async function mountLandingMedia(root = document) {
-  const [people, data] = await Promise.all([json('demos/profiles.json'), json('assets/screens/screens.json')]);
-  ribbon(root, people); gallery(root, people); screens(root, data);
+  const [people, data, net] = await Promise.all([json('demos/profiles.json'), json('assets/screens/screens.json'), json('assets/network/network.json')]);
+  ribbon(root, people); gallery(root, people); screens(root, data); networkTags(root, people, net);
 }
 """
 
@@ -286,6 +335,23 @@ html.keep-product .brief-section{background:var(--kx-soft)}
 html.keep-product .form{border-radius:var(--kx-r);border:1px solid var(--kx-line);box-shadow:var(--kx-shadow)}
 html.keep-product .form input,html.keep-product .form select,html.keep-product .form textarea{border-radius:12px}
 html.keep-product .site-footer{background:var(--kx-night)}
+/* professional network */
+.kx-network{background:#fff}
+.kx-plan{display:inline-block;margin-left:6px;padding:2px 10px;border-radius:999px;background:#FFF4E2;color:#8a5a12;font-size:12px;font-weight:700;vertical-align:middle}
+.kx-map{position:relative;margin:8px 0 26px;border-radius:var(--kx-r);overflow:hidden;box-shadow:0 30px 80px rgba(14,18,38,.25);background:#0E1226}
+.kx-map img{width:100%;height:auto;display:block}
+.kx-map-tags span{position:absolute;transform:translateX(-50%);white-space:nowrap;padding:3px 10px;border-radius:999px;background:rgba(14,18,38,.82);border:1px solid color-mix(in srgb,var(--accent) 70%,transparent);color:#fff;font-size:12px;font-weight:700}
+.kx-map figcaption{position:absolute;left:20px;top:16px;color:#B4BEF0;font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.06em}
+.kx-connect-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.kx-connect-card{background:#fff;border:1px solid var(--kx-line);border-radius:var(--kx-r);overflow:hidden;box-shadow:var(--kx-shadow);transition:transform .25s,box-shadow .25s}
+.kx-connect-card:hover{transform:translateY(-3px);box-shadow:0 18px 48px rgba(20,26,46,.12)}
+.kx-connect-card figure{margin:0;aspect-ratio:1200/760;overflow:hidden;border-bottom:1px solid var(--kx-line)}
+.kx-connect-card img{width:100%;height:100%;object-fit:cover;display:block}
+.kx-connect-card>div{padding:18px 22px 24px}
+.kx-connect-card h3{margin:8px 0 8px;font-size:20px}
+.kx-connect-card p{color:var(--kx-muted);font-size:15px;line-height:1.75;margin:0}
+@media(max-width:1100px){.kx-map-tags span{font-size:11px;padding:2px 8px}}
+@media(max-width:900px){.kx-connect-grid{grid-template-columns:1fr}.kx-map-tags,.kx-map figcaption{display:none}}
 @media(max-width:900px){.kx-devices{grid-template-columns:1fr}.kx-phones{justify-content:center}.kx-phone:nth-child(2){transform:none}}
 @media(max-width:600px){.kx-face{width:132px}.kx-phone img{width:138px}.kx-ribbon{padding-top:40px}.kx-bar span{display:none}}
 """
@@ -302,5 +368,6 @@ if __name__ == '__main__':
     write_data()
     write_assets()
     patch_landing()
+    patch_network()
     patch_shell()
     print('KeepExpert landing upgraded:', VER)

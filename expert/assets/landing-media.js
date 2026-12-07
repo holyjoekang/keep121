@@ -41,7 +41,16 @@ function screens(root, data) {
   el.querySelector('.kx-phones').innerHTML = data.mobile.map(k => byKey[k]).map(s => `<a class="kx-phone" href="${esc(s.href)}"><img src="${esc(s.src)}" width="390" height="780" loading="lazy" decoding="async" alt="${esc(s.caption)} 화면"><span>${esc(s.label)}</span></a>`).join('');
 }
 
+function networkTags(root, people, net) {
+  const el = root.querySelector('[data-network-map] .kx-map-tags');
+  if (!el) return;
+  el.innerHTML = people.filter(p => net.map[p.slug]).map(p => {
+    const [x, y] = net.map[p.slug];
+    return `<span style="left:${x}%;top:${(y + 8.2).toFixed(2)}%;--accent:${esc(p.theme[2])}">${esc(p.category)}</span>`;
+  }).join('');
+}
+
 export async function mountLandingMedia(root = document) {
-  const [people, data] = await Promise.all([json('demos/profiles.json'), json('assets/screens/screens.json')]);
-  ribbon(root, people); gallery(root, people); screens(root, data);
+  const [people, data, net] = await Promise.all([json('demos/profiles.json'), json('assets/screens/screens.json'), json('assets/network/network.json')]);
+  ribbon(root, people); gallery(root, people); screens(root, data); networkTags(root, people, net);
 }

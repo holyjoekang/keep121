@@ -1,13 +1,13 @@
 const main = document.getElementById('main');
 try {
   const url = new URL('../landing.html', import.meta.url);
-  url.searchParams.set('v','20261207-keep121');
+  url.searchParams.set('v','20261207-network');
   const response = await fetch(url, {cache:'no-store'});
   if (!response.ok) throw new Error('Content unavailable');
   const fragment = document.createElement('template');
   fragment.innerHTML = await response.text();
   main.replaceChildren(fragment.content);
-  import('./landing-media.js?v=20261207-keep121').then(m => m.mountLandingMedia(main)).catch(error => console.warn('KeepExpert media fallback', error));
+  import('./landing-media.js?v=20261207-network').then(m => m.mountLandingMedia(main)).catch(error => console.warn('KeepExpert media fallback', error));
   await import('./home.js?v=20261207-global-profiles');
   import('./profile-orbit.js?v=20261207').then(({mountProfileOrbit}) => mountProfileOrbit(document.querySelector('.profile-stage'))).catch(error => console.warn('KeepExpert 3D showcase fallback',error));
   const template = new URLSearchParams(location.search).get('template');
