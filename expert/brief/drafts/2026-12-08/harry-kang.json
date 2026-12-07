@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-08",
+  "targetMinutes": 10,
+  "editorialState": "draft-not-published",
+  "reviewNotes": [
+    "HKIC Dec 7 original indexed body available; direct page returned an access error. Re-open before publishing.",
+    "ASEAN original indexed full text available; direct body not independently verified through open.",
+    "Mainland–Hong Kong funding scheme Chinese and English originals read and matched against Oct 12 announcement.",
+    "A December 7 source with date only is not proof of publication after 07:00 KST.",
+    "English draft and Korean/Simplified Chinese aligned translations are for review; UI QA not run."
+  ],
+  "brief": {
+    "slug": "harry",
+    "profileId": "harry-kang",
+    "name": "Harry (BS) KANG",
+    "language": "en",
+    "role": "Global Business Team Manager · SCCEI",
+    "anchor": "Global startup partnerships & open innovation",
+    "anchorHref": "#expertise",
+    "headline": "From overseas program signals to evidence-backed founder matching",
+    "summary": {
+      "signal": "New sector recruitment and specialist accelerators sharpen partner targeting.",
+      "action": "Rank three candidate matches by evidence, eligibility and pilot readiness."
+    },
+    "sourceIds": [
+      "harry-kang-1",
+      "harry-kang-2",
+      "harry-kang-3",
+      "harry-kang-4",
+      "harry-kang-5",
+      "harry-kang-6",
+      "harry-kang-7",
+      "harry-kang-8",
+      "harry-kang-9",
+      "harry-kang-10"
+    ],
+    "sections": [
+      {
+        "title": "Executive Summary · 1 minute",
+        "body": "Today's strongest operational signal is the new Korean growth-sector recruitment, combined with visible examples of specialized acceleration in Japan and bio-health. The useful unit of work is not a long list of overseas institutions. It is a founder-to-partner hypothesis with a named problem, evidence, a realistic validation route and an explicit next decision. Hong Kong and Singapore announcements also provide context for mapping ecosystem partners, but announcements are not offers of funding or access. Treat the following as proposed desk research and outreach preparation, not as a record of Harry's activities or of commitments made by SCCEI. Older announcements are included where an application deadline or an upcoming program remains relevant. The issue cutoff is December 8 at 07:00 KST; several December 7 sources do not disclose an exact publication hour."
+      },
+      {
+        "title": "Key developments · 3 minutes",
+        "body": "Read the ten developments in the order of immediate relevance to founder matching and program design. The Korean recruitment can inform the candidate funnel, while the Japanese cohort and CIC announcement provide concrete examples of sector-specific partner ecosystems. Singapore is a new institution to monitor. The Hong Kong research call has a near-term deadline but only for eligible, jointly submitted projects, and the investment-manager appointment is a separate capital-market signal. Certification support concerns practical commercialization readiness, not fundraising. GMEP is an operator notice; SOUND+ is an event with different access conditions for different activities. The ASEAN talks provide policy context, not an immediate change in a founder's legal position. These are distinct developments, but several may support the same founder's journey. One team might need testing first, a buyer introduction second, and capital only after those steps have produced useful evidence."
+      },
+      {
+        "title": "Strategic intelligence · 2 minutes",
+        "body": "Create a three-lane matching pipeline. In the market-validation lane, ask for the target customer, the existing alternative and the metric the founder wants to improve. In the technical-validation lane, identify the operating environment, required data, interfaces, testing standards and regulatory constraints. In the capital-and-growth lane, establish the funding purpose, milestones and evidence that an investor can evaluate. Assign one primary lane per team rather than treating every contact as interchangeable. For a manufacturing or mobility solution, the Japanese cohort provides a starting point for researching possible complementary technologies; for bio-health, the CIC announcement suggests a more specialized pathway. For China-facing collaboration, the joint research rules make institutional eligibility and IP treatment especially important. Singapore's evolving support structure offers an opportunity to design reciprocal referrals once its services are known. A common bilingual template can make these decisions comparable without assuming that a legal, technical or commercial requirement is identical across jurisdictions."
+      },
+      {
+        "title": "Opportunities and risks · 2 minutes",
+        "body": "A practical opportunity is to convert public program intelligence into a small number of quality introductions. For example, a Korean robotics team could be assessed against a Japanese factory problem before anyone is approached; a biomedical team could prepare a regulatory and commercialization checklist for a specialized accelerator; and a mainland-facing research team could identify an eligible research institution before proposing a joint project. These are examples, not confirmed matches. Major risks include confusing an operator call with startup eligibility, overstating capital availability, assuming a selected cohort is open to applications, and sharing technical information before confidentiality and IP terms are clear. A meeting request should specify what decision the receiving partner is being asked to make, the evidence the founder is prepared to share and the criteria for ending or advancing the discussion. Do not collect sensitive founder materials for generic distribution. A named institution or a published contact is not itself consent to receive a proposal, and no public notice establishes Harry's personal involvement."
+      },
+      {
+        "title": "Today's action · 1 minute",
+        "body": "Prepare a short founder-to-partner worksheet with three candidate companies, if suitable candidates can be identified from authorized sources. For each, record the current stage, the next proof required, one prospective institution, one potential end customer, the proposed scope of a first meeting, the evidence the founder can share and the expected decision. Add a market-specific compliance question and a responsible owner. Review the December 11 Hong Kong deadline and the December 28 and 30 Korean calls. If a candidate cannot demonstrate eligibility or an existing partner relationship, mark the item as research only. Use English and Mandarin where appropriate to clarify requirements, and ask the founder for permission before sharing identifying or proprietary material. The immediate output is a ranked internal worksheet rather than an unverified public lead list."
+      },
+      {
+        "title": "Forward watch · 1 minute",
+        "body": "Monitor the outcome of the Korea–ASEAN talks after December 10 without assuming a final agreement. Check the next Japanese accelerator recruitment announcement and CIC's participant selection process rather than extrapolating the current announcements into open calls. For Hong Kong, monitor whether the investment managers publish specific investment mandates or application channels; for Singapore, watch for Startup Central Singapore's operating details. Confirm the opening and contact details of the proposed Korean overseas certification support center in January. For the next edition, prioritize evidence that changes an actual matching decision: newly named partners, confirmed eligibility, a disclosed application window, a buyer problem or a concrete pilot outcome. Maintain a date-stamped log of facts, assumptions and unresolved questions. If a fact remains unverified or a source is unavailable, retain it in the research queue, not as a completed partnership or published verified trend."
+      }
+    ],
+    "translations": {
+      "ko": {
+        "role": "서울창조경제혁신센터 글로벌사업팀 매니저",
+        "anchor": "글로벌 스타트업 파트너십과 오픈이노베이션",
+        "headline": "해외 프로그램 신호를 증거 기반 창업팀 매칭으로",
+        "summary": {
+          "signal": "신성장 기업 모집과 특화 액셀러레이터가 파트너 발굴 방향을 구체화합니다.",
+          "action": "증거·자격·실증 준비를 기준으로 후보 매칭 세 건의 우선순위를 정하세요."
+        },
+        "sections": [
+          {
+            "title": "핵심 요약 · 1분",
+            "body": "오늘의 핵심 운영 신호는 한국 신성장 분야 신규 모집과 일본·바이오헬스 분야의 특화 액셀러레이팅 사례다. 실무의 단위는 해외 기관의 긴 목록이 아니라 고객 문제, 증거, 현실적 검증 경로, 다음 판단을 담은 창업팀-파트너 연결 가설이다. 홍콩과 싱가포르 발표도 생태계 파트너 지도에 도움이 되지만 자금이나 접근 기회를 보장하는 것은 아니다. 아래는 조사·연락 준비 제안이며 Harry의 실제 활동이나 SCCEI의 약속을 기록한 것이 아니다. 마감이나 향후 프로그램이 관련된 과거 발표도 포함했다. 기준 시각은 12월 8일 07시 KST이며 12월 7일 일부 자료의 정확한 게시 시각은 공개되지 않았다."
+          },
+          {
+            "title": "주요 동향 · 3분",
+            "body": "10개 동향을 창업팀 매칭과 프로그램 설계의 즉각적인 관련성 순으로 읽는다. 한국 모집은 후보 발굴, 일본 기수와 CIC 발표는 분야별 파트너 생태계의 구체적 사례다. 싱가포르는 새로 추적할 기관이다. 홍콩 연구 공고는 자격을 갖춘 공동 신청에 한해 마감이 임박했고 운용사 선정은 별도의 자본시장 신호다. 인증 지원은 투자유치가 아니라 실질적인 사업화 준비와 관련된다. GMEP는 운영기관 공고이고 SOUND+는 활동별 접근 조건이 다른 행사다. 아세안 협상은 정책 맥락이지 창업자의 법적 지위가 즉시 바뀌는 것이 아니다. 각각 다른 동향이지만 하나의 팀의 성장 과정에 여러 건이 함께 연결될 수 있다. 시험, 구매자 소개, 그 과정의 증거를 확보한 후 자금조달이라는 순서가 필요한 팀도 있을 것이다."
+          },
+          {
+            "title": "심층 분석 · 2분",
+            "body": "3개 경로의 매칭 파이프라인을 만든다. 시장검증 경로에는 목표 고객, 기존 대안, 개선할 지표를 묻는다. 기술검증 경로에는 운영 환경, 필요한 데이터, 인터페이스, 시험 규격, 규제 제약을 파악한다. 자금·성장 경로에는 자금 목적, 이정표, 투자자가 평가할 증거를 정한다. 모든 연락처를 동일시하지 말고 팀별로 주 경로를 하나 배정한다. 제조·모빌리티 솔루션에는 일본 기수의 보완 기술 탐색, 바이오헬스에는 CIC 발표가 보여 주는 특화 경로를 검토한다. 중국 협력은 공동 연구 규정상 기관 자격과 지식재산권 처리가 특히 중요하다. 싱가포르 지원 구조는 서비스가 알려지면 상호 추천 설계의 기회가 된다. 공통 이중언어 양식은 관할별 법률·기술·상업 요건이 동일하다는 전제 없이 판단을 비교 가능하게 한다."
+          },
+          {
+            "title": "기회와 위험 · 2분",
+            "body": "공개 프로그램 정보를 소수의 질 높은 소개로 전환할 기회가 있다. 예를 들어 한국 로봇팀은 연락 전에 일본 공장의 문제와 적합성을 검토하고, 바이오팀은 특화 액셀러레이터를 위한 인허가·사업화 점검표를 만들며, 중국 본토 협력 연구팀은 공동 제안 전 적격 연구기관을 찾을 수 있다. 이는 확인된 매칭이 아닌 예시다. 운영기관 공고와 창업기업 자격 혼동, 자금 가용성 과장, 선정된 기수를 현재 모집으로 오인, 기밀·IP 합의 전 기술정보 공유가 주요 위험이다. 미팅 요청에는 상대의 판단 사항, 공유할 수 있는 증거, 논의의 종료·진행 기준을 밝힌다. 민감한 창업팀 자료를 일반 배포용으로 수집하지 않는다. 공개된 기관명이나 연락처는 제안 수신 동의가 아니며 공고는 Harry 개인의 참여 증거가 아니다."
+          },
+          {
+            "title": "오늘의 실행 · 1분",
+            "body": "승인된 자료로 적절한 후보를 확인할 수 있다면 3개 기업의 창업팀-파트너 매칭표를 만든다. 현재 단계, 필요한 다음 증거, 기관 후보 1곳, 잠재 최종 고객 1곳, 첫 미팅 범위, 공유 가능한 증거, 기대 판단을 기록한다. 진출국별 적합성 질문과 담당자를 추가한다. 홍콩 12월 11일, 한국 12월 28일과 30일 마감을 검토한다. 자격이나 기존 파트너 관계를 입증하지 못하면 조사 대상으로만 표시한다. 필요시 영어와 중국어로 요구조건을 명확히 하고 식별정보 또는 독점 자료 공유 전 창업자 동의를 받는다. 즉시 산출물은 미검증 공개 연락처 목록이 아니라 우선순위를 매긴 내부 검토표다."
+          },
+          {
+            "title": "향후 관찰 · 1분",
+            "body": "12월 10일 이후 한·아세안 협상 결과를 최종 합의로 전제하지 않고 확인한다. 현재 발표를 공개 모집으로 확대 해석하지 말고 일본의 다음 액셀러레이터 모집과 CIC 참여기업 선정 절차를 확인한다. 홍콩 운용사의 구체적인 투자 조건이나 신청 경로 공개 여부, 싱가포르 Startup Central Singapore 운영 세부사항을 추적한다. 한국의 해외인증지원센터 1월 출범과 연락처도 확인한다. 다음 판에서는 새로 확인된 파트너, 자격, 공개 모집 기간, 고객 문제, 구체적 실증 성과 등 실제 매칭 판단을 바꾸는 증거를 우선한다. 사실·가정·미해결 질문의 날짜 기록을 유지한다. 사실이 미검증이거나 원문에 접근할 수 없으면 조사 목록에 남기고 완료된 협력 또는 검증된 발행 동향으로 처리하지 않는다."
+          }
+        ]
+      },
+      "zh": {
+        "role": "首尔创造经济创新中心全球事业团队经理",
+        "anchor": "全球初创企业合作与开放式创新",
+        "headline": "从海外项目信号到证据驱动的创业团队匹配",
+        "summary": {
+          "signal": "新增长领域招募与专业加速器有助于明确伙伴筛选方向。",
+          "action": "依据证据、资格和试点准备程度，对三项候选匹配排序。"
+        },
+        "sections": [
+          {
+            "title": "执行摘要 · 1分钟",
+            "body": "今日最重要的运营信号是韩国新增长领域的新招募，以及日本与生物健康领域专业加速的公开案例。有效的工作单位并非冗长的海外机构名单，而是包含客户问题、证据、现实验证路径和下一步决策的创业团队与伙伴匹配假设。香港和新加坡公告也有助于绘制生态伙伴地图，但不代表资金或准入承诺。以下为桌面研究与联络准备建议，不是Harry的活动记录或SCCEI作出的承诺。仍有相关截止日期或后续项目的早期公告也纳入本期。截止时间为韩国时间12月8日7时，部分12月7日来源未公布具体发布时间。"
+          },
+          {
+            "title": "主要动态 · 3分钟",
+            "body": "按与创业团队匹配和项目设计的直接关联程度阅读十项动态。韩国招募可用于建立候选池，日本入选批次和CIC公告提供行业专属伙伴生态的具体例子。新加坡是需要跟踪的新机构。香港科研项目临近截止，但仅适用于合资格的联合申请；资产管理机构任命则是独立的资本市场信号。认证支持涉及实际商业化准备而非融资。GMEP是运营机构公告，SOUND+是不同活动具有不同准入条件的活动。东盟谈判提供政策背景，并不立即改变创业者的法律地位。这些是不同的动态，但其中多项可能支持同一企业的发展历程。部分团队可能需要先测试，再引荐买方，最后在取得有用证据后考虑融资。"
+          },
+          {
+            "title": "战略分析 · 2分钟",
+            "body": "建立三条匹配路径。市场验证路径询问目标客户、现有替代方案和希望改善的指标。技术验证路径明确运行环境、所需数据、接口、测试标准及监管约束。资本与增长路径明确资金用途、里程碑及投资者可评估的证据。为每个团队分配一条主要路径，不将所有联系人视为可相互替代。对于制造或出行解决方案，日本入选批次可作为研究互补技术的起点；对于生物健康，CIC公告提示更专业的路径。中国方向的合作中，联合科研规则使机构资格和知识产权安排尤其重要。待新加坡支持机构的服务明确后，可探索双向推荐。统一双语模板可帮助比较决策，又不假设各司法辖区的法律、技术或商业要求相同。"
+          },
+          {
+            "title": "机会与风险 · 2分钟",
+            "body": "可将公开项目信息转化为少量高质量引荐。例如韩国机器人团队在联络前可评估与日本工厂问题的适配性；生物医药团队可为专业加速器准备监管与商业化核对表；面向内地合作的科研团队可在提出联合项目之前寻找合资格科研机构。这些均为示例，而非已确认匹配。主要风险包括混淆运营机构公告与创业企业资格、夸大资金可用性、误以为已遴选批次仍在开放申请，以及在保密和知识产权条款明确前分享技术信息。会议请求应说明希望对方作出的决定、创业者可分享的证据以及讨论推进或结束的条件。不为泛泛分发而收集敏感创业资料。公开机构名称或联系方式不等于同意接收方案，公告也不能证明Harry个人参与。"
+          },
+          {
+            "title": "今日行动 · 1分钟",
+            "body": "若可从获授权来源识别合适候选者，制作包含三家企业的创业团队与伙伴匹配表。记录当前阶段、下一项所需证据、一个潜在机构、一个潜在终端客户、首次会议拟议范围、可分享证据及预期决定。加入目标市场合规问题和责任人。检查香港12月11日以及韩国12月28日和30日截止日期。无法证明资格或已有伙伴关系的项目仅标记为研究对象。适当使用英语及普通话明确要求，并在分享可识别或专有材料之前征得创业者同意。即时产出是排序后的内部工作表，而非未经验证的公开线索名单。"
+          },
+          {
+            "title": "后续观察 · 1分钟",
+            "body": "12月10日后关注韩国—东盟谈判结果，不预设最终协议。核实日本下一轮加速器招募以及CIC参与企业遴选流程，不将当前公告推断为开放申请。香港方面跟踪投资管理机构是否公开具体投资授权或申请渠道；新加坡方面关注Startup Central Singapore运营细节。确认韩国拟设海外认证支持中心1月启用及联系方式。下一期优先关注会改变实际匹配决策的证据：新公布的伙伴、确认资格、公开申请期、买方问题或具体试点结果。维护带日期的事实、假设及未解问题记录。事实未经核实或原始来源不可访问时，保留在研究队列，不作为已完成合作或已发布的核实动态。"
+          }
+        ]
+      }
+    }
+  },
+  "sources": {
+    "harry-kang-1": {
+      "date": "2026-12-07",
+      "title": "MSS Chungbuk — 2027 Innovative Enterprises in Growth Sectors",
+      "url": "https://mss.go.kr/site/chungbuk/ex/bbs/View.do?bcIdx=1073073&cbIdx=180"
+    },
+    "harry-kang-2": {
+      "date": "2026-12-03",
+      "title": "Plug and Play Japan — Winter 2027 Batch announcement",
+      "url": "https://prtimes.jp/main/html/rd/p/000000302.000028153.html"
+    },
+    "harry-kang-3": {
+      "date": "2026-12-01",
+      "title": "CIC — Global scale-up partnership with CHA Biotech",
+      "url": "https://cic.com/blog/cic-partners-with-cha-biotech-and-koreas-ministry-of-health-and-welfare-to-scale-korean-bio-health-startups-globally/"
+    },
+    "harry-kang-4": {
+      "date": "2026-11-30",
+      "title": "Singapore METI — Startup ecosystem support announcement",
+      "url": "https://www.meti.gov.sg/newsroom/singapore-strengthens-startup-ecosystem-support-to-power-next-phase-of-innovation/"
+    },
+    "harry-kang-5": {
+      "date": "2026-10-12",
+      "title": "Hong Kong ITF — Mainland–Hong Kong Technology Cooperation Funding Scheme",
+      "url": "https://www.itf.gov.hk/sc/funding-programmes/supporting-research/mhktcfs/index.html"
+    },
+    "harry-kang-6": {
+      "date": "2026-12-07",
+      "title": "HKIC — Appointment of asset managers, December 2026",
+      "url": "https://www.hkic.org.hk/latest-updates/announces-the-appointment-of-fund-managers-and-service-provider-dec-2026"
+    },
+    "harry-kang-7": {
+      "date": "2026-12-07",
+      "title": "Korea MOTIE — Overseas certification trends and support",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792481&pageIndex=1&repCode="
+    },
+    "harry-kang-8": {
+      "date": "2026-11-25",
+      "title": "MSS / KOCCA Welcon — GMEP operating organization recruitment",
+      "url": "https://welcon.kocca.kr/ko/info/business/1959525"
+    },
+    "harry-kang-9": {
+      "date": "2026-11-30",
+      "title": "Kwangwoon University — SOUND+ 2026 event notice",
+      "url": "https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53757&searchKey=1&searchVal=&srCategoryId=&tpage=1"
+    },
+    "harry-kang-10": {
+      "date": "2026-12-07",
+      "title": "Korea MOTIE — Third round of Korea–ASEAN FTA upgrade talks",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792480&pageIndex=1&repCode=nts"
+    }
+  },
+  "trend": {
+    "schemaVersion": 1,
+    "date": "2026-12-08",
+    "profileId": "harry-kang",
+    "slug": "harry",
+    "name": "Harry (BS) KANG",
+    "trends": [
+      {
+        "title": "Korean SME export pipeline opens",
+        "fact": "Korea's SME ministry announced a recruitment round for 300 innovative firms in four growth areas: emerging security technologies, pharmaceuticals and biotechnology, climate technology and Korean consumer products. The announced application period is December 7–30.",
+        "implication": "Map potential candidates by sector and commercialization stage. For each company, identify an overseas customer problem, the evidence already available and a plausible local validation partner. Before making introductions, check the actual program notice for eligibility and conditions rather than presenting selection as assured.",
+        "sourceTitle": "MSS Chungbuk — 2027 Innovative Enterprises in Growth Sectors",
+        "url": "https://mss.go.kr/site/chungbuk/ex/bbs/View.do?bcIdx=1073073&cbIdx=180",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Japan accelerator names its winter cohort",
+        "fact": "Plug and Play Japan announced 42 companies for its Winter 2027 Batch, covering December 2026 through March 2027. About four-fifths of those selected are overseas startups; the list covers seven business areas.",
+        "implication": "Use the named cohort as a market map rather than a lead list for mass messaging. Examine the published deep-tech and mobility participants, then identify complementary Korean capabilities and a Japanese corporate use case. The current batch is already selected, so distinguish future recruitment from potential collaboration.",
+        "sourceTitle": "Plug and Play Japan — Winter 2027 Batch announcement",
+        "url": "https://prtimes.jp/main/html/rd/p/000000302.000028153.html",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Korean bio-health acceleration moves toward specialized support",
+        "fact": "Cambridge Innovation Center announced that it will deliver global acceleration for the K-Bio Open Innovation Center, led by CHA Biotech with public-sector support. The underlying scale-up project has approximately USD 38 million in government funding; the center aims to support over 50 companies.",
+        "implication": "For bio-health founders, screen regulatory pathway, intellectual property, clinical evidence and commercialization maturity before discussing a Boston or Tokyo introduction. The announced funding is project-level support, not an amount awarded to each firm. Ask the program operator for future intake details.",
+        "sourceTitle": "CIC — Global scale-up partnership with CHA Biotech",
+        "url": "https://cic.com/blog/cic-partners-with-cha-biotech-and-koreas-ministry-of-health-and-welfare-to-scale-korean-bio-health-startups-globally/",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Singapore plans an industry-led startup organization",
+        "fact": "Singapore's Ministry of Energy, Trade and Industry announced the planned establishment of Startup Central Singapore, an independent, industry-led organization supported by Enterprise Singapore under the RIE2030 framework.",
+        "implication": "Track its operating model, partner categories and founder-facing services as they become public. A possible Korean counterpart relationship should be framed around reciprocal referrals and measurable market-validation outcomes. Do not describe the organization as already accepting international applicants merely because the establishment was announced.",
+        "sourceTitle": "Singapore METI — Startup ecosystem support announcement",
+        "url": "https://www.meti.gov.sg/newsroom/singapore-strengthens-startup-ecosystem-support-to-power-next-phase-of-innovation/",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Guangdong–Hong Kong and Shenzhen–Hong Kong R&D deadline approaches",
+        "fact": "The Innovation and Technology Fund states that applications for the 2026/27 Guangdong–Hong Kong and Shenzhen–Hong Kong joint categories close December 11. Research must take place on both sides, and applications must be submitted jointly. The scheme specifies eligible research institutions and industry partners.",
+        "implication": "Use the Chinese-language rules to distinguish a formal co-applicant from a technology supplier. Korean teams should not presume direct eligibility. For a mature collaboration, ask whether existing Hong Kong and mainland institutions meet the criteria, and negotiate research scope and intellectual property before sharing sensitive material.",
+        "sourceTitle": "Hong Kong ITF — Mainland–Hong Kong Technology Cooperation Funding Scheme",
+        "url": "https://www.itf.gov.hk/sc/funding-programmes/supporting-research/mhktcfs/index.html",
+        "date": "2026-10-12"
+      },
+      {
+        "title": "Hong Kong's patient-capital manager selection",
+        "fact": "Hong Kong Investment Corporation announced asset manager appointments for the 2026 New Capital Investment Entrant Scheme portfolio batch. The published announcement estimates capital of at least HKD 5 billion by year-end and anticipates investment work starting in the first quarter of 2027.",
+        "implication": "Map managers by disclosed strategy and relevant technology focus, not by assuming the entire portfolio is venture funding. For each potential introduction, identify a founder's stage, evidence of commercial traction and whether the manager is an appropriate target. The announcement does not constitute an open startup application.",
+        "sourceTitle": "HKIC — Appointment of asset managers, December 2026",
+        "url": "https://www.hkic.org.hk/latest-updates/announces-the-appointment-of-fund-managers-and-service-provider-dec-2026",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Overseas certification support becomes a commercialization checkpoint",
+        "fact": "Korea's industry ministry announced a joint event involving 23 overseas certification support institutions and described a plan to launch an overseas certification support center in January 2027.",
+        "implication": "For deep-tech candidates, add a destination-specific compliance column to the partner brief. A prototype that works in Korea may still require safety testing, local documentation or a buyer-specific standard abroad. Distinguish the planned center from current services and check which institution can actually advise the founder.",
+        "sourceTitle": "Korea MOTIE — Overseas certification trends and support",
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792481&pageIndex=1&repCode=",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Korea's GMEP call targets ecosystem operators",
+        "fact": "The SME ministry's 2027 Global Market Expansion Program notice, dated November 25 and reposted by KOCCA on December 2, seeks operating organizations with global networks and program capabilities. The application deadline is December 28 at 15:00 Korean time.",
+        "implication": "Separate operator eligibility from founder participation. A potential institution could compare its partner network and previous evidence of overseas validation with the requirements before deciding whether to pursue this opportunity. Founders should wait for applicable participant-level calls rather than treating this notice as a direct grant.",
+        "sourceTitle": "MSS / KOCCA Welcon — GMEP operating organization recruitment",
+        "url": "https://welcon.kocca.kr/ko/info/business/1959525",
+        "date": "2026-11-25"
+      },
+      {
+        "title": "SOUND+ links demonstration and investor discovery",
+        "fact": "Kwangwoon University's notice for the Korea Credit Guarantee Fund SOUND+ event describes a December 8–9 program including deep-tech and AI demonstrations, investor presentations and global expansion content. Some meetings require advance matching.",
+        "implication": "Use the public agenda to identify organizations whose needs align with specific founders, then confirm whether access or a follow-up channel is available. Prepare a one-page technical summary with an evidence-backed ask. Do not imply attendance, introductions or a pilot commitment before these are confirmed.",
+        "sourceTitle": "Kwangwoon University — SOUND+ 2026 event notice",
+        "url": "https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53757&searchKey=1&searchVal=&srCategoryId=&tpage=1",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Korea–ASEAN FTA upgrade enters another negotiation round",
+        "fact": "Korea's industry ministry announced that the third formal round of negotiations to improve the Korea–ASEAN free trade agreement would take place in Busan from December 7–10, addressing 13 areas including digital matters, supply chains and intellectual property.",
+        "implication": "Track the negotiation outcome separately from currently applicable rules. For a Southeast Asian software or hardware pilot, ask the partner which local contracting, import, data and intellectual-property requirements are decisive now. Do not quote proposed agreement changes as rights that already exist.",
+        "sourceTitle": "Korea MOTIE — Third round of Korea–ASEAN FTA upgrade talks",
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792480&pageIndex=1&repCode=nts",
+        "date": "2026-12-07"
+      }
+    ],
+    "translations": {
+      "ko": [
+        {
+          "title": "한국 중소기업 글로벌 진출 후보군 모집",
+          "fact": "중기부는 신안보, 제약·바이오, 기후테크, K-소비재 등 4대 분야의 혁신기업 300개사를 모집한다고 발표했다. 발표된 신청 기간은 12월 7~30일이다.",
+          "implication": "분야와 사업화 단계별로 후보를 분류한다. 기업별 해외 고객 문제, 확보한 증거, 현지 검증 파트너 후보를 기록한다. 소개 전에 실제 공고의 자격과 조건을 확인하고 선정이 보장된다고 설명하지 않는다.",
+          "sourceTitle": "중소벤처기업부 충북청 — 2027년 신성장 분야 혁신기업 육성",
+          "url": "https://mss.go.kr/site/chungbuk/ex/bbs/View.do?bcIdx=1073073&cbIdx=180",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "일본 액셀러레이터 겨울 기수 발표",
+          "fact": "Plug and Play Japan은 2026년 12월부터 2027년 3월까지 진행하는 Winter 2027 Batch에 42개사를 선정했다고 밝혔다. 약 80%가 해외 스타트업이며 7개 사업 분야를 포함한다.",
+          "implication": "선정 명단을 대량 메시지 발송 대상이 아닌 시장 지도로 활용한다. 딥테크와 모빌리티 참여사를 살펴보고 상호 보완적인 한국 기술과 일본 기업의 활용 사례를 찾는다. 이미 선정된 기수이므로 향후 모집과 협력 가능성을 구분한다.",
+          "sourceTitle": "Plug and Play Japan — Winter 2027 Batch 발표",
+          "url": "https://prtimes.jp/main/html/rd/p/000000302.000028153.html",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "한국 바이오헬스 분야 특화 액셀러레이팅",
+          "fact": "Cambridge Innovation Center는 CHA Biotech가 주도하고 공공부문이 지원하는 K-Bio Open Innovation Center의 글로벌 액셀러레이팅을 담당한다고 발표했다. 기반 스케일업 사업의 정부 재원은 약 3,800만 달러이고 센터는 50개사 이상 지원을 목표로 한다.",
+          "implication": "바이오헬스 창업팀에는 보스턴이나 도쿄 소개를 논의하기 전에 인허가 경로, 지식재산권, 임상 증거, 사업화 수준을 확인한다. 발표된 재원은 사업 전체의 지원금이지 개별 기업 지급액이 아니다. 향후 모집 세부사항을 운영기관에 문의한다.",
+          "sourceTitle": "CIC — CHA Biotech와 글로벌 스케일업 협력",
+          "url": "https://cic.com/blog/cic-partners-with-cha-biotech-and-koreas-ministry-of-health-and-welfare-to-scale-korean-bio-health-startups-globally/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "싱가포르 산업 주도 창업 지원기관 설립 계획",
+          "fact": "싱가포르 에너지통상산업부는 RIE2030 체계에서 Enterprise Singapore의 지원을 받는 독립적인 산업 주도 조직 Startup Central Singapore 설립 계획을 발표했다.",
+          "implication": "운영 방식, 파트너 범주, 창업자 지원 서비스가 공개되는 대로 추적한다. 한국 기관과의 잠재적 협력은 상호 추천과 측정 가능한 시장검증 결과를 중심으로 설계한다. 설립 발표만으로 해외 신청자를 이미 모집한다고 표현하지 않는다.",
+          "sourceTitle": "싱가포르 에너지통상산업부 — 창업 생태계 지원 발표",
+          "url": "https://www.meti.gov.sg/newsroom/singapore-strengthens-startup-ecosystem-support-to-power-next-phase-of-innovation/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "광둥·홍콩 및 선전·홍콩 공동 R&D 마감 임박",
+          "fact": "홍콩 혁신기술기금에 따르면 2026/27년 광둥·홍콩 및 선전·홍콩 공동 지원 분야의 신청은 12월 11일 마감된다. 양쪽에서 연구를 수행하고 공동 신청해야 하며 적격 연구기관과 산업 파트너 조건이 명시돼 있다.",
+          "implication": "중문 규정으로 정식 공동 신청기관과 기술 공급자를 구분한다. 한국 기업의 직접 신청 자격을 전제하지 않는다. 이미 성숙한 협력 관계라면 홍콩과 중국 본토 기관의 자격을 확인하고 민감 자료 공유 전에 연구 범위와 지식재산권을 합의한다.",
+          "sourceTitle": "홍콩 혁신기술기금 — 중국 본토·홍콩 기술협력 지원사업",
+          "url": "https://www.itf.gov.hk/sc/funding-programmes/supporting-research/mhktcfs/index.html",
+          "date": "2026-10-12"
+        },
+        {
+          "title": "홍콩 장기 투자자산 운용사 선정",
+          "fact": "홍콩투자공사는 신자본투자이민제도 포트폴리오의 2026년 자본 배치 운용사 선정을 발표했다. 발표문은 연말까지 최소 50억 홍콩달러 규모를 예상하며 2027년 1분기 투자 업무 개시를 전망한다.",
+          "implication": "전체 포트폴리오를 벤처투자금으로 간주하지 않고 공개된 투자 전략과 기술 관심사에 따라 운용사를 분류한다. 소개 후보별 창업팀 단계, 사업화 증거, 운용사 적합성을 점검한다. 이 발표는 스타트업 공개 모집 공고가 아니다.",
+          "sourceTitle": "홍콩투자공사 — 2026년 12월 자산운용사 선정",
+          "url": "https://www.hkic.org.hk/latest-updates/announces-the-appointment-of-fund-managers-and-service-provider-dec-2026",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "해외인증 지원을 사업화 검증 항목으로",
+          "fact": "산업통상부는 해외인증 지원기관 23곳이 참여하는 합동 행사와 2027년 1월 해외인증지원센터 출범 계획을 발표했다.",
+          "implication": "딥테크 후보의 파트너 브리프에 진출국별 적합성 확인란을 추가한다. 한국에서 작동하는 시제품도 해외 안전 시험, 현지 문서, 구매자별 규격이 필요할 수 있다. 신설 예정 센터와 현재 서비스를 구분하고 실제 상담 기관을 확인한다.",
+          "sourceTitle": "산업통상부 — 해외인증 트렌드 및 지원",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792481&pageIndex=1&repCode=",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "GMEP 공고는 생태계 운영기관 대상",
+          "fact": "11월 25일자 중기부 2027년 GMEP 공고는 12월 2일 KOCCA에 재게시됐으며 글로벌 네트워크와 프로그램 역량을 보유한 운영기관을 모집한다. 신청 마감은 한국 시각 12월 28일 15시다.",
+          "implication": "운영기관 자격과 창업기업 참여 자격을 구분한다. 잠재 운영기관은 신청 검토 전 파트너 네트워크와 해외 검증 실적을 공고 요건과 비교할 수 있다. 창업팀은 이를 직접 지원금 공고로 해석하지 말고 해당 참여기업 모집을 확인한다.",
+          "sourceTitle": "중소벤처기업부·KOCCA Welcon — GMEP 운영기관 모집",
+          "url": "https://welcon.kocca.kr/ko/info/business/1959525",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "SOUND+ 기술 시연과 투자자 발굴 연계",
+          "fact": "광운대가 게시한 신용보증기금 SOUND+ 행사 안내는 12월 8~9일 딥테크·AI 시연, 투자자 발표, 해외진출 프로그램을 소개한다. 일부 미팅은 사전 매칭이 필요하다.",
+          "implication": "공개 일정에서 특정 창업팀과 수요가 맞는 기관을 찾아 실제 접근 또는 후속 연락 경로를 확인한다. 증거에 기반한 요청이 담긴 1페이지 기술 소개서를 준비한다. 확인 전 참석, 소개 또는 실증 약속을 암시하지 않는다.",
+          "sourceTitle": "광운대학교 — SOUND+ 2026 행사 안내",
+          "url": "https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53757&searchKey=1&searchVal=&srCategoryId=&tpage=1",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "한·아세안 FTA 개선 3차 협상",
+          "fact": "산업통상부는 한·아세안 FTA 개선 3차 공식 협상이 12월 7~10일 부산에서 개최되며 디지털, 공급망, 지식재산권을 포함한 13개 분야를 다룬다고 발표했다.",
+          "implication": "협상 결과와 현재 적용 규정을 구분해 추적한다. 동남아 소프트웨어 또는 하드웨어 실증 파트너에게 지금 결정적인 현지 계약, 수입, 데이터, 지식재산권 요건을 묻는다. 협정 변경안이 이미 시행되는 권리인 것처럼 인용하지 않는다.",
+          "sourceTitle": "산업통상부 — 한·아세안 FTA 개선 3차 공식 협상",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792480&pageIndex=1&repCode=nts",
+          "date": "2026-12-07"
+        }
+      ],
+      "zh": [
+        {
+          "title": "韩国中小企业全球拓展项目启动招募",
+          "fact": "韩国中小风险企业部宣布在新兴安全技术、制药与生物技术、气候科技、韩国消费品四个领域招募300家创新企业。公布的申请期为12月7日至30日。",
+          "implication": "按领域与商业化阶段梳理候选企业，记录海外客户的问题、已有证据以及可能的当地验证伙伴。引荐之前核实正式公告中的资格与条件，不承诺入选。",
+          "sourceTitle": "韩国中小风险企业部忠北地方厅 — 2027年新增长领域创新企业培育",
+          "url": "https://mss.go.kr/site/chungbuk/ex/bbs/View.do?bcIdx=1073073&cbIdx=180",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "日本加速器公布冬季入选企业",
+          "fact": "Plug and Play Japan宣布Winter 2027 Batch入选42家企业，项目从2026年12月持续至2027年3月。约八成是海外初创企业，覆盖七个业务领域。",
+          "implication": "将入选名单用作市场地图，而非批量发送消息的名单。研究硬科技与出行领域的参与者，寻找互补的韩国技术和日本企业应用场景。本期已经完成遴选，应区分未来招募与潜在合作。",
+          "sourceTitle": "Plug and Play Japan — Winter 2027 Batch公告",
+          "url": "https://prtimes.jp/main/html/rd/p/000000302.000028153.html",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "韩国生物健康加速项目走向专业化支持",
+          "fact": "剑桥创新中心CIC宣布将负责由CHA Biotech主导、公共部门支持的K-Bio Open Innovation Center全球加速业务。相关规模化发展项目的政府资金约为3800万美元，中心目标是支持超过50家企业。",
+          "implication": "在讨论波士顿或东京引荐前，评估生物健康企业的监管路径、知识产权、临床证据和商业化成熟度。公布的资金是项目层面的支持，不是每家企业获得的金额。向运营方询问后续招募细节。",
+          "sourceTitle": "CIC — 与CHA Biotech的全球规模化发展合作",
+          "url": "https://cic.com/blog/cic-partners-with-cha-biotech-and-koreas-ministry-of-health-and-welfare-to-scale-korean-bio-health-startups-globally/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "新加坡计划设立产业主导的创业支持机构",
+          "fact": "新加坡能源、贸易与工业部宣布计划成立独立的产业主导机构Startup Central Singapore，由Enterprise Singapore在RIE2030框架下提供支持。",
+          "implication": "持续关注公开的运营模式、伙伴类别和面向创业者的服务。与韩国机构的潜在合作应围绕双向推荐和可量化的市场验证成果设计。不能仅凭成立公告就称该机构已开始招募海外申请者。",
+          "sourceTitle": "新加坡能源、贸易与工业部 — 创业生态支持公告",
+          "url": "https://www.meti.gov.sg/newsroom/singapore-strengthens-startup-ecosystem-support-to-power-next-phase-of-innovation/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "粤港和深港联合研发申请即将截止",
+          "fact": "香港创新及科技基金说明，2026/27年度粤港及深港联合资助项目申请截止日期为12月11日。研发必须在两地进行，申请须联合提交，并规定了合资格科研机构和产业伙伴条件。",
+          "implication": "依据中文版规则区分正式共同申请机构与技术供应商，不假设韩国企业可直接申请。已有成熟合作关系时，核实香港和内地机构资格，并在分享敏感材料前商定研发范围及知识产权。",
+          "sourceTitle": "香港创新及科技基金 — 内地与香港科技合作资助计划",
+          "url": "https://www.itf.gov.hk/sc/funding-programmes/supporting-research/mhktcfs/index.html",
+          "date": "2026-10-12"
+        },
+        {
+          "title": "香港耐心资本管理机构获选",
+          "fact": "香港投资管理有限公司宣布新资本投资者入境计划投资组合2026年度资本批次的资产管理机构获选名单。公告预计年底资本规模至少为50亿港元，投资工作预计于2027年第一季度开始。",
+          "implication": "按公布的投资策略和技术关注领域绘制管理机构地图，不把整个组合视为风险投资资金。针对拟引荐企业核实发展阶段、商业进展证据及管理机构匹配度。该公告不是面向初创企业的公开申请通知。",
+          "sourceTitle": "香港投资管理有限公司 — 2026年12月资产管理机构任命",
+          "url": "https://www.hkic.org.hk/latest-updates/announces-the-appointment-of-fund-managers-and-service-provider-dec-2026",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "将海外认证纳入商业化验证",
+          "fact": "韩国产业通商部公布了23家海外认证支持机构参与的联合活动，并介绍2027年1月设立海外认证支持中心的计划。",
+          "implication": "在硬科技候选企业的合作伙伴简介中加入目标市场合规项目。在韩国有效的原型仍可能需要海外安全测试、本地文档或买方专用标准。区分拟设立中心与现有服务，核实实际可提供咨询的机构。",
+          "sourceTitle": "韩国产业通商部 — 海外认证趋势与支持",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792481&pageIndex=1&repCode=",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "GMEP公告面向生态项目运营机构",
+          "fact": "韩国中小风险企业部11月25日发布的2027年GMEP公告于12月2日在KOCCA转载，招募具备全球网络及项目运营能力的机构。申请截止为韩国时间12月28日15时。",
+          "implication": "区分运营机构资格与创业企业参与资格。潜在运营机构在决定是否申请前，可将其伙伴网络和过往海外验证证据与要求进行比较。创业团队不应将此公告视为直接补贴，应等待适用的参与企业招募。",
+          "sourceTitle": "韩国中小风险企业部·KOCCA Welcon — GMEP运营机构招募",
+          "url": "https://welcon.kocca.kr/ko/info/business/1959525",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "SOUND+连接技术展示与投资者发现",
+          "fact": "光云大学发布的韩国信用保证基金SOUND+活动通知介绍了12月8日至9日的硬科技与AI展示、投资者演讲及全球拓展内容。部分会议需要提前匹配。",
+          "implication": "从公开日程识别与特定创业团队需求匹配的机构，再确认访问权限或后续沟通渠道。准备一页包含证据和明确请求的技术简介。未确认前不暗示已出席、已引荐或已获得试点承诺。",
+          "sourceTitle": "光云大学 — SOUND+ 2026活动通知",
+          "url": "https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53757&searchKey=1&searchVal=&srCategoryId=&tpage=1",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "韩国—东盟自贸协定升级进入新一轮谈判",
+          "fact": "韩国产业通商部宣布韩国—东盟自由贸易协定升级第三轮正式谈判于12月7日至10日在釜山举行，涵盖数字、供应链、知识产权等13个领域。",
+          "implication": "将谈判结果与现行规则分开跟踪。针对东南亚软件或硬件试点，询问合作伙伴当前决定性的当地合同、进口、数据及知识产权要求。不要将拟议协定变更当作已生效的权利引用。",
+          "sourceTitle": "韩国产业通商部 — 韩国—东盟自贸协定升级第三轮正式谈判",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792480&pageIndex=1&repCode=nts",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  },
+  "checks": {
+    "englishWordCount": 1661,
+    "summaryChars": {
+      "en": 151,
+      "ko": 80,
+      "zh": 50
+    },
+    "trendCount": 10
+  }
+}
