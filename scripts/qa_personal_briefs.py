@@ -17,6 +17,8 @@ assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", latest["date"])
 assert latest == read(ROOT / "brief/archive" / (latest["date"] + ".json")), "archive/latest differ"
 assert latest["schemaVersion"] == 2
 assert latest["status"] in {"regular", "preview"}
+# Preserve historical editions; enforce the new duration for new publications.
+assert latest["targetMinutes"] == (10 if latest["date"] >= "2026-12-08" else 19), "unexpected editorial duration"
 assert len({value[0] for value in (owners | showcases).values()}) == 15
 
 editors = read(ROOT / "brief/editors.json")
@@ -90,5 +92,13 @@ for group, roster, folder in [("profiles", owners, ROOT / "demos"), ("showcases"
                 assert translated["anchor"] in unescape(localized_page)
                 assert f'data-owner="{p["name"]}"' in localized_page and f'data-owner="{p["name"]}"' in localized_reader
         if p.get("status", latest["status"]) == "regular":
-            assert len(p["sourceIds"]) >= 5 and sum(len(s["body"]) for s in p["sections"]) >= 4500, slug
+            assert len(p["sourceIds"]) >= 5, slug
+            if latest["targetMinutes"] == 10:
+                total = " ".join([s["body"] for s in p["sections"]] + [item["fact"] + " " + item["implication"] for item in trends])
+                if editor.get("language") == "en":
+                    assert 1500 <= len(total.split()) <= 2200, (slug, "10-minute word count")
+                else:
+                    assert 2500 <= len(total) <= 4000, (slug, "10-minute character count")
+            else:
+                assert sum(len(s["body"]) for s in p["sections"]) >= 4500, slug
 print("12 demo profiles and 3 independent showcases: 150 personal trends, sources, titles, summary, routes and archive passed.")
