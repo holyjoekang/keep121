@@ -1,9 +1,9 @@
 {
   "edition": "2026-12-08",
-  "updatedAt": "2026-12-08T07:42:33+09:00",
+  "updatedAt": "2026-12-08T07:47:02.377+09:00",
   "windowStart": "2026-12-07T06:00:00+09:00",
   "windowEnd": "2026-12-08T06:00:00+09:00",
-  "note": "지연 복구 축소 정규판 · 일반 뉴스 6건, GoodNews 1건. 실제 원문에 표시된 발행 또는 갱신 시각을 확인한 기사만 수록했습니다. RTE는 아일랜드 현지 GMT 갱신 시각, Guardian은 미국 동부 EST 최초 발행 시각을 KST로 환산했습니다. 일부 주요 기사와 GoodNews 후보는 정확한 발행 시각을 확인하지 못해 제외했습니다. 공개 조회 순위는 확보하지 못해 모두 null로 기록했습니다. 중요도와 최신성 및 확인 가능한 교차보도를 참고했으나 분야 및 매체 다양성, 목표 기사 수는 미달했습니다. 기존판 보존 및 실제 발행을 우선했습니다.",
+  "note": "증보 정규판 · 일반 뉴스 9건, GoodNews 2건. 해외 주요 매체 헤드라인을 추가 조사했으며 Guardian의 최초 발행시각과 AP 전재 매체의 명시된 발행시각을 KST로 환산했습니다. BBC와 Nikkei 원문 접근 제한 등으로 모든 매체의 기사 채택은 불가능했고, 실제 발행 시각을 확인하지 못한 기사는 제외했습니다. 인기도는 확인되지 않아 null입니다. 목표 기사 수 미달이며, 확인된 기사만 수록합니다.",
   "articles": [
     {
       "id": "20261208-1",
@@ -88,6 +88,42 @@
       "related": []
     },
     {
+      "id": "20261208-7",
+      "category": "industry",
+      "title": "테슬라·스페이스X, 기업 합병 협상 종료",
+      "summary": "테슬라와 스페이스X가 기업 결합 협의를 끝냈다고 테슬라가 밝혔다. 양측은 기업가치 평가에서 합의하지 못했고 테슬라는 협상을 담당했던 특별위원회도 해산했다. 두 기업의 최대주주인 일론 머스크가 앞서 결합 가능성을 제안했지만, 이번 발표에 따라 해당 협상을 통한 통합은 진행되지 않게 됐다.",
+      "why": "AI·우주·전기차 사업의 결합 가능성과 별개로 상장기업의 가치 평가 및 지배구조 절차가 중요함을 보여준다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "publishedAt": "2026-12-07T21:14:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261208-8",
+      "category": "economy",
+      "title": "영국 기업들, 채용시장 둔화 우려",
+      "summary": "영국의 주요 고용주들이 채용시장 둔화에 대한 우려를 나타냈다. 7일 공개된 보도에 따르면 11월 임시직 채용은 1년여 만에 가장 큰 폭으로 줄었고 정규직 채용도 감소했다. 기술 분야 투자가 경제 성장을 뒷받침하는 가운데 에너지 가격과 금리, 인건비 부담이 기업의 신규 고용 결정에 영향을 주고 있다는 분석이다.",
+      "why": "경제성장률과 노동시장 흐름이 다를 수 있다는 점에서 기업의 인력계획과 소비 전망을 함께 검토할 필요가 있다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
+      "publishedAt": "2026-12-07T14:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261208-9",
+      "category": "culture",
+      "title": "AI 생성 음악, 스트리밍 서비스의 표시 의무 논쟁",
+      "summary": "음악산업 관련 보고서는 일부 주요 스트리밍 서비스에서 AI로 만든 음악에 생성 방식이 표시되지 않는다고 지적했다. 음악 서비스 타이달은 향후 AI 생성 음악을 금지할 방침을 밝혔으며, 최근 3개월간 업로드된 음악 중 43% 이상이 AI 생성물이었다고 설명했다. 플랫폼별 탐지 기준과 저작권 대응 방식은 서로 다르다.",
+      "why": "생성형 AI 콘텐츠의 출처 표시와 창작자 보상 기준은 음악을 넘어 다른 디지털 콘텐츠 시장에도 영향을 미칠 수 있다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+      "publishedAt": "2026-12-07T15:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
       "id": "20261208-good-01",
       "category": "goodnews",
       "title": "전북 시민, 생활비를 아껴 17년째 이웃에게 기부",
@@ -101,6 +137,27 @@
         {
           "name": "KBC 후속 보도",
           "url": "https://morning.ikbc.co.kr/article/view/kbc202612070072"
+        }
+      ]
+    },
+    {
+      "id": "20261208-good-02",
+      "category": "goodnews",
+      "title": "나이지리아, 신규 감염 42일 없이 에볼라 종식 선언",
+      "summary": "나이지리아 정부는 7일 신규 에볼라 감염이 42일 동안 발생하지 않아 국내 유행이 종식됐다고 선언했다. 보건당국은 10월 우간다 여행 이력이 있는 환자의 감염을 확인한 뒤 추가 전파를 막기 위한 대응을 실시했다. 주변 아프리카 국가에서는 여전히 유행이 진행 중이므로 이번 선언은 나이지리아 국내 상황에 한정된다.",
+      "why": "조기 발견과 접촉자 관리 등 공중보건 대응이 감염병 확산 방지에 기여한 사례다.",
+      "source": "The Washington Post (AP)",
+      "url": "https://www.washingtonpost.com/world/2026/12/07/nigeria-ebola-no-new-infections/b38e8858-f22e-11f1-86fa-1c77a3d526b5_story.html",
+      "publishedAt": "2026-12-07T20:23:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "AP 원문",
+          "url": "https://apnews.com/article/a3a985a148a4c1dc53598f05b498b763"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/nigeria-declared-ebola-free-after-no-new-cases-found-2026-12-07/"
         }
       ]
     }
