@@ -60,7 +60,9 @@ async function run() {
         await visit(page,route);
         if (route === '/expert/') {
           await page.locator('#network a[href="brief/"]').waitFor();
-          assert.deepEqual(await page.locator('#showcase .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['bycho/','mjsong/','harry/']);
+          assert.deepEqual(await page.locator('#showcase .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['mjsong/','bycho/','harry/']);
+          assert.deepEqual(await page.locator('[data-profile-type="global"] .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['bycho/','harry/']);
+          assert.equal(await page.locator('[name="profileEdition"]').inputValue(),'한국어 프로필 (기본)');
           const toggle = page.locator('.menu-toggle');
           if (await toggle.isVisible()) {
             await toggle.click();
@@ -170,7 +172,48 @@ async function run() {
         assert.equal(await page.locator('#profileBack').getAttribute('href'),'./#daily-brief');
         await layout(page,route+'brief.html');
       }
-      console.log(width + 'px: service navigation and all 15 personal summary/reader pairs passed');
+      await visit(page,'/expert/bycho/');
+      assert.equal(await page.locator('html').getAttribute('lang'),'ko');
+      for(const lang of ['en','zh']){
+        await page.locator('.global-language a[data-lang="'+lang+'"]').click();
+        assert.equal(await page.locator('html').getAttribute('lang'),lang);
+        assert.equal(await page.locator('.global-language [aria-current="page"]').getAttribute('data-lang'),lang);
+        assert.equal(await page.locator('#publications a[href="publications.html"]').count(),1);
+        await layout(page,'Professor Cho '+lang+' profile');
+        await page.locator('.global-language a[data-lang="ko"]').click();
+        assert.equal(await page.locator('html').getAttribute('lang'),'ko');
+      }
+      const harry=latest.showcases.find(p=>p.profileId==='harry-kang');
+      await visit(page,'/expert/harry/');
+      assert.equal(await page.locator('html').getAttribute('lang'),'en');
+      assert.equal(await page.locator('h1').textContent(),harry.name);
+      for(const lang of ['ko','zh']){
+        await page.locator('.harry-language a[data-lang="'+lang+'"]').click();
+        assert.equal(await page.locator('html').getAttribute('lang'),lang);
+        assert.equal(await page.locator('.harry-language [aria-current="page"]').getAttribute('data-lang'),lang);
+        const translated=harry.translations[lang];
+        await page.waitForFunction(s=>document.querySelector('[data-signal]')?.textContent===s,translated.summary.signal);
+        assert.equal(await page.locator('#expertise h2').textContent(),translated.anchor);
+        await layout(page,'Harry '+lang+' profile');
+        await page.locator('.daily-index summary').click();
+        assert.equal(await page.locator('.daily-index li a').count(),10);
+        const title=await page.locator('.daily-index li a').last().textContent();
+        await page.locator('.daily-index li a').last().click();
+        await page.waitForFunction(h=>document.querySelector('#brief h2')?.textContent===h,translated.headline);
+        assert.equal(await page.locator('html').getAttribute('lang'),lang);
+        assert.equal(await page.locator('.trend-row').count(),10);
+        assert.equal(await page.locator('#trend-10 h4').textContent(),title);
+        assert.equal(await page.locator('.trend-source a[href^="https://"]').count(),10);
+        await layout(page,'Harry '+lang+' brief');
+        await page.locator('.harry-language a[data-lang="en"]').click();
+        await page.waitForFunction(h=>document.querySelector('#brief h2')?.textContent===h,harry.headline);
+        assert.equal(await page.locator('html').getAttribute('lang'),'en');
+        assert(new URL(page.url()).hash==='#trend-10');
+        assert.equal(new URL(page.url()).searchParams.get('date'),latest.date);
+        await page.locator('#profileBack').click();
+        assert.equal(await page.locator('html').getAttribute('lang'),'en');
+      }
+      console.log(width + 'px: all 15 personal summary/reader pairs and Harry EN/KO/ZH switches passed');
     }
     await visit(page,'/expert/brief/?profile=academic&from=bycho&date='+latest.date);
     await page.waitForURL('**/bycho/brief.html?date=*');

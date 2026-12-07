@@ -11,7 +11,7 @@ read = lambda path: json.loads(path.read_text(encoding="utf-8"))
 profiles = read(ROOT / "demos/profiles.json")
 assert len(profiles) == 12
 owners = {p["slug"]: (p["profileId"], p["name"]) for p in profiles}
-showcases = {"bycho": ("boo-yun-cho", "조부연"), "mjsong": ("myungjoo-song", "송명주"), "harry": ("harry-kang", "Harry KANG")}
+showcases = {"bycho": ("boo-yun-cho", "조부연"), "mjsong": ("myungjoo-song", "송명주"), "harry": ("harry-kang", "Harry (BS) KANG")}
 latest = read(ROOT / "brief/latest.json")
 assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", latest["date"])
 assert latest == read(ROOT / "brief/archive" / (latest["date"] + ".json")), "archive/latest differ"
@@ -23,6 +23,8 @@ editors = read(ROOT / "brief/editors.json")
 registry = {editor["profileId"]: editor for editor in editors}
 assert len(registry) == len(editors) == 15
 assert len({editor["beat"] for editor in editors}) == 15
+assert {e["profileId"] for e in editors if e.get("profileEdition") == "global"} == {"boo-yun-cho", "harry-kang"}
+assert all(e.get("profileEdition") == "korean" and e.get("profileLanguages") == ["ko"] for e in editors if e["profileId"] not in {"boo-yun-cho", "harry-kang"})
 trend_dir = ROOT / "brief/trends" / latest["date"]
 assert {f.stem for f in trend_dir.glob("*.json")} == set(registry), "missing or extra personal trend file"
 all_lists = set()
@@ -69,6 +71,24 @@ for group, roster, folder in [("profiles", owners, ROOT / "demos"), ("showcases"
         assert p.get("status", latest["status"]) in {"regular", "preview"}
         if editor.get("language") == "en":
             assert p.get("language") == "en" and 'lang="en"' in page and 'lang="en"' in reader
+        if p["profileId"] == "harry-kang":
+            assert editor.get("languages") == ["en", "ko", "zh"]
+            assert (ROOT / "harry/portrait-bs.webp").read_bytes()[:4] == b"RIFF"
+            for lang in ("ko", "zh"):
+                translated = p["translations"][lang]
+                assert all(translated[k].strip() for k in ("role", "anchor", "headline"))
+                assert all(translated["summary"][k].strip() for k in ("signal", "action"))
+                assert len(translated["summary"]["signal"]) + len(translated["summary"]["action"]) <= 150
+                assert len(translated["sections"]) == 6 and all(s["title"].strip() and s["body"].strip() for s in translated["sections"])
+                localized = issue["translations"][lang]
+                assert len(localized) == 10
+                assert all(all(t[k].strip() for k in ("title", "fact", "implication", "sourceTitle")) for t in localized)
+                assert len({t["title"] for t in localized}) == 10
+                localized_page = (ROOT / "harry" / (lang + ".html")).read_text(encoding="utf-8")
+                localized_reader = (ROOT / "harry" / ("brief-" + lang + ".html")).read_text(encoding="utf-8")
+                assert f'lang="{lang}"' in localized_page and f'lang="{lang}"' in localized_reader
+                assert translated["anchor"] in unescape(localized_page)
+                assert f'data-owner="{p["name"]}"' in localized_page and f'data-owner="{p["name"]}"' in localized_reader
         if p.get("status", latest["status"]) == "regular":
             assert len(p["sourceIds"]) >= 5 and sum(len(s["body"]) for s in p["sections"]) >= 4500, slug
 print("12 demo profiles and 3 independent showcases: 150 personal trends, sources, titles, summary, routes and archive passed.")

@@ -13,7 +13,11 @@
       "운송 지표",
       "산학 실증"
     ],
-    "editorialQuestion": "지표마다 관측 단위와 비교군을 짚는다."
+    "editorialQuestion": "지표마다 관측 단위와 비교군을 짚는다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "yurim-han",
@@ -31,7 +35,11 @@
       "유료 실증",
       "B2B 세일즈"
     ],
-    "editorialQuestion": "고객 인터뷰나 구매 검증표에 옮길 질문을 남긴다."
+    "editorialQuestion": "고객 인터뷰나 구매 검증표에 옮길 질문을 남긴다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "dohyun-kang",
@@ -49,7 +57,11 @@
       "물류 표준",
       "기업용 AI 도입"
     ],
-    "editorialQuestion": "경영진이 어느 시장·파트너·투자부터 검토할지 밝힌다."
+    "editorialQuestion": "경영진이 어느 시장·파트너·투자부터 검토할지 밝힌다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "hajin-lee",
@@ -67,7 +79,11 @@
       "포장 규격",
       "역물류 파트너"
     ],
-    "editorialQuestion": "지역 상점에서 검증할 원가 또는 현장 가설로 옮긴다."
+    "editorialQuestion": "지역 상점에서 검증할 원가 또는 현장 가설로 옮긴다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "seoha-moon",
@@ -85,7 +101,11 @@
       "지역 기록",
       "독자 참여 출판"
     ],
-    "editorialQuestion": "다음 인터뷰 질문이나 원고 편집 결정으로 연결한다."
+    "editorialQuestion": "다음 인터뷰 질문이나 원고 편집 결정으로 연결한다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "dahyun-jung",
@@ -103,7 +123,11 @@
       "성인교육 연구",
       "평가 도구"
     ],
-    "editorialQuestion": "다음 수업에서 쓸 과제와 평가 지표로 바꾼다."
+    "editorialQuestion": "다음 수업에서 쓸 과제와 평가 지표로 바꾼다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "haneul-baek",
@@ -121,7 +145,11 @@
       "재료 실험",
       "문화시설 사례"
     ],
-    "editorialQuestion": "실물 견본이나 접근성 테스트의 관찰점을 제안한다."
+    "editorialQuestion": "실물 견본이나 접근성 테스트의 관찰점을 제안한다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "eden-choi",
@@ -139,7 +167,11 @@
       "DB 릴리스",
       "데이터 수명주기"
     ],
-    "editorialQuestion": "새 기능의 실제 검증 사례와 평가 단위를 적는다."
+    "editorialQuestion": "새 기능의 실제 검증 사례와 평가 단위를 적는다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "yeonwoo-oh",
@@ -157,7 +189,11 @@
       "조사 설계",
       "공공 보건 데이터"
     ],
-    "editorialQuestion": "자료의 모집단과 현장 조사에서 확인할 점을 밝힌다."
+    "editorialQuestion": "자료의 모집단과 현장 조사에서 확인할 점을 밝힌다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "jiho-yoon",
@@ -175,7 +211,11 @@
       "중소기업 결제 동향",
       "공개 실무 사례"
     ],
-    "editorialQuestion": "월별 경영 보고서의 지표와 증빙으로 옮긴다."
+    "editorialQuestion": "월별 경영 보고서의 지표와 증빙으로 옮긴다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "onseok-kim",
@@ -193,7 +233,11 @@
       "고령층 이용 조사",
       "세대연결 프로그램"
     ],
-    "editorialQuestion": "다음 교실의 실습 과제나 멘토 질문으로 연결한다."
+    "editorialQuestion": "다음 교실의 실습 과제나 멘토 질문으로 연결한다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "haram-lim",
@@ -211,7 +255,11 @@
       "통행량 자료",
       "시각화 사례"
     ],
-    "editorialQuestion": "채용 담당자에게 보여줄 코드·차트·검증 절차를 적는다."
+    "editorialQuestion": "채용 담당자에게 보여줄 코드·차트·검증 절차를 적는다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "boo-yun-cho",
@@ -229,7 +277,13 @@
       "관광 수요",
       "서비스 운영 실증연구"
     ],
-    "editorialQuestion": "공개된 연구 활동에 연결해 비교 지역·시기·변수를 제안한다."
+    "editorialQuestion": "공개된 연구 활동에 연결해 비교 지역·시기·변수를 제안한다.",
+    "profileEdition": "global",
+    "profileLanguages": [
+      "ko",
+      "en",
+      "zh"
+    ]
   },
   {
     "profileId": "myungjoo-song",
@@ -247,12 +301,16 @@
       "투자 연계 프로그램",
       "선발과 후속지원"
     ],
-    "editorialQuestion": "멘토 개인의 영업보다 지원기관의 선발·운영 판단에 연결한다."
+    "editorialQuestion": "멘토 개인의 영업보다 지원기관의 선발·운영 판단에 연결한다.",
+    "profileEdition": "korean",
+    "profileLanguages": [
+      "ko"
+    ]
   },
   {
     "profileId": "harry-kang",
     "slug": "harry",
-    "name": "Harry KANG",
+    "name": "Harry (BS) KANG",
     "profilePath": "expert/harry/index.html",
     "language": "en",
     "beat": "Cross-border startup partnership opportunities for Korean, US and Chinese ecosystems",
@@ -269,6 +327,17 @@
       "China/Hong Kong official innovation agencies and Mandarin original sources",
       "UNIDO and Asian innovation institutions"
     ],
-    "editorialQuestion": "What concrete founder-to-partner match, evidence or pilot-readiness step follows? Write all headlines, summaries, trends, source titles and sections in English. Distinguish public program facts from proposed actions; never imply Harry personally participated."
+    "editorialQuestion": "What concrete founder-to-partner match, evidence or pilot-readiness step follows? Write all headlines, summaries, trends, source titles and sections in English. Distinguish public program facts from proposed actions; never imply Harry personally participated. Supply Korean and Simplified Chinese translations of the same English edition in translations.ko and translations.zh; preserve facts, URLs, dates, and order.",
+    "languages": [
+      "en",
+      "ko",
+      "zh"
+    ],
+    "profileEdition": "global",
+    "profileLanguages": [
+      "en",
+      "ko",
+      "zh"
+    ]
   }
 ]

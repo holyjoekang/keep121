@@ -1,3 +1,4 @@
+import {localizedTrends,t} from './localization.js?v=2';
 const dayPattern = /^\d{4}-\d{2}-\d{2}$/;
 export const firstTrendDay = '2026-12-07';
 
@@ -19,14 +20,14 @@ export async function readTrends(day, owner) {
   const edition = await response.json();
   const items = edition.trends;
   if (edition.date !== day || edition.profileId !== owner.person || edition.slug !== owner.slug ||
-      edition.name !== owner.owner || !Array.isArray(items) || items.length !== 10 ||
+      (edition.name !== owner.owner && !(owner.person==='harry-kang'&&edition.name==='Harry KANG'&&owner.owner==='Harry (BS) KANG')) || !Array.isArray(items) || items.length !== 10 ||
       !items.every(item => validItem(item, day)) || new Set(items.map(item => item.title)).size !== 10 ||
       new Set(items.map(item => item.url)).size !== 10) throw Error('Trend edition mismatch');
-  return items;
+  return localizedTrends(edition,items);
 }
 
 export function sourceLabel(published, edition) {
   const days = (Date.parse(edition + 'T00:00:00Z') - Date.parse(published + 'T00:00:00Z')) / 86400000;
-  const label = days <= 1 ? '최근 공개' : days <= 6 ? '지난 7일 공개' : '배경 자료';
+  const label = days <= 1 ? t('최근 공개','Recent','近期发布') : days <= 6 ? t('지난 7일 공개','Past week','过去7天') : t('배경 자료','Background','背景资料');
   return label + ' · ' + published;
 }
