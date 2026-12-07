@@ -108,10 +108,17 @@ async function run() {
           assert(orbitBox.x>=0 && orbitBox.x+orbitBox.width<=width+1);
           assert(await heroCard.locator('.orbit-career strong').textContent());
           await page.emulateMedia({reducedMotion:'reduce'});
-          assert(await orbit.locator('.orbit-play').isDisabled());
+          await page.waitForFunction(()=>document.querySelector('.orbit-play')?.disabled);
           await orbit.locator('.orbit-nav').last().click();
           assert.equal(await orbit.getAttribute('data-active'),'mentor');
           await page.emulateMedia({reducedMotion:'no-preference'});
+          await page.waitForFunction(()=>!document.querySelector('.orbit-play')?.disabled);
+          if(width===1440){
+            await orbit.locator('.orbit-play').click();
+            await page.mouse.move(0,0);
+            await page.waitForFunction(()=>document.querySelector('.profile-orbit')?.dataset.active==='executive',{},{timeout:8000});
+            await orbit.locator('.orbit-play').click();
+          }
           console.log(width+'px: 12 Three.js profiles, manual rotation, image, career, motion preference passed');
 
           assert.deepEqual(await page.locator('#showcase .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['mjsong/','bycho/','harry/']);
