@@ -44,6 +44,8 @@ async function run() {
     const page = await browser.newPage();
     await page.route('**/*', async route => {
       const url = new URL(route.request().url());
+      // Deterministic fixture only for thumbnail layout/interaction; source photos are remote.
+      if (url.hostname === 'images.pexels.com') return route.fulfill({status:200,contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240"><rect width="360" height="240" fill="#45627e"/></svg>'});
       if (url.origin !== new URL(base).origin) return route.abort();
       if (!process.env.QA_FROM_DISK) return route.continue();
       const file = path.join(root, decodeURIComponent(url.pathname), url.pathname.endsWith('/') ? 'index.html' : '');
@@ -194,6 +196,25 @@ async function run() {
         assert.deepEqual(await page.locator('#interests [data-activity] h3').allTextContents(),activityLabels[lang]);
         assert.equal(await page.locator('nav a[href="#interests"]').count(),1);
         await layout(page,'Harry '+lang+' personal activities');
+        const photos=page.locator('.harry-photo-open');
+        assert.equal(await photos.count(),17);
+        assert.equal(new Set(await photos.evaluateAll(nodes=>nodes.map(a=>a.href))).size,17);
+        const first=photos.first();
+        await first.scrollIntoViewIfNeeded();
+        await page.waitForFunction(()=>document.querySelector('.harry-photo-open img')?.naturalWidth>0);
+        await first.click();
+        const lightbox=page.locator('#harry-lightbox');
+        assert(await lightbox.isVisible());
+        assert.equal(await lightbox.locator('[data-position]').textContent(),'1 / 17');
+        assert.equal(await lightbox.locator('[data-source]').getAttribute('href'),await first.getAttribute('href'));
+        await lightbox.locator('[data-next]').click();
+        assert.equal(await lightbox.locator('[data-position]').textContent(),'2 / 17');
+        await page.keyboard.press('ArrowLeft');
+        assert.equal(await lightbox.locator('[data-position]').textContent(),'1 / 17');
+        await layout(page,'Harry '+lang+' photo lightbox');
+        await page.keyboard.press('Escape');
+        assert(!(await lightbox.isVisible()));
+        assert(await first.evaluate(e=>document.activeElement===e));
       }
       await checkActivities('en');
       for(const lang of ['ko','zh']){
