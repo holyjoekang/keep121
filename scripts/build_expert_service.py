@@ -8,6 +8,7 @@ import re
 import shutil
 import sys
 from PIL import Image, ImageDraw, ImageFont
+from sync_expert_share import sync as sync_share_metadata
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'keephome'
@@ -34,6 +35,7 @@ if '--refresh-copy' in sys.argv:
 if 'class="profile-stage"' not in (SOURCE / 'index.html').read_text(encoding='utf-8'):
     if (DEST / 'landing.html').exists():
         refresh_service_copy()
+        sync_share_metadata()
         print('Legacy source has migrated; preserving the existing KeepExpert build.')
         raise SystemExit(0)
     raise SystemExit('Build requires the pre-migration professional collection source.')
@@ -169,4 +171,5 @@ draw.text((100,518), 'keep121.co.kr/expert/', font=font(23), fill='#9bb1c3')
 img.save(DEST / 'assets' / 'share-expert-20261206.jpg', quality=94, optimize=True)
 (DEST / 'assets' / 'share-20261206.jpg').unlink(missing_ok=True)
 refresh_service_copy()
+sync_share_metadata()
 print(f'KeepExpert built at {DEST}; 12 templates and personal profile records preserved.')

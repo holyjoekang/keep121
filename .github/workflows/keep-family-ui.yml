@@ -18,6 +18,7 @@ jobs:
         with:
           node-version: 22
       - run: python3 scripts/qa_personal_briefs.py
+      - run: python3 scripts/sync_expert_share.py --check
       - name: Install browser test support
         run: npm install --prefix "$RUNNER_TEMP/keep-ui" --no-save playwright@1.56.1
       - name: Check pages and menus at three widths
