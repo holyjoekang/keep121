@@ -495,6 +495,8 @@ def write_assets():
 
 
 if __name__ == '__main__':
+    if 'data-kx-v3' in (EX / 'landing.html').read_text(encoding='utf-8'):
+        sys.exit('Landing was redesigned by scripts/redesign_expert_menu.py; run that script instead.')
     if '--no-capture' not in sys.argv:
         capture()
     write_data()

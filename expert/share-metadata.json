@@ -416,5 +416,25 @@
     "type": "website",
     "width": 400,
     "height": 400
+  },
+  "network.html": {
+    "title": "전문가 네트워크 · 확장 계획 | KeepExpert",
+    "description": "전문가 홈페이지에서 시작해 전문 분야 탐색, 전문가 교류, 강의·자문·프로젝트 협업으로 넓혀 갈 KeepExpert의 확장 계획입니다.",
+    "lang": "ko",
+    "image": "assets/share-icon-v2.png",
+    "alt": "KeepExpert",
+    "type": "website",
+    "width": 400,
+    "height": 400
+  },
+  "about.html": {
+    "title": "회사 소개 | KeepExpert",
+    "description": "KeepExpert는 Keep121이 만드는 전문가 홈페이지 서비스입니다. 서비스 소개, 운영사와 대표, 문의 방법을 안내합니다.",
+    "lang": "ko",
+    "image": "assets/share-icon-v2.png",
+    "alt": "KeepExpert",
+    "type": "website",
+    "width": 400,
+    "height": 400
   }
 }
