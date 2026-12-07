@@ -1,0 +1,12 @@
+    submit: m => { const s = m.submit; if (!s) return ''; return `<div class="mw-facts reveal">${s.facts.map(([v, l]) => `<div><b>${E(v)}</b><span>${E(l)}</span></div>`).join('')}</div>
+<ol class="mw-versions">${s.versions.map((v, i) => `<li class="reveal${d(i)}${v.done ? ' on' : ''}"><span class="v">${E(v.v)}</span><time>${E(v.date)}</time><b>${E(v.title)}</b><p>${E(v.text)}</p></li>`).join('')}</ol>
+<p class="fine mw-note reveal">${E(s.note)}</p>`; },
+    mvp: m => { const v = m.mvp; if (!v) return ''; return `<div class="mw-docs">${v.docs.map((x, i) => `<article class="reveal${d(i)}"><div class="mw-dh"><span class="ic"><svg class="icon"><use href="#${E(x.icon)}"/></svg></span><div><em>${String(i + 1).padStart(2, '0')} · ${E(x.k)}</em><b>${E(x.title)}</b></div></div><ul>${x.items.map(t => `<li>${E(t)}</li>`).join('')}</ul><p class="src">${E(x.src)}</p></article>`).join('')}</div>
+<h3 class="sub-title reveal">유저플로우</h3><div class="mw-flows">${v.flows.map(([who, steps]) => `<div class="mw-flow reveal"><span class="who">${E(who)}</span><ol>${steps.map(t => `<li>${E(t)}</li>`).join('')}</ol></div>`).join('')}</div>
+<div class="mw-shot split top mt-l"><figure class="reveal"><img src="${E(v.image.src)}" alt="${E(v.image.alt)}" loading="lazy" width="1100" height="1176"><figcaption>${E(v.image.caption)}</figcaption></figure>
+<div class="reveal d1"><h3 class="sub-title" style="margin-top:0">MVP 개발 과정</h3><ol class="modoo-log mw-tl">${v.timeline.map(([t, b, p]) => `<li><time>${E(t)}</time><span class="lbl goal">MVP</span><div><b>${E(b)}</b><p>${E(p)}</p></div></li>`).join('')}</ol>
+<div class="notice mt-s"><svg class="icon"><use href="#i-flag"/></svg><span>${E(v.next)}. <a href="guide/">Guide 공개 체험</a></span></div></div></div>`; },
+    expansionLead: m => E(m.expansion?.lead),
+    expansion: m => { const x = m.expansion; if (!x) return ''; return `<div class="mw-sites">${x.sites.map((s, i) => `<a class="mw-site reveal${d(i)}${i ? '' : ' core'}" href="${E(s.url)}"${/^https?:/.test(s.url) ? ' target="_blank" rel="noopener"' : ''}><span class="tag">${E(s.tag)}</span><b>${E(s.name)}</b><p>${E(s.text)}</p><span class="mw-spec">${E(s.spec)}</span><span class="go">열기 →</span></a>`).join('')}</div>
+<div class="mw-common">${x.common.map(([t, p], i) => `<div class="notice reveal${d(i)}"><svg class="icon"><use href="#i-check"/></svg><span><b>${E(t)}</b> · ${E(p)}</span></div>`).join('')}</div>
+<p class="sp-back reveal"><a class="btn btn-primary" href="related.html">관련 사이트 전체 보기</a></p>`; },
