@@ -187,6 +187,15 @@ async function run() {
       await visit(page,'/expert/harry/');
       assert.equal(await page.locator('html').getAttribute('lang'),'en');
       assert.equal(await page.locator('h1').textContent(),harry.name);
+      const activityKeys=['swimming','bass','theatre','boardgames'];
+      const activityLabels={en:['Competitive swimming','Bass guitar & live performances','Theatre','Board games & international exchange'],ko:['수영 선수','밴드 · 베이스 기타','연극 활동','보드게임과 국제 교류'],zh:['竞技游泳','贝斯演奏与现场演出','戏剧活动','桌游与国际交流']};
+      async function checkActivities(lang){
+        assert.deepEqual(await page.locator('#interests [data-activity]').evaluateAll(nodes=>nodes.map(n=>n.dataset.activity)),activityKeys);
+        assert.deepEqual(await page.locator('#interests [data-activity] h3').allTextContents(),activityLabels[lang]);
+        assert.equal(await page.locator('nav a[href="#interests"]').count(),1);
+        await layout(page,'Harry '+lang+' personal activities');
+      }
+      await checkActivities('en');
       for(const lang of ['ko','zh']){
         await page.locator('.harry-language a[data-lang="'+lang+'"]').click();
         assert.equal(await page.locator('html').getAttribute('lang'),lang);
@@ -195,6 +204,7 @@ async function run() {
         await page.waitForFunction(s=>document.querySelector('[data-signal]')?.textContent===s,translated.summary.signal);
         assert.equal(await page.locator('#expertise h2').textContent(),translated.anchor);
         await layout(page,'Harry '+lang+' profile');
+        await checkActivities(lang);
         await page.locator('.daily-index summary').click();
         assert.equal(await page.locator('.daily-index li a').count(),10);
         const title=await page.locator('.daily-index li a').last().textContent();
