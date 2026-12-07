@@ -19,7 +19,7 @@
     "anchorHref": "#expertise",
     "headline": "From overseas program signals to evidence-backed founder matching",
     "summary": {
-      "signal": "New sector recruitment and specialist accelerators sharpen partner targeting.",
+      "signal": "Sector recruitment and specialist accelerators sharpen partner targeting.",
       "action": "Rank three candidate matches by evidence, eligibility and pilot readiness."
     },
     "sourceIds": [
@@ -443,7 +443,7 @@
   "checks": {
     "englishWordCount": 1661,
     "summaryChars": {
-      "en": 151,
+      "en": 147,
       "ko": 80,
       "zh": 50
     },
