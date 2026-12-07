@@ -23,6 +23,8 @@ editors = read(ROOT / "brief/editors.json")
 registry = {editor["profileId"]: editor for editor in editors}
 assert len(registry) == len(editors) == 15
 assert len({editor["beat"] for editor in editors}) == 15
+assert {e["profileId"] for e in editors if e.get("profileEdition") == "global"} == {"boo-yun-cho", "harry-kang"}
+assert all(e.get("profileEdition") == "korean" and e.get("profileLanguages") == ["ko"] for e in editors if e["profileId"] not in {"boo-yun-cho", "harry-kang"})
 trend_dir = ROOT / "brief/trends" / latest["date"]
 assert {f.stem for f in trend_dir.glob("*.json")} == set(registry), "missing or extra personal trend file"
 all_lists = set()
