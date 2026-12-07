@@ -23,7 +23,7 @@ m = json.loads(rd("data/modoo.json"))
 m["updated"] = UPDATED
 
 m["submit"] = {
-    "facts": [["12/1", "1라운드 사업계획서 제출"], ["8+3", "본문 8쪽 이내 · 붙임 3쪽"], ["2회", "필수 책임멘토링 완료"], ["12/2~10", "2라운드 진출 평가"]],
+    "facts": [["12/1", "사업계획서 · 활동보고서 제출"], ["8+3", "본문 8쪽 이내 · 붙임 3쪽"], ["3회", "책임멘토링 완료 (필수 2회 + 선택 1회)"], ["12/2~10", "2라운드 진출 평가"]],
     "versions": [
         {"v": "v2.0", "date": "10/29", "title": "PSST 28쪽", "text": "합격 사업계획서 구조를 분석한 PSST 작성 프롬프트로 v1.1을 다시 짜고, 멘토링 1회차에서 함께 검토."},
         {"v": "v2.1", "date": "11/12", "title": "시장 규모 · 손익", "text": "멘토 피드백대로 SOM을 3년 3%·5년 5% 기준으로 재산정하고 TAM·SAM·손익표를 사이트 데이터와 일치시킴."},
@@ -37,7 +37,7 @@ m["submit"] = {
 
 m["now"] = [
     {"title": "2라운드 진출 평가 · 12/2~12/10", "facts": [["상태", "평가 진행 중"], ["선정", "전국 1,000명"]],
-     "text": "제출한 사업계획서와 멘토 일지·관찰보고서로 평가합니다. 결과가 나오면 이 페이지에 바로 반영합니다."},
+     "text": "제출한 사업계획서·활동보고서와 멘토 일지·관찰보고서로 평가합니다. 결과가 나오면 이 페이지에 바로 반영합니다."},
     {"title": "실기기 시험 · 12월", "facts": [["대상", "갤럭시 · 아이폰 · 태그 A/B"], ["근거", "MVP 반대 검토 조건"]],
      "text": "카톡 안에서 연 링크로 위치 권한이 제대로 동작하는지, 갤럭시 SmartTag3와 샤오미 태그가 현장에서 어디까지 쓸모 있는지 직접 잽니다."},
     {"title": "파일럿 준비 · 교회·아카데미", "facts": [["1순위 고객", "교회·아카데미"], ["시점", "2027년 2분기"]],
@@ -48,17 +48,20 @@ m["now"] = [
 
 for r in m["schedule"]:
     if r["when"].startswith("12/1("):
-        r.update(status="done", label="제출 완료", task="1라운드 사업계획서 제출 (본문 8쪽 · 붙임 3쪽)")
+        r.update(status="done", label="제출 완료", task="창업활동보고서(증빙 포함) + 사업계획서(본문 8쪽 · 붙임 3쪽) 제출")
     elif r["when"].startswith("12/2~"):
         r.update(status="due", label="평가 진행 중", key=True)
     elif r["when"].startswith("10/20~11/30"):
-        r.update(status="done", label="필수 2회 완료")
+        r.update(status="done", label="3회 완료")
 if not any(r["when"].startswith("12월 실기기") for r in m["schedule"]):
     m["schedule"].append({"when": "12월 실기기 시험", "task": "카톡 링크 위치 권한 · 태그 A/B 실측", "note": "갤럭시 · 아이폰, 2라운드 준비", "status": "plan"})
 
 mt = m["mentoring"][1]
 mt["date"] = "11/7"
 mt["result"] = "첫 고객을 여행사에서 교회·아카데미로 바꿈. 멘토 의견: 여행업은 안전에 추가 비용을 내기 어렵다. 매출은 목표·보수 두 시나리오로 제시."
+m3 = m["mentoring"][2]
+m3["date"] = "11/28"
+m3.setdefault("result", "")
 for s in m["planSteps"]:
     s["status"] = "done"
 
@@ -128,7 +131,8 @@ m["expansion"] = {
 new_log = [
     {"date": "2026-12-07", "kind": "확장", "title": "관련 사이트 공통 UI 적용", "text": "Keep121 본사이트와 KeepTrip·KeepMentor에 같은 글꼴, 반응형 메뉴, 화면 폭별 자동 점검을 적용."},
     {"date": "2026-12-04", "kind": "확장", "title": "Keep Family CI 통합", "text": "아치 마크·워드마크 원본을 하나로 정리하고 서비스별 내부 기호(Trip 핀, Mentor 플러스, Guide 체크 등)를 정함."},
-    {"date": "2026-12-01", "kind": "제출", "title": "1라운드 사업계획서 제출", "text": "본문 8쪽 이내 · 붙임 3쪽. 2라운드 진출 평가(12/2~12/10) 진행 중."},
+    {"date": "2026-12-01", "kind": "제출", "title": "사업계획서 · 활동보고서 제출", "text": "사업계획서(본문 8쪽 이내 · 붙임 3쪽)와 창업활동보고서(증빙 포함)를 플랫폼에 제출. 2라운드 진출 평가(12/2~12/10) 진행 중."},
+    {"date": "2026-11-28", "kind": "멘토링", "title": "멘토링 3회차 완료", "text": "선택 회차인 3회차까지 마쳐 책임멘토링 3회 완료."},
     {"date": "2026-11-29", "kind": "사업계획서", "title": "본문 8쪽 · 붙임 3쪽 최종본", "text": "운영기관 기준(A4, 맑은 고딕 12pt, 표 10pt, 줄간격 160%, 문항별 1,000자 이상)에 맞춰 압축하고 Word 기준으로 쪽수 확인."},
     {"date": "2026-11-28", "kind": "사업계획서", "title": "1R 새 양식으로 재작성", "text": "표지·과제명·Q1~Q4 순서로 개조식 재작성, 도식 15종 새로 제작."},
     {"date": "2026-11-28", "kind": "MVP", "title": "MVP v3 브랜드 디자인", "text": "Keep121 로고·브랜드 토큰을 적용한 상용 앱 화면으로 다시 만들고 사업계획서 붙임 그림으로 넣음."},
@@ -152,9 +156,9 @@ h = re.sub(r'^<aside class="notice"[^\n]*?</aside>',
            '<aside class="notice" style="margin:24px auto;padding:18px;max-width:1120px;position:relative;z-index:2"><span><b>진행 기록</b> · 모두의 창업 2기 참여 과정을 날짜순으로 남기는 페이지입니다. 현재 제품 방향은 참가자 설치 없는 직접 점호·출발 보류·확인 기록입니다. <a href="product.html">최신 제품 안내</a> · <a href="related.html">관련 사이트</a></span></aside>', h, count=1)
 h = h.replace('<span class="eyebrow">모두의 창업 2기 · Round 1</span>', '<span class="eyebrow">모두의 창업 2기 · Round 1 → Round 2</span>')
 h = re.sub(r"<h1>1라운드를 통과했습니다\.<br>12월 1일까지의 기록\.</h1>\s*<p>.*?</p>",
-           "<h1>1라운드 사업계획서를 제출했습니다.<br>이제 2라운드를 준비합니다.</h1>\n        <p>Keep121은 모두의 창업 2기 1라운드에서 씨엔티테크와 책임멘토링, 창업활동자금, AI 솔루션 지원을 받았고 12월 1일 사업계획서를 제출했습니다. 그동안 사업계획서를 v2.0에서 v3.1을 거쳐 새 양식 8쪽판까지 고쳤고, 참가자 설치 없는 점호 MVP를 PRD·기능명세·유저플로우·와이어프레임 순서로 설계해 만들었으며, 관련 사이트 7개로 서비스를 넓혔습니다.</p>", h, count=1, flags=re.S)
+           "<h1>1라운드 제출을 마쳤습니다.<br>이제 2라운드를 준비합니다.</h1>\n        <p>Keep121은 모두의 창업 2기 1라운드에서 씨엔티테크와 책임멘토링, 창업활동자금, AI 솔루션 지원을 받았고 12월 1일 사업계획서와 창업활동보고서를 제출했습니다. 그동안 사업계획서를 v2.0에서 v3.1을 거쳐 새 양식 8쪽판까지 고쳤고, 참가자 설치 없는 점호 MVP를 PRD·기능명세·유저플로우·와이어프레임 순서로 설계해 만들었으며, 관련 사이트 7개로 서비스를 넓혔습니다.</p>", h, count=1, flags=re.S)
 h = re.sub(r'<div class="page-facts">.*?</div>\s*</div>\s*</div>\s*</section>',
-           '<div class="page-facts"><div><b>12/1</b><span>1라운드 사업계획서 제출</span></div><div><b>v3.1</b><span>사업계획서 고도화 6단계</span></div><div><b>MVP</b><span>PRD → 화면 v3</span></div><div><b>7<small>개</small></b><span>관련 사이트 확장</span></div></div>\n    </div>\n  </div>\n</section>', h, count=1, flags=re.S)
+           '<div class="page-facts"><div><b>12/1</b><span>사업계획서 · 활동보고서 제출</span></div><div><b>v3.1</b><span>사업계획서 고도화 6단계</span></div><div><b>MVP</b><span>PRD → 화면 v3</span></div><div><b>7<small>개</small></b><span>관련 사이트 확장</span></div></div>\n    </div>\n  </div>\n</section>', h, count=1, flags=re.S)
 if 'href="#submit"' not in h:
     h = h.replace('<a href="#now">지금 할 일</a>', '<a href="#submit">제출 현황</a>\n      <a href="#now">지금 할 일</a>\n      <a href="#mvp">MVP 개발</a>\n      <a href="#expansion">관련 사이트</a>', 1)
 h = h.replace("<h2>지금 챙길 것.</h2>\n      <p>마감이 가까운 순서입니다.</p>", "<h2>2라운드를 위해 지금 챙길 것.</h2>\n      <p>평가 결과를 기다리는 동안 실증 준비를 이어 갑니다.</p>")
@@ -202,7 +206,7 @@ if 'id="submit"' not in h:
 if 'id="mvp"' not in h:
     h = h.replace("<!-- ============ SCHEDULE ============ -->", MVP + "<!-- ============ SCHEDULE ============ -->", 1)
 h = h.replace('<span class="eyebrow">Business Plan · 11.30 작성 · 12.1 13:00 제출</span>', '<span class="eyebrow">Business Plan · 12.1 제출 완료</span>')
-h = h.replace('<h2>11월 말까지 사업계획서와<br><span class="hl">활동보고서를 씁니다.</span></h2>', '<h2>사업계획서 작성 단계를<br><span class="hl">모두 마쳤습니다.</span></h2>')
+h = h.replace('<h2>11월 말까지 사업계획서와<br><span class="hl">활동보고서를 씁니다.</span></h2>', '<h2>사업계획서와 활동보고서를<br><span class="hl">12월 1일 제출했습니다.</span></h2>')
 wr(P, h)
 print(f"  {P}")
 
