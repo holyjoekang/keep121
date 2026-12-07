@@ -38,6 +38,35 @@ async function menus(page, route) {
   }
 }
 
+
+/** Regression guard: opening successfully is not enough; mobile navigation must be compact. */
+async function compactMenu(page, route) {
+  const toggle = page.locator('header button:is(.menu-toggle,.menu,.menu-button)[aria-controls],header button[aria-controls="menuPanel"]').first();
+  if (!(await toggle.count()) || !(await toggle.isVisible())) return;
+  const id = await toggle.getAttribute('aria-controls');
+  const panel = page.locator('[id="' + id + '"]');
+  if (!(await panel.count())) return;
+  assert.equal(await toggle.getAttribute('aria-expanded'),'false',route+' initial state');
+  assert(!(await panel.isVisible()),route+' menu initially hidden');
+  await toggle.click();
+  assert.equal(await toggle.getAttribute('aria-expanded'),'true',route+' open state');
+  const m = await panel.evaluate(el => {
+    const r=el.getBoundingClientRect(), s=getComputedStyle(el);
+    const links=[...el.querySelectorAll(':scope > a')].map(a=>{const b=a.getBoundingClientRect();return {w:b.width,h:b.height,x:b.x,display:getComputedStyle(a).display};});
+    return {height:r.height,x:r.x,right:r.right,width:innerWidth,vh:innerHeight,columns:s.gridTemplateColumns,display:s.display,links};
+  });
+  assert(m.height<=Math.min(300,m.vh*.45)+2,route+' excessive menu height '+JSON.stringify(m));
+  assert(m.x>=-1 && m.right<=m.width+1,route+' menu overflows');
+  assert.equal(m.display,'grid',route+' menu must use compact grid');
+  assert.equal(m.columns.trim().split(/\s+/).length,2,route+' two columns required');
+  assert(m.links.length>0 && m.links.every(a=>a.display!=='none'&&a.w>=43&&a.h>=43),route+' hidden or undersized menu links');
+  if(m.links.length===8 && m.vh>=600) assert(m.height<=210,route+' eight links should fit in four compact rows');
+  await toggle.click();
+  assert.equal(await toggle.getAttribute('aria-expanded'),'false',route+' close state');
+  assert(!(await panel.isVisible()),route+' menu closed');
+  console.log(route+' compact menu '+Math.round(m.height)+'px / '+m.width+'px viewport');
+}
+
 async function run() {
   const browser = await chromium.launch(process.env.QA_CHROME ? {executablePath:process.env.QA_CHROME} : {channel:'chrome'});
   try {
@@ -126,6 +155,7 @@ async function run() {
           assert((await logo.locator('svg').first().boundingBox()).width >= 24);
         }
         await layout(page,route);
+        if (width !== 1440) await compactMenu(page,route);
         if (width === 1440) await menus(page,route);
       }
       for (const p of [...latest.profiles,...latest.showcases]) {
@@ -138,6 +168,7 @@ async function run() {
         assert((await page.locator(p.anchorHref).textContent()).includes(p.anchor), route + ' activity match');
         assert.equal(await card.locator('[data-signal]').textContent(),p.summary.signal);
         await layout(page,route);
+        if (width !== 1440) await compactMenu(page,route);
         if(p.language==='en') {
           assert.equal(await page.locator('html').getAttribute('lang'),'en');
           const image=page.locator('.harry-photo img');
@@ -182,6 +213,7 @@ async function run() {
         assert.equal(await page.locator('.global-language [aria-current="page"]').getAttribute('data-lang'),lang);
         assert.equal(await page.locator('#publications a[href="publications.html"]').count(),1);
         await layout(page,'Professor Cho '+lang+' profile');
+        if (width !== 1440) await compactMenu(page,'Professor Cho '+lang);
         await page.locator('.global-language a[data-lang="ko"]').click();
         assert.equal(await page.locator('html').getAttribute('lang'),'ko');
       }
@@ -225,6 +257,7 @@ async function run() {
         await page.waitForFunction(s=>document.querySelector('[data-signal]')?.textContent===s,translated.summary.signal);
         assert.equal(await page.locator('#expertise h2').textContent(),translated.anchor);
         await layout(page,'Harry '+lang+' profile');
+        if (width !== 1440) await compactMenu(page,'Harry '+lang);
         await checkActivities(lang);
         await page.locator('.daily-index summary').click();
         assert.equal(await page.locator('.daily-index li a').count(),10);
@@ -245,6 +278,13 @@ async function run() {
         assert.equal(await page.locator('html').getAttribute('lang'),'en');
       }
       console.log(width + 'px: all 15 personal summary/reader pairs and Harry EN/KO/ZH switches passed');
+    }
+    for (const viewport of [{width:320,height:600},{width:390,height:400}]) {
+      await page.setViewportSize(viewport);
+      for (const route of ['/expert/harry/','/expert/harry/ko.html','/expert/harry/zh.html']) {
+        await visit(page,route);
+        await compactMenu(page,route);
+      }
     }
     await visit(page,'/expert/brief/?profile=academic&from=bycho&date='+latest.date);
     await page.waitForURL('**/bycho/brief.html?date=*');
