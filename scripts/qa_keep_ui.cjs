@@ -82,7 +82,7 @@ async function run() {
       const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml'};
       return route.fulfill({path:file,contentType:types[path.extname(file)] || 'application/octet-stream'});
     });
-    const shared = ['/expert/', '/expert/brief/', '/expert/demos/', '/expert/templates.html', '/home/', '/signal/'];
+    const shared = ['/expert/', '/expert/showcase.html', '/expert/network.html', '/expert/start.html', '/expert/brief/', '/expert/demos/', '/expert/templates.html', '/home/', '/signal/'];
     const family = ['/news/', '/trend/', '/guide/'];
     const changed = process.argv.slice(2).filter(f => /\.html$/.test(f) && !/^(content\/|brand\/)|\/landing\.html$/.test(f)).map(f => '/' + f.replace(/index\.html$/, ''));
     for (const width of [390,768,1440]) {
@@ -90,7 +90,8 @@ async function run() {
       for (const route of new Set([...shared, ...family, ...changed])) {
         await visit(page,route);
         if (route === '/expert/') {
-          await page.locator('#network a[href="brief/"]').waitFor();
+          await page.locator('#explore .kx-explore-card').first().waitFor();
+          assert.deepEqual(await page.locator('#explore .kx-explore-card').evaluateAll(n=>n.map(a=>a.getAttribute('href'))),['/expert/demos/','/expert/showcase.html','/expert/network.html','/expert/start.html']);
           const orbit = page.locator('.profile-orbit[data-orbit-ready="true"]');
           await orbit.waitFor();
           assert.equal(await orbit.locator('.orbit-card').count(),12);
@@ -121,9 +122,6 @@ async function run() {
           }
           console.log(width+'px: 12 Three.js profiles, manual rotation, image, career, motion preference passed');
 
-          assert.deepEqual(await page.locator('#showcase .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['mjsong/','bycho/','harry/']);
-          assert.deepEqual(await page.locator('[data-profile-type="global"] .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['bycho/','harry/']);
-          assert.equal(await page.locator('[name="profileEdition"]').inputValue(),'한국어 프로필 (기본)');
           const toggle = page.locator('.menu-toggle');
           if (await toggle.isVisible()) {
             await toggle.click();
@@ -131,6 +129,22 @@ async function run() {
             await page.keyboard.press('Escape');
             assert.equal(await toggle.getAttribute('aria-expanded'),'false');
           }
+        }
+        if (route === '/expert/showcase.html') {
+          await page.locator('#showcase .study').first().waitFor();
+          assert.deepEqual(await page.locator('#showcase .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['/expert/mjsong/','/expert/bycho/','/expert/harry/']);
+          assert.deepEqual(await page.locator('[data-profile-type="global"] .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['/expert/bycho/','/expert/harry/']);
+          await page.locator('.kx-tabs button').nth(1).click();
+          assert((await page.locator('.kx-laptop-screen').getAttribute('href')).includes('executive'));
+        }
+        if (route === '/expert/network.html') {
+          await page.locator('#network a[href="/expert/brief/"]').waitFor();
+          await page.locator('#connect .kx-connect-card').nth(2).waitFor();
+          assert.equal(await page.locator('#connect .kx-connect-card').count(),3);
+        }
+        if (route === '/expert/start.html') {
+          await page.locator('#briefForm').waitFor();
+          assert.equal(await page.locator('[name="profileEdition"]').inputValue(),'한국어 프로필 (기본)');
         }
         if (route === '/signal/') {
           await page.locator('#cards [data-view]').first().waitFor();

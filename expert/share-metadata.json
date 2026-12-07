@@ -1,420 +1,482 @@
 {
   "index.html": {
     "title": "KeepExpert | 전문가 홈페이지 · 디지털 이력서",
-    "description": "경력·논문·대표 실적을 담은 나만의 전문가 홈페이지. 한국어 프로필과 글로벌 프로필, 개인 맞춤 Daily Brief를 만나보세요.",
+    "description": "경력·논문·대표 실적을 담은 전문가 홈페이지. 12가지 디자인, 한국어·글로벌 프로필, 개인 맞춤 Daily Brief.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "assets/share-expert-card.jpg",
+    "alt": "KeepExpert 전문가 홈페이지",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/index.html": {
     "title": "12가지 전문가 디자인 | KeepExpert",
     "description": "교수, 창업가, 기술 전문가 등 12가지 직업별 가상 프로필과 디자인을 체험하세요.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "assets/share-expert-card.jpg",
+    "alt": "KeepExpert 전문가 홈페이지",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "templates.html": {
     "title": "템플릿 스튜디오 | KeepExpert",
     "description": "전문가 디지털 이력서의 디자인과 소개 내용을 직접 편집하고 미리 확인하세요.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "assets/share-expert-card.jpg",
+    "alt": "KeepExpert 전문가 홈페이지",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "brief/index.html": {
     "title": "개인 맞춤 Daily Brief | KeepExpert",
     "description": "개인별 연구·직무·프로젝트를 기반으로 선별한 핵심 동향 10건과 Executive Summary를 제공합니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "assets/share-expert-card.jpg",
+    "alt": "KeepExpert 전문가 홈페이지",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "thanks.html": {
     "title": "제작 상담 접수 안내 | KeepExpert",
     "description": "전문가 홈페이지 제작 상담 접수 안내입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "assets/share-expert-card.jpg",
+    "alt": "KeepExpert 전문가 홈페이지",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "harry/index.html": {
     "title": "Harry (BS) KANG | Global Startup Partnerships",
-    "description": "Global Business Team Manager at SCCEI. Connecting startup ecosystems through engineering, open innovation, and cross-cultural communication.",
+    "description": "Connecting Korean startups with global partners and open innovation.",
     "lang": "en",
-    "image": "harry/share-portrait-v2.jpg",
-    "alt": "Harry (BS) KANG profile portrait",
+    "image": "harry/share-card-en.jpg",
+    "alt": "Harry (BS) KANG · Connecting Korean startups with global partners and open innovation.",
     "type": "profile",
-    "width": 240,
-    "height": 280
+    "width": 1200,
+    "height": 630
   },
   "harry/ko.html": {
     "title": "Harry (BS) KANG | 글로벌 스타트업 파트너십",
-    "description": "서울창조경제혁신센터 글로벌사업팀 매니저. 공학적 이해와 영어·중국어 역량으로 글로벌 창업 생태계를 연결합니다.",
+    "description": "공학과 다국어 역량으로 글로벌 창업 생태계를 연결합니다.",
     "lang": "ko",
-    "image": "harry/share-portrait-v2.jpg",
-    "alt": "Harry (BS) KANG 프로필 사진",
+    "image": "harry/share-card.jpg",
+    "alt": "Harry (BS) KANG · 공학과 다국어 역량으로 글로벌 창업 생태계를 연결합니다.",
     "type": "profile",
-    "width": 240,
-    "height": 280
+    "width": 1200,
+    "height": 630
   },
   "harry/zh.html": {
     "title": "Harry (BS) KANG | 全球初创企业合作",
-    "description": "首尔创造经济创新中心全球事业团队经理。结合工程背景及英语、中文能力，连接全球创业生态与开放式创新。",
+    "description": "以工程背景与多语能力连接全球创业生态。",
     "lang": "zh",
-    "image": "harry/share-portrait-v2.jpg",
-    "alt": "Harry (BS) KANG 个人头像",
+    "image": "harry/share-card-zh.jpg",
+    "alt": "Harry (BS) KANG · 以工程背景与多语能力连接全球创业生态。",
     "type": "profile",
-    "width": 240,
-    "height": 280
+    "width": 1200,
+    "height": 630
   },
   "harry/brief.html": {
     "title": "Daily Brief for Harry (BS) KANG | KeepExpert",
     "description": "10 key developments in global startups, open innovation and cross-border partnerships, curated for Harry.",
     "lang": "en",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "harry/share-card-en.jpg",
+    "alt": "Harry (BS) KANG · Connecting Korean startups with global partners and open innovation.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "harry/brief-ko.html": {
     "title": "Harry (BS) KANG을 위한 Daily Brief | KeepExpert",
     "description": "글로벌 스타트업, 오픈이노베이션, 국제 협력 분야의 맞춤형 핵심 동향 10건을 소개합니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "harry/share-card.jpg",
+    "alt": "Harry (BS) KANG · 공학과 다국어 역량으로 글로벌 창업 생태계를 연결합니다.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "harry/brief-zh.html": {
     "title": "Harry (BS) KANG 专属 Daily Brief | KeepExpert",
     "description": "聚焦全球初创企业、开放式创新与跨境合作的十条精选动态。",
     "lang": "zh",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "harry/share-card-zh.jpg",
+    "alt": "Harry (BS) KANG · 以工程背景与多语能力连接全球创业生态。",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "bycho/index.html": {
     "title": "조부연 교수 | 연구와 현장을 잇는 프로필",
-    "description": "제주대학교 경영학과 조부연 교수의 생산·서비스운영관리, 공급망, 지역산업 연구와 교육·학술 활동.",
+    "description": "연구와 교육, 지역산업 현장을 잇는 운영관리 연구자입니다.",
     "lang": "ko",
-    "image": "bycho/share-portrait-v2.jpg",
-    "alt": "조부연 교수 프로필 사진",
-    "type": "profile"
+    "image": "bycho/share-card.jpg",
+    "alt": "조부연 교수 · 연구와 교육, 지역산업 현장을 잇는 운영관리 연구자입니다.",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "bycho/en.html": {
     "title": "Professor Boo Yun Cho | Research & Practice",
-    "description": "Jeju National University. Research and teaching in operations management, supply chains, resilience and sustainable regional industries.",
+    "description": "Linking operations research, teaching and regional industry practice.",
     "lang": "en",
-    "image": "bycho/share-portrait-v2.jpg",
-    "alt": "Professor Boo Yun Cho portrait",
-    "type": "profile"
+    "image": "bycho/share-card-en.jpg",
+    "alt": "Prof. Boo Yun Cho · Linking operations research, teaching and regional industry practice.",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "bycho/zh.html": {
     "title": "Boo Yun Cho 教授 | 学术研究与产业实践",
-    "description": "济州大学经营学教授。研究与教学涵盖生产管理、服务运营、供应链韧性及区域产业可持续发展。",
+    "description": "连接运营管理研究、教学与区域产业现场。",
     "lang": "zh",
-    "image": "bycho/share-portrait-v2.jpg",
-    "alt": "Boo Yun Cho 教授头像",
-    "type": "profile"
+    "image": "bycho/share-card-zh.jpg",
+    "alt": "Boo Yun Cho 教授 · 连接运营管理研究、教学与区域产业现场。",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "bycho/publications.html": {
     "title": "조부연 교수 | 연구 논문",
     "description": "생산관리, 공급망, 관광산업 회복력 및 디지털 서비스 관련 연구 논문과 서지 정보.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "bycho/share-card.jpg",
+    "alt": "조부연 교수 · 연구와 교육, 지역산업 현장을 잇는 운영관리 연구자입니다.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "bycho/news.html": {
     "title": "조부연 교수 | 학술·대외 활동 기록",
     "description": "공개 보도와 자료로 살펴보는 조부연 교수의 연구 현장과 학술·대외 활동.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "bycho/share-card.jpg",
+    "alt": "조부연 교수 · 연구와 교육, 지역산업 현장을 잇는 운영관리 연구자입니다.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "bycho/brief.html": {
     "title": "조부연님을 위한 Daily Brief | KeepExpert",
     "description": "제주 지역산업, 관광 회복력, 서비스운영관리 연구를 위한 맞춤형 핵심 동향 10건.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "bycho/share-card.jpg",
+    "alt": "조부연 교수 · 연구와 교육, 지역산업 현장을 잇는 운영관리 연구자입니다.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "bycho/request-received.html": {
     "title": "조부연 교수 홈페이지 | 개선 요청 접수",
     "description": "개인 홈페이지 개선 요청 접수 안내입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "bycho/share-card.jpg",
+    "alt": "조부연 교수 · 연구와 교육, 지역산업 현장을 잇는 운영관리 연구자입니다.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "mjsong/index.html": {
     "title": "송명주 | 창업지원 전문가",
-    "description": "창업지원과 강의, 저서 및 대외활동을 연결하는 송명주 실장의 개인 홈페이지 제작 시안.",
+    "description": "창업지원과 강의, 저서로 사람과 가능성을 잇습니다.",
     "lang": "ko",
-    "image": "mjsong/share-portrait-v2.webp",
-    "alt": "송명주 프로필 사진",
-    "type": "profile"
+    "image": "mjsong/share-card.jpg",
+    "alt": "송명주 · 창업지원과 강의, 저서로 사람과 가능성을 잇습니다.",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "mjsong/brief.html": {
     "title": "송명주님을 위한 Daily Brief | KeepExpert",
     "description": "재도전 창업기업, 성장지원과 투자 연계 분야의 맞춤형 핵심 동향 10건.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "mjsong/share-card.jpg",
+    "alt": "송명주 · 창업지원과 강의, 저서로 사람과 가능성을 잇습니다.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "mjsong/request-received.html": {
     "title": "송명주 홈페이지 | 개선 요청 접수",
     "description": "개인 홈페이지 개선 요청 접수 안내입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "mjsong/share-card.jpg",
+    "alt": "송명주 · 창업지원과 강의, 저서로 사람과 가능성을 잇습니다.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/academic/index.html": {
     "title": "서윤재 | 공급망 혁신 및 지속가능경영 교수 · 가상 프로필",
-    "description": "산업 현장의 질문을 데이터와 연구로 풀어내는 경영학자입니다. KeepExpert 가상 제작 시안.",
+    "description": "복잡한 공급망에서 지속가능한 해답을 찾다 · 공급망 혁신 및 지속가능경영 교수 (KeepExpert 가상 프로필 시안)",
     "lang": "ko",
-    "image": "demos/academic/share-portrait-v2.webp",
-    "alt": "서윤재 가상 프로필 이미지",
-    "type": "profile"
+    "image": "demos/academic/share-card.jpg",
+    "alt": "서윤재 가상 프로필 · 복잡한 공급망에서 지속가능한 해답을 찾다",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "demos/academic/brief.html": {
     "title": "서윤재님을 위한 Daily Brief | KeepExpert",
     "description": "공급망 혁신 및 지속가능경영 교수 분야에 맞춘 핵심 동향 10건과 실행 제안을 제공하는 가상 프로필 시연입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "demos/academic/share-card.jpg",
+    "alt": "서윤재 가상 프로필 · 복잡한 공급망에서 지속가능한 해답을 찾다",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/mentor/index.html": {
     "title": "한유림 | 스타트업 성장 전략 멘토 · 가상 프로필",
-    "description": "초기 창업팀이 고객 문제를 정의하고 시장에서 검증하도록 돕습니다. KeepExpert 가상 제작 시안.",
+    "description": "창업자의 가능성을 검증 가능한 성장으로 · 스타트업 성장 전략 멘토 (KeepExpert 가상 프로필 시안)",
     "lang": "ko",
-    "image": "demos/mentor/share-portrait-v2.webp",
-    "alt": "한유림 가상 프로필 이미지",
-    "type": "profile"
+    "image": "demos/mentor/share-card.jpg",
+    "alt": "한유림 가상 프로필 · 창업자의 가능성을 검증 가능한 성장으로",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "demos/mentor/brief.html": {
     "title": "한유림님을 위한 Daily Brief | KeepExpert",
     "description": "스타트업 성장 전략 멘토 분야에 맞춘 핵심 동향 10건과 실행 제안을 제공하는 가상 프로필 시연입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "demos/mentor/share-card.jpg",
+    "alt": "한유림 가상 프로필 · 창업자의 가능성을 검증 가능한 성장으로",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/executive/index.html": {
     "title": "강도현 | 글로벌 사업전략 및 디지털전환 자문 · 가상 프로필",
-    "description": "글로벌 사업과 디지털 전환을 경험한 전략 자문가입니다. KeepExpert 가상 제작 시안.",
+    "description": "전략을 시장과 실행으로 연결하다 · 글로벌 사업전략 및 디지털전환 자문 (KeepExpert 가상 프로필 시안)",
     "lang": "ko",
-    "image": "demos/executive/share-portrait-v2.webp",
-    "alt": "강도현 가상 프로필 이미지",
-    "type": "profile"
+    "image": "demos/executive/share-card.jpg",
+    "alt": "강도현 가상 프로필 · 전략을 시장과 실행으로 연결하다",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "demos/executive/brief.html": {
     "title": "강도현님을 위한 Daily Brief | KeepExpert",
     "description": "글로벌 사업전략 및 디지털전환 자문 분야에 맞춘 핵심 동향 10건과 실행 제안을 제공하는 가상 프로필 시연입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "demos/executive/share-card.jpg",
+    "alt": "강도현 가상 프로필 · 전략을 시장과 실행으로 연결하다",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/founder/index.html": {
     "title": "이하진 | 친환경 순환물류 스타트업 CEO · 가상 프로필",
-    "description": "반복 사용 포장재와 회수 물류의 운영 문제를 해결하는 창업가입니다. KeepExpert 가상 제작 시안.",
+    "description": "버려지는 자원을 새로운 물류의 시작으로 · 친환경 순환물류 스타트업 CEO (KeepExpert 가상 프로필 시안)",
     "lang": "ko",
-    "image": "demos/founder/share-portrait-v2.webp",
-    "alt": "이하진 가상 프로필 이미지",
-    "type": "profile"
+    "image": "demos/founder/share-card.jpg",
+    "alt": "이하진 가상 프로필 · 버려지는 자원을 새로운 물류의 시작으로",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "demos/founder/brief.html": {
     "title": "이하진님을 위한 Daily Brief | KeepExpert",
     "description": "친환경 순환물류 스타트업 CEO 분야에 맞춘 핵심 동향 10건과 실행 제안을 제공하는 가상 프로필 시연입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "demos/founder/share-card.jpg",
+    "alt": "이하진 가상 프로필 · 버려지는 자원을 새로운 물류의 시작으로",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/author/index.html": {
     "title": "문서하 | 인문 에세이 작가 · 독서문화 기획자 · 가상 프로필",
-    "description": "일상 속 관계와 성장, 삶의 전환을 기록합니다. KeepExpert 가상 제작 시안.",
+    "description": "한 문장이 한 사람의 하루를 바꿀 수 있다면 · 인문 에세이 작가 · 독서문화 기획자 (KeepExpert 가상 프로필 시안)",
     "lang": "ko",
-    "image": "demos/author/share-portrait-v2.webp",
-    "alt": "문서하 가상 프로필 이미지",
-    "type": "profile"
+    "image": "demos/author/share-card.jpg",
+    "alt": "문서하 가상 프로필 · 한 문장이 한 사람의 하루를 바꿀 수 있다면",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "demos/author/brief.html": {
     "title": "문서하님을 위한 Daily Brief | KeepExpert",
     "description": "인문 에세이 작가 · 독서문화 기획자 분야에 맞춘 핵심 동향 10건과 실행 제안을 제공하는 가상 프로필 시연입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "demos/author/share-card.jpg",
+    "alt": "문서하 가상 프로필 · 한 문장이 한 사람의 하루를 바꿀 수 있다면",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/educator/index.html": {
     "title": "정다현 | AI 실무교육 및 리더십 코치 · 가상 프로필",
-    "description": "성인 학습자와 조직 구성원이 기술과 변화에 적응하도록 돕습니다. KeepExpert 가상 제작 시안.",
+    "description": "배운 것을 내일의 행동으로 바꾸는 교육 · AI 실무교육 및 리더십 코치 (KeepExpert 가상 프로필 시안)",
     "lang": "ko",
-    "image": "demos/educator/share-portrait-v2.webp",
-    "alt": "정다현 가상 프로필 이미지",
-    "type": "profile"
+    "image": "demos/educator/share-card.jpg",
+    "alt": "정다현 가상 프로필 · 배운 것을 내일의 행동으로 바꾸는 교육",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "demos/educator/brief.html": {
     "title": "정다현님을 위한 Daily Brief | KeepExpert",
     "description": "AI 실무교육 및 리더십 코치 분야에 맞춘 핵심 동향 10건과 실행 제안을 제공하는 가상 프로필 시연입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "demos/educator/share-card.jpg",
+    "alt": "정다현 가상 프로필 · 배운 것을 내일의 행동으로 바꾸는 교육",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/creative/index.html": {
     "title": "백하늘 | 브랜드 경험 및 디지털 디자인 디렉터 · 가상 프로필",
-    "description": "시각 정체성, 디지털 서비스, 공간 경험을 연결하는 디자이너입니다. KeepExpert 가상 제작 시안.",
+    "description": "브랜드의 생각을 사람의 경험으로 · 브랜드 경험 및 디지털 디자인 디렉터 (KeepExpert 가상 프로필 시안)",
     "lang": "ko",
-    "image": "demos/creative/share-portrait-v2.webp",
-    "alt": "백하늘 가상 프로필 이미지",
-    "type": "profile"
+    "image": "demos/creative/share-card.jpg",
+    "alt": "백하늘 가상 프로필 · 브랜드의 생각을 사람의 경험으로",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "demos/creative/brief.html": {
     "title": "백하늘님을 위한 Daily Brief | KeepExpert",
     "description": "브랜드 경험 및 디지털 디자인 디렉터 분야에 맞춘 핵심 동향 10건과 실행 제안을 제공하는 가상 프로필 시연입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "demos/creative/share-card.jpg",
+    "alt": "백하늘 가상 프로필 · 브랜드의 생각을 사람의 경험으로",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/tech/index.html": {
     "title": "최이든 | AI 플랫폼 아키텍트 · 소프트웨어 엔지니어 · 가상 프로필",
-    "description": "AI 애플리케이션, 데이터 플랫폼, 클라우드 아키텍처를 설계하는 엔지니어입니다. KeepExpert 가상 제작 시안.",
+    "description": "복잡한 기술을 신뢰할 수 있는 제품으로 · AI 플랫폼 아키텍트 · 소프트웨어 엔지니어 (KeepExpert 가상 프로필 시안)",
     "lang": "ko",
-    "image": "demos/tech/share-portrait-v2.webp",
-    "alt": "최이든 가상 프로필 이미지",
-    "type": "profile"
+    "image": "demos/tech/share-card.jpg",
+    "alt": "최이든 가상 프로필 · 복잡한 기술을 신뢰할 수 있는 제품으로",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "demos/tech/brief.html": {
     "title": "최이든님을 위한 Daily Brief | KeepExpert",
     "description": "AI 플랫폼 아키텍트 · 소프트웨어 엔지니어 분야에 맞춘 핵심 동향 10건과 실행 제안을 제공하는 가상 프로필 시연입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "demos/tech/share-card.jpg",
+    "alt": "최이든 가상 프로필 · 복잡한 기술을 신뢰할 수 있는 제품으로",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/health/index.html": {
     "title": "오연우 | 예방의학·공중보건 연구 전문가 · 가상 프로필",
-    "description": "지역사회 건강 격차와 예방 중심 보건 정책을 연구하는 전문가입니다. KeepExpert 가상 제작 시안.",
+    "description": "근거 중심의 연구로 더 건강한 사회를 · 예방의학·공중보건 연구 전문가 (KeepExpert 가상 프로필 시안)",
     "lang": "ko",
-    "image": "demos/health/share-portrait-v2.webp",
-    "alt": "오연우 가상 프로필 이미지",
-    "type": "profile"
+    "image": "demos/health/share-card.jpg",
+    "alt": "오연우 가상 프로필 · 근거 중심의 연구로 더 건강한 사회를",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "demos/health/brief.html": {
     "title": "오연우님을 위한 Daily Brief | KeepExpert",
     "description": "예방의학·공중보건 연구 전문가 분야에 맞춘 핵심 동향 10건과 실행 제안을 제공하는 가상 프로필 시연입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "demos/health/share-card.jpg",
+    "alt": "오연우 가상 프로필 · 근거 중심의 연구로 더 건강한 사회를",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/professional/index.html": {
     "title": "윤지호 | 기업 재무·회계 및 내부통제 자문 전문가 · 가상 프로필",
-    "description": "성장 기업의 재무 구조, 관리회계, 내부통제 체계를 설계하는 자문 전문가입니다. KeepExpert 가상 제작 시안.",
+    "description": "숫자와 원칙이 신뢰로 이어지는 경영 · 기업 재무·회계 및 내부통제 자문 전문가 (KeepExpert 가상 프로필 시안)",
     "lang": "ko",
-    "image": "demos/professional/share-portrait-v2.webp",
-    "alt": "윤지호 가상 프로필 이미지",
-    "type": "profile"
+    "image": "demos/professional/share-card.jpg",
+    "alt": "윤지호 가상 프로필 · 숫자와 원칙이 신뢰로 이어지는 경영",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "demos/professional/brief.html": {
     "title": "윤지호님을 위한 Daily Brief | KeepExpert",
     "description": "기업 재무·회계 및 내부통제 자문 전문가 분야에 맞춘 핵심 동향 10건과 실행 제안을 제공하는 가상 프로필 시연입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "demos/professional/share-card.jpg",
+    "alt": "윤지호 가상 프로필 · 숫자와 원칙이 신뢰로 이어지는 경영",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/next-chapter/index.html": {
     "title": "김온석 | 전직 산업기술 임원 · 지역사회 멘토 · 가상 프로필",
-    "description": "산업기술과 조직 운영의 경험을 바탕으로 퇴직 이후 청년 멘토링, 지역 교육, 생활 속 배움을 이어가고 있습니다. KeepExpert 가상 제작 시안.",
+    "description": "쌓아 온 경험을 다음 세대의 가능성으로 · 전직 산업기술 임원 · 지역사회 멘토 (KeepExpert 가상 프로필 시안)",
     "lang": "ko",
-    "image": "demos/next-chapter/share-portrait-v2.webp",
-    "alt": "김온석 가상 프로필 이미지",
-    "type": "profile"
+    "image": "demos/next-chapter/share-card.jpg",
+    "alt": "김온석 가상 프로필 · 쌓아 온 경험을 다음 세대의 가능성으로",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "demos/next-chapter/brief.html": {
     "title": "김온석님을 위한 Daily Brief | KeepExpert",
     "description": "전직 산업기술 임원 · 지역사회 멘토 분야에 맞춘 핵심 동향 10건과 실행 제안을 제공하는 가상 프로필 시연입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "demos/next-chapter/share-card.jpg",
+    "alt": "김온석 가상 프로필 · 쌓아 온 경험을 다음 세대의 가능성으로",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/portfolio/index.html": {
     "title": "임하람 | 데이터 분석·서비스 기획 인재 · 가상 프로필",
-    "description": "데이터 분석과 사용자 문제 해결에 관심이 많은 대학생입니다. KeepExpert 가상 제작 시안.",
+    "description": "호기심을 데이터로, 데이터를 변화로 · 데이터 분석·서비스 기획 인재 (KeepExpert 가상 프로필 시안)",
     "lang": "ko",
-    "image": "demos/portfolio/share-portrait-v2.webp",
-    "alt": "임하람 가상 프로필 이미지",
-    "type": "profile"
+    "image": "demos/portfolio/share-card.jpg",
+    "alt": "임하람 가상 프로필 · 호기심을 데이터로, 데이터를 변화로",
+    "type": "profile",
+    "width": 1200,
+    "height": 630
   },
   "demos/portfolio/brief.html": {
     "title": "임하람님을 위한 Daily Brief | KeepExpert",
     "description": "데이터 분석·서비스 기획 인재 분야에 맞춘 핵심 동향 10건과 실행 제안을 제공하는 가상 프로필 시연입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "demos/portfolio/share-card.jpg",
+    "alt": "임하람 가상 프로필 · 호기심을 데이터로, 데이터를 변화로",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
+  },
+  "showcase.html": {
+    "title": "제작 사례 | KeepExpert",
+    "description": "데스크톱·모바일 시안 화면과 한국어·글로벌 프로필 제작 사례를 확인하세요.",
+    "lang": "ko",
+    "type": "website",
+    "image": "assets/share-expert-card.jpg",
+    "alt": "KeepExpert 전문가 홈페이지",
+    "width": 1200,
+    "height": 630
+  },
+  "network.html": {
+    "title": "전문가 네트워크 | KeepExpert",
+    "description": "전문가 홈페이지에서 시작하는 협업 네트워크와 개인 맞춤 Daily Brief를 소개합니다.",
+    "lang": "ko",
+    "type": "website",
+    "image": "assets/share-expert-card.jpg",
+    "alt": "KeepExpert 전문가 홈페이지",
+    "width": 1200,
+    "height": 630
+  },
+  "start.html": {
+    "title": "제작 안내·상담 | KeepExpert",
+    "description": "전문가 홈페이지 제작 과정과 범위를 확인하고 상담을 요청하세요.",
+    "lang": "ko",
+    "type": "website",
+    "image": "assets/share-expert-card.jpg",
+    "alt": "KeepExpert 전문가 홈페이지",
+    "width": 1200,
+    "height": 630
   }
 }
