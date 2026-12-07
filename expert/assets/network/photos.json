@@ -1,0 +1,90 @@
+{
+ "license": "Unsplash License (https://unsplash.com/license) · 무료 상업적 이용 가능, 사진 출처 표기",
+ "cdn": "https://images.unsplash.com/",
+ "hero": {
+  "id": "photo-1675716921224-e087a0cca69a",
+  "page": "yTsy3PYFPtc",
+  "user": "m_accelerator",
+  "alt": "행사장에서 서서 대화하는 사람들"
+ },
+ "connect": [
+  {
+   "id": "photo-1731458769726-cef60c792665",
+   "page": "WEKYnsgn0x8",
+   "user": "felixv143",
+   "alt": "도시가 보이는 회의실에서 함께 자료를 보는 사람들",
+   "en": "RESEARCH × INDUSTRY",
+   "title": "공동연구 · 산학협력",
+   "text": "교수·연구자, 창업가, 의료 전문가가 서로의 연구와 현장 경험을 프로필로 확인하고 공동 과제를 시작합니다."
+  },
+  {
+   "id": "photo-1758691737543-09a1b2b715fa",
+   "page": "5V6KbvRcnV8",
+   "user": "silverkblack",
+   "alt": "현대적인 사무실에서 회의하는 사람들",
+   "en": "ADVISORY × PROJECT",
+   "title": "자문 · 프로젝트 팀",
+   "text": "임원, 기술 전문가, 회계 전문가가 경력과 대표 실적을 근거로 자문을 주고받고 프로젝트 팀을 꾸립니다."
+  },
+  {
+   "id": "photo-1573497620053-ea5300f94f21",
+   "page": "eF7HN40WbAQ",
+   "user": "wocintechchat",
+   "alt": "마주 앉아 이야기를 나누는 두 사람",
+   "en": "MENTOR × NEXT GENERATION",
+   "title": "강연 · 멘토링",
+   "text": "인생 2막 전문가와 멘토, 코치가 다음 세대를 만나 강연과 멘토링으로 경험을 나눕니다."
+  }
+ ],
+ "moments": [
+  {
+   "id": "photo-1563461661026-49631dd5d68e",
+   "page": "5H0p6JPUHbI",
+   "user": "productschool",
+   "alt": "네트워킹 행사에 모여 대화하는 사람들",
+   "label": "네트워킹"
+  },
+  {
+   "id": "photo-1561489396-888724a1543d",
+   "page": "nwLTVwb7DbU",
+   "user": "evangelineshaw",
+   "alt": "무대 위 패널 토론을 듣는 청중",
+   "label": "패널 토론"
+  },
+  {
+   "id": "photo-1521791136064-7986c2920216",
+   "page": "n95VMLxqM2I",
+   "user": "cytonn_photography",
+   "alt": "악수하는 두 사람",
+   "label": "파트너십"
+  },
+  {
+   "id": "photo-1524178232363-1fb2b075b655",
+   "page": null,
+   "user": "heyquilia",
+   "alt": "강의실에서 강연을 듣는 사람들",
+   "label": "강연"
+  },
+  {
+   "id": "photo-1628655501329-ae0b7cbface5",
+   "page": "KH-nptRWtBo",
+   "user": "davidveksler",
+   "alt": "창가에서 대화하는 두 직장인",
+   "label": "1:1 자문"
+  },
+  {
+   "id": "photo-1601513042740-3f9041642307",
+   "page": "GikFFmfSEYU",
+   "user": "chandraxx",
+   "alt": "테이블에 둘러앉아 회의하는 사람들",
+   "label": "공동 프로젝트"
+  },
+  {
+   "id": "photo-1561346745-5db62ae43861",
+   "page": "JyJwO0K5fWM",
+   "user": "next_academy",
+   "alt": "노트북 화면을 함께 보며 코칭하는 사람들",
+   "label": "멘토링"
+  }
+ ]
+}
