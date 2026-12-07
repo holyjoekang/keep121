@@ -25,7 +25,7 @@ def block(path, row):
         ("property","og:image:alt",row["alt"])]
     if row.get("width") and row.get("height"):
         fields += [("property","og:image:width",str(row["width"])),("property","og:image:height",str(row["height"]))]
-    fields += [("name","twitter:card","summary_large_image" if row.get("width",0)>=600 else "summary"),("name","twitter:title",row["title"]),
+    fields += [("name","twitter:card","summary"),("name","twitter:title",row["title"]),
         ("name","twitter:description",row["description"]),("name","twitter:image",image),("name","twitter:image:alt",row["alt"])]
     return START + '<link rel="canonical" href="' + escape(url,quote=True) + '">' + "".join(
         '<meta '+a+'="'+k+'" content="'+escape(v,quote=True)+'">' for a,k,v in fields) + END
@@ -61,19 +61,9 @@ def validate_asset(row):
     elif p.suffix==".webp": assert b[:4]==b"RIFF" and b[8:12]==b"WEBP",p
     else: raise AssertionError(p)
     assert len(b)>1000, p
-    # Personal pages use the person's own photo card; service pages use the common KeepExpert card.
-    assert p.suffix==".jpg" and jpeg_size(b)==(row["width"],row["height"])==(1200,630), row
     if row["type"]=="profile":
-        assert re.search(r"/share-card(-[a-z]{2})?\.jpg$", row["image"]), row
-    else: assert row["image"]=="assets/share-expert-card.jpg" or re.search(r"/share-card(-[a-z]{2})?\.jpg$", row["image"]),row
-
-def jpeg_size(b):
-    i=2
-    while i<len(b):
-        assert b[i]==0xFF; marker=b[i+1]; size=int.from_bytes(b[i+2:i+4],"big")
-        if marker in (0xC0,0xC1,0xC2): return int.from_bytes(b[i+7:i+9],"big"), int.from_bytes(b[i+5:i+7],"big")
-        i+=2+size
-    raise AssertionError("no JPEG size")
+        assert "share-portrait-v2." in row["image"], row
+    else: assert row["image"]=="assets/share-icon-v2.png",row
 
 def sync(check=False):
     manifest=json.loads(MANIFEST.read_text(encoding="utf-8"))
