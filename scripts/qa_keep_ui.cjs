@@ -91,6 +91,29 @@ async function run() {
         await visit(page,route);
         if (route === '/expert/') {
           await page.locator('#network a[href="brief/"]').waitFor();
+          const orbit = page.locator('.profile-orbit[data-orbit-ready="true"]');
+          await orbit.waitFor();
+          assert.equal(await orbit.locator('.orbit-card').count(),12);
+          assert.equal(await orbit.locator('.orbit-card[tabindex="0"]').count(),1);
+          await orbit.locator('.orbit-nav').last().click();
+          const active=await orbit.getAttribute('data-active');
+          assert.equal(active,'mentor');
+          assert.equal(await orbit.locator('.orbit-card[tabindex="0"]').getAttribute('href'),'demos/mentor/');
+          await orbit.locator('.orbit-nav').first().click();
+          assert.equal(await orbit.getAttribute('data-active'),'academic');
+          assert.equal(await orbit.locator('.orbit-play').getAttribute('aria-pressed'),'false');
+          const heroCard=orbit.locator('.orbit-card[tabindex="0"]');
+          await page.waitForFunction(()=>document.querySelector('.orbit-card[tabindex="0"] img')?.naturalWidth>0);
+          const orbitBox=await orbit.boundingBox();
+          assert(orbitBox.x>=0 && orbitBox.x+orbitBox.width<=width+1);
+          assert(await heroCard.locator('.orbit-career strong').textContent());
+          await page.emulateMedia({reducedMotion:'reduce'});
+          assert(await orbit.locator('.orbit-play').isDisabled());
+          await orbit.locator('.orbit-nav').last().click();
+          assert.equal(await orbit.getAttribute('data-active'),'mentor');
+          await page.emulateMedia({reducedMotion:'no-preference'});
+          console.log(width+'px: 12 Three.js profiles, manual rotation, image, career, motion preference passed');
+
           assert.deepEqual(await page.locator('#showcase .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['mjsong/','bycho/','harry/']);
           assert.deepEqual(await page.locator('[data-profile-type="global"] .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['bycho/','harry/']);
           assert.equal(await page.locator('[name="profileEdition"]').inputValue(),'한국어 프로필 (기본)');

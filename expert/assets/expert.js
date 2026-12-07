@@ -8,6 +8,7 @@ try {
   fragment.innerHTML = await response.text();
   main.replaceChildren(fragment.content);
   await import('./home.js?v=20261207-global-profiles');
+  import('./profile-orbit.js?v=20261207').then(({mountProfileOrbit}) => mountProfileOrbit(document.querySelector('.profile-stage'))).catch(error => console.warn('KeepExpert 3D showcase fallback',error));
   const template = new URLSearchParams(location.search).get('template');
   if (template) document.getElementById('preferredTemplate').value = template.slice(0,120);
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
