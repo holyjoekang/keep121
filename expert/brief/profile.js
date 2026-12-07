@@ -32,7 +32,10 @@ function render(data,p,items,trendFailure){
  data={...data,status:p.status||data.status};
  document.getElementById('edition-label').textContent=data.date+' · '+editionName(data);
  article.replaceChildren();article.append(el('p',p.name+' · '+p.role+' / '+data.date+' · '+editionName(data),'issue'),el('h2',p.headline),el('p',t('자료 기준 ','As of ','截至 ')+data.asOf,'meta'));
- const count=p.sections.map(s=>s.body).join('').length+(items||[]).reduce((n,t)=>n+t.fact.length+t.implication.length,0);article.append(el('p',locale==='zh'?(data.status==='preview'?'简短预览 · 完整版目标19分钟':'完整版目标19分钟'):english?(data.status==='preview'?'Short preview · full edition target: 19 min':'Full edition target: 19 min'):(data.status==='preview'?'축약 프리뷰 · ':'정규판 목표 19분 · ')+'본문 '+count.toLocaleString('ko-KR')+'자'+(data.status==='preview'?' · 정규판 목표 19분':''),'meta'));
+ const count=p.sections.map(s=>s.body).join('').length+(items||[]).reduce((n,t)=>n+t.fact.length+t.implication.length,0);
+ const minutes=Number.isInteger(data.targetMinutes)&&data.targetMinutes>0?data.targetMinutes:10;
+ const duration=t('정규판 목표 '+minutes+'분','Full edition target: '+minutes+' min','完整版目标'+minutes+'分钟');
+ article.append(el('p',(data.status==='preview'?t('축약 프리뷰 · ','Short preview · ','简短预览 · '):'')+duration+(locale==='ko'?' · 본문 '+count.toLocaleString('ko-KR')+'자':''),'meta'));
  const match=el('p',undefined,'match-note');match.append(el('strong',t('연결한 프로필 활동 ','Related profile focus: ','相关专业领域：')),link(p.anchor,profilePath()+(/^#[\w-]+$/.test(p.anchorHref)?p.anchorHref:'#daily-brief')));article.append(match);
  if(data.note&&!harry())article.append(el('p',data.note,'reader-notice'));if(harry())article.append(el('p',t('독립적인 편집 제안이며 센터 공식 입장이 아닙니다. 과거 배경은 날짜를 표시합니다.','Independent editorial suggestions; not an official SCCEI statement. Older background is dated.','独立编辑建议，并非 SCCEI 官方立场。历史背景均标注日期。'),'reader-notice'));if(p.translationMissing)article.append(el('p',translationNotice(),'reader-notice'));
  const toc=el('nav',undefined,'reader-toc');toc.setAttribute('aria-label',t('브리핑 목차','Brief contents','简报目录'));p.sections.forEach((s,i)=>toc.append(link((i+1)+'. '+((i===1&&items)?t('핵심 동향 10건','10 key developments','十大动态'):names[i]||s.title),'#section-'+i)));article.append(toc);
