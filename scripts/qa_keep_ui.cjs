@@ -31,7 +31,9 @@ async function menus(page, route) {
       if (dest.pathname === new URL(page.url()).pathname) {
         assert(await page.evaluate(id => !!document.getElementById(id), id), route + dest.hash);
       } else if (dest.pathname.startsWith('/expert/')) {
-        const source = fs.readFileSync(filename,'utf8') + (/^\/expert\/(index\.html)?$/.test(dest.pathname) ? fs.readFileSync(path.join(root,'expert/landing.html'),'utf8') : '');
+        const part = (dest.pathname.match(/^\/expert\/(\w+)\.html$/) || [])[1];
+        const partial = part && path.join(root,'expert/partials',part+'.htm');
+        const source = fs.readFileSync(filename,'utf8') + (/^\/expert\/(index\.html)?$/.test(dest.pathname) ? fs.readFileSync(path.join(root,'expert/landing.html'),'utf8') : '') + (partial && fs.existsSync(partial) ? fs.readFileSync(partial,'utf8') : '');
         assert(source.includes('id="' + id + '"') || source.includes("id='" + id + "'"), dest.pathname + dest.hash);
       }
     }
