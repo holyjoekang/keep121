@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-08",
+  "targetMinutes": 10,
+  "editorialState": "draft-not-published",
+  "reviewNotes": [
+    "GovTech 보도자료 본문 검색 결과 및 첨부 뷰어 확인; 첨부 전체 열람은 추가 검증 필요",
+    "서울시 공식 페이지는 검색 본문 확인, 직접 열기 실패. 연합뉴스 원문으로 수치 대조; 송고 시각 12월 7일 06:00은 취재 구간 전",
+    "소셜벤처허브 접수기한은 서울투자진흥재단 목록과 대조; 원공고 첨부 확인 필요",
+    "S.빌리지 모집은 원공고 상세 직접 열기 실패로 정식 10건에서 제외"
+  ],
+  "brief": {
+    "slug": "mjsong",
+    "profileId": "myungjoo-song",
+    "name": "송명주",
+    "role": "창업지원 전문가",
+    "anchor": "재도전 성공패키지",
+    "anchorHref": "#startup",
+    "headline": "선발 이후, 팀별 검증 증거를 후속지원으로 연결하기",
+    "summary": {
+      "signal": "모두의 창업 결선 선정과 공공 AI 실증 사례는 고객 검증·후속 연계가 지원기관의 핵심 과제임을 보여줍니다.",
+      "action": "재도전팀별 증빙 수준과 투자·공공 실증·전문 보육 연계 경로를 분리해 점검해 보세요."
+    },
+    "sourceIds": [
+      "myungjoo-song-1",
+      "myungjoo-song-2",
+      "myungjoo-song-3",
+      "myungjoo-song-4",
+      "myungjoo-song-5",
+      "myungjoo-song-6",
+      "myungjoo-song-7",
+      "myungjoo-song-8",
+      "myungjoo-song-9",
+      "myungjoo-song-10"
+    ],
+    "sections": [
+      {
+        "title": "핵심 요약 · 1분",
+        "body": "오늘의 관점은 지원사업의 개수를 늘리는 것보다 창업팀이 각 사업을 통해 무엇을 입증했는지 확인하는 데 있다. 모두의 창업 권역 오디션 결과와 GovTech 실증 사례는 선발, 고객 검증, 실제 도입이 서로 다른 과정이라는 점을 보여준다. 송명주님의 공개 활동 가운데 재도전 성공패키지 투자 밸류업 데모데이는 이러한 구분을 적용할 만한 접점이다. 아래 내용은 공개 자료를 바탕으로 제안한 편집 판단이며 본인의 계획 또는 발언이 아니다."
+      },
+      {
+        "title": "주요 변화 · 3분",
+        "body": "동향 목록 1~10을 기관별 역할에 따라 읽는다. 모두의 창업은 선발, GovTech는 수요기관과 실증, SOUND+는 투자자·제품 시연, 프렙 아카데미는 실전 교육과 추적 관찰에 무게가 있다. 창업중심대학과 GMEP는 운영기관 공고로 기업의 직접 신청과 다르다. AI 허브와 소셜벤처허브는 특정 분야 보육공간, OASIS-6는 외국인 창업, 해외인증센터는 수출 준비의 접점이다. 게시일만 있는 12월 7일 자료의 정확한 게시 시각은 확인되지 않았고 11월 자료는 마감·행사 일정이 남아 있는 배경으로 읽는다."
+      },
+      {
+        "title": "심층 분석 · 2분",
+        "body": "지원기관의 선발 점수표를 세 종류로 나누는 방안을 제안한다. 첫째는 문제 증거다. 고객의 실제 업무, 현재 대안, 과거 유료 사용 경험을 확인한다. 둘째는 실행 증거다. 팀이 반복 가능한 방식으로 제품을 제공했는지, 실증의 대상과 결과를 기록했는지를 본다. 셋째는 확장 증거다. 재계약, 납품 승인, 인증, 판매 채널의 조건을 확인한다. 피칭 능력과 심사 결과는 중요한 정보이지만 세 증거를 자동으로 대신하지 못한다. 재도전 기업은 이전 사업의 실패 요인과 새 사업에서 변경한 가설을 같은 표에 놓으면 단순한 재창업 여부가 아니라 개선을 확인할 수 있다."
+      },
+      {
+        "title": "기회와 위험 · 2분",
+        "body": "기회는 기관 간 역할을 분명히 해 한 번의 평가가 다음 지원의 입력 자료가 되게 하는 것이다. 실증이 필요한 팀에 투자자 미팅만 늘리거나, 판매가 진행 중인 팀에 일반 교육을 반복하면 제한된 지원 자원이 소진될 수 있다. 대학 창업과 사회적 가치 분야, 공공 구매와 수출 인증처럼 요구조건이 다른 영역에는 표준 공통 항목과 분야별 추가 항목을 함께 둔다. 프렙 아카데미의 생존율은 교육 운영을 관찰할 좋은 자료지만 참여자 선발, 지역, 관찰 기간 차이를 확인하지 않은 상태에서 효과의 크기를 단정해서는 안 된다. 행사와 모집 정보는 참여 확정 또는 투자 성과를 뜻하지 않는다."
+      },
+      {
+        "title": "오늘의 실행 · 1분",
+        "body": "기관 내부 검토용 1페이지 표에 팀별 핵심 고객, 현재 증거, 검증되지 않은 가설, 다음 실험, 필요한 기관, 담당자, 확인 기한을 적는다. 첫 유료 고객·공공 실증·투자 검토·수출 준비의 네 경로 가운데 하나를 일차 목표로 선택하도록 돕는다. SOUND+의 공개 프로그램과 사전매칭 조건, 서울 AI 허브의 접수 기한을 확인하고 해당 조건에 맞는 팀에만 안내한다."
+      },
+      {
+        "title": "향후 관찰 · 1분",
+        "body": "12월 9일 창업중심대학 설명회와 SOUND+ 글로벌 프로그램, 11일 AI 허브 마감, 23일 창업중심대학 접수, 28일 GMEP 마감을 일정표에 표시한다. 모두의 창업 결선 이후 실제 사업화·투자·후속지원의 진행 상황도 확인한다. 다음 브리프에서는 선발 이후 고객 검증의 진전 여부와 공개된 지원기관 간 연계 결과가 있는지 별도로 조사한다."
+      }
+    ]
+  },
+  "sources": {
+    "myungjoo-song-1": {
+      "date": "2026-12-07",
+      "title": "중소벤처기업부 · 모두의 창업 결선 진출자 선정",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977379"
+    },
+    "myungjoo-song-2": {
+      "date": "2026-12-07",
+      "title": "과학기술정보통신부 · GovTech 창업기업 AI 실증 성과",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792608&pWiseMinistry=ministryNews&repCode=A00033&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98"
+    },
+    "myungjoo-song-3": {
+      "date": "2026-11-30",
+      "title": "광운대학교 · 신용보증기금 SOUND+ 2026 참가 안내",
+      "url": "https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53757&searchKey=1&searchVal=&srCategoryId=&tpage=1"
+    },
+    "myungjoo-song-4": {
+      "date": "2026-12-07",
+      "title": "서울특별시 · 서울신용보증재단-신한은행 청년 외식업 창업가 육성",
+      "url": "https://www.seoul.go.kr/news/news_report.do?nttNo=471687"
+    },
+    "myungjoo-song-5": {
+      "date": "2026-12-02",
+      "title": "중소벤처기업부 · 2027년 창업중심대학 신규 주관기관 모집",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072991&cbIdx=310"
+    },
+    "myungjoo-song-6": {
+      "date": "2026-11-25",
+      "title": "중소벤처기업부 공고 제2026-641호 · GMEP (KOCCA WelCon 게시)",
+      "url": "https://welcon.kocca.kr/ko/info/business/1959525"
+    },
+    "myungjoo-song-7": {
+      "date": "2026-11-23",
+      "title": "서울 AI 허브 · 2026년 3차 신규 입주기업 모집",
+      "url": "https://www.seoulaihub.kr/board/board_basic/board_detail.asp?act=view&bd_num=00000001702026000061&pageNum=4&scrID=0000000170&ssubNum=1&subNum=1"
+    },
+    "myungjoo-song-8": {
+      "date": "2026-11-20",
+      "title": "서울소셜벤처허브 · 2027년 1차 입주기업 모집",
+      "url": "https://svhc.or.kr/news/notices/b44c18f3-143a-44a4-8192-6c947159b2c7"
+    },
+    "myungjoo-song-9": {
+      "date": "2026-11-27",
+      "title": "건국대학교 창업지원본부 · OASIS-6 공고",
+      "url": "https://startup.konkuk.ac.kr/BoardView.do?configSeq=51126&menuSeq=43850&seq=663504"
+    },
+    "myungjoo-song-10": {
+      "date": "2026-12-07",
+      "title": "산업통상부 · 해외인증 트렌드 및 해외인증지원센터",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792481&pageIndex=1&repCode="
+    }
+  },
+  "trend": {
+    "schemaVersion": 1,
+    "date": "2026-12-08",
+    "profileId": "myungjoo-song",
+    "slug": "mjsong",
+    "name": "송명주",
+    "trends": [
+      {
+        "title": "결선 선발의 검증 지표",
+        "fact": "12월 7일 중기부는 1차 모두의 창업 권역 오디션 참가자 200명 중 100명을 최종 오디션에 진출시켰다고 발표했다. 비수도권은 71%, 39세 이하 청년은 61%였다.",
+        "implication": "지원기관은 선발 결과와 별개로 탈락팀의 고객 검증 수준을 진단해 다음 프로그램으로 연결할 필요가 있다.",
+        "sourceTitle": "중소벤처기업부 · 모두의 창업 결선 진출자 선정",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977379",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "공공 AI 실증의 수요기관 연결",
+        "fact": "과기정통부는 12월 7일 GovTech 창업경진대회 시상 및 성과공유회를 열어 14개 팀과 공공 현장 실증 사례를 소개했다. 다국어 민원과 금융사기 피해구제 등이 사례에 포함됐다.",
+        "implication": "공공 수요기관 담당자의 확인, 실증 데이터 범위, 종료 후 구매 절차를 재도전팀의 과제표에 추가한다.",
+        "sourceTitle": "과학기술정보통신부 · GovTech 창업기업 AI 실증 성과",
+        "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792608&pWiseMinistry=ministryNews&repCode=A00033&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "오늘부터 투자자와 기술기업 접점",
+        "fact": "광운대 산학협력단이 전달한 신용보증기금 행사 일정에는 12월 8일 딥테크·AI 시연과 VC의 투자 분야 발표, 9일 해외 진출 사례 및 U-CONNECT 결선이 포함되어 있다.",
+        "implication": "IR 교육을 투자자별 심사 주제에 맞춰 분리하고 사전 매칭된 밋업과 일반 관람을 구별한다.",
+        "sourceTitle": "광운대학교 · 신용보증기금 SOUND+ 2026 참가 안내",
+        "url": "https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53757&searchKey=1&searchVal=&srCategoryId=&tpage=1",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "외식 창업의 사전 실습과 생존 추적",
+        "fact": "서울시 12월 7일 자료는 서울신보와 신한은행의 2027~2030년 프렙 아카데미 지원 규모를 12억 원으로 안내했다. 수료생 창업매장의 3년 생존율은 81.8%로 발표됐다.",
+        "implication": "재창업 과정에도 실습 전후 성과와 장기 생존을 함께 측정하되, 선발 차이를 통제하지 않은 생존율 비교를 인과효과로 해석하지 않는다.",
+        "sourceTitle": "서울특별시 · 서울신용보증재단-신한은행 청년 외식업 창업가 육성",
+        "url": "https://www.seoul.go.kr/news/news_report.do?nttNo=471687",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "대학 창업기관과 공동 후속지원",
+        "fact": "중기부의 12월 2일 공고는 창업중심대학 신규 주관기관을 모집하며 12월 9일 대전에서 설명회, 23일 16시 접수 마감을 예정했다.",
+        "implication": "대학 기술창업 팀을 기관 간 이관할 때 실험실 검증 단계와 고객 검증 단계를 구분하는 공동 추천서를 검토한다.",
+        "sourceTitle": "중소벤처기업부 · 2027년 창업중심대학 신규 주관기관 모집",
+        "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072991&cbIdx=310",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "해외진출 운영기관 선정 준비",
+        "fact": "11월 25일 중기부 GMEP 공고는 해외 창업생태계 네트워크와 프로그램 운영 역량을 가진 기관을 대상으로 12월 28일 15시까지 신청을 받는다. KOCCA가 12월 2일 공고를 게시했다.",
+        "implication": "후속지원팀의 해외 파트너 추천은 운영기관 선정 여부와 분리하여, 현지 고객 발굴과 실증 가능성을 증빙하도록 한다.",
+        "sourceTitle": "중소벤처기업부 공고 제2026-641호 · GMEP (KOCCA WelCon 게시)",
+        "url": "https://welcon.kocca.kr/ko/info/business/1959525",
+        "date": "2026-11-25"
+      },
+      {
+        "title": "AI 창업기업의 전문 보육공간",
+        "fact": "서울 AI 허브는 11월 23일 최대 11개 기업의 신규 입주 모집을 시작했고 12월 11일 23시 59분에 마감할 예정이다.",
+        "implication": "AI 재창업팀은 기술 분야 적합성과 기존 실증 자료를 점검하고 공간 배정이 제품 판매를 보장하지 않음을 안내한다.",
+        "sourceTitle": "서울 AI 허브 · 2026년 3차 신규 입주기업 모집",
+        "url": "https://www.seoulaihub.kr/board/board_basic/board_detail.asp?act=view&bd_num=00000001702026000061&pageNum=4&scrID=0000000170&ssubNum=1&subNum=1",
+        "date": "2026-11-23"
+      },
+      {
+        "title": "사회적 가치 기업의 전문 보육 연계",
+        "fact": "서울소셜벤처허브는 11월 20일 2027년 1차 입주기업 공고를 게시했다. 서울투자진흥재단의 공고 목록에는 12월 13일 접수 마감이 표시돼 있다.",
+        "implication": "사회문제 해결팀은 수혜자와 지불 주체가 다른 경우를 별도 구분하고 모집요건은 원본 첨부에서 확인한다.",
+        "sourceTitle": "서울소셜벤처허브 · 2027년 1차 입주기업 모집",
+        "url": "https://svhc.or.kr/news/notices/b44c18f3-143a-44a4-8192-6c947159b2c7",
+        "date": "2026-11-20"
+      },
+      {
+        "title": "외국인 창업자의 국내 진입 지원",
+        "fact": "11월 27일 건국대 공지는 법무부 주최 OASIS-6의 12월 7일 개최 계획과 결선 20팀의 IR을 안내했다. 결과 발표는 별도 확인이 필요하다.",
+        "implication": "외국인 창업팀의 초기 진입 상담에서 체류·법인·투자·국내 고객 검증을 서로 다른 체크포인트로 관리한다.",
+        "sourceTitle": "건국대학교 창업지원본부 · OASIS-6 공고",
+        "url": "https://startup.konkuk.ac.kr/BoardView.do?configSeq=51126&menuSeq=43850&seq=663504",
+        "date": "2026-11-27"
+      },
+      {
+        "title": "해외인증 준비를 투자 전 검증으로",
+        "fact": "산업부는 12월 7일 해외인증 관련 기관 23곳의 합동 행사를 개최했다고 발표했다. 내년 1월 해외인증지원센터 발족 계획도 안내했다.",
+        "implication": "수출 희망팀의 예상 인증 기간과 시험 비용을 투자 밸류업 자료에 넣고 실제 인증 획득 여부는 별도로 확인한다.",
+        "sourceTitle": "산업통상부 · 해외인증 트렌드 및 해외인증지원센터",
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792481&pageIndex=1&repCode=",
+        "date": "2026-12-07"
+      }
+    ]
+  },
+  "checks": {
+    "charCount": 3056,
+    "summaryChars": 107,
+    "trendCount": 10
+  }
+}
