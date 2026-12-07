@@ -252,7 +252,7 @@
   {
     "profileId": "harry-kang",
     "slug": "harry",
-    "name": "Harry KANG",
+    "name": "Harry (BS) KANG",
     "profilePath": "expert/harry/index.html",
     "language": "en",
     "beat": "Cross-border startup partnership opportunities for Korean, US and Chinese ecosystems",
@@ -269,6 +269,11 @@
       "China/Hong Kong official innovation agencies and Mandarin original sources",
       "UNIDO and Asian innovation institutions"
     ],
-    "editorialQuestion": "What concrete founder-to-partner match, evidence or pilot-readiness step follows? Write all headlines, summaries, trends, source titles and sections in English. Distinguish public program facts from proposed actions; never imply Harry personally participated."
+    "editorialQuestion": "What concrete founder-to-partner match, evidence or pilot-readiness step follows? Write all headlines, summaries, trends, source titles and sections in English. Distinguish public program facts from proposed actions; never imply Harry personally participated. Supply Korean and Simplified Chinese translations of the same English edition in translations.ko and translations.zh; preserve facts, URLs, dates, and order.",
+    "languages": [
+      "en",
+      "ko",
+      "zh"
+    ]
   }
 ]

@@ -11,7 +11,7 @@ read = lambda path: json.loads(path.read_text(encoding="utf-8"))
 profiles = read(ROOT / "demos/profiles.json")
 assert len(profiles) == 12
 owners = {p["slug"]: (p["profileId"], p["name"]) for p in profiles}
-showcases = {"bycho": ("boo-yun-cho", "조부연"), "mjsong": ("myungjoo-song", "송명주"), "harry": ("harry-kang", "Harry KANG")}
+showcases = {"bycho": ("boo-yun-cho", "조부연"), "mjsong": ("myungjoo-song", "송명주"), "harry": ("harry-kang", "Harry (BS) KANG")}
 latest = read(ROOT / "brief/latest.json")
 assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", latest["date"])
 assert latest == read(ROOT / "brief/archive" / (latest["date"] + ".json")), "archive/latest differ"
