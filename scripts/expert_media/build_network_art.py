@@ -209,11 +209,7 @@ def scene(name, slugs, bg, accent):
     save(img, name, 1200, 760)
 
 
-SCENES = [
-    ('connect-research', ['academic', 'founder', 'health'], '#e7ecf8', DAWN),
-    ('connect-advisory', ['executive', 'tech', 'professional'], '#e9ebf6', '#4A5BB0'),
-    ('connect-mentoring', ['next-chapter', 'mentor', 'educator', 'portfolio'], '#f3ece2', DAWN),
-]
+SCENES = []  # connection scenes now use Unsplash photos (see photos.json)
 
 if __name__ == '__main__':
     pos = network_map()

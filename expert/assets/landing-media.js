@@ -50,7 +50,20 @@ function networkTags(root, people, net) {
   }).join('');
 }
 
+const photoUrl = (ph, cdn, w, h) => `${cdn}${ph.id}?auto=format&fit=crop&w=${w}${h ? '&h=' + h : ''}&q=72`;
+const credit = ph => `<a href="https://unsplash.com/${ph.page ? 'photos/' + esc(ph.page) : '@' + esc(ph.user)}" target="_blank" rel="noopener">Photo · @${esc(ph.user)} / Unsplash</a>`;
+
+function photos(root, data) {
+  const hero = root.querySelector('.hero');
+  if (hero && data.hero) hero.style.setProperty('--kx-hero-photo', `url("${photoUrl(data.hero, data.cdn, 1800)}")`);
+  const grid = root.querySelector('[data-connect]');
+  if (grid) grid.innerHTML = data.connect.map(c => `<article class="kx-connect-card"><figure><img src="${photoUrl(c, data.cdn, 900, 570)}" width="900" height="570" loading="lazy" decoding="async" alt="${esc(c.alt)}"><figcaption>${credit(c)}</figcaption></figure>
+    <div><span class="value-label">${esc(c.en)}</span><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p></div></article>`).join('');
+  const strip = root.querySelector('[data-moments]');
+  if (strip) strip.innerHTML = data.moments.map(m => `<figure class="kx-moment"><img src="${photoUrl(m, data.cdn, 640, 800)}" width="640" height="800" loading="lazy" decoding="async" alt="${esc(m.alt)}"><span>${esc(m.label)}</span><figcaption>${credit(m)}</figcaption></figure>`).join('');
+}
+
 export async function mountLandingMedia(root = document) {
-  const [people, data, net] = await Promise.all([json('demos/profiles.json'), json('assets/screens/screens.json'), json('assets/network/network.json')]);
-  ribbon(root, people); gallery(root, people); screens(root, data); networkTags(root, people, net);
+  const [people, data, net, ph] = await Promise.all([json('demos/profiles.json'), json('assets/screens/screens.json'), json('assets/network/network.json'), json('assets/network/photos.json')]);
+  ribbon(root, people); gallery(root, people); screens(root, data); networkTags(root, people, net); photos(root, ph);
 }

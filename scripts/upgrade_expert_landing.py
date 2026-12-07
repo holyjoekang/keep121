@@ -16,7 +16,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 EX = ROOT / 'expert'
 SCREENS = EX / 'assets' / 'screens'
-VER = '20261207-network'
+VER = '20261207-photos'
 
 SHOTS = [
     # key, path, device, label, caption
@@ -163,6 +163,114 @@ def patch_network():
     p.write_text(s, encoding='utf-8')
 
 
+PHOTOS = json.loads(r'''{
+ "license": "Unsplash License (https://unsplash.com/license) · 무료 상업적 이용 가능, 사진 출처 표기",
+ "cdn": "https://images.unsplash.com/",
+ "hero": {
+  "id": "photo-1675716921224-e087a0cca69a",
+  "page": "yTsy3PYFPtc",
+  "user": "m_accelerator",
+  "alt": "행사장에서 서서 대화하는 사람들"
+ },
+ "connect": [
+  {
+   "id": "photo-1731458769726-cef60c792665",
+   "page": "WEKYnsgn0x8",
+   "user": "felixv143",
+   "alt": "도시가 보이는 회의실에서 함께 자료를 보는 사람들",
+   "en": "RESEARCH × INDUSTRY",
+   "title": "공동연구 · 산학협력",
+   "text": "교수·연구자, 창업가, 의료 전문가가 서로의 연구와 현장 경험을 프로필로 확인하고 공동 과제를 시작합니다."
+  },
+  {
+   "id": "photo-1758691737543-09a1b2b715fa",
+   "page": "5V6KbvRcnV8",
+   "user": "silverkblack",
+   "alt": "현대적인 사무실에서 회의하는 사람들",
+   "en": "ADVISORY × PROJECT",
+   "title": "자문 · 프로젝트 팀",
+   "text": "임원, 기술 전문가, 회계 전문가가 경력과 대표 실적을 근거로 자문을 주고받고 프로젝트 팀을 꾸립니다."
+  },
+  {
+   "id": "photo-1573497620053-ea5300f94f21",
+   "page": "eF7HN40WbAQ",
+   "user": "wocintechchat",
+   "alt": "마주 앉아 이야기를 나누는 두 사람",
+   "en": "MENTOR × NEXT GENERATION",
+   "title": "강연 · 멘토링",
+   "text": "인생 2막 전문가와 멘토, 코치가 다음 세대를 만나 강연과 멘토링으로 경험을 나눕니다."
+  }
+ ],
+ "moments": [
+  {
+   "id": "photo-1563461661026-49631dd5d68e",
+   "page": "5H0p6JPUHbI",
+   "user": "productschool",
+   "alt": "네트워킹 행사에 모여 대화하는 사람들",
+   "label": "네트워킹"
+  },
+  {
+   "id": "photo-1561489396-888724a1543d",
+   "page": "nwLTVwb7DbU",
+   "user": "evangelineshaw",
+   "alt": "무대 위 패널 토론을 듣는 청중",
+   "label": "패널 토론"
+  },
+  {
+   "id": "photo-1521791136064-7986c2920216",
+   "page": "n95VMLxqM2I",
+   "user": "cytonn_photography",
+   "alt": "악수하는 두 사람",
+   "label": "파트너십"
+  },
+  {
+   "id": "photo-1524178232363-1fb2b075b655",
+   "page": null,
+   "user": "heyquilia",
+   "alt": "강의실에서 강연을 듣는 사람들",
+   "label": "강연"
+  },
+  {
+   "id": "photo-1628655501329-ae0b7cbface5",
+   "page": "KH-nptRWtBo",
+   "user": "davidveksler",
+   "alt": "창가에서 대화하는 두 직장인",
+   "label": "1:1 자문"
+  },
+  {
+   "id": "photo-1601513042740-3f9041642307",
+   "page": "GikFFmfSEYU",
+   "user": "chandraxx",
+   "alt": "테이블에 둘러앉아 회의하는 사람들",
+   "label": "공동 프로젝트"
+  },
+  {
+   "id": "photo-1561346745-5db62ae43861",
+   "page": "JyJwO0K5fWM",
+   "user": "next_academy",
+   "alt": "노트북 화면을 함께 보며 코칭하는 사람들",
+   "label": "멘토링"
+  }
+ ]
+}''')
+
+
+def patch_photos():
+    """Unsplash-licensed professional-network photos (hotlinked like keep121.co.kr) rendered from photos.json."""
+    (EX / 'assets' / 'network' / 'photos.json').write_text(json.dumps(PHOTOS, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    for old in ['connect-research', 'connect-advisory', 'connect-mentoring']:
+        (EX / 'assets' / 'network' / f'{old}.webp').unlink(missing_ok=True)
+    p = EX / 'landing.html'
+    s = p.read_text(encoding='utf-8')
+    if 'data-connect' in s:
+        print('photos present'); return
+    s = re.sub(r'<div class="kx-connect-grid">.*?</article></div>',
+               '<div class="kx-connect-grid" data-connect></div><div class="kx-moments" data-moments aria-label="전문가들이 만나는 순간"></div>', s, count=1, flags=re.S)
+    s = s.replace('<p class="fine">인물은 모두 AI로 생성한 가상 인물이며, 네트워크 이미지는 KeepExpert가 직접 합성했습니다. 전문가 교류·매칭 기능은 확장 계획 단계입니다.</p>',
+                  '<p class="fine">네트워크 지도의 인물은 AI로 생성한 가상 인물입니다. 현장 사진은 Unsplash 라이선스 사진이며 사진가는 각 사진에 표기했습니다. 전문가 교류·매칭 기능은 확장 계획 단계입니다.</p>', 1)
+    p.write_text(s, encoding='utf-8')
+
+
 def patch_shell():
     p = EX / 'index.html'
     s = p.read_text(encoding='utf-8')
@@ -235,9 +343,22 @@ function networkTags(root, people, net) {
   }).join('');
 }
 
+const photoUrl = (ph, cdn, w, h) => `${cdn}${ph.id}?auto=format&fit=crop&w=${w}${h ? '&h=' + h : ''}&q=72`;
+const credit = ph => `<a href="https://unsplash.com/${ph.page ? 'photos/' + esc(ph.page) : '@' + esc(ph.user)}" target="_blank" rel="noopener">Photo · @${esc(ph.user)} / Unsplash</a>`;
+
+function photos(root, data) {
+  const hero = root.querySelector('.hero');
+  if (hero && data.hero) hero.style.setProperty('--kx-hero-photo', `url("${photoUrl(data.hero, data.cdn, 1800)}")`);
+  const grid = root.querySelector('[data-connect]');
+  if (grid) grid.innerHTML = data.connect.map(c => `<article class="kx-connect-card"><figure><img src="${photoUrl(c, data.cdn, 900, 570)}" width="900" height="570" loading="lazy" decoding="async" alt="${esc(c.alt)}"><figcaption>${credit(c)}</figcaption></figure>
+    <div><span class="value-label">${esc(c.en)}</span><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p></div></article>`).join('');
+  const strip = root.querySelector('[data-moments]');
+  if (strip) strip.innerHTML = data.moments.map(m => `<figure class="kx-moment"><img src="${photoUrl(m, data.cdn, 640, 800)}" width="640" height="800" loading="lazy" decoding="async" alt="${esc(m.alt)}"><span>${esc(m.label)}</span><figcaption>${credit(m)}</figcaption></figure>`).join('');
+}
+
 export async function mountLandingMedia(root = document) {
-  const [people, data, net] = await Promise.all([json('demos/profiles.json'), json('assets/screens/screens.json'), json('assets/network/network.json')]);
-  ribbon(root, people); gallery(root, people); screens(root, data); networkTags(root, people, net);
+  const [people, data, net, ph] = await Promise.all([json('demos/profiles.json'), json('assets/screens/screens.json'), json('assets/network/network.json'), json('assets/network/photos.json')]);
+  ribbon(root, people); gallery(root, people); screens(root, data); networkTags(root, people, net); photos(root, ph);
 }
 """
 
@@ -247,7 +368,8 @@ html.keep-product body{background:#fff;color:var(--kx-ink)}
 html.keep-product .site-header{background:rgba(14,18,38,.94);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
 html.keep-product .site-header .nav-cta{background:#fff;color:var(--kx-indigo);border-color:#fff;border-radius:12px;font-weight:700}
 /* hero */
-html.keep-product .hero{background:radial-gradient(ellipse at 78% 18%,#2d3c8c 0,#1B2347 36%,var(--kx-night) 72%);color:#fff}
+html.keep-product .hero{background:linear-gradient(90deg,rgba(14,18,38,.96),rgba(14,18,38,.86) 48%,rgba(27,35,71,.72)),var(--kx-hero-photo,none) center/cover no-repeat,radial-gradient(ellipse at 78% 18%,#2d3c8c 0,#1B2347 36%,var(--kx-night) 72%);background-color:var(--kx-night);color:#fff}
+@media(max-width:800px){html.keep-product .hero{background:linear-gradient(180deg,rgba(14,18,38,.9),rgba(14,18,38,.97)),var(--kx-hero-photo,none) center/cover no-repeat;background-color:var(--kx-night)}}
 html.keep-product .hero .eyebrow,html.keep-product .eyebrow{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-weight:700;letter-spacing:.16em;display:inline-flex;align-items:center;gap:10px}
 html.keep-product .eyebrow:before{content:"";width:22px;height:1.5px;background:currentColor;opacity:.8}
 html.keep-product .hero .eyebrow{color:var(--kx-glow)}
@@ -345,12 +467,22 @@ html.keep-product .site-footer{background:var(--kx-night)}
 .kx-connect-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .kx-connect-card{background:#fff;border:1px solid var(--kx-line);border-radius:var(--kx-r);overflow:hidden;box-shadow:var(--kx-shadow);transition:transform .25s,box-shadow .25s}
 .kx-connect-card:hover{transform:translateY(-3px);box-shadow:0 18px 48px rgba(20,26,46,.12)}
-.kx-connect-card figure{margin:0;aspect-ratio:1200/760;overflow:hidden;border-bottom:1px solid var(--kx-line)}
+.kx-connect-card figure{position:relative;margin:0;aspect-ratio:900/570;overflow:hidden;border-bottom:1px solid var(--kx-line);background:#e6e9f4}
+.kx-connect-card figcaption,.kx-moment figcaption{position:absolute;right:8px;bottom:8px;font-size:10.5px;line-height:1}
+.kx-connect-card figcaption a,.kx-moment figcaption a{color:#fff;background:rgba(14,18,38,.6);padding:4px 7px;border-radius:999px;text-decoration:none}
+.kx-moments{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin-top:20px}
+.kx-moment{position:relative;margin:0;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#e6e9f4}
+.kx-moment img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.kx-moment:hover img{transform:scale(1.05)}
+.kx-moment span{position:absolute;left:10px;top:10px;background:#fff;color:var(--kx-indigo);font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
+.kx-moment figcaption{opacity:0;transition:opacity .2s}.kx-moment:hover figcaption,.kx-moment:focus-within figcaption{opacity:1}
 .kx-connect-card img{width:100%;height:100%;object-fit:cover;display:block}
 .kx-connect-card>div{padding:18px 22px 24px}
 .kx-connect-card h3{margin:8px 0 8px;font-size:20px}
 .kx-connect-card p{color:var(--kx-muted);font-size:15px;line-height:1.75;margin:0}
 @media(max-width:1100px){.kx-map-tags span{font-size:11px;padding:2px 8px}}
+@media(max-width:1100px){.kx-moments{grid-template-columns:repeat(4,minmax(0,1fr))}.kx-moment:nth-child(n+5){display:none}}
+@media(max-width:600px){.kx-moments{grid-template-columns:repeat(2,minmax(0,1fr))}.kx-moment:nth-child(n+5){display:none}.kx-moment figcaption{opacity:1}}
 @media(max-width:900px){.kx-connect-grid{grid-template-columns:1fr}.kx-map-tags,.kx-map figcaption{display:none}}
 @media(max-width:900px){.kx-devices{grid-template-columns:1fr}.kx-phones{justify-content:center}.kx-phone:nth-child(2){transform:none}}
 @media(max-width:600px){.kx-face{width:132px}.kx-phone img{width:138px}.kx-ribbon{padding-top:40px}.kx-bar span{display:none}}
@@ -369,5 +501,6 @@ if __name__ == '__main__':
     write_assets()
     patch_landing()
     patch_network()
+    patch_photos()
     patch_shell()
     print('KeepExpert landing upgraded:', VER)
