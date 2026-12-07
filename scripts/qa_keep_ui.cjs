@@ -60,7 +60,9 @@ async function run() {
         await visit(page,route);
         if (route === '/expert/') {
           await page.locator('#network a[href="brief/"]').waitFor();
-          assert.deepEqual(await page.locator('#showcase .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['bycho/','mjsong/','harry/']);
+          assert.deepEqual(await page.locator('#showcase .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['mjsong/','bycho/','harry/']);
+          assert.deepEqual(await page.locator('[data-profile-type="global"] .study').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),['bycho/','harry/']);
+          assert.equal(await page.locator('[name="profileEdition"]').inputValue(),'한국어 프로필 (기본)');
           const toggle = page.locator('.menu-toggle');
           if (await toggle.isVisible()) {
             await toggle.click();
@@ -169,6 +171,17 @@ async function run() {
         assert.equal(await page.locator('.match-note a').textContent(),p.anchor);
         assert.equal(await page.locator('#profileBack').getAttribute('href'),'./#daily-brief');
         await layout(page,route+'brief.html');
+      }
+      await visit(page,'/expert/bycho/');
+      assert.equal(await page.locator('html').getAttribute('lang'),'ko');
+      for(const lang of ['en','zh']){
+        await page.locator('.global-language a[data-lang="'+lang+'"]').click();
+        assert.equal(await page.locator('html').getAttribute('lang'),lang);
+        assert.equal(await page.locator('.global-language [aria-current="page"]').getAttribute('data-lang'),lang);
+        assert.equal(await page.locator('#publications a[href="publications.html"]').count(),1);
+        await layout(page,'Professor Cho '+lang+' profile');
+        await page.locator('.global-language a[data-lang="ko"]').click();
+        assert.equal(await page.locator('html').getAttribute('lang'),'ko');
       }
       const harry=latest.showcases.find(p=>p.profileId==='harry-kang');
       await visit(page,'/expert/harry/');

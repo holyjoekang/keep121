@@ -27,3 +27,6 @@ schemaVersion 2. latest.json 및 archive/YYYY-MM-DD.json은 같은 판의 동일
 
 ## Harry (BS) KANG 다국어
 기본 영문 원고를 유지한다. 한·중문은 동일 영문 원고의 번역으로 별도 편집한다. latest/archive의 Harry 항목에는 translations.ko 및 translations.zh 각각 {role,anchor,headline,summary:{signal,action},sections:[{title,body}×6]}를 둔다. 해당 인물 trends 파일에는 translations.ko 및 translations.zh 각각 10개 {title,fact,implication,sourceTitle} 배열을 원래 동향과 같은 순서로 둔다. URL과 날짜는 영문 원본을 공유한다. 이름은 Harry (BS) KANG, profileId는 harry-kang, slug는 harry로 고정한다. 과거 미번역 원고는 영문임을 명시하고 표시한다.
+
+## 프로필 언어 서비스
+기본은 한국어 프로필이며 글로벌(다국어)은 선택형 부가서비스다. 글로벌 시안은 조부연 교수(ko 기본, en/zh 소개판, 상세 논문·활동·기존 브리프는 한국어 원본 연결) 및 Harry (BS) KANG(en 기본, ko/zh, 브리프도 3개 언어)만 등록한다. 나머지 13명은 한국어 기본형을 유지한다. 비용은 별도 상담이며 자동 결제를 제공하지 않는다.

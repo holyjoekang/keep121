@@ -1,13 +1,13 @@
 const main = document.getElementById('main');
 try {
   const url = new URL('../landing.html', import.meta.url);
-  url.searchParams.set('v','20261207-personal-brief');
+  url.searchParams.set('v','20261207-global-profiles');
   const response = await fetch(url, {cache:'no-store'});
   if (!response.ok) throw new Error('Content unavailable');
   const fragment = document.createElement('template');
   fragment.innerHTML = await response.text();
   main.replaceChildren(fragment.content);
-  await import('./home.js?v=20261207-personal-brief');
+  await import('./home.js?v=20261207-global-profiles');
   const template = new URLSearchParams(location.search).get('template');
   if (template) document.getElementById('preferredTemplate').value = template.slice(0,120);
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
