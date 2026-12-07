@@ -81,6 +81,8 @@ def shot(key, alt, cls='kx-shot', eager=False):
 def patch_landing():
     p = EX / 'landing.html'
     s = p.read_text(encoding='utf-8')
+    if (EX / 'partials').exists():
+        print('pages already split (restructure_expert_pages.py); landing left as is'); return
     if 'data-kx="1"' in s:
         print('landing already upgraded'); return
     # 1. portrait ribbon right after the hero
@@ -141,6 +143,8 @@ NETWORK = [
 def patch_network():
     p = EX / 'landing.html'
     s = p.read_text(encoding='utf-8')
+    if (EX / 'partials').exists():
+        return
     if 'id="connect"' in s:
         print('network section present'); return
     cards = ''.join(
@@ -260,6 +264,8 @@ def patch_photos():
     (EX / 'assets' / 'network' / 'photos.json').write_text(json.dumps(PHOTOS, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     for old in ['connect-research', 'connect-advisory', 'connect-mentoring']:
         (EX / 'assets' / 'network' / f'{old}.webp').unlink(missing_ok=True)
+    if (EX / 'partials').exists():
+        return
     p = EX / 'landing.html'
     s = p.read_text(encoding='utf-8')
     if 'data-connect' in s:
@@ -347,7 +353,7 @@ const photoUrl = (ph, cdn, w, h) => `${cdn}${ph.id}?auto=format&fit=crop&w=${w}$
 const credit = ph => `<a href="https://unsplash.com/${ph.page ? 'photos/' + esc(ph.page) : '@' + esc(ph.user)}" target="_blank" rel="noopener">Photo · @${esc(ph.user)} / Unsplash</a>`;
 
 function photos(root, data) {
-  const hero = root.querySelector('.hero');
+  const hero = root.querySelector('.hero, .kx-page-hero');
   if (hero && data.hero) hero.style.setProperty('--kx-hero-photo', `url("${photoUrl(data.hero, data.cdn, 1800)}")`);
   const grid = root.querySelector('[data-connect]');
   if (grid) grid.innerHTML = data.connect.map(c => `<article class="kx-connect-card"><figure><img src="${photoUrl(c, data.cdn, 900, 570)}" width="900" height="570" loading="lazy" decoding="async" alt="${esc(c.alt)}"><figcaption>${credit(c)}</figcaption></figure>
@@ -504,3 +510,6 @@ if __name__ == '__main__':
     patch_photos()
     patch_shell()
     print('KeepExpert landing upgraded:', VER)
+    if (EX / 'partials').exists():  # pages were split later: re-apply that layer
+        import restructure_expert_pages
+        restructure_expert_pages.build()

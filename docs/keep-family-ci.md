@@ -21,7 +21,7 @@ Keep121 본사이트와 모든 자매 서비스의 신규·변경 화면에 적�
 4. 발행 뒤 운영 주소에서 대표 경로를 열어 새 내용과 개인별 연결을 확인한다. 별도 저장소 자매 서비스에서도 동일한 원본과 점검 기준을 사용한다.
 
 ## 공유 미리보기 표준
-개인 프로필의 대표 이미지는 본인 제공 또는 해당 시안의 인물 사진, 일반 서비스·상세 페이지는 해당 서비스 CI 아이콘을 사용한다. 공유 크롤러가 JS 없이 읽는 정적 HTML head에 페이지별 제목·짧은 설명·정규 URL·절대 HTTPS 이미지 URL·MIME·대체 설명과 Twitter Card를 기록하고 언어별로 번역한다. SVG나 외부 사진을 대표 미리보기로 사용하지 않는다. KeepExpert는 expert/share-metadata.json 및 scripts/sync_expert_share.py로 관리하고 CI에서 누락·중복·이미지 파일 존재를 검증한다. 기존 메신저 캐시는 별도로 갱신해야 한다.
+개인 프로필(언어판·개인 브리프 포함)의 대표 이미지는 본인 사진과 이름·한 줄 소개를 담은 1200×630 JPG 카드(`share-card*.jpg`), 일반 서비스·상세 페이지는 서비스 CI와 소개를 담은 공통 카드(`expert/assets/share-expert-card.jpg`)를 사용한다. 개인 프로필의 og:description은 카드와 같은 한 줄 소개로 쓴다. 카드는 scripts/build_expert_share_cards.py로 다시 만든다. 공유 크롤러가 JS 없이 읽는 정적 HTML head에 페이지별 제목·짧은 설명·정규 URL·절대 HTTPS 이미지 URL·MIME·대체 설명과 Twitter Card를 기록하고 언어별로 번역한다. SVG나 외부 사진을 대표 미리보기로 사용하지 않는다. KeepExpert는 expert/share-metadata.json 및 scripts/sync_expert_share.py로 관리하고 CI에서 누락·중복·이미지 파일 존재를 검증한다. 기존 메신저 캐시는 별도로 갱신해야 한다.
 
 ## 모바일 메뉴 컴팩트 표준 (2026-12-07)
 - 메뉴는 기본 닫힘, 한 줄 헤더와 단일 토글을 사용한다. 모바일 기본은 두 열의 링크 그리드로, 링크 8개는 4행으로 표시한다. 길면 줄바꿈하며 글자 생략 금지.
