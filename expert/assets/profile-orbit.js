@@ -123,11 +123,11 @@ export async function mountProfileOrbit(stage) {
   function schedule(){
     stopTimer();
     if(auto&&!motion.matches&&visible&&!document.hidden&&!hover&&!focused)
-      timer=setTimeout(()=>go(1,false),4500);
+      timer=setTimeout(()=>go(1,false),2500);
   }
   function frame(now){
     raf=0;
-    const t=Math.min(1,(now-started)/700);
+    const t=Math.min(1,(now-started)/600);
     current=from+(target-from)*(1-Math.pow(1-t,3));
     render();
     if(t<1 && visible && !document.hidden)raf=requestAnimationFrame(frame);
