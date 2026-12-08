@@ -100,7 +100,7 @@ def build():
           'scope':'33 public company/project accounts in China; not a census of Chinese manufacturers',
           'accounts':accounts}
     OUT.mkdir(parents=True,exist_ok=True)
-    (OUT/'data.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    (OUT/'data.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     bundle(ROOT/'signal/assets/signal-ops.js', OUT/'index.html', data)
 
 def bundle(ops, template, data):
@@ -117,6 +117,6 @@ def bundle(ops, template, data):
     html=html.replace('href="../"','href="https://keep121.co.kr/signal/"')
     html=html.replace('href="/signal/#radar-all"','href="https://keep121.co.kr/signal/#radar-all"')
     html=html.replace('href="china-top10-brief.html"','href="https://keep121.co.kr/signal/gtm/china-top10-brief.html"')
-    (OUT/'china-top10-brief.html').write_text(html,encoding='utf-8')
+    (OUT/'china-top10-brief.html').write_text(html,encoding='utf-8',newline='\n')
 
 if __name__=='__main__': build()
