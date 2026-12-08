@@ -12,7 +12,8 @@
   const $ = id => document.getElementById(id);
   const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const safe = v => { if (!v) return ''; try { const u = new URL(v, location.href); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch (e) { return ''; } };
-  let M = { photos: {}, companies: {} }, feed = [], ind = '', current = '', newsAll = 6, ready = false;
+  let M = { photos: {}, companies: {} }, feed = [], ind = '', current = '', newsAll = 6, ready = false, radarLimit = 12;
+  const TOP = 5, PAGE = 12, FULL = 'radar-all', TABS = ['', '한국', '중국', '일본', '동남아', '아시아'];
   const co = id => M.companies[id] || null;
   const sig = id => feed.find(s => s.id === id);
   const photo = key => M.photos[key] || M.photos[{ materials: 'factory', battery: 'factory', healthcare: 'biotech' }[key]] || null;
@@ -86,13 +87,61 @@
           if (links.length && act) act.insertAdjacentHTML('beforebegin', `<div class="sx-links">${links.join('')}</div>`);
         }
         card.dataset.ind = k;
+        const main = card.querySelector('.sx-main'), opp = card.querySelector('.opportunity'), ctx = card.querySelector('.card-context');
+        const ev = main && [...main.querySelectorAll(':scope > p')].find(p => !p.classList.contains('card-context'));
+        if (ev) ev.classList.add('sx-clamp');
+        if (opp) {
+          const det = document.createElement('details');
+          det.className = 'sx-detail';
+          det.innerHTML = '<summary>세부 내용 더 보기 <span>왜 우리 회사 · 왜 지금 · 제안 · 첫 행동</span></summary>';
+          opp.replaceWith(det);
+          if (ctx) det.appendChild(ctx);
+          det.appendChild(opp);
+        }
       }
       const hide = ind && card.dataset.ind !== ind;
       card.classList.toggle('sx-hide', !!hide);
       if (hide) hidden++;
     });
+    const full = isFull(), limit = full ? radarLimit : TOP;
+    let shown = 0;
+    cards.forEach(card => {
+      if (card.classList.contains('sx-hide')) { card.classList.remove('sx-page'); return; }
+      shown++;
+      card.classList.toggle('sx-page', shown > limit);
+    });
+    const more = $('sxRadarMore');
+    if (more) more.innerHTML = !full
+      ? (shown > TOP ? `<a class="sx-full-link" href="#${FULL}">전체 기회 ${shown}건 보기 →</a><span>기회점수 상위 ${TOP}건 표시 중 · 지역별 탭과 검색은 전체 보기에서</span>` : '')
+      : (shown > radarLimit ? `<button type="button" data-sx-radar-more>기회 ${shown - radarLimit}건 더 보기</button><span>${radarLimit}건 / ${shown}건 표시</span>` : `<span>${shown}건 모두 표시</span>`);
+    tabs();
     const note = $('sxIndNote');
     if (note && ind) note.innerHTML = `<span><b>${esc(IND[ind][0])}</b> 산업 신호 ${cards.length - hidden}건 표시 중</span><button type="button" data-sx-ind="">전체 보기</button>`;
+  }
+
+  const isFull = () => location.hash === '#' + FULL;
+  function applyMode(scroll) {
+    const full = isFull(), root = document.documentElement, was = root.classList.contains('sx-radar-full');
+    root.classList.toggle('sx-radar-full', full);
+    const h = $('sxRadarTitle');
+    if (h) h.textContent = full ? '전체 영업기회' : 'Top 5 영업기회';
+    if (was && !full) {
+      ind = ''; radarLimit = PAGE;
+      ['search', 'regionFilter', 'typeFilter'].forEach(id => { const el = $(id); if (el) el.value = ''; });
+      const rf = $('regionFilter'); if (rf) rf.dispatchEvent(new Event('change', { bubbles: true }));
+      industries();
+    }
+    decorateCards();
+    if (scroll && (full || was)) { const tgt = !full && location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null; const d = tgt || $('dashboard'); if (full) scrollTo({ top: 0, behavior: 'instant' }); else if (d) d.scrollIntoView({ block: 'start', behavior: 'instant' }); }
+  }
+  window.addEventListener('hashchange', () => applyMode(true));
+
+  function tabs() {
+    const bar = $('sxTabs'), rf = $('regionFilter');
+    if (!bar || !rf) return;
+    const counts = {};
+    feed.forEach(s => { counts[s.region] = (counts[s.region] || 0) + 1; });
+    bar.innerHTML = TABS.filter(t => !t || counts[t]).map(t => `<button type="button" role="tab" data-sx-tab="${esc(t)}" aria-selected="${rf.value === t}">${t || '전체'} <small>${t ? counts[t] : feed.length}</small></button>`).join('');
   }
 
   function decorateSim() {
@@ -157,17 +206,23 @@
   function all() { hero(); industries(); decorateSim(); decorateCards(); news(); bands(); }
 
   document.addEventListener('click', e => {
-    const t = e.target.closest('[data-view],[data-preview],[data-sx-open],[data-sx-ind],[data-sx-more]');
+    const t = e.target.closest('[data-view],[data-preview],[data-sx-open],[data-sx-ind],[data-sx-more],[data-sx-tab],[data-sx-radar-more],[data-sx-radar-less]');
     if (!t) return;
     if (t.dataset.view || t.dataset.preview) { current = t.dataset.view || t.dataset.preview; return; }
+    if (t.hasAttribute('data-sx-tab')) { const rf = $('regionFilter'); rf.value = t.dataset.sxTab; radarLimit = PAGE; rf.dispatchEvent(new Event('change', { bubbles: true })); return; }
+    if (t.hasAttribute('data-sx-radar-more')) { radarLimit += PAGE * 2; decorateCards(); return; }
+    
     if (t.dataset.sxOpen) { current = t.dataset.sxOpen; if (window.keepSignalOpen) window.keepSignalOpen(current, t); return; }
     if (t.hasAttribute('data-sx-more')) { newsAll = 999; news(); return; }
     if (t.hasAttribute('data-sx-ind')) {
-      ind = ind === t.dataset.sxInd ? '' : t.dataset.sxInd;
+      ind = ind === t.dataset.sxInd ? '' : t.dataset.sxInd; radarLimit = PAGE;
       industries(); decorateCards();
-      if (ind) { const d = $('dashboard'); if (d) d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      if (ind) { if (!isFull()) { location.hash = FULL; return; } const d = $('dashboard'); if (d) d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     }
   }, true);
+
+  ['search', 'regionFilter', 'typeFilter', 'sort'].forEach(id => { const el = $(id); if (el) el.addEventListener(id === 'search' ? 'input' : 'change', () => { radarLimit = PAGE; }, true); });
+  const onlySaved = $('onlySaved'); if (onlySaved) onlySaved.addEventListener('click', () => { radarLimit = PAGE; }, true);
 
   const obs = new MutationObserver(() => {
     if (!ready) return; decorateSim(); decorateCards(); decorateBrief(); });
@@ -181,6 +236,7 @@
     feed = Array.isArray(s && s.signals) ? s.signals : [];
     ready = true;
     all();
+    applyMode(isFull());
     decorateBrief();
   });
 })();

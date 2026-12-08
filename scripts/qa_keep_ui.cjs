@@ -134,6 +134,9 @@ async function run() {
         }
         if (route === '/signal/') {
           await page.locator('#cards [data-view]').first().waitFor();
+          await page.waitForFunction(() => document.querySelector('#cards .card[data-sx]'));
+          assert((await page.locator('#cards .card:visible').count()) <= 5, 'Signal main radar shows Top 5');
+          assert(await page.locator('a[href*="joyhouse/global-sales-book.html"]').count() >= 2, 'Signal book link');
           const menu = page.locator('.menu-toggle');
           if (await menu.isVisible()) {
             await menu.click();
@@ -176,6 +179,10 @@ async function run() {
           assert.notDeepEqual(await page.locator('#cards .score b').allTextContents(),logistics);
           await page.locator('[data-preset="buy"]').click();
           assert((await page.locator('#activeProfile').textContent()).includes('공급사·조달'));
+          await page.evaluate(() => { location.hash = 'radar-all'; });
+          await page.waitForFunction(() => document.documentElement.classList.contains('sx-radar-full'));
+          assert(await page.locator('#sxTabs [data-sx-tab]').count() >= 2, 'Signal region tabs');
+          while (await page.locator('[data-sx-radar-more]').count()) await page.locator('[data-sx-radar-more]').click();
           const last = page.locator('#cards [data-view]').last();
           await last.click();
           const dialog = page.locator('#briefDialog');
@@ -193,6 +200,9 @@ async function run() {
           await page.keyboard.press('Escape');
           assert(!(await dialog.isVisible()));
           assert(await last.evaluate(el => document.activeElement === el), 'restore brief trigger focus');
+          await page.locator('.sx-radar-back').click();
+          await page.waitForFunction(() => !document.documentElement.classList.contains('sx-radar-full'));
+          assert((await page.locator('#cards .card:visible').count()) <= 5, 'Signal back to Top 5');
           await page.locator('[data-preset="strategy"]').click();
           await page.locator('#cards [data-view]').first().click();
           assert((await dialog.textContent()).includes('시장조사'));

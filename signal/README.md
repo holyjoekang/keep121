@@ -34,3 +34,8 @@
 - `media.json`은 `scripts/signal_media/sync.py`가 GitHub Actions(`KeepSignal media sync`)에서 생성: 로고는 Wikidata P154 → 공식 사이트 로고 URL → 홈페이지 헤더 로고 순으로 확인해 `assets/logos/`에 저장, 없으면 이니셜 배지. 사진은 Unsplash 라이선스 사진을 `assets/photos/`에 저장. 홈페이지·뉴스 링크 상태 확인.
 - 입력 데이터는 `scripts/signal_media/sources.json`. 신호 추가 시 해당 id의 orgs(name, homepage, wiki), news(title, source, date, url), industry를 추가하고 push하면 Actions가 자산을 갱신한다.
 - 로고·상표는 각 회사 소유이며 기업 식별 목적으로만 표시.
+
+## V0.5 (2026-12-08) — Top 5 레이더와 전체 기회 서브 페이지
+- 메인 화면 레이더는 기회점수 상위 5건만 표시. `전체 기회 N건 보기 →`, 메뉴 `전체 기회`, 산업 타일 클릭 시 `#radar-all` 서브 페이지로 이동하며 다른 섹션은 숨김. 지역 탭(전체·한국·중국·일본·동남아·아시아), 검색·필터, 12건씩 더 보기. `← KeepSignal 메인으로`나 뒤로 가기로 복귀하면 필터 초기화.
+- 카드 본문 요약 2줄 제한, 왜 우리 회사·왜 지금·제안·첫 행동은 `세부 내용 더 보기`로 접음.
+- 출발점 책 『AI 플러스 해외영업』 소개(https://holyjoekang.github.io/joyhouse/global-sales-book.html) 링크: 히어로, 메뉴 `책 소개 ↗`, 바닥글.
