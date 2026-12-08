@@ -1,0 +1,145 @@
+  unsplash napi BD-sOzGXx38 403
+  photo page check hero 401 no-page-match
+✓ photo hero BD-sOzGXx38 @dedri
+  unsplash napi JKUTrJ4vK00 403
+  photo page check radar 401 no-page-match
+✓ photo radar JKUTrJ4vK00 @lukechesser
+  unsplash napi v89zhr0iBFY 403
+  photo page check workspace 401 no-page-match
+✓ photo workspace v89zhr0iBFY @airfocus
+  unsplash napi E7RLgUjjazc 403
+  photo page check method 401 no-page-match
+✓ photo method E7RLgUjjazc @adeolueletu
+  unsplash napi n95VMLxqM2I 403
+  photo page check pilot 401 no-page-match
+✓ photo pilot n95VMLxqM2I @cytonn_photography
+  unsplash napi sczNLg6rrhQ 403
+  photo page check logistics 401 no-page-match
+✓ photo logistics sczNLg6rrhQ @sulyok_imaging
+  unsplash napi zLcV9nXr2y0 403
+  photo page check port 401 no-page-match
+✓ photo port zLcV9nXr2y0 @davidvives
+  unsplash napi qOx9KsvpqcM 403
+  photo page check semiconductor 401 no-page-match
+✓ photo semiconductor qOx9KsvpqcM @viazavier
+  unsplash napi FO7JIlwjOtU 403
+  photo page check electronics 401 no-page-match
+✓ photo electronics FO7JIlwjOtU @alexkixa
+  unsplash napi 8gr6bObQLOI 403
+  photo page check factory 401 no-page-match
+✓ photo factory 8gr6bObQLOI @simonkadula
+  unsplash napi aWslrFhs1w4 403
+  photo page check datacenter 401 no-page-match
+✓ photo datacenter aWslrFhs1w4 @tvick
+  unsplash napi lQGJCMY5qcM 403
+  photo page check biotech 401 no-page-match
+✓ photo biotech lQGJCMY5qcM @hansreniers
+  unsplash napi L2R8hKBXFak 403
+  photo page check healthcare 401 no-page-match
+✓ photo healthcare L2R8hKBXFak @navymedicine
+  unsplash napi ivfp_yxZuYQ 403
+  photo page check retail 401 no-page-match
+✓ photo retail ivfp_yxZuYQ @franki
+  unsplash napi FoeIOgztCXo 403
+  photo page check cosmetics 401 no-page-match
+✓ photo cosmetics FoeIOgztCXo @jazminantoinette
+  unsplash napi 3lyx_HdvbBA 403
+  photo page check battery 401 no-page-match
+✓ photo battery 3lyx_HdvbBA @phlair
+  unsplash napi 5HF_v4W4s6g 403
+  photo page check industrialpark 401 no-page-match
+✓ photo industrialpark 5HF_v4W4s6g @solaticace
+  unsplash napi JjGXjESMxOY 403
+  photo page check robotics 401 no-page-match
+✓ photo robotics JjGXjESMxOY @possessedphotography
+  unsplash napi br2HgQuvq6I 403
+  photo page check media 401 no-page-match
+✓ photo media br2HgQuvq6I @brandsandpeople
+  unsplash napi WEKYnsgn0x8 403
+  photo page check consulting 401 no-page-match
+✓ photo consulting WEKYnsgn0x8 @felixv143
+  photo fallback search materials chemical plant industry
+x photo materials
+# hema-changde-fulfillment-20261206
+  org 허마 (Freshippo) https://www.freshippo.com/ ok homepage
+# lingang-bci-data-center-20261206
+  org 린강실험실 (临港实验室) https://www.lglab.ac.cn/ ok official
+# vsip-vietnam-network-expansion-20261204
+  org VSIP https://www.vsip.com.vn/ ok official
+# glp-marq-tokai-nawa-20261204
+  org 일본 GLP https://www.glpjp.com/ ok monogram
+# dnp-kuki-tgv-20261203
+  org DNP (다이닛폰인쇄) https://www.dnp.co.jp/ ok wikidata
+# toadkk-iwate-factory-20261202
+  org TOA DKK (동아DKK) https://www.toadkk.co.jp/ ok homepage
+# korloy-cheongju-plant2-20261201
+  org 코로이 (KORLOY · 한국야금) https://korloy.com/ ok homepage
+# ums-vietnam-property-20261201
+  org UMS Integration https://www.umsgroup.com.sg/ ok monogram
+# schneider-tuas-20260917
+  org Schneider Electric https://www.se.com/ ok wikidata
+# boe-shenyang-terminal-base-20261206
+  org BOE https://www.boe.com/ ok wikidata
+# shanghai-hym-animation-collaboration-20261206
+  org 하이무영화그룹 (亥母影业) - None monogram
+  org 상하이 미술영화제작소 (上美影) https://www.ani-sh.com/ blocked wikidata
+# shenzhen-jlc-digital-headquarters-20261204
+  org 자리창 (JLC, 嘉立创) https://www.jlc.com/ ok official
+# starmason-hcmc-datacenter-20261203
+  org Sembcorp https://www.sembcorp.com/ blocked monogram
+# cj-aam-20261203
+  ! fetch fail https://www.cjlogistics.com/ko/main ConnectTimeout
+  org CJ대한통운 https://www.cjlogistics.com/ko/main unreachable official
+# kakao-lottemart-grocery-20261202
+  org 카카오 https://www.kakaocorp.com/ ok wikidata
+  org 롯데마트 https://www.lottemart.com/ ok wikidata
+# miyoshi-johor-plant-20261201
+  org 미요시유지 (Miyoshi Oil & Fat) https://www.miyoshi-yushi.co.jp/ ok official
+# bpa-smart-logistics-20261130
+  ! fetch fail https://www.busanpa.com/ ConnectTimeout
+  org 부산항만공사 https://www.busanpa.com/ ok monogram
+# dhl-shenzhen-20260811
+  ! fetch fail https://www.dhl.com/ ReadTimeout
+  ! fetch fail https://www.dhl.com/ ReadTimeout
+  org DHL Express https://www.dhl.com/ unreachable wikidata
+# xinlicheng-liaoning-health-20261206
+  org 심리청홀딩스 (心里程控股集团) - None monogram
+# zhuhai-yiyuan-semiconductor-phase2-20261205
+  org 주하이 이위안과기 (珠海奕源科技) - None monogram
+  ! fetch fail https://laoyaoba.com/n/923316 ConnectTimeout
+# shiseido-shanghai-footprint-20261204
+  org 시세이도 (Shiseido) https://corp.shiseido.com/en/ ok wikidata
+# panstar-phx-route-20261203
+  org 팬스타그룹 https://www.panstar.co.kr ok official
+  org 범주해운 https://pancon.co.kr ok homepage
+# izumi-chouei-logistics-acquisition-20261202
+  org 다이세이그룹 (ダイセーホールディングス) https://www.daiseihd.co.jp ok official
+  org 이즈미물류 (イズミ物流) - None monogram
+# mec-humanoid-cargo-poc-20261202
+  org 미쓰비시지쇼 (三菱地所) https://www.mec.co.jp ok official
+# ey-korea-physical-ai-lab-20261201
+  org EY한영 https://www.ey.com/ko_kr ok official
+# dhl-q3-20261105
+  ! fetch fail https://group.dhl.com ReadTimeout
+  ! fetch fail https://group.dhl.com ReadTimeout
+  org DHL Group https://group.dhl.com unreachable wikidata
+  ! fetch fail https://group.dhl.com/en/media-relations/press-releases/2026/dhl-expands-asia-pacific-data-center-logistics-capabilities-to-support-growing-regional-demand.html ReadTimeout
+# heyuan-wuhan-biopharma-smart-plant-20261206
+  org 허위안바이오 (禾元生物) https://www.oryzogen.com/ ok official
+# eml-saemangeum-phase2-20261204
+  org 이엠엘 (EML) https://www.eloiml.com/ ok monogram
+# toshiba-wingarc-delivery-slip-poc-20261204
+  org 도시바 (Toshiba) https://www.global.toshiba/ ok wikidata
+  ! fetch fail https://www.wingarc.com/ SSLError
+  ! fetch fail https://www.wingarc.com/ SSLError
+  org 윙아크1st (WingArc1st) https://www.wingarc.com/ unreachable monogram
+# hengrong-fuzhou-biodegradable-materials-20261203
+  org 헝룽과기 (恒榕科技) - None monogram
+# jiangsu-lvfa-lithium-capacitor-20261202
+  org 뤼파중커 리튬커패시터 (绿发中科锂电容) - None monogram
+# coupang-ls-busan-investment-20261202
+  org 쿠팡로지스틱스서비스 (CLS) https://www.aboutcoupang.com/ ok wikidata
+# sew-suzhou-drive-smart-factory-20261201
+  org SEW-EURODRIVE https://www.sew-eurodrive.com/ blocked monogram
+# seko-shanghai-20261015
+  org SEKO Logistics https://www.sekologistics.com/ ok homepage

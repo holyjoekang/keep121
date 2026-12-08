@@ -1,0 +1,186 @@
+/* KeepSignal media layer (2026-12-08): renders company logos, official homepages, related news,
+   industry photos and Unsplash credits from media.json + signals.json on top of the radar UI. */
+(function () {
+  'use strict';
+  const IND = {
+    logistics: ['물류·창고', 'Logistics'], port: ['항만·해운', 'Port & Shipping'], semiconductor: ['반도체', 'Semiconductor'],
+    electronics: ['전자·디스플레이', 'Electronics'], factory: ['제조·자동화', 'Manufacturing'], datacenter: ['데이터센터', 'Data center'],
+    biotech: ['바이오', 'Biotech'], healthcare: ['헬스케어', 'Healthcare'], retail: ['유통·리테일', 'Retail'], cosmetics: ['뷰티', 'Beauty'],
+    battery: ['배터리·에너지', 'Energy'], industrialpark: ['산업단지', 'Industrial park'], robotics: ['로봇·AI', 'Robotics & AI'],
+    media: ['콘텐츠', 'Media'], consulting: ['컨설팅', 'Consulting'], materials: ['소재·화학', 'Materials']
+  };
+  const $ = id => document.getElementById(id);
+  const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const safe = v => { if (!v) return ''; try { const u = new URL(v, location.href); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch (e) { return ''; } };
+  let M = { photos: {}, companies: {} }, feed = [], ind = '', current = '', newsAll = 6, ready = false;
+  const co = id => M.companies[id] || null;
+  const sig = id => feed.find(s => s.id === id);
+  const photo = key => M.photos[key] || M.photos[{ materials: 'factory', battery: 'factory', healthcare: 'biotech' }[key]] || null;
+  const bg = key => { const p = photo(key); return p ? `background-image:url('${esc(p.src)}')` : ''; };
+  const credit = p => p ? `<a href="https://unsplash.com/photos/${esc(p.page)}?utm_source=keepsignal&utm_medium=referral" target="_blank" rel="noopener">Photo · @${esc(p.user)} / Unsplash</a>` : '';
+  const short = n => String(n || '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
+  function initials(name) {
+    const n = short(name) || name || '?';
+    const latin = n.match(/[A-Za-z][A-Za-z0-9&]*/g);
+    if (latin && /^[A-Za-z]/.test(n)) return latin.slice(0, 2).map(w => w[0]).join('').toUpperCase();
+    return n.replace(/\s+/g, '').slice(0, 2);
+  }
+  function logo(o, extra) {
+    if (!o) return '';
+    const cls = 'sx-logo' + (extra ? ' ' + extra : '');
+    if (o.logo) {
+      const wide = o.lw && o.lh && o.lw / o.lh > 1.9 ? ' wide' : '';
+      return `<span class="${cls}${o.light ? ' light' : ''}${wide}"><img src="${esc(o.logo)}" alt="${esc(short(o.name))} 로고" loading="lazy" decoding="async"></span>`;
+    }
+    return `<span class="${cls} mono" aria-hidden="true">${esc(initials(o.name))}</span>`;
+  }
+  const mainOrg = id => { const c = co(id); return c && c.orgs && c.orgs[0] ? c.orgs[0] : (sig(id) ? { name: sig(id).company } : null); };
+
+  /* hero */
+  function hero() {
+    const h = document.querySelector('.hero'), p = photo('hero');
+    if (!h) return;
+    if (p) {
+      h.style.setProperty('--sx-hero', `url('${new URL(p.src, location.href).href}')`);
+      if (!h.querySelector('.sx-credit')) h.insertAdjacentHTML('beforeend', `<span class="sx-credit">${credit(p)}</span>`);
+    }
+    const v = document.querySelector('.hero-visual');
+    if (!v || !feed.length) return;
+    const latest = [...feed].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 4);
+    let box = v.querySelector('.sx-live');
+    if (!box) { v.insertAdjacentHTML('afterbegin', '<div class="sx-live"></div>'); box = v.querySelector('.sx-live'); v.classList.add('sx-has-live'); }
+    box.innerHTML = '<h3>LATEST SIGNALS</h3><ul>' + latest.map(s => `<li><button type="button" data-sx-open="${esc(s.id)}">${logo(mainOrg(s.id))}<div><b>${esc(short(s.company))}</b><span>${esc(s.date)} · ${esc(s.title)}</span></div></button></li>`).join('') + '</ul>';
+  }
+
+  /* industry tiles */
+  function industries() {
+    const host = $('sxIndustries');
+    if (!host || !feed.length) return;
+    const groups = {};
+    feed.forEach(s => { const c = co(s.id); const k = c && c.industry; if (k && IND[k]) (groups[k] = groups[k] || []).push(s); });
+    const keys = Object.keys(groups).sort((a, b) => groups[b].length - groups[a].length).slice(0, 8);
+    host.innerHTML = keys.map(k => `<button type="button" class="sx-ind" data-sx-ind="${k}" aria-pressed="${ind === k}" style="${bg(k)}"><small>${esc(IND[k][1])}</small><strong>${esc(IND[k][0])}</strong><span class="sx-n">공개 신호 ${groups[k].length}건</span><span class="sx-logos">${groups[k].slice(0, 4).map(s => logo(mainOrg(s.id))).join('')}</span></button>`).join('');
+    const note = $('sxIndNote');
+    if (note) note.innerHTML = ind ? `<span><b>${esc(IND[ind][0])}</b> 산업 신호만 표시 중</span><button type="button" data-sx-ind="">전체 보기</button>` : '';
+  }
+
+  /* opportunity cards */
+  function decorateCards() {
+    const cards = document.querySelectorAll('#cards .card');
+    let hidden = 0;
+    cards.forEach(card => {
+      const b = card.querySelector('[data-view]');
+      if (!b) return;
+      const id = b.dataset.view, c = co(id), s = sig(id);
+      if (!card.dataset.sx) {
+        card.dataset.sx = '1';
+        const o = mainOrg(id) || { name: card.querySelector('h3') ? card.querySelector('h3').textContent : '' };
+        const k = c && IND[c.industry] ? c.industry : '';
+        const first = card.firstElementChild;
+        if (first) first.classList.add('sx-main');
+        card.insertAdjacentHTML('afterbegin', `<div class="sx-media" style="${k ? bg(k) : ''}">${k ? `<span class="sx-ind-label">${esc(IND[k][0])}</span>` : ''}${logo(o)}</div>`);
+        if (c) {
+          const links = c.orgs.filter(x => safe(x.homepage)).map(x => `<a href="${esc(safe(x.homepage))}" target="_blank" rel="noopener noreferrer">${esc(short(x.name))} 홈페이지 ↗</a>`);
+          if (c.news && c.news.length) links.push(`<span class="sx-news-n">관련 뉴스 ${c.news.length}건 · 브리프에서 보기</span>`);
+          const act = card.querySelector('.actions');
+          if (links.length && act) act.insertAdjacentHTML('beforebegin', `<div class="sx-links">${links.join('')}</div>`);
+        }
+        card.dataset.ind = k;
+      }
+      const hide = ind && card.dataset.ind !== ind;
+      card.classList.toggle('sx-hide', !!hide);
+      if (hide) hidden++;
+    });
+    const note = $('sxIndNote');
+    if (note && ind) note.innerHTML = `<span><b>${esc(IND[ind][0])}</b> 산업 신호 ${cards.length - hidden}건 표시 중</span><button type="button" data-sx-ind="">전체 보기</button>`;
+  }
+
+  function decorateSim() {
+    document.querySelectorAll('#simResults .sim-item').forEach(item => {
+      if (item.dataset.sx) return;
+      const b = item.querySelector('[data-preview]'), h = item.querySelector('h4');
+      if (!b || !h) return;
+      item.dataset.sx = '1';
+      const wrap = document.createElement('div');
+      wrap.className = 'sx-org';
+      wrap.innerHTML = logo(mainOrg(b.dataset.preview));
+      h.replaceWith(wrap); wrap.appendChild(h);
+    });
+  }
+
+  /* brief dialog */
+  function decorateBrief() {
+    const d = $('detail');
+    if (!d || !current || d.querySelector('.sx-brief-head')) return;
+    const c = co(current), s = sig(current);
+    if (!c && !s) return;
+    const k = c && IND[c.industry] ? c.industry : '', p = photo(k);
+    const orgs = c ? c.orgs : [{ name: s.company }];
+    d.insertAdjacentHTML('afterbegin', `<div class="sx-brief-head" style="${k ? bg(k) : ''}">${p ? `<span class="sx-ph">${credit(p)}</span>` : ''}<div class="sx-orgs">${orgs.map(o => `<div class="sx-org-card">${logo(o)}<div><b>${esc(o.name)}</b>${o.about ? `<span>${esc(o.about)}</span>` : ''}${safe(o.homepage) ? `<a href="${esc(safe(o.homepage))}" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>` : '<span>공식 홈페이지 미확인</span>'}</div></div>`).join('')}</div></div>`);
+    if (c && c.news && c.news.length) {
+      const html = '<h4>관련 뉴스</h4><ul class="sx-brief-news">' + c.news.map(n => `<li><a href="${esc(safe(n.url))}" target="_blank" rel="noopener noreferrer"><small>${esc(n.source)} · ${esc(n.date)}</small>${esc(n.title)} ↗</a></li>`).join('') + '</ul><p class="small">언론·기업 뉴스룸 공개 기사입니다. 사실관계는 원문에서 확인하세요.</p>';
+      const anchor = [...d.querySelectorAll('a')].find(a => a.textContent.indexOf('원문 확인') === 0);
+      (anchor || d.lastElementChild).insertAdjacentHTML('afterend', html);
+    }
+  }
+
+  /* related news section */
+  function news() {
+    const host = $('sxNews');
+    if (!host || !feed.length) return;
+    const items = [];
+    Object.entries(M.companies).forEach(([id, c]) => (c.news || []).forEach(n => { if (sig(id) && safe(n.url)) items.push({ ...n, id, c }); }));
+    items.sort((a, b) => b.date.localeCompare(a.date));
+    const seen = new Set(), firsts = [], rest = [];
+    items.forEach(n => (seen.has(n.id) ? rest : (seen.add(n.id), firsts)).push(n));
+    items.splice(0, items.length, ...firsts, ...rest);
+    const shown = items.slice(0, newsAll);
+    host.innerHTML = '<div class="sx-news-grid">' + shown.map(n => {
+      const s = sig(n.id), o = mainOrg(n.id), k = IND[n.c.industry] ? n.c.industry : '';
+      return `<a class="sx-news-card" href="${esc(safe(n.url))}" target="_blank" rel="noopener noreferrer"><div class="sx-thumb" style="${k ? bg(k) : ''}">${logo(o)}</div><div class="sx-body"><span class="sx-meta">${esc(n.source)} · ${esc(n.date)}</span><b>${esc(n.title)}</b><span class="sx-co">${esc(short(s.company))} · ${esc(s.title)}</span></div></a>`;
+    }).join('') + '</div>' + (items.length > newsAll ? `<div class="sx-more"><button type="button" data-sx-more>관련 뉴스 ${items.length - newsAll}건 더 보기</button></div>` : '');
+  }
+
+  /* photo bands and credits */
+  function bands() {
+    [['method', 'method'], ['pricing', 'pilot'], ['workspace', 'workspace']].forEach(([sec, key]) => {
+      const s = $(sec), p = photo(key);
+      if (!s || !p || s.querySelector('.sx-photo-band')) return;
+      const lead = s.querySelector('.section-lead');
+      if (lead) lead.insertAdjacentHTML('afterend', `<div class="sx-photo-band" role="img" aria-label="${esc(p.alt || '')}" style="${bg(key)}"><span class="sx-ph">${credit(p)}</span></div>`);
+    });
+    const f = document.querySelector('footer .wrap'), users = [...new Map(Object.values(M.photos).map(p => [p.user, p])).values()];
+    if (f && users.length && !f.querySelector('.sx-credits'))
+      f.insertAdjacentHTML('beforeend', `<p class="sx-credits">사진: Unsplash 라이선스 — ${users.map(p => `<a href="https://unsplash.com/@${esc(p.user)}?utm_source=keepsignal&utm_medium=referral" target="_blank" rel="noopener">@${esc(p.user)}</a>`).join(', ')}. 기업 로고와 상표는 각 회사의 자산이며 기업 식별 목적으로만 표시합니다.</p>`);
+  }
+
+  function all() { hero(); industries(); decorateSim(); decorateCards(); news(); bands(); }
+
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-view],[data-preview],[data-sx-open],[data-sx-ind],[data-sx-more]');
+    if (!t) return;
+    if (t.dataset.view || t.dataset.preview) { current = t.dataset.view || t.dataset.preview; return; }
+    if (t.dataset.sxOpen) { current = t.dataset.sxOpen; if (window.keepSignalOpen) window.keepSignalOpen(current, t); return; }
+    if (t.hasAttribute('data-sx-more')) { newsAll = 999; news(); return; }
+    if (t.hasAttribute('data-sx-ind')) {
+      ind = ind === t.dataset.sxInd ? '' : t.dataset.sxInd;
+      industries(); decorateCards();
+      if (ind) { const d = $('dashboard'); if (d) d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    }
+  }, true);
+
+  const obs = new MutationObserver(() => {
+    if (!ready) return; decorateSim(); decorateCards(); decorateBrief(); });
+  ['cards', 'simResults', 'detail'].forEach(id => { const el = $(id); if (el) obs.observe(el, { childList: true }); });
+
+  Promise.all([
+    fetch('media.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+    fetch('signals.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+  ]).then(([m, s]) => {
+    M = { photos: (m && m.photos) || {}, companies: (m && m.companies) || {} };
+    feed = Array.isArray(s && s.signals) ? s.signals : [];
+    ready = true;
+    all();
+    decorateBrief();
+  });
+})();
