@@ -11,7 +11,7 @@
   };
   const $ = id => document.getElementById(id);
   const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const safe = v => { try { const u = new URL(v, location.href); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch (e) { return ''; } };
+  const safe = v => { if (!v) return ''; try { const u = new URL(v, location.href); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch (e) { return ''; } };
   let M = { photos: {}, companies: {} }, feed = [], ind = '', current = '', newsAll = 6, ready = false;
   const co = id => M.companies[id] || null;
   const sig = id => feed.find(s => s.id === id);
@@ -41,7 +41,7 @@
     const h = document.querySelector('.hero'), p = photo('hero');
     if (!h) return;
     if (p) {
-      h.style.setProperty('--sx-hero', `url('${p.src}')`);
+      h.style.setProperty('--sx-hero', `url('${new URL(p.src, location.href).href}')`);
       if (!h.querySelector('.sx-credit')) h.insertAdjacentHTML('beforeend', `<span class="sx-credit">${credit(p)}</span>`);
     }
     const v = document.querySelector('.hero-visual');
@@ -131,6 +131,9 @@
     const items = [];
     Object.entries(M.companies).forEach(([id, c]) => (c.news || []).forEach(n => { if (sig(id) && safe(n.url)) items.push({ ...n, id, c }); }));
     items.sort((a, b) => b.date.localeCompare(a.date));
+    const seen = new Set(), firsts = [], rest = [];
+    items.forEach(n => (seen.has(n.id) ? rest : (seen.add(n.id), firsts)).push(n));
+    items.splice(0, items.length, ...firsts, ...rest);
     const shown = items.slice(0, newsAll);
     host.innerHTML = '<div class="sx-news-grid">' + shown.map(n => {
       const s = sig(n.id), o = mainOrg(n.id), k = IND[n.c.industry] ? n.c.industry : '';

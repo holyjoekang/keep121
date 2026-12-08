@@ -251,7 +251,8 @@
      "homepage": "https://www.glpjp.com/",
      "about": "일본 최대급 물류시설 개발·운영 기업",
      "logo": [],
-     "wiki": "Global Logistic Properties"
+     "wiki": "Global Logistic Properties",
+     "noscan": true
     }
    ],
    "news": [

@@ -223,7 +223,7 @@ def sync_logo(o):
         tries.append(('wikidata', wikidata_logo(o['jawiki'], 'jawiki')))
     if o.get('prefer') != 'official':
         tries += official
-    if o.get('homepage'):
+    if o.get('homepage') and not o.get('noscan'):
         tries += [('homepage', u) for u in homepage_logos(o['homepage'])]
     for kind, u in tries:
         if not u:
