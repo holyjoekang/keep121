@@ -52,7 +52,7 @@ def footer():
                               ('/expert/#showcase', '실제 사례'), ('/expert/brief/', 'Daily Brief 부가서비스'), ('/expert/#brief', '홈페이지 제작 상담')])
             + col('확장 계획', [('/expert/network.html', '전문가 네트워크 (예정)')])
             + col('회사', [('/expert/about.html', '회사 소개'), ('/company.html', 'Keep121 회사 정보'), ('mailto:holyjoekang@gmail.com?subject=KeepExpert', '이메일 문의')])
-            + col('KEEP FAMILY', [('/home/', 'KeepHome · 개인의 공간'), ('/keepnews/', 'KeepNews'), ('/keeptrend/', 'KeepTrend'), ('/related.html', '관련 서비스'), ('/', 'Keep121')])
+            + col('KEEP FAMILY', [('/home/', 'KeepHome · 개인의 공간'), ('/news/', 'KeepNews'), ('/trend/', 'KeepTrend'), ('/related.html', '관련 서비스'), ('/', 'Keep121')])
             + '</div><div class="footer-bottom"><span>© 2026 KeepExpert · A Keep121 service</span><span>전문가 홈페이지 · 디지털 이력서 · 퍼스널 브랜딩</span></div></div></footer>')
 
 
@@ -149,8 +149,8 @@ def cta(title, text):
 
 def about_page():
     facts = [('30년', '삼성그룹'), ('25년+', '해외사업'), ('기술사', '국가기술자격')]
-    family = [('/home/', 'KeepHome', '삶과 취향을 담는 개인 공간'), ('/keepnews/', 'KeepNews', '좋은 소식을 고르는 뉴스'),
-              ('/keeptrend/', 'KeepTrend', '세대를 잇는 트렌드 읽기'), ('/', 'Keep121', '단체 이동 확인 서비스')]
+    family = [('/home/', 'KeepHome', '삶과 취향을 담는 개인 공간'), ('/news/', 'KeepNews', '좋은 소식을 고르는 뉴스'),
+              ('/trend/', 'KeepTrend', '세대를 잇는 트렌드 읽기'), ('/', 'Keep121', '단체 이동 확인 서비스')]
     body = (page_hero('회사 소개', 'ABOUT US', 'KeepExpert는<br><span class="kx-hl">Keep121이 만드는 서비스입니다.</span>',
                       '쌓아온 전문성을 한 사람의 홈페이지로 정리하고, 그 신뢰를 바탕으로 사람과 기회를 잇습니다.')
             + '<section class="section kx-about" id="mission"><div class="wrap kx-about-grid"><div><p class="eyebrow">WHAT WE DO</p>'
