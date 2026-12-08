@@ -25,7 +25,7 @@ def block(path, row):
         ("property","og:image:alt",row["alt"])]
     if row.get("width") and row.get("height"):
         fields += [("property","og:image:width",str(row["width"])),("property","og:image:height",str(row["height"]))]
-    fields += [("name","twitter:card","summary"),("name","twitter:title",row["title"]),
+    fields += [("name","twitter:card","summary_large_image" if row.get("width",0)>=600 else "summary"),("name","twitter:title",row["title"]),
         ("name","twitter:description",row["description"]),("name","twitter:image",image),("name","twitter:image:alt",row["alt"])]
     return START + '<link rel="canonical" href="' + escape(url,quote=True) + '">' + "".join(
         '<meta '+a+'="'+k+'" content="'+escape(v,quote=True)+'">' for a,k,v in fields) + END
@@ -63,6 +63,7 @@ def validate_asset(row):
     assert len(b)>1000, p
     if row["type"]=="profile":
         assert "share-portrait-v2." in row["image"], row
+    elif row["image"]=="assets/share-expert-card-v3.jpg": assert (row["width"],row["height"])==(1200,630),row
     else: assert row["image"]=="assets/share-icon-v2.png",row
 
 def sync(check=False):

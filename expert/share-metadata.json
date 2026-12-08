@@ -1,53 +1,53 @@
 {
   "index.html": {
     "title": "KeepExpert | 전문가 홈페이지 · 디지털 이력서",
-    "description": "경력·논문·대표 실적을 담은 나만의 전문가 홈페이지. 한국어 프로필과 글로벌 프로필, 개인 맞춤 Daily Brief를 만나보세요.",
+    "description": "경력의 나열을 넘어 전문성을 전하는 전문가 홈페이지. 12가지 디자인, 한국어·글로벌 프로필, 개인 맞춤 Daily Brief.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "assets/share-expert-card-v3.jpg",
+    "alt": "KeepExpert 로고와 전문가 홈페이지 소개: 쌓아온 전문성을, 당신의 홈페이지로.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "demos/index.html": {
     "title": "12가지 전문가 디자인 | KeepExpert",
     "description": "교수, 창업가, 기술 전문가 등 12가지 직업별 가상 프로필과 디자인을 체험하세요.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "assets/share-expert-card-v3.jpg",
+    "alt": "KeepExpert 로고와 전문가 홈페이지 소개: 쌓아온 전문성을, 당신의 홈페이지로.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "templates.html": {
     "title": "템플릿 스튜디오 | KeepExpert",
     "description": "전문가 디지털 이력서의 디자인과 소개 내용을 직접 편집하고 미리 확인하세요.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "assets/share-expert-card-v3.jpg",
+    "alt": "KeepExpert 로고와 전문가 홈페이지 소개: 쌓아온 전문성을, 당신의 홈페이지로.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "brief/index.html": {
     "title": "개인 맞춤 Daily Brief | KeepExpert",
     "description": "개인별 연구·직무·프로젝트를 기반으로 선별한 핵심 동향 10건과 Executive Summary를 제공합니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "assets/share-expert-card-v3.jpg",
+    "alt": "KeepExpert 로고와 전문가 홈페이지 소개: 쌓아온 전문성을, 당신의 홈페이지로.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "thanks.html": {
     "title": "제작 상담 접수 안내 | KeepExpert",
     "description": "전문가 홈페이지 제작 상담 접수 안내입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "assets/share-expert-card-v3.jpg",
+    "alt": "KeepExpert 로고와 전문가 홈페이지 소개: 쌓아온 전문성을, 당신의 홈페이지로.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "harry/index.html": {
     "title": "Harry (BS) KANG | Global Startup Partnerships",
@@ -421,20 +421,20 @@
     "title": "전문가 네트워크 · 확장 계획 | KeepExpert",
     "description": "전문가 홈페이지에서 시작해 전문 분야 탐색, 전문가 교류, 강의·자문·프로젝트 협업으로 넓혀 갈 KeepExpert의 확장 계획입니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "assets/share-expert-card-v3.jpg",
+    "alt": "KeepExpert 로고와 전문가 홈페이지 소개: 쌓아온 전문성을, 당신의 홈페이지로.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   },
   "about.html": {
     "title": "회사 소개 | KeepExpert",
     "description": "KeepExpert는 Keep121이 만드는 전문가 홈페이지 서비스입니다. 서비스 소개, 운영사와 대표, 문의 방법을 안내합니다.",
     "lang": "ko",
-    "image": "assets/share-icon-v2.png",
-    "alt": "KeepExpert",
+    "image": "assets/share-expert-card-v3.jpg",
+    "alt": "KeepExpert 로고와 전문가 홈페이지 소개: 쌓아온 전문성을, 당신의 홈페이지로.",
     "type": "website",
-    "width": 400,
-    "height": 400
+    "width": 1200,
+    "height": 630
   }
 }
