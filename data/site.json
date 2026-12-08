@@ -172,6 +172,14 @@
         "title": "Company",
         "links": [
           {
+            "href": "company.html#origin",
+            "label": "창업 이야기"
+          },
+          {
+            "href": "company.html#family",
+            "label": "Keep Family"
+          },
+          {
             "href": "company.html#vision",
             "label": "비전"
           },
@@ -407,6 +415,18 @@
       "label": "회사소개",
       "en": "Company",
       "items": [
+        {
+          "href": "company.html#origin",
+          "label": "창업 이야기"
+        },
+        {
+          "href": "company.html#family",
+          "label": "Keep Family"
+        },
+        {
+          "href": "company.html#benchmark",
+          "label": "성공 사례"
+        },
         {
           "href": "company.html#vision",
           "label": "비전"
