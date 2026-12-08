@@ -1,0 +1,71 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const {chromium}=require('playwright');
+const base=process.env.QA_BASE_URL||'http://127.0.0.1:4186',root=path.resolve(__dirname,'..'),out=process.env.QA_OUTPUT||path.join(root,'qa-gtm');
+const data=require('../signal/gtm/data.json'),model=require('../signal/gtm/model.js');
+fs.mkdirSync(out,{recursive:true});
+(async()=>{
+ const browser=await chromium.launch(process.env.QA_CHROME?{executablePath:process.env.QA_CHROME}:{channel:'chrome'});
+ const errors=[],page=await browser.newPage({viewport:{width:1440,height:1000}});page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base+'/signal/gtm/');await page.locator('#focus').waitFor();
+ for(const p of Object.keys(model.profiles)){
+  await page.goto(base+'/signal/gtm/#ranking');await page.selectOption('#focus',p);
+  const top=model.rank(data,p).slice(0,10);assert.equal(await page.locator('#ranking tbody tr').count(),10);
+  for(const lang of ['ko','en']){
+   if(await page.locator('html').getAttribute('lang')!==lang)await page.click('#language');
+   for(const c of top){
+    await page.locator(`#companyTabs a[href="#/company/${c.id}"]`).click();
+    await page.waitForFunction(id=>!document.getElementById('company').hidden&&location.hash.includes(id),c.id);
+    await page.waitForFunction(label=>document.querySelector('#company h1')?.textContent===label,lang==='en'?c.name_en:c.name);
+    assert((await page.locator('#company h1').textContent()).includes(lang==='en'?c.name_en:c.name));
+    for(const id of ['s-sum','s-sig','s-nodes','s-trade','s-people']){assert.equal(await page.locator('#'+id).count(),1);}
+    assert.equal(await page.locator('.total-box strong').textContent(),c.score.earned.toFixed(1));
+   }
+  }
+ }
+ // Row navigation, filters, simulator, and selected-data calculations.
+ await page.goto(base+'/signal/gtm/#ranking');await page.locator('#ranking tbody tr').first().click();await page.locator('#company').waitFor({state:'visible'});
+ await page.click('#mapAll');const nodes=await page.locator('#mapSvg [data-point]').count();assert(nodes>2);
+ await page.click('#zoomIn');await page.locator('#mapSvg [data-point]').first().click();assert(await page.locator('#mapPick p').count()>0);
+ await page.selectOption('#mapFilter','research');assert.equal(await page.locator('#mapSvg [data-point]').count(),1);await page.click('#zoomReset');
+ await page.locator('#s-trade summary').click();
+ await page.locator('#tradeFile').setInputFiles({name:'trade.csv',mimeType:'text/csv',buffer:Buffer.from('month,direction,country,cnPort,foreignPort,valueUsd,shipments\n2025-12,export,Korea,Shanghai,Busan,100,2\n2026-01,import,Japan,Shanghai,Tokyo,200,3\n2026-02,export,Korea,Ningbo,Busan,300,4')});
+ await page.locator('#tradeYear').waitFor();assert((await page.locator('#tradeResult').textContent()).includes('600'));
+ await page.selectOption('#tradeYear','2026');assert((await page.locator('#tradeResult').textContent()).includes('500'));
+ await page.selectOption('#tradeDirection','export');assert((await page.locator('#tradeResult').textContent()).includes('300'));
+ await page.selectOption('#tradeMetric','shipments');assert((await page.locator('#tradeResult strong').textContent()).includes('4'));
+ await page.locator('[data-pm="alumni"]').click();assert(await page.locator('#powerView .empty').count());
+ await page.locator('[data-pm="jobs"]').click();await page.locator('[data-pm="roles"]').click();
+ await page.click('#fullPower');await page.waitForFunction(()=>!!document.fullscreenElement);await page.evaluate(()=>document.exitFullscreen());
+ const dl=page.waitForEvent('download');await page.click('#briefDownload');assert((await dl).suggestedFilename().endsWith('.txt'));
+ await page.click('#clearTrade');assert.equal(await page.locator('#tradeYear').count(),0);
+ await page.goto(base+'/signal/gtm/#pool');await page.fill('#poolSearch','NO_MATCH_123');assert((await page.locator('#poolCount').textContent()).startsWith('0 /'));await page.fill('#poolSearch','');await page.selectOption('#poolKind','watch');assert.equal(await page.locator('#poolRows tr').count(),6);
+ await page.locator('summary').filter({hasText:/Original 120|원형 120/}).click();
+ for(const el of await page.locator('.scenario-input').all()){const k=await el.getAttribute('data-key');await el.selectOption(['b1','b2'].includes(k)?'3':k==='b3'?'10':k==='acc'?'15':k==='bonus'?'5':k.startsWith('r')?'0':'1');}
+ assert((await page.locator('#scenarioResult').textContent()).includes('120.0'));
+ const layout=[];
+ for(const width of [320,390,768,1440]){
+  await page.setViewportSize({width,height:900});await page.goto(base+'/signal/gtm/');await page.locator('#focus').waitFor();
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'overflow '+width);
+  const toggle=page.locator('.menu-toggle');if(await toggle.isVisible()){
+   await toggle.click();const nav=await page.locator('#site-nav').evaluate(e=>({height:e.getBoundingClientRect().height,columns:getComputedStyle(e).gridTemplateColumns}));assert(nav.height<=300&&nav.height<=405);assert.equal(nav.columns.split(' ').length,2);
+   await page.keyboard.press('Escape');assert.equal(await toggle.getAttribute('aria-expanded'),'false');assert(await toggle.evaluate(e=>e===document.activeElement));
+   await toggle.click();await page.locator('#site-nav a[href="#ranking"]').click();assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+  }
+  await page.goto(base+'/signal/gtm/');await page.screenshot({path:path.join(out,'overview-'+width+'.png'),fullPage:width===1440});
+  await page.locator('#companyTabs a').nth(1).click();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));await page.screenshot({path:path.join(out,'company-'+width+'.png'),fullPage:width===1440});
+  await page.goto(base+'/signal/');await page.locator('#gtm-intro').waitFor();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  const menu=page.locator('.menu-toggle');if(await menu.isVisible()){await menu.click();await page.locator('#site-nav a[href="gtm/"]').click();}else await page.locator('#site-nav a[href="gtm/"]').click();
+  await page.locator('#focus').waitFor();layout.push({width,status:'passed'});
+ }
+ // A real file:// offline load with all network requests blocked.
+ const offline=await browser.newPage();const external=[];offline.on('pageerror',e=>errors.push(e.message));await offline.route(/^https?:/,r=>{external.push(r.request().url());return r.abort();});
+ await offline.goto(require('node:url').pathToFileURL(path.join(root,'signal/gtm/china-top10-brief.html')).href);await offline.locator('#focus').waitFor();await offline.locator('#companyTabs a').nth(1).click();await offline.click('#language');await offline.locator('#s-people').waitFor();assert.deepEqual(external,[]);
+ // Small, low-height navigation: internal scrolling, touch targets, closing and focus return.
+ await page.setViewportSize({width:320,height:480});
+ for(const route of ['/signal/','/signal/gtm/']){
+  await page.goto(base+route);await page.locator('.menu-toggle').click();
+  const m=await page.locator('#site-nav').evaluate(e=>({h:e.getBoundingClientRect().height,links:[...e.querySelectorAll('a')].map(a=>{const b=a.getBoundingClientRect();return [b.width,b.height]})}));
+  assert(m.h<=216+2);assert(m.links.every(([w,h])=>w>=43&&h>=43));await page.keyboard.press('Escape');assert.equal(await page.locator('.menu-toggle').getAttribute('aria-expanded'),'false');
+ }
+ assert.deepEqual(errors,[]);await browser.close();fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({accountViews:60,sections:300,profiles:3,layout,offline:'passed',csv:'passed',fullscreen:'passed',errors},null,2));console.log('PASS: 60 account/language/profile views, 300 section checks, 4 widths, CSV, fullscreen, offline');
+})().catch(e=>{console.error(e);process.exit(1)});

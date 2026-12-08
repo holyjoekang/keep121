@@ -1,10 +1,10 @@
 name: KeepSignal data QA
 on:
   pull_request:
-    paths: ['signal/**', 'scripts/signal_ops.py', 'scripts/rank_signal.cjs', 'scripts/test_signal_ops.cjs', 'scripts/qa_signal_ops.cjs']
+    paths: ['signal/**', 'scripts/signal_ops.py', 'scripts/rank_signal.cjs', 'scripts/test_signal_ops.cjs', 'scripts/qa_signal_ops.cjs', 'scripts/gtm/**', 'scripts/qa_signal_gtm.cjs']
   push:
     branches: [main]
-    paths: ['signal/**', 'scripts/signal_ops.py', 'scripts/rank_signal.cjs', 'scripts/test_signal_ops.cjs']
+    paths: ['signal/**', 'scripts/signal_ops.py', 'scripts/rank_signal.cjs', 'scripts/test_signal_ops.cjs', 'scripts/gtm/**', 'scripts/qa_signal_gtm.cjs']
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,3 +19,7 @@ jobs:
       - run: python3 scripts/signal_ops.py --check
       - run: node scripts/test_signal_ops.cjs
       - run: node --check signal/assets/signal-ops.js
+      - run: python3 scripts/gtm/validate.py
+      - run: node --check signal/gtm/model.js
+      - run: node --check signal/gtm/app.js
+      - run: python3 scripts/gtm/build.py && git diff --exit-code -- signal/gtm/data.json signal/gtm/china-top10-brief.html

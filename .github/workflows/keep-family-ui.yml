@@ -32,3 +32,4 @@ jobs:
             mapfile -d '' files < <(git diff --diff-filter=ACMR --name-only -z "$BASE_SHA" HEAD -- '*.html')
           fi
           NODE_PATH="$RUNNER_TEMP/keep-ui/node_modules" node scripts/qa_keep_ui.cjs "${files[@]}"
+          QA_BASE_URL="http://127.0.0.1:4173" NODE_PATH="$RUNNER_TEMP/keep-ui/node_modules" node scripts/qa_signal_gtm.cjs
