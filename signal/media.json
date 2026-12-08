@@ -324,13 +324,7 @@
      "name": "일본 GLP",
      "about": "일본 최대급 물류시설 개발·운영 기업",
      "homepage": "https://www.glpjp.com/",
-     "homepageStatus": "ok",
-     "logo": "assets/logos/glpjp-com.png",
-     "lw": 263,
-     "lh": 140,
-     "light": false,
-     "logoSource": "https://www.glpjp.com/assets/images/common/Marq-Logo-primary.jpg",
-     "logoKind": "homepage"
+     "homepageStatus": "ok"
     }
    ],
    "news": [
@@ -626,7 +620,7 @@
      "name": "CJ대한통운",
      "about": "국내 1위 택배·계약물류·글로벌 포워딩 기업",
      "homepage": "https://www.cjlogistics.com/ko/main",
-     "homepageStatus": "ok",
+     "homepageStatus": "unreachable",
      "logo": "assets/logos/cjlogistics-com.png",
      "lw": 165,
      "lh": 140,
@@ -730,13 +724,7 @@
      "name": "부산항만공사",
      "about": "부산항 개발·운영을 맡은 항만 공기업",
      "homepage": "https://www.busanpa.com/",
-     "homepageStatus": "ok",
-     "logo": "assets/logos/busanpa-com.png",
-     "lw": 360,
-     "lh": 41,
-     "light": false,
-     "logoSource": "https://www.busanpa.com/images/kor/assets/img/common/svg/logo.svg",
-     "logoKind": "homepage"
+     "homepageStatus": "ok"
     }
    ],
    "news": [

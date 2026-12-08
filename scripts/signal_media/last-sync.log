@@ -67,7 +67,7 @@ x photo materials
 # vsip-vietnam-network-expansion-20261204
   org VSIP https://www.vsip.com.vn/ ok official
 # glp-marq-tokai-nawa-20261204
-  org 일본 GLP https://www.glpjp.com/ ok homepage
+  org 일본 GLP https://www.glpjp.com/ ok monogram
 # dnp-kuki-tgv-20261203
   org DNP (다이닛폰인쇄) https://www.dnp.co.jp/ ok wikidata
 # toadkk-iwate-factory-20261202
@@ -88,14 +88,16 @@ x photo materials
 # starmason-hcmc-datacenter-20261203
   org Sembcorp https://www.sembcorp.com/ blocked monogram
 # cj-aam-20261203
-  org CJ대한통운 https://www.cjlogistics.com/ko/main ok official
+  ! fetch fail https://www.cjlogistics.com/ko/main ConnectTimeout
+  org CJ대한통운 https://www.cjlogistics.com/ko/main unreachable official
 # kakao-lottemart-grocery-20261202
   org 카카오 https://www.kakaocorp.com/ ok wikidata
   org 롯데마트 https://www.lottemart.com/ ok wikidata
 # miyoshi-johor-plant-20261201
   org 미요시유지 (Miyoshi Oil & Fat) https://www.miyoshi-yushi.co.jp/ ok official
 # bpa-smart-logistics-20261130
-  org 부산항만공사 https://www.busanpa.com/ ok homepage
+  ! fetch fail https://www.busanpa.com/ ConnectTimeout
+  org 부산항만공사 https://www.busanpa.com/ ok monogram
 # dhl-shenzhen-20260811
   ! fetch fail https://www.dhl.com/ ReadTimeout
   ! fetch fail https://www.dhl.com/ ReadTimeout
