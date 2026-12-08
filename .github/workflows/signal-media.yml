@@ -1,0 +1,14 @@
+name: KeepSignal media sync
+on:
+  push:
+    branches: [signal-design-v4]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo placeholder
