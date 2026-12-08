@@ -27,3 +27,10 @@
 - 기존 Keep Family CI·모바일 메뉴 표준 유지. 직접 설정 폼 접기, 모바일 2열 고객 선택과 1열 기회 카드, PC 정보 중심 배치.
 - 4주 199,000원 파일럿 상담 CTA, Free/Starter 99,000/Pro 299,000/Team 599,000/Managed BD 1,500,000원~ 요금 가설. 파일럿 문의는 고객 유형·지역만 포함한 이메일 초안을 이용자가 직접 전송. 시간가치 계산은 주 절감 시간×시간당 비용×4주, 실측 아님.
 - 아직 정적 체험판으로 결제·로그인·개별 자동 감시·실제 고객 연락·개인화 LLM은 제공하지 않는다. 파일럿 범위와 조건은 별도 합의하며 실제 가격·유료 고객 확보는 미검증. 상용 서비스 전 인증/DB·PG·상업 호스팅·겸업/개인정보 및 수신동의 검토 필요.
+
+## V0.4 (2026-12-08) — Keep121 디자인·기업 로고·관련 뉴스
+- Keep121 본사이트 룩: 야간 항만 사진 히어로, 모노 eyebrow, 둥근 카드·그림자, 흰색/인디고 버튼. `assets/signal-look.css`.
+- `assets/signal-media.js`가 `media.json`을 읽어 기존 화면 위에 렌더: 히어로 최신 신호(로고), 산업별 지도(사진 타일·필터), 카드 산업 사진·로고·공식 홈페이지 링크, 브리프 상단 기업 카드와 관련 뉴스, 관련 뉴스 섹션, 사진 출처.
+- `media.json`은 `scripts/signal_media/sync.py`가 GitHub Actions(`KeepSignal media sync`)에서 생성: 로고는 Wikidata P154 → 공식 사이트 로고 URL → 홈페이지 헤더 로고 순으로 확인해 `assets/logos/`에 저장, 없으면 이니셜 배지. 사진은 Unsplash 라이선스 사진을 `assets/photos/`에 저장. 홈페이지·뉴스 링크 상태 확인.
+- 입력 데이터는 `scripts/signal_media/sources.json`. 신호 추가 시 해당 id의 orgs(name, homepage, wiki), news(title, source, date, url), industry를 추가하고 push하면 Actions가 자산을 갱신한다.
+- 로고·상표는 각 회사 소유이며 기업 식별 목적으로만 표시.
