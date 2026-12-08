@@ -1,0 +1,157 @@
+{
+  "records": [
+    {
+      "id": "glp-marq-tokai-nawa-20261204",
+      "company": "일본 GLP",
+      "region": "일본",
+      "type": "거점·설비",
+      "date": "2026-12-04",
+      "title": "아이치현 Marq 도카이 나와 대형 물류시설 착공",
+      "evidence": "일본 GLP는 아이치현 도카이시에 연면적 약 14만7천㎡의 물류시설을 착공했다고 발표했다. 기존 대형 고객 전용 시설로 2028년 10월 준공 예정이며 자동화 대응 공간과 위험물 창고, 면진 구조를 포함한다.",
+      "source": "일본 GLP 공식 보도자료",
+      "url": "https://www.glpjp.com/topics/press/1244/",
+      "tags": [
+        "물류",
+        "물류 자동화",
+        "WMS",
+        "창고 설비",
+        "BCP",
+        "SCM"
+      ],
+      "status": "on-hold",
+      "archivedAt": "2026-12-09T06:40:50.493863+09:00",
+      "archiveReason": "이번 공식 원문 재조회에서 본문 확인 불가. 검증 전 보류."
+    },
+    {
+      "id": "jiangsu-lvfa-lithium-capacitor-20261202",
+      "company": "北京绿发中科锂电容科技 (중국뤼파 계열)",
+      "region": "중국",
+      "type": "거점·설비",
+      "date": "2026-12-02",
+      "title": "장쑤성 타이저우 리튬이온 커패시터 생산시설 착공",
+      "evidence": "타이저우시 정부는 12월 1일 장쑤 뤼파 리튬 커패시터 프로젝트가 착공했다고 12월 2일 발표했다. 총 계획 투자액 약 30억 위안 중 1단계 10억 위안으로 연산 300만 개 규모의 전탄소형 리튬이온 커패시터 생산라인을 구축할 계획이다.",
+      "source": "타이저우시 인민정부 (타이저우일보)",
+      "url": "https://www.taizhou.gov.cn/xwzx/tzyw/art/2026/art_bafd7d9c1f1b4db99c1d721b32e430ca.html",
+      "tags": [
+        "에너지 저장",
+        "전기부품",
+        "공장 자동화",
+        "제조 IT",
+        "MES",
+        "설비"
+      ],
+      "status": "on-hold",
+      "archivedAt": "2026-12-09T06:40:50.493863+09:00",
+      "archiveReason": "공식 원문 접근 2회 실패. 검증 전 보류."
+    },
+    {
+      "id": "coupang-ls-busan-investment-20261202",
+      "company": "쿠팡로지스틱스서비스 · LS파워솔루션 · 레디포스트",
+      "region": "한국",
+      "type": "거점·설비",
+      "date": "2026-12-02",
+      "title": "부산 스마트물류센터 및 변압기 생산시설 투자계획 공개",
+      "evidence": "부산시보 12월 2일 기사에 따르면 10월 29일 체결된 3개사 투자양해각서의 합계는 1,630억원이다. 쿠팡로지스틱스서비스는 부산 남구 약 4만3천㎡ 스마트물류센터에 420억원, LS파워솔루션은 강서구 초고압 변압기 생산시설에 1,200억원 투자를 계획했다. 기존 협약의 후속 공개자료다.",
+      "source": "부산광역시 부산시보",
+      "url": "https://www.busan.go.kr/news/totalnews01/view?dataNo=73620",
+      "tags": [
+        "물류 자동화",
+        "WMS",
+        "AI",
+        "제조 IT",
+        "MES",
+        "전력 설비"
+      ],
+      "status": "superseded",
+      "archivedAt": "2026-12-09T06:40:50.493863+09:00",
+      "archiveReason": "한 발표에 포함된 쿠팡 CLS·LS파워솔루션·레디포스트의 독립 프로젝트 3건으로 분리.",
+      "successors": [
+        "coupang-cls-busan-logistics-20261029",
+        "ls-power-solutions-busan-transformer-20261029",
+        "readypost-busan-office-20261029"
+      ]
+    },
+    {
+      "id": "ums-vietnam-property-20261201",
+      "company": "UMS Integration",
+      "region": "동남아",
+      "type": "거점·설비",
+      "date": "2026-12-01",
+      "title": "베트남 호찌민 제조시설 2개 인수계약 체결",
+      "evidence": "싱가포르 상장사 UMS는 11월 30일 베트남 자회사가 산업용지 15,356.5㎡ 및 연면적 합계 31,488㎡의 공장 2개 매매계약을 체결했다고 12월 1일 발표했다. 계약금액은 약 1,855억 베트남동이며 제조 역량 확대를 위한 투자로 거래 종결 전 단계다.",
+      "source": "UMS Integration 공식 투자자 자료 (SGX 공시)",
+      "url": "https://links.sgx.com/FileOpen/UMS%20-%20Press%20Release%20-%20Acquisition%20of%20Property%20in%20Vietnam.ashx?App=Announcement&FileID=913230",
+      "tags": [
+        "반도체",
+        "제조 IT",
+        "MES",
+        "공장 자동화",
+        "WMS",
+        "SCM"
+      ],
+      "status": "on-hold",
+      "archivedAt": "2026-12-09T06:40:50.493863+09:00",
+      "archiveReason": "이번 SGX 원문 재조회 접근 실패. 검증 전 보류."
+    },
+    {
+      "id": "dhl-q3-20261105",
+      "company": "DHL Group",
+      "region": "아시아",
+      "type": "시장 확장",
+      "date": "2026-11-05",
+      "title": "아시아 태평양 데이터센터 물류 역량 확대",
+      "evidence": "3분기 실적 발표에서 아시아 태평양 데이터센터 물류 용량 확장과 네트워크 디지털화 투자를 언급했다.",
+      "source": "DHL Group",
+      "url": "https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-financial-figures-q3-2026.html",
+      "tags": [
+        "물류",
+        "데이터센터",
+        "SCM",
+        "IT"
+      ],
+      "status": "on-hold",
+      "archivedAt": "2026-12-09T06:40:50.493863+09:00",
+      "archiveReason": "분기 실적 발표를 독립적인 현재 영업기회로 재선정하지 않음."
+    },
+    {
+      "id": "seko-shanghai-20261015",
+      "company": "SEKO Logistics",
+      "region": "중국",
+      "type": "거점·설비",
+      "date": "2026-10-15",
+      "title": "상하이 와이가오차오 보세창고 신규 개설",
+      "evidence": "8,300㎡ 규모 보세시설을 개설해 원자재와 완제품 운영을 통합하고 재고관리와 운영 가시성을 강화한다.",
+      "source": "SEKO Logistics",
+      "url": "https://www.sekologistics.com/en/resource-hub/news/seko-logistics-strengthens-greater-china-footprint-with-new-bonded-warehouse-in-shanghai-waigaoqiao/",
+      "tags": [
+        "물류",
+        "WMS",
+        "재고관리",
+        "SCM"
+      ],
+      "status": "on-hold",
+      "archivedAt": "2026-12-09T06:40:50.493863+09:00",
+      "archiveReason": "이미 수주·가동한 특정 고객 시설. 현재 외부 참여 수요 미확인."
+    },
+    {
+      "id": "dhl-shenzhen-20260811",
+      "company": "DHL Express",
+      "region": "중국",
+      "type": "거점·설비",
+      "date": "2026-08-11",
+      "title": "선전 국제 특송 게이트웨이 확장",
+      "evidence": "선전 거점에 1억7,700만 유로를 투자해 국제 특송 인프라를 확장하고 아시아·중동·유럽을 연결하는 화물 노선을 추가했다.",
+      "source": "DHL Group",
+      "url": "https://group.dhl.com/en/media-relations/press-releases/2026/dhl-expands-international-express-logistics-capacity-in-china.html",
+      "tags": [
+        "물류",
+        "SCM",
+        "국제운송"
+      ],
+      "status": "on-hold",
+      "archivedAt": "2026-12-09T06:40:50.493863+09:00",
+      "archiveReason": "8월 완료된 인프라 확장. 현재 신규 발주·제휴 수요 미확인."
+    }
+  ],
+  "updatedAt": "2026-12-09T06:40:50.493863+09:00"
+}
