@@ -104,6 +104,7 @@ x photo materials
   org 심리청홀딩스 (心里程控股集团) - None monogram
 # zhuhai-yiyuan-semiconductor-phase2-20261205
   org 주하이 이위안과기 (珠海奕源科技) - None monogram
+  ! fetch fail https://laoyaoba.com/n/923316 ConnectTimeout
 # shiseido-shanghai-footprint-20261204
   org 시세이도 (Shiseido) https://corp.shiseido.com/en/ ok wikidata
 # panstar-phx-route-20261203
@@ -119,7 +120,6 @@ x photo materials
 # dhl-q3-20261105
   ! fetch fail https://group.dhl.com ReadTimeout
   ! fetch fail https://group.dhl.com ReadTimeout
-  ! fetch fail https://group.dhl.com/content/dam/deutschepostdhl/en/logos/DHL_Group_logo_rgb_BG.svg ReadTimeout
   org DHL Group https://group.dhl.com unreachable wikidata
   ! fetch fail https://group.dhl.com/en/media-relations/press-releases/2026/dhl-expands-asia-pacific-data-center-logistics-capabilities-to-support-growing-regional-demand.html ReadTimeout
 # heyuan-wuhan-biopharma-smart-plant-20261206

@@ -810,7 +810,7 @@
      "source": "爱集微 (JiWei)",
      "date": "2024-11-15",
      "url": "https://laoyaoba.com/n/923316",
-     "status": "ok"
+     "status": "unreachable"
     }
    ]
   },
@@ -1000,9 +1000,9 @@
      "homepageStatus": "unreachable",
      "logo": "assets/logos/group-dhl-com.png",
      "lw": 360,
-     "lh": 117,
+     "lh": 80,
      "light": false,
-     "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_Deutsche_Post_DHL.svg",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:DHL_Logo.svg",
      "logoKind": "wikidata"
     }
    ],
