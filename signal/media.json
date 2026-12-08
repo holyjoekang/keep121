@@ -1,0 +1,1199 @@
+{
+ "updatedAt": "2026-12-08",
+ "license": "Photos: Unsplash License (https://unsplash.com/license). Logos are trademarks of their owners, shown only to identify the company.",
+ "photos": {
+  "hero": {
+   "src": "assets/photos/hero.webp",
+   "w": 2000,
+   "h": 1333,
+   "page": "BD-sOzGXx38",
+   "user": "dedri",
+   "name": "",
+   "alt": "해 질 녘 도시 불빛을 배경으로 한 항만 크레인",
+   "verified": "cdn"
+  },
+  "radar": {
+   "src": "assets/photos/radar.webp",
+   "w": 1100,
+   "h": 733,
+   "page": "JKUTrJ4vK00",
+   "user": "lukechesser",
+   "name": "",
+   "alt": "노트북 화면에 표시된 성과 분석 그래프 대시보드",
+   "verified": "cdn"
+  },
+  "workspace": {
+   "src": "assets/photos/workspace.webp",
+   "w": 1100,
+   "h": 733,
+   "page": "v89zhr0iBFY",
+   "user": "airfocus",
+   "name": "",
+   "alt": "유리벽에 포스트잇을 붙이며 프로젝트를 계획하는 팀",
+   "verified": "cdn"
+  },
+  "method": {
+   "src": "assets/photos/method.webp",
+   "w": 1100,
+   "h": 729,
+   "page": "E7RLgUjjazc",
+   "user": "adeolueletu",
+   "name": "",
+   "alt": "경제 신문을 읽고 있는 정장 차림의 비즈니스 담당자",
+   "verified": "cdn"
+  },
+  "pilot": {
+   "src": "assets/photos/pilot.webp",
+   "w": 1100,
+   "h": 734,
+   "page": "n95VMLxqM2I",
+   "user": "cytonn_photography",
+   "name": "",
+   "alt": "비즈니스 미팅에서 악수하는 두 사람",
+   "verified": "cdn"
+  },
+  "logistics": {
+   "src": "assets/photos/logistics.webp",
+   "w": 1100,
+   "h": 733,
+   "page": "sczNLg6rrhQ",
+   "user": "sulyok_imaging",
+   "name": "",
+   "alt": "물류 창고 선반에 적재된 상자들",
+   "verified": "cdn"
+  },
+  "port": {
+   "src": "assets/photos/port.webp",
+   "w": 1100,
+   "h": 824,
+   "page": "zLcV9nXr2y0",
+   "user": "davidvives",
+   "name": "",
+   "alt": "바다를 항해하는 컨테이너 화물선",
+   "verified": "cdn"
+  },
+  "semiconductor": {
+   "src": "assets/photos/semiconductor.webp",
+   "w": 1100,
+   "h": 720,
+   "page": "qOx9KsvpqcM",
+   "user": "viazavier",
+   "name": "",
+   "alt": "무지갯빛 반도체 칩 패턴이 새겨진 실리콘 웨이퍼",
+   "verified": "cdn"
+  },
+  "electronics": {
+   "src": "assets/photos/electronics.webp",
+   "w": 1100,
+   "h": 733,
+   "page": "FO7JIlwjOtU",
+   "user": "alexkixa",
+   "name": "",
+   "alt": "전자 회로 기판 근접 촬영",
+   "verified": "cdn"
+  },
+  "factory": {
+   "src": "assets/photos/factory.webp",
+   "w": 1100,
+   "h": 733,
+   "page": "8gr6bObQLOI",
+   "user": "simonkadula",
+   "name": "",
+   "alt": "자동화 생산 라인의 산업용 로봇 팔",
+   "verified": "cdn"
+  },
+  "datacenter": {
+   "src": "assets/photos/datacenter.webp",
+   "w": 1100,
+   "h": 619,
+   "page": "aWslrFhs1w4",
+   "user": "tvick",
+   "name": "",
+   "alt": "데이터센터 서버 랙과 네트워크 케이블",
+   "verified": "cdn"
+  },
+  "biotech": {
+   "src": "assets/photos/biotech.webp",
+   "w": 1100,
+   "h": 733,
+   "page": "lQGJCMY5qcM",
+   "user": "hansreniers",
+   "name": "",
+   "alt": "실험실 테이블 위의 비커와 시약",
+   "verified": "cdn"
+  },
+  "healthcare": {
+   "src": "assets/photos/healthcare.webp",
+   "w": 1100,
+   "h": 825,
+   "page": "L2R8hKBXFak",
+   "user": "navymedicine",
+   "name": "",
+   "alt": "수술실에서 로봇 수술 장비를 조작하는 의료진",
+   "verified": "cdn"
+  },
+  "retail": {
+   "src": "assets/photos/retail.webp",
+   "w": 1100,
+   "h": 825,
+   "page": "ivfp_yxZuYQ",
+   "user": "franki",
+   "name": "",
+   "alt": "상품이 진열된 대형마트 통로",
+   "verified": "cdn"
+  },
+  "cosmetics": {
+   "src": "assets/photos/cosmetics.webp",
+   "w": 1100,
+   "h": 1467,
+   "page": "FoeIOgztCXo",
+   "user": "jazminantoinette",
+   "name": "",
+   "alt": "다양한 화장품 제품 근접 촬영",
+   "verified": "cdn"
+  },
+  "battery": {
+   "src": "assets/photos/battery.webp",
+   "w": 1100,
+   "h": 1100,
+   "page": "3lyx_HdvbBA",
+   "user": "phlair",
+   "name": "",
+   "alt": "여러 종류의 배터리",
+   "verified": "cdn"
+  },
+  "industrialpark": {
+   "src": "assets/photos/industrialpark.webp",
+   "w": 1100,
+   "h": 516,
+   "page": "5HF_v4W4s6g",
+   "user": "solaticace",
+   "name": "",
+   "alt": "산업단지의 공장 건물들을 내려다본 항공 사진",
+   "verified": "cdn"
+  },
+  "robotics": {
+   "src": "assets/photos/robotics.webp",
+   "w": 1100,
+   "h": 972,
+   "page": "JjGXjESMxOY",
+   "user": "possessedphotography",
+   "name": "",
+   "alt": "흰색 휴머노이드 로봇",
+   "verified": "cdn"
+  },
+  "media": {
+   "src": "assets/photos/media.webp",
+   "w": 1100,
+   "h": 733,
+   "page": "br2HgQuvq6I",
+   "user": "brandsandpeople",
+   "name": "",
+   "alt": "조명과 카메라가 설치된 촬영 스튜디오의 제작진",
+   "verified": "cdn"
+  },
+  "consulting": {
+   "src": "assets/photos/consulting.webp",
+   "w": 1100,
+   "h": 663,
+   "page": "WEKYnsgn0x8",
+   "user": "felixv143",
+   "name": "",
+   "alt": "회의 테이블에 둘러앉아 전략을 논의하는 비즈니스 팀",
+   "verified": "cdn"
+  }
+ },
+ "companies": {
+  "hema-changde-fulfillment-20261206": {
+   "industry": "logistics",
+   "orgs": [
+    {
+     "name": "허마 (Freshippo)",
+     "about": "알리바바 계열 신선식품 신유통·즉시배송 리테일 플랫폼",
+     "homepage": "https://www.freshippo.com/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/freshippo-com.png",
+     "lw": 140,
+     "lh": 140,
+     "light": false,
+     "logoSource": "https://www.freshippo.com/favicon.ico",
+     "logoKind": "homepage"
+    }
+   ],
+   "news": [
+    {
+     "title": "허마 2025년 매출 40% 이상 성장…'개점 즉시 만석' 비결",
+     "source": "제일재경 (Yicai)",
+     "date": "2026-01-03",
+     "url": "https://www.yicai.com/news/102985587.html",
+     "status": "ok"
+    },
+    {
+     "title": "허마, 6년 만에 푸젠 재진출…달라진 경쟁 구도",
+     "source": "시나재경 (Sina Finance)",
+     "date": "2026-11-12",
+     "url": "https://finance.sina.cn/tech/2026-11-12/detail-iniynaxf1736178.d.html",
+     "status": "ok"
+    }
+   ]
+  },
+  "lingang-bci-data-center-20261206": {
+   "industry": "datacenter",
+   "orgs": [
+    {
+     "name": "린강실험실 (临港实验室)",
+     "about": "상하이 소재 국가급 바이오·뇌과학 연구기관",
+     "homepage": "https://www.lglab.ac.cn/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/lglab-ac-cn.png",
+     "lw": 276,
+     "lh": 87,
+     "light": true,
+     "logoSource": "https://www.lglab.ac.cn/images/lg_logo.png",
+     "logoKind": "official"
+    }
+   ],
+   "news": [
+    {
+     "title": "국가급 뇌-컴퓨터 인터페이스 데이터센터 상하이서 구축 착수",
+     "source": "차이원뉴스 (중신망 인용)",
+     "date": "2026-12-05",
+     "url": "https://www.caiwennews.com/article/1736187.shtml",
+     "status": "ok"
+    },
+    {
+     "title": "푸장혁신포럼 2026 BCI 대회 상하이 개최…개방형 생태계 구축",
+     "source": "제일재경 (Yicai)",
+     "date": "2026-12-05",
+     "url": "https://www.yicai.com/news/103469482.html",
+     "status": "ok"
+    },
+    {
+     "title": "린강실험실 훙보 수석과학자 \"BCI, 임상응용 원년 출발점\"",
+     "source": "증권시보 (STCN)",
+     "date": "2026-11-13",
+     "url": "https://www.stcn.com/article/detail/4335406.html",
+     "status": "ok"
+    }
+   ]
+  },
+  "vsip-vietnam-network-expansion-20261204": {
+   "industry": "industrialpark",
+   "orgs": [
+    {
+     "name": "VSIP",
+     "about": "베트남·싱가포르 합작 산업단지 개발·운영 기업",
+     "homepage": "https://www.vsip.com.vn/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/vsip-com-vn.png",
+     "lw": 300,
+     "lh": 47,
+     "light": false,
+     "logoSource": "https://atm346184-s3user.vcos3.cloudstorage.com.vn/vsip/2026/08/logo30nam.webp",
+     "logoKind": "official"
+    }
+   ],
+   "news": [
+    {
+     "title": "VSIP, 베트남 34개 성·시 전역 진출 목표",
+     "source": "Báo Đấu thầu",
+     "date": "2026-12-04",
+     "url": "https://baodauthau.vn/vsip-dat-muc-tieu-hien-dien-tai-toan-bo-34-tinh-thanh-pho-post214550.html",
+     "status": "ok"
+    },
+    {
+     "title": "베트남 총리 \"VSIP는 양국 긴밀한 관계의 생생한 증거\"",
+     "source": "VietnamPlus",
+     "date": "2026-12-03",
+     "url": "https://en.vietnamplus.vn/vsip-a-vivid-testament-to-strong-vietnam-singapore-ties-pm-le-minh-hung-post356514.vnp",
+     "status": "ok"
+    },
+    {
+     "title": "베트남·싱가포르, VSIP 네트워크 확대 및 경제협력 심화",
+     "source": "The Investor",
+     "date": "2026-05-30",
+     "url": "https://theinvestor.vn/vietnam-singapore-expand-vsip-network-deepen-next-generation-economic-cooperation-d19212.html",
+     "status": "ok"
+    }
+   ]
+  },
+  "glp-marq-tokai-nawa-20261204": {
+   "industry": "logistics",
+   "orgs": [
+    {
+     "name": "일본 GLP",
+     "about": "일본 최대급 물류시설 개발·운영 기업",
+     "homepage": "https://www.glpjp.com/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/glpjp-com.png",
+     "lw": 263,
+     "lh": 140,
+     "light": false,
+     "logoSource": "https://www.glpjp.com/assets/images/common/Marq-Logo-primary.jpg",
+     "logoKind": "homepage"
+    }
+   ],
+   "news": [
+    {
+     "title": "일본 GLP, 아이치 도카이시 역 직결 대형 물류시설 착공",
+     "source": "LOGISTICS TODAY",
+     "date": "2026-12-04",
+     "url": "https://www.logi-today.com/1029310",
+     "status": "ok"
+    },
+    {
+     "title": "일본 GLP, 도카이시 14.7만㎡ 'Marq 도카이 나와' 개발",
+     "source": "LNEWS",
+     "date": "2026-07-15",
+     "url": "https://www.lnews.jp/2026/07/s0715105.html",
+     "status": "ok"
+    }
+   ]
+  },
+  "dnp-kuki-tgv-20261203": {
+   "industry": "semiconductor",
+   "orgs": [
+    {
+     "name": "DNP (다이닛폰인쇄)",
+     "about": "인쇄 기술 기반 반도체·전자부품·포장재 종합기업",
+     "homepage": "https://www.dnp.co.jp/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/dnp-co-jp.png",
+     "lw": 360,
+     "lh": 108,
+     "light": false,
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Dai_Nippon_Printing_logo.svg",
+     "logoKind": "wikidata"
+    }
+   ],
+   "news": [
+    {
+     "title": "DNP, 유리코어 기판에 430억 엔 투자…2030년도 양산",
+     "source": "MONOist",
+     "date": "2026-12-03",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news052.html",
+     "status": "ok"
+    },
+    {
+     "title": "DNP, TGV 유리코어 기판 양산라인 신설…매출 300억 엔 목표",
+     "source": "EE Times Japan",
+     "date": "2026-12-04",
+     "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/04/news055.html",
+     "status": "ok"
+    }
+   ]
+  },
+  "toadkk-iwate-factory-20261202": {
+   "industry": "factory",
+   "orgs": [
+    {
+     "name": "TOA DKK (동아DKK)",
+     "about": "수질·대기 분석계 및 계측기기 제조 기업",
+     "homepage": "https://www.toadkk.co.jp/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/toadkk-co-jp.png",
+     "lw": 323,
+     "lh": 49,
+     "light": false,
+     "logoSource": "https://www.toadkk.co.jp/common/images/re2_logo.png",
+     "logoKind": "homepage"
+    }
+   ],
+   "news": [
+    {
+     "title": "동아DKK, 이와테 신공장 준공…생산능력 안정 확보",
+     "source": "LOGISTICS TODAY",
+     "date": "2026-12-04",
+     "url": "https://www.logi-today.com/1029336",
+     "status": "ok"
+    }
+   ]
+  },
+  "korloy-cheongju-plant2-20261201": {
+   "industry": "factory",
+   "orgs": [
+    {
+     "name": "코로이 (KORLOY · 한국야금)",
+     "about": "초경 절삭공구 제조 전문기업",
+     "homepage": "https://korloy.com/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/korloy-com.png",
+     "lw": 360,
+     "lh": 53,
+     "light": false,
+     "logoSource": "https://korloy.com/global/images/common/m_logo_hds.png",
+     "logoKind": "homepage"
+    }
+   ],
+   "news": []
+  },
+  "ums-vietnam-property-20261201": {
+   "industry": "semiconductor",
+   "orgs": [
+    {
+     "name": "UMS Integration",
+     "about": "싱가포르 반도체 장비 정밀부품 제조 기업",
+     "homepage": "https://www.umsgroup.com.sg/",
+     "homepageStatus": "ok"
+    }
+   ],
+   "news": [
+    {
+     "title": "UMS Integration, 베트남 부동산 928만 싱가포르달러에 인수",
+     "source": "The Star",
+     "date": "2026-12-01",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/01/ums-integration-to-acquire-vietnam-property-for-s928mil",
+     "status": "ok"
+    },
+    {
+     "title": "UMS Integration, 베트남 제조시설 928만 싱가포르달러 인수",
+     "source": "Business Today",
+     "date": "2026-12-01",
+     "url": "https://www.businesstoday.com.my/2026/12/01/ums-integration-to-acquire-vietnam-manufacturing-facility-for-s9-28-million/",
+     "status": "blocked"
+    },
+    {
+     "title": "UMS, 베트남 자산 2,970만 링깃에 인수",
+     "source": "The Star",
+     "date": "2026-12-02",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/02/ums-to-buy-rm297mil-vietnam-assets",
+     "status": "ok"
+    }
+   ]
+  },
+  "schneider-tuas-20260917": {
+   "industry": "logistics",
+   "orgs": [
+    {
+     "name": "Schneider Electric",
+     "about": "에너지 관리·산업 자동화 솔루션 글로벌 기업",
+     "homepage": "https://www.se.com/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/se-com.png",
+     "lw": 360,
+     "lh": 106,
+     "light": false,
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Schneider_Electric_2007.svg",
+     "logoKind": "wikidata"
+    }
+   ],
+   "news": [
+    {
+     "title": "슈나이더 일렉트릭, 싱가포르 물류허브 고도화에 2천만 달러 투자",
+     "source": "TechNode Global",
+     "date": "2026-09-17",
+     "url": "https://technode.global/2026/09/17/frances-schneider-electric-to-invest-20m-to-upgrade-distribution-hub-in-singapore/",
+     "status": "ok"
+    }
+   ]
+  },
+  "boe-shenyang-terminal-base-20261206": {
+   "industry": "electronics",
+   "orgs": [
+    {
+     "name": "BOE",
+     "about": "중국 최대 디스플레이 패널·스마트 IoT 단말 제조사",
+     "homepage": "https://www.boe.com/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/boe-com.png",
+     "lw": 313,
+     "lh": 140,
+     "light": false,
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Boe_Technology_Group_logo.svg",
+     "logoKind": "wikidata"
+    }
+   ],
+   "news": [
+    {
+     "title": "2026 BOE AI+ 혁신발전 포럼 개최, AI 공장·제조 성과 공개",
+     "source": "新浪新闻 (Sina)",
+     "date": "2026-09-29",
+     "url": "https://news.sina.cn/2026-09-29/detail-initnsei2851822.d.html",
+     "status": "ok"
+    },
+    {
+     "title": "BOE·코닝, 전략 협력 심화…첨단 가전·디지털 인프라 기회 모색",
+     "source": "Corning 뉴스룸",
+     "date": "2026-05-20",
+     "url": "https://www.corning.com/cn/zh/about-us/news-events/news-releases/2026/05/BOE_and_Corning_Extend_Strategic_Collaboration.html",
+     "status": "blocked"
+    }
+   ]
+  },
+  "shanghai-hym-animation-collaboration-20261206": {
+   "industry": "media",
+   "orgs": [
+    {
+     "name": "하이무영화그룹 (亥母影业)",
+     "about": "상하이 린강 기반 영화 제작사, AI 영화 사업 병행",
+     "homepage": "",
+     "homepageStatus": null
+    },
+    {
+     "name": "상하이 미술영화제작소 (上美影)",
+     "about": "중국 대표 국영 애니메이션 제작 스튜디오",
+     "homepage": "https://www.ani-sh.com/",
+     "homepageStatus": "blocked",
+     "logo": "assets/logos/ani-sh-com.png",
+     "lw": 360,
+     "lh": 39,
+     "light": false,
+     "logoSource": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E7%BE%8E%E6%9C%AF%E7%94%B5%E5%BD%B1%E5%88%B6%E7%89%87%E5%8E%82_-_logo.png",
+     "logoKind": "wikidata"
+    }
+   ],
+   "news": [
+    {
+     "title": "금록상 수상 힘입어 린강 영화사 '정품+AI' 새 트랙 개척",
+     "source": "上观新闻 (via 东方财富)",
+     "date": "2026-09-02",
+     "url": "https://finance.eastmoney.com/a/202609023862648491.html",
+     "status": "ok"
+    },
+    {
+     "title": "상하이 미술영화제작소 옛 부지 '미영원'으로 새단장",
+     "source": "第一财经 (Yicai)",
+     "date": "2026-06-20",
+     "url": "https://www.yicai.com/news/103238034.html",
+     "status": "ok"
+    }
+   ]
+  },
+  "shenzhen-jlc-digital-headquarters-20261204": {
+   "industry": "electronics",
+   "orgs": [
+    {
+     "name": "자리창 (JLC, 嘉立创)",
+     "about": "PCB 제조·부품·EDA 원스톱 전자 제조 플랫폼 기업",
+     "homepage": "https://www.jlc.com/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/jlc-com.png",
+     "lw": 360,
+     "lh": 104,
+     "light": false,
+     "logoSource": "https://static.jlc.com/web-assets/prod/portal/images/home/jlc-footer/logo-new.svg",
+     "logoKind": "official"
+    }
+   ],
+   "news": [
+    {
+     "title": "자리창, '하드웨어 R&D 플랫폼'으로 디지털 아이디어 제품화 가속",
+     "source": "中国证券报 (via 东方财富)",
+     "date": "2026-08-05",
+     "url": "https://finance.eastmoney.com/a/202608053832477788.html",
+     "status": "ok"
+    },
+    {
+     "title": "컴퓨팅 PCB에서 원스톱 스마트 제조까지…전자부품 신예의 대응",
+     "source": "央广财经 (via 同花顺)",
+     "date": "2026-10-08",
+     "url": "https://news.10jqka.com.cn/20261008/c680494572.shtml",
+     "status": "ok"
+    }
+   ]
+  },
+  "starmason-hcmc-datacenter-20261203": {
+   "industry": "datacenter",
+   "orgs": [
+    {
+     "name": "Sembcorp",
+     "about": "싱가포르 에너지·도시개발 기업, 산업단지·데이터센터 개발",
+     "homepage": "https://www.sembcorp.com/",
+     "homepageStatus": "blocked"
+    }
+   ],
+   "news": [
+    {
+     "title": "호찌민에 4억8천만 달러 하이퍼스케일 데이터센터 들어선다",
+     "source": "VnExpress International",
+     "date": "2026-12-04",
+     "url": "https://e.vnexpress.net/news/tech/ho-chi-minh-city-to-house-480m-hyperscale-data-center-5152213.html",
+     "status": "ok"
+    },
+    {
+     "title": "셈코프 디벨롭먼트, 호찌민 AI 데이터센터 캠퍼스 투자 승인",
+     "source": "Sembcorp 뉴스룸",
+     "date": "2026-03-27",
+     "url": "https://www.sembcorp.com/vn/en/news-and-insights/news/2026/sembcorp-development-secures-investment-approval-to-develop-proposed-hyperscale-and-ai-ready-data-centre-campus-in-ho-chi-minh-city/",
+     "status": "ok"
+    }
+   ]
+  },
+  "cj-aam-20261203": {
+   "industry": "logistics",
+   "orgs": [
+    {
+     "name": "CJ대한통운",
+     "about": "국내 1위 택배·계약물류·글로벌 포워딩 기업",
+     "homepage": "https://www.cjlogistics.com/ko/main",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/cjlogistics-com.png",
+     "lw": 165,
+     "lh": 140,
+     "light": false,
+     "logoSource": "https://newsroom.cj.net/wp-content/themes/CJNewsroomGlobal2025/assets/images/ci-new.svg",
+     "logoKind": "official"
+    }
+   ],
+   "news": [
+    {
+     "title": "CJ대한통운, '통관부터 배송까지' 원스톱 해상 특송 거점 구축",
+     "source": "전자신문",
+     "date": "2026-11-29",
+     "url": "https://www.etnews.com/20261127000260",
+     "status": "ok"
+    },
+    {
+     "title": "\"中 직구 3일 배송\"…CJ대한통운, 인천항 '아암해상특송센터' 가동",
+     "source": "뉴스1",
+     "date": "2026-11-29",
+     "url": "https://www.news1.kr/industry/sb-founded/6365673",
+     "status": "ok"
+    }
+   ]
+  },
+  "kakao-lottemart-grocery-20261202": {
+   "industry": "retail",
+   "orgs": [
+    {
+     "name": "카카오",
+     "about": "카카오톡 기반 플랫폼·커머스·콘텐츠 IT 기업",
+     "homepage": "https://www.kakaocorp.com/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/kakaocorp-com.png",
+     "lw": 360,
+     "lh": 110,
+     "light": false,
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Kakao_CI_yellow.svg",
+     "logoKind": "wikidata"
+    },
+    {
+     "name": "롯데마트",
+     "about": "롯데쇼핑 계열 대형마트·슈퍼 유통 체인",
+     "homepage": "https://www.lottemart.com/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/lottemart-com.png",
+     "lw": 360,
+     "lh": 43,
+     "light": false,
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Lotte_Mart_%282023%29.svg",
+     "logoKind": "wikidata"
+    }
+   ],
+   "news": [
+    {
+     "title": "카카오, 롯데마트와 손잡고 '카카오톡 장보기' 선보인다",
+     "source": "바이라인네트워크",
+     "date": "2026-12-02",
+     "url": "https://byline.network/2026/12/02_kakao_2/",
+     "status": "ok"
+    }
+   ]
+  },
+  "miyoshi-johor-plant-20261201": {
+   "industry": "materials",
+   "orgs": [
+    {
+     "name": "미요시유지 (Miyoshi Oil & Fat)",
+     "about": "일본 식용 유지·지방산 등 올레오케미컬 제조사",
+     "homepage": "https://www.miyoshi-yushi.co.jp/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/miyoshi-yushi-co-jp.png",
+     "lw": 290,
+     "lh": 59,
+     "light": false,
+     "logoSource": "https://www.miyoshi-yushi.co.jp/images/common/miyoshi_logo_new-h.png",
+     "logoKind": "official"
+    }
+   ],
+   "news": [
+    {
+     "title": "미요시유지, 조호르에 첫 해외 생산시설 개소…말·일 협력 강화",
+     "source": "The Star",
+     "date": "2026-12-01",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/01/miyoshi-oil--fat-opens-first-overseas-manufacturing-facility-in-johor-boosts-malaysia-japan-oleochemical-ties",
+     "status": "ok"
+    },
+    {
+     "title": "미요시유지, 조호르 첫 해외 공장에 1억3,200만 링깃 투자",
+     "source": "Business Today",
+     "date": "2026-12-02",
+     "url": "https://www.businesstoday.com.my/2026/12/02/miyoshi-oil-fat-invests-rm132-million-in-first-overseas-manufacturing-plant-in-johor/",
+     "status": "blocked"
+    }
+   ]
+  },
+  "bpa-smart-logistics-20261130": {
+   "industry": "port",
+   "orgs": [
+    {
+     "name": "부산항만공사",
+     "about": "부산항 개발·운영을 맡은 항만 공기업",
+     "homepage": "https://www.busanpa.com/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/busanpa-com.png",
+     "lw": 360,
+     "lh": 41,
+     "light": false,
+     "logoSource": "https://www.busanpa.com/images/kor/assets/img/common/svg/logo.svg",
+     "logoKind": "homepage"
+    }
+   ],
+   "news": [
+    {
+     "title": "BPA, 부산 신항 배후단지 스마트물류 인프라 구축 착수",
+     "source": "헤럴드경제 (Korea Herald)",
+     "date": "2026-11-30",
+     "url": "https://mbiz.heraldcorp.com/article/10954217",
+     "status": "ok"
+    }
+   ]
+  },
+  "dhl-shenzhen-20260811": {
+   "industry": "logistics",
+   "orgs": [
+    {
+     "name": "DHL Express",
+     "about": "세계 최대 국제 특송·물류 기업 DHL 그룹의 특송 부문",
+     "homepage": "https://www.dhl.com/",
+     "homepageStatus": "unreachable",
+     "logo": "assets/logos/dhl-com.png",
+     "lw": 360,
+     "lh": 80,
+     "light": false,
+     "logoSource": "https://commons.wikimedia.org/wiki/File:DHL_Logo.svg",
+     "logoKind": "wikidata"
+    }
+   ],
+   "news": [
+    {
+     "title": "DHL, 하반기 선전 신규 허브 가동으로 물류망 강화",
+     "source": "China Daily (中国服务)",
+     "date": "2026-04-07",
+     "url": "https://www.chinaservicesinfo.com/s/202604/07/WS69da6c43498e23165e06eb54/dhl-boosts-logistics-network-with-new-shenzhen-hub-launch-in-h2.html",
+     "status": "ok"
+    }
+   ]
+  },
+  "xinlicheng-liaoning-health-20261206": {
+   "industry": "healthcare",
+   "orgs": [
+    {
+     "name": "심리청홀딩스 (心里程控股集团)",
+     "about": "랴오닝에서 스마트교육·스마트의료 사업에 투자하는 중국 민간그룹",
+     "homepage": "",
+     "homepageStatus": null
+    }
+   ],
+   "news": []
+  },
+  "zhuhai-yiyuan-semiconductor-phase2-20261205": {
+   "industry": "semiconductor",
+   "orgs": [
+    {
+     "name": "주하이 이위안과기 (珠海奕源科技)",
+     "about": "석영 기판·블랭크 포토마스크 등 반도체 소재 제조사",
+     "homepage": "",
+     "homepageStatus": null
+    }
+   ],
+   "news": [
+    {
+     "title": "주하이과기그룹·이스웨이, 반도체 소재 기지 2기 협약…총 50억 위안",
+     "source": "证券之星 (Stockstar)",
+     "date": "2026-12-02",
+     "url": "https://wap.stockstar.com/detail/IG2026120200039450",
+     "status": "ok"
+    },
+    {
+     "title": "총투자 100억 위안 주하이 이위안 반도체 소재 산업기지 착공",
+     "source": "爱集微 (JiWei)",
+     "date": "2024-11-15",
+     "url": "https://laoyaoba.com/n/923316",
+     "status": "ok"
+    }
+   ]
+  },
+  "shiseido-shanghai-footprint-20261204": {
+   "industry": "cosmetics",
+   "orgs": [
+    {
+     "name": "시세이도 (Shiseido)",
+     "about": "일본 최대 화장품 기업, 글로벌 스킨케어·메이크업 브랜드 운영",
+     "homepage": "https://corp.shiseido.com/en/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/corp-shiseido-com.png",
+     "lw": 360,
+     "lh": 60,
+     "light": false,
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Shiseido_logo.svg",
+     "logoKind": "wikidata"
+    }
+   ],
+   "news": [
+    {
+     "title": "시세이도, 연말까지 중국 상하이 공장 생산 종료",
+     "source": "Cosmetics Business",
+     "date": "2026-12-04",
+     "url": "https://cosmeticsbusiness.com/shiseido-end-production-shanghai-china-factory",
+     "status": "ok"
+    },
+    {
+     "title": "시세이도, 상하이 공장 생산 종료…자사 공장 집약으로 비용 효율화",
+     "source": "FASHIONSNAP",
+     "date": "2026-12-05",
+     "url": "https://www.fashionsnap.com/article/2026-12-05/shiseido-shanghai/",
+     "status": "ok"
+    }
+   ]
+  },
+  "panstar-phx-route-20261203": {
+   "industry": "port",
+   "orgs": [
+    {
+     "name": "팬스타그룹",
+     "about": "한일 카페리·컨테이너 해운과 물류 사업을 하는 해운그룹",
+     "homepage": "https://www.panstar.co.kr",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/panstar-co-kr.png",
+     "lw": 326,
+     "lh": 41,
+     "light": false,
+     "logoSource": "https://www.panstar.co.kr/uploads/media/ft_logo.png",
+     "logoKind": "official"
+    },
+    {
+     "name": "범주해운",
+     "about": "한중일·동남아 컨테이너 정기선을 운항하는 국내 선사",
+     "homepage": "https://pancon.co.kr",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/pancon-co-kr.png",
+     "lw": 48,
+     "lh": 47,
+     "light": false,
+     "logoSource": "https://pancon.co.kr/assets/images/common/fvc.png",
+     "logoKind": "homepage"
+    }
+   ],
+   "news": [
+    {
+     "title": "팬스타그룹, 한국~베트남~중국 정기 컨테이너 항로 취항",
+     "source": "연합뉴스",
+     "date": "2026-12-04",
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449483",
+     "status": "ok"
+    },
+    {
+     "title": "북극항로 시범운항 선사 공모, 팬스타 단독 신청",
+     "source": "뉴시스",
+     "date": "2026-05-14",
+     "url": "https://www.newsis.com/view/NISX20260514_0003630224",
+     "status": "ok"
+    }
+   ]
+  },
+  "izumi-chouei-logistics-acquisition-20261202": {
+   "industry": "logistics",
+   "orgs": [
+    {
+     "name": "다이세이그룹 (ダイセーホールディングス)",
+     "about": "식품 저온물류·운송을 주력으로 하는 일본 물류그룹",
+     "homepage": "https://www.daiseihd.co.jp",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/daiseihd-co-jp.png",
+     "lw": 269,
+     "lh": 52,
+     "light": false,
+     "logoSource": "https://www.daiseihd.co.jp/cms/wp-content/themes/dh2025/img/common/logo-daiseigroup.png",
+     "logoKind": "official"
+    },
+    {
+     "name": "이즈미물류 (イズミ物流)",
+     "about": "다이세이그룹 계열 간사이 지역 운송·물류 회사",
+     "homepage": "",
+     "homepageStatus": null
+    }
+   ],
+   "news": [
+    {
+     "title": "이즈미물류, 간사이서 M&A…매출 100억 엔 목표",
+     "source": "LOGISTICS TODAY",
+     "date": "2026-12-02",
+     "url": "https://www.logi-today.com/1028063",
+     "status": "ok"
+    },
+    {
+     "title": "다이세이에브리24, 중앙고속운수 자회사화…저온물류망 강화",
+     "source": "LNEWS",
+     "date": "2026-09-28",
+     "url": "https://www.lnews.jp/2026/09/s0928108.html",
+     "status": "ok"
+    },
+    {
+     "title": "다이세이에브리24, 히로시마 하야시운송 편입…콜드체인 확충",
+     "source": "LNEWS",
+     "date": "2026-06-01",
+     "url": "https://www.lnews.jp/2026/06/s0601607.html",
+     "status": "ok"
+    }
+   ]
+  },
+  "mec-humanoid-cargo-poc-20261202": {
+   "industry": "robotics",
+   "orgs": [
+    {
+     "name": "미쓰비시지쇼 (三菱地所)",
+     "about": "마루노우치 오피스·물류시설 등을 개발하는 일본 대형 부동산사",
+     "homepage": "https://www.mec.co.jp",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/mec-co-jp.png",
+     "lw": 227,
+     "lh": 51,
+     "light": false,
+     "logoSource": "https://www.mec.co.jp/assets/img/common/header_logo-sp.png",
+     "logoKind": "official"
+    }
+   ],
+   "news": [
+    {
+     "title": "미쓰비시지쇼, 휴머노이드로 하역 실증…수송 자동화와 연계",
+     "source": "LOGISTICS TODAY",
+     "date": "2026-12-02",
+     "url": "https://www.logi-today.com/1027874",
+     "status": "ok"
+    }
+   ]
+  },
+  "ey-korea-physical-ai-lab-20261201": {
+   "industry": "robotics",
+   "orgs": [
+    {
+     "name": "EY한영",
+     "about": "회계감사·세무·컨설팅을 제공하는 EY의 한국 회원사",
+     "homepage": "https://www.ey.com/ko_kr",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/ey-com.png",
+     "lw": 140,
+     "lh": 140,
+     "light": false,
+     "logoSource": "https://www.ey.com/content/dam/content-fragments/ey-unified-site/ey-com/people/local/ko_kr/images/e/ey-korea-logo-round-20260316.png",
+     "logoKind": "official"
+    }
+   ],
+   "news": [
+    {
+     "title": "EY한영, 가상·물리 테스트 인프라 갖춘 피지컬 AI 랩 개소",
+     "source": "헤럴드경제 (Korea Herald Business)",
+     "date": "2026-12-01",
+     "url": "https://biz.heraldcorp.com/article/10955388",
+     "status": "ok"
+    }
+   ]
+  },
+  "dhl-q3-20261105": {
+   "industry": "logistics",
+   "orgs": [
+    {
+     "name": "DHL Group",
+     "about": "특송·포워딩·계약물류를 아우르는 세계 최대 물류기업",
+     "homepage": "https://group.dhl.com",
+     "homepageStatus": "unreachable",
+     "logo": "assets/logos/group-dhl-com.png",
+     "lw": 360,
+     "lh": 117,
+     "light": false,
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Logo_Deutsche_Post_DHL.svg",
+     "logoKind": "wikidata"
+    }
+   ],
+   "news": [
+    {
+     "title": "DHL, 아시아태평양 데이터센터 물류 역량 확대",
+     "source": "DHL Group 뉴스룸",
+     "date": "2026-06-09",
+     "url": "https://group.dhl.com/en/media-relations/press-releases/2026/dhl-expands-asia-pacific-data-center-logistics-capabilities-to-support-growing-regional-demand.html",
+     "status": "unreachable"
+    },
+    {
+     "title": "DHL 서플라이체인, 지속가능 매출 전년 대비 12% 성장",
+     "source": "Malay Mail",
+     "date": "2026-11-23",
+     "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/11/23/dhl-supply-chain-sees-12-year-on-year-sustainable-revenue-growth-as-companies-transform-their-global-supply-chains/503449",
+     "status": "ok"
+    }
+   ]
+  },
+  "heyuan-wuhan-biopharma-smart-plant-20261206": {
+   "industry": "biotech",
+   "orgs": [
+    {
+     "name": "허위안바이오 (禾元生物)",
+     "about": "벼 배젖 발현 기술로 재조합 인간 알부민 등 바이오의약품 개발",
+     "homepage": "https://www.oryzogen.com/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/oryzogen-com.png",
+     "lw": 151,
+     "lh": 84,
+     "light": false,
+     "logoSource": "https://www.oryzogen.com/theme/default/images/logo.jpg",
+     "logoKind": "official"
+    }
+   ],
+   "news": [
+    {
+     "title": "허위안바이오 양다이창 회장, 벼 기반 '조혈' 바이오의약 신성장 엔진",
+     "source": "중국증권보 (中国证券网)",
+     "date": "2026-06-23",
+     "url": "https://www.cs.com.cn/ssgs/01/2026/06/23/detail_2026062310019783.html",
+     "status": "ok"
+    }
+   ]
+  },
+  "eml-saemangeum-phase2-20261204": {
+   "industry": "materials",
+   "orgs": [
+    {
+     "name": "이엠엘 (EML)",
+     "about": "고급 합금·금속분말·PVD 타깃 및 금속 3D프린팅 소재 기업",
+     "homepage": "https://www.eloiml.com/",
+     "homepageStatus": "ok"
+    }
+   ],
+   "news": [
+    {
+     "title": "이엠엘, 새만금에 800억 원 투자…첨단 금속소재 공장 건립",
+     "source": "머니투데이방송 (MTN)",
+     "date": "2026-12-04",
+     "url": "https://news.mtn.co.kr/article/2026120414515050590",
+     "status": "ok"
+    }
+   ]
+  },
+  "toshiba-wingarc-delivery-slip-poc-20261204": {
+   "industry": "logistics",
+   "orgs": [
+    {
+     "name": "도시바 (Toshiba)",
+     "about": "에너지·인프라·디지털 솔루션을 제공하는 일본 종합 전기기업",
+     "homepage": "https://www.global.toshiba/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/global-toshiba.png",
+     "lw": 360,
+     "lh": 55,
+     "light": false,
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Toshiba_logo.svg",
+     "logoKind": "wikidata"
+    },
+    {
+     "name": "윙아크1st (WingArc1st)",
+     "about": "전자 장표(SVF)·BI·데이터 활용 소프트웨어 기업",
+     "homepage": "https://www.wingarc.com/",
+     "homepageStatus": "unreachable"
+    }
+   ],
+   "news": [
+    {
+     "title": "종이 납품전표로 인한 화물 대기 해소…도시바 등 실증",
+     "source": "LOGISTICS TODAY",
+     "date": "2026-12-04",
+     "url": "https://www.logi-today.com/1029063",
+     "status": "ok"
+    },
+    {
+     "title": "도시바, 납품전표 디지털 수수 실증 참여기업 모집",
+     "source": "Digital PR Platform",
+     "date": "2026-12-04",
+     "url": "https://digitalpr.jp/r/150144",
+     "status": "ok"
+    },
+    {
+     "title": "윙아크1st, SVF에 'Trustee e실' 표준 탑재",
+     "source": "클라우드 Watch (Impress)",
+     "date": "2026-11-18",
+     "url": "https://cloud.watch.impress.co.jp/docs/news/2157153.html",
+     "status": "ok"
+    }
+   ]
+  },
+  "hengrong-fuzhou-biodegradable-materials-20261203": {
+   "industry": "materials",
+   "orgs": [
+    {
+     "name": "헝룽과기 (恒榕科技)",
+     "about": "푸저우 창러구 생분해성 신소재 생산 프로젝트 추진 기업",
+     "homepage": "",
+     "homepageStatus": null
+    }
+   ],
+   "news": []
+  },
+  "jiangsu-lvfa-lithium-capacitor-20261202": {
+   "industry": "battery",
+   "orgs": [
+    {
+     "name": "뤼파중커 리튬커패시터 (绿发中科锂电容)",
+     "about": "리튬이온 커패시터 등 에너지 저장 소자 개발·생산 기업",
+     "homepage": "",
+     "homepageStatus": null
+    }
+   ],
+   "news": []
+  },
+  "coupang-ls-busan-investment-20261202": {
+   "industry": "logistics",
+   "orgs": [
+    {
+     "name": "쿠팡로지스틱스서비스 (CLS)",
+     "about": "쿠팡의 물류·배송(로켓배송) 전문 자회사",
+     "homepage": "https://www.aboutcoupang.com/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/aboutcoupang-com.png",
+     "lw": 360,
+     "lh": 81,
+     "light": false,
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Coupang_logo.svg",
+     "logoKind": "wikidata"
+    }
+   ],
+   "news": [
+    {
+     "title": "쿠팡로지스틱스서비스, 부산에 스마트 물류센터 구축…420억원 투자",
+     "source": "바이라인네트워크",
+     "date": "2026-10-30",
+     "url": "https://byline.network/2026/10/30_coupang/",
+     "status": "ok"
+    }
+   ]
+  },
+  "sew-suzhou-drive-smart-factory-20261201": {
+   "industry": "factory",
+   "orgs": [
+    {
+     "name": "SEW-EURODRIVE",
+     "about": "독일 산업용 기어모터·구동기술 및 자동화 솔루션 기업",
+     "homepage": "https://www.sew-eurodrive.com/",
+     "homepageStatus": "blocked"
+    }
+   ],
+   "news": []
+  },
+  "seko-shanghai-20261015": {
+   "industry": "logistics",
+   "orgs": [
+    {
+     "name": "SEKO Logistics",
+     "about": "미국 기반 글로벌 포워딩·풀필먼트 물류 기업",
+     "homepage": "https://www.sekologistics.com/",
+     "homepageStatus": "ok",
+     "logo": "assets/logos/sekologistics-com.png",
+     "lw": 127,
+     "lh": 39,
+     "light": false,
+     "logoSource": "https://www.sekologistics.com/media/2hehbbsq/seko-logo.png?width=128&amp;height=38&amp;v=1da6683b4b52410",
+     "logoKind": "homepage"
+    }
+   ],
+   "news": []
+  }
+ }
+}
