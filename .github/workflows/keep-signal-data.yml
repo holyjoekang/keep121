@@ -1,0 +1,21 @@
+name: KeepSignal data QA
+on:
+  pull_request:
+    paths: ['signal/**', 'scripts/signal_ops.py', 'scripts/rank_signal.cjs', 'scripts/test_signal_ops.cjs', 'scripts/qa_signal_ops.cjs']
+  push:
+    branches: [main]
+    paths: ['signal/**', 'scripts/signal_ops.py', 'scripts/rank_signal.cjs', 'scripts/test_signal_ops.cjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: python3 scripts/signal_ops.py --check
+      - run: node scripts/test_signal_ops.cjs
+      - run: node --check signal/assets/signal-ops.js

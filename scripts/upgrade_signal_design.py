@@ -9,7 +9,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 P = ROOT / 'signal' / 'index.html'
-VER = '20261208-radar'
+VER = '20261209-ops'
 BOOK = 'https://holyjoekang.github.io/joyhouse/global-sales-book.html'
 
 h = P.read_text(encoding='utf-8')
@@ -52,3 +52,4 @@ if 'id="sxRadarTitle"' not in h:
     h = h.replace('<a href="#dashboard">전체 기회 레이더 ↓</a>', '<a href="#radar-all">전체 기회 보기 →</a>', 1)
 P.write_text(h, encoding='utf-8')
 print('ok', len(h))
+

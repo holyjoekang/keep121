@@ -50,7 +50,7 @@
     const latest = [...feed].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 4);
     let box = v.querySelector('.sx-live');
     if (!box) { v.insertAdjacentHTML('afterbegin', '<div class="sx-live"></div>'); box = v.querySelector('.sx-live'); v.classList.add('sx-has-live'); }
-    box.innerHTML = '<h3>LATEST SIGNALS</h3><ul>' + latest.map(s => `<li><button type="button" data-sx-open="${esc(s.id)}">${logo(mainOrg(s.id))}<div><b>${esc(short(s.company))}</b><span>${esc(s.date)} · ${esc(s.title)}</span></div></button></li>`).join('') + '</ul>';
+    box.innerHTML = '<h3>LATEST SIGNALS</h3><ul>' + latest.map(s => `<li><button type="button" data-sx-open="${esc(s.id)}">${logo(mainOrg(s.id))}<div><b>${esc(short(s.company))}</b><span>${esc(window.KeepSignalOps?KeepSignalOps.dateLabel(s):s.date)} · ${esc(s.title)}</span></div></button></li>`).join('') + '</ul>';
   }
 
   /* industry tiles */
@@ -233,10 +233,12 @@
     fetch('signals.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
   ]).then(([m, s]) => {
     M = { photos: (m && m.photos) || {}, companies: (m && m.companies) || {} };
-    feed = Array.isArray(s && s.signals) ? s.signals : [];
+    feed = Array.isArray(s && s.signals) ? s.signals.filter(x=>!window.KeepSignalOps||KeepSignalOps.active(x,new Date().toISOString())) : [];
+    feed.forEach(x=>{if(!M.companies[x.id])M.companies[x.id]={industry:x.industry||'consulting',orgs:[{name:x.company}],news:[]};});
     ready = true;
     all();
     applyMode(isFull());
     decorateBrief();
   });
 })();
+
