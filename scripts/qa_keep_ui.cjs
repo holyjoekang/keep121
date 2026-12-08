@@ -144,6 +144,31 @@ async function run() {
             await page.locator('#site-nav a[href="#myprofile"]').click();
             assert.equal(await menu.getAttribute('aria-expanded'),'false');
           }
+          for (const [key,label] of Object.entries({export:'수출 중소기업',it:'B2B 솔루션 스타트업',partner:'중국·아시아 진출 기업',strategy:'사업개발 컨설팅',institution:'창업지원기관'})) {
+            await page.locator('[data-preset="'+key+'"]').click();
+            assert((await page.locator('#simTitle').textContent()).includes(label));
+            const count = await page.locator('#simResults [data-preview]').count();
+            assert(count >= 1 && count <= 3, 'Signal immediate recommendations '+key);
+            assert(decodeURIComponent(await page.locator('#pilotCta').getAttribute('href')).includes(label));
+            await page.locator('#simResults [data-preview]').first().click();
+            const preview = page.locator('#briefDialog');
+            assert(await preview.isVisible());
+            assert((await preview.textContent()).includes('구체적 제안 산출물'));
+            assert((await preview.textContent()).includes('7일 실행 플랜'));
+            await preview.locator('#closeBrief').click();
+            assert(!(await preview.isVisible()));
+          }
+          await page.locator('#roiHours').fill('3');
+          await page.locator('#roiCost').fill('30000');
+          assert((await page.locator('#roiValue').textContent()).includes('360,000'));
+          await page.locator('#roiHours').fill('0');
+          assert.equal(await page.locator('#roiValue').textContent(),'0원');
+          await page.locator('#customProfile').click();
+          assert(await page.locator('#profileConfig').evaluate(el => el.open));
+          await page.locator('#company').fill('QA 테스트 회사');
+          await page.locator('#profile button.primary').click();
+          assert((await page.locator('#activeProfile').textContent()).includes('QA 테스트 회사'));
+          assert(!(await page.locator('#profileConfig').evaluate(el => el.open)));
           await page.locator('[data-preset="logistics"]').click();
           const logistics = await page.locator('#cards .score b').allTextContents();
           await page.locator('[data-preset="it"]').click();
