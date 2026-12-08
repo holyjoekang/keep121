@@ -30,7 +30,7 @@ def log(*a):
 
 
 def get(url, **kw):
-    kw.setdefault('timeout', 20)
+    kw.setdefault('timeout', 12)
     try:
         r = S.get(url, allow_redirects=True, **kw)
         return r
@@ -45,8 +45,9 @@ def slug(s):
 
 # ---------------- photos ----------------
 def unsplash_meta(page):
-    r = get(f'https://unsplash.com/napi/photos/{page}')
+    r = get(f'https://unsplash.com/napi/photos/{page}', headers={'Accept': 'application/json'})
     if not r or r.status_code != 200:
+        log('  unsplash napi', page, r.status_code if r is not None else 'none')
         return None
     j = r.json()
     if j.get('premium') or j.get('plus'):
@@ -91,6 +92,14 @@ def sync_photos(src):
             meta = unsplash_meta(ph['page'])
             if meta and ph.get('id') and meta['id'] != ph['id']:
                 log('  photo id mismatch', key, ph['id'], '→ page says', meta['id'])
+        if not meta and ph.get('id') and ph.get('page') and ph.get('user'):
+            # napi unavailable: confirm the photo page names this CDN id, else at least the CDN image exists
+            r = get(f"https://unsplash.com/photos/{ph['page']}")
+            page_ok = bool(r is not None and r.status_code == 200 and ph['id'] in r.text)
+            log('  photo page check', key, r.status_code if r is not None else 'none', 'id-on-page' if page_ok else 'no-page-match')
+            if page_ok or (r is None or r.status_code in (401, 403, 429)):
+                meta = {'id': ph['id'], 'page': ph['page'], 'user': ph['user'], 'name': '', 'desc': '',
+                        'verified': 'page' if page_ok else 'cdn'}
         if not meta:
             log('  photo fallback search', key, ph.get('query'))
             meta = unsplash_search(ph.get('query') or key)
@@ -101,7 +110,7 @@ def sync_photos(src):
             log('x photo download', key); continue
         src_path, size = saved
         out[key] = {'src': src_path, 'w': size[0], 'h': size[1], 'page': meta['page'], 'user': meta['user'],
-                    'name': meta['name'], 'alt': ph.get('alt') or meta['desc']}
+                    'name': meta['name'], 'alt': ph.get('alt') or meta['desc'], 'verified': meta.get('verified', 'napi')}
         log('✓ photo', key, meta['page'], '@' + meta['user'])
         time.sleep(.4)
     return out
@@ -175,14 +184,16 @@ def fetch_logo(url, name):
     if not r or r.status_code != 200 or len(r.content) < 200:
         return None
     ct = r.headers.get('content-type', '')
-    if 'svg' in ct or url.lower().split('?')[0].endswith('.svg'):
+    head = r.content[:300].lstrip().lower()
+    is_svg = 'svg' in ct or head.startswith(b'<svg') or (head.startswith(b'<?xml') and b'<svg' in r.content[:2000].lower())
+    if is_svg:
         try:
             import cairosvg
             png = cairosvg.svg2png(bytestring=r.content, output_width=720)
             return trim_and_save(png, name)
         except Exception as e:
             log('  svg fail', url, type(e).__name__); return None
-    if 'image' not in ct and not re.search(r'\.(png|jpe?g|webp|gif|ico)(\?|$)', url, re.I):
+    if 'html' in ct:
         return None
     try:
         return trim_and_save(r.content, name)
@@ -203,11 +214,15 @@ def check_url(url):
 def sync_logo(o):
     name = slug(urlparse(o.get('homepage') or '').netloc.replace('www.', '') or o.get('wiki') or o['name'])
     tries = []
+    official = [('official', u) for u in o.get('logo', [])]
+    if o.get('prefer') == 'official':
+        tries += official
     if o.get('wiki'):
         tries.append(('wikidata', wikidata_logo(o['wiki'])))
     if o.get('jawiki'):
         tries.append(('wikidata', wikidata_logo(o['jawiki'], 'jawiki')))
-    tries += [('official', u) for u in o.get('logo', [])]
+    if o.get('prefer') != 'official':
+        tries += official
     if o.get('homepage'):
         tries += [('homepage', u) for u in homepage_logos(o['homepage'])]
     for kind, u in tries:

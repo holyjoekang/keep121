@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "keepsignal-media[bot]"
           git config user.email "keepsignal-media[bot]@users.noreply.github.com"
-          git add signal/media.json signal/assets/logos signal/assets/photos scripts/signal_media/last-sync.log
+          git add -A signal/media.json signal/assets scripts/signal_media/last-sync.log
           if ! git diff --cached --quiet; then
             git commit -m "KeepSignal: sync verified photos and company logos"
             git push

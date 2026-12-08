@@ -518,7 +518,8 @@
      "logo": [
       "https://newsroom.cj.net/wp-content/themes/CJNewsroomGlobal2025/assets/images/ci-new.svg"
      ],
-     "wiki": "CJ Logistics"
+     "wiki": "CJ Logistics",
+     "prefer": "official"
     }
    ],
    "news": [
@@ -794,7 +795,8 @@
       "https://www.mec.co.jp/assets/img/common/header_logo-sp.png",
       "https://www.mec.co.jp/assets/img/common/header_logo-sp_en.png"
      ],
-     "wiki": "Mitsubishi Estate"
+     "wiki": "Mitsubishi Estate",
+     "prefer": "official"
     }
    ],
    "news": [
@@ -817,7 +819,8 @@
      "logo": [
       "https://www.ey.com/content/dam/content-fragments/ey-unified-site/ey-com/people/local/ko_kr/images/e/ey-korea-logo-round-20260316.png"
      ],
-     "wiki": "EY (company)"
+     "wiki": "EY (company)",
+     "prefer": "official"
     }
    ],
    "news": [
@@ -840,7 +843,8 @@
      "logo": [
       "https://group.dhl.com/content/dam/deutschepostdhl/en/logos/DHL_Group_logo_rgb_BG.svg"
      ],
-     "wiki": "DHL Group"
+     "wiki": "DHL Group",
+     "prefer": "official"
     }
    ],
    "news": [
