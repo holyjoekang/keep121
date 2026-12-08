@@ -9,7 +9,8 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 P = ROOT / 'signal' / 'index.html'
-VER = '20261208-design'
+VER = '20261208-radar'
+BOOK = 'https://holyjoekang.github.io/joyhouse/global-sales-book.html'
 
 h = P.read_text(encoding='utf-8')
 h = re.sub(r'<link rel="stylesheet" href="assets/signal-look\.css[^"]*">', '', h)
@@ -35,5 +36,19 @@ if 'href="#news"' not in h:
     h = h.replace('<a href="#dashboard">기회 레이더</a>', '<a href="#dashboard">기회 레이더</a><a href="#news">관련 뉴스</a>', 1)
 if 'window.keepSignalOpen' not in h:
     h = h.replace('let lastTrigger=null;', 'let lastTrigger=null;window.keepSignalOpen=(id,t)=>openBrief(id,t);', 1)
+# V0.5: region tabs + paging hosts, book origin links
+if 'id="sxTabs"' not in h:
+    h = h.replace('<div class="toolbar">', '<div id="sxTabs" class="sx-tabs" role="tablist" aria-label="지역별 기회"></div><div class="toolbar">', 1)
+if 'id="sxRadarMore"' not in h:
+    h = h.replace('<div id="cards" class="cards radar-grid" aria-live="polite"></div>', '<div id="cards" class="cards radar-grid" aria-live="polite"></div><div id="sxRadarMore" class="sx-radar-more"></div>', 1)
+if 'global-sales-book' not in h:
+    h = h.replace('<a href="../related.html">Keep Family ↗</a></nav>', f'<a href="{BOOK}" target="_blank" rel="noopener">책 소개 ↗</a><a href="../related.html">Keep Family ↗</a></nav>', 1)
+    h = h.replace('<p class="small">가입 없이 공개 체험', f'<a class="sx-book" href="{BOOK}" target="_blank" rel="noopener"><b>BOOK</b> 이 서비스의 출발점 · 『AI 플러스 해외영업』 책 소개 ↗</a><p class="small">가입 없이 공개 체험', 1)
+    h = h.replace('<a href="../">Keep121</a> · <a href="../related.html">Keep Family</a>', f'<a href="../">Keep121</a> · <a href="{BOOK}" target="_blank" rel="noopener">『AI 플러스 해외영업』 책 소개</a> · <a href="../related.html">Keep Family</a>', 1)
+if 'id="sxRadarTitle"' not in h:
+    h = h.replace('<span class="kicker light">03 / OPPORTUNITY RADAR</span><h2>Opportunity Radar</h2>',
+                  '<span id="radar-all" class="sx-anchor"></span><a class="sx-radar-back" href="#">← KeepSignal 메인으로</a><span class="kicker light">03 / OPPORTUNITY RADAR</span><h2 id="sxRadarTitle">Top 5 영업기회</h2>', 1)
+    h = h.replace('<a href="#dashboard">기회 레이더</a>', '<a href="#radar-all">전체 기회</a>', 1)
+    h = h.replace('<a href="#dashboard">전체 기회 레이더 ↓</a>', '<a href="#radar-all">전체 기회 보기 →</a>', 1)
 P.write_text(h, encoding='utf-8')
 print('ok', len(h))
