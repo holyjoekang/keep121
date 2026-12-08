@@ -15,7 +15,7 @@
   let M = { photos: {}, companies: {} }, feed = [], ind = '', current = '', newsAll = 6, ready = false;
   const co = id => M.companies[id] || null;
   const sig = id => feed.find(s => s.id === id);
-  const photo = key => M.photos[key] || null;
+  const photo = key => M.photos[key] || M.photos[{ materials: 'factory', battery: 'factory', healthcare: 'biotech' }[key]] || null;
   const bg = key => { const p = photo(key); return p ? `background-image:url('${esc(p.src)}')` : ''; };
   const credit = p => p ? `<a href="https://unsplash.com/photos/${esc(p.page)}?utm_source=keepsignal&utm_medium=referral" target="_blank" rel="noopener">Photo · @${esc(p.user)} / Unsplash</a>` : '';
   const short = n => String(n || '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
