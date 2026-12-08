@@ -70,3 +70,15 @@ for name in ('index.html', 'about.html', 'network.html'):
     t = re.sub(r'assets/(expert(?:-page)?)\.js\?v=[\w-]+', r'assets/\1.js?v=' + VER, t)
     p.write_text(t, encoding='utf-8')
 print('KeepExpert load placeholder hidden; fetch cache set to revalidate')
+
+# 4. /keeptrend/2027/ now lands on /trend/2027/ instantly. That page's menu panel sits
+#    outside <header>, so the shared compact-menu rule never matched it: scope it here.
+p = ROOT / 'trend' / '2027' / 'index.html'
+t = p.read_text(encoding='utf-8')
+rule = ('@media(max-width:1100px){#menuPanel:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));'
+        'gap:0 8px;align-content:start;padding:6px 12px;max-height:min(300px,45vh);overflow-y:auto}'
+        '#menuPanel:not([hidden])>a{display:flex;align-items:center;min-height:44px;min-width:44px;margin:0}}')
+if 'kx-compact-2027' not in t:
+    t = t.replace('</style>', '/* kx-compact-2027 */' + rule + '</style>', 1)
+    p.write_text(t, encoding='utf-8')
+    print('trend/2027 compact mobile menu added')
