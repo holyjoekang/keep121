@@ -620,7 +620,7 @@
      "name": "CJ대한통운",
      "about": "국내 1위 택배·계약물류·글로벌 포워딩 기업",
      "homepage": "https://www.cjlogistics.com/ko/main",
-     "homepageStatus": "unreachable",
+     "homepageStatus": "ok",
      "logo": "assets/logos/cjlogistics-com.png",
      "lw": 165,
      "lh": 140,
@@ -724,7 +724,13 @@
      "name": "부산항만공사",
      "about": "부산항 개발·운영을 맡은 항만 공기업",
      "homepage": "https://www.busanpa.com/",
-     "homepageStatus": "ok"
+     "homepageStatus": "ok",
+     "logo": "assets/logos/busanpa-com.png",
+     "lw": 360,
+     "lh": 41,
+     "light": false,
+     "logoSource": "https://www.busanpa.com/images/kor/assets/img/common/svg/logo.svg",
+     "logoKind": "homepage"
     }
    ],
    "news": [

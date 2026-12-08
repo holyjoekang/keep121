@@ -88,16 +88,14 @@ x photo materials
 # starmason-hcmc-datacenter-20261203
   org Sembcorp https://www.sembcorp.com/ blocked monogram
 # cj-aam-20261203
-  ! fetch fail https://www.cjlogistics.com/ko/main ConnectTimeout
-  org CJ대한통운 https://www.cjlogistics.com/ko/main unreachable official
+  org CJ대한통운 https://www.cjlogistics.com/ko/main ok official
 # kakao-lottemart-grocery-20261202
   org 카카오 https://www.kakaocorp.com/ ok wikidata
   org 롯데마트 https://www.lottemart.com/ ok wikidata
 # miyoshi-johor-plant-20261201
   org 미요시유지 (Miyoshi Oil & Fat) https://www.miyoshi-yushi.co.jp/ ok official
 # bpa-smart-logistics-20261130
-  ! fetch fail https://www.busanpa.com/ ConnectTimeout
-  org 부산항만공사 https://www.busanpa.com/ ok monogram
+  org 부산항만공사 https://www.busanpa.com/ ok homepage
 # dhl-shenzhen-20260811
   ! fetch fail https://www.dhl.com/ ReadTimeout
   ! fetch fail https://www.dhl.com/ ReadTimeout
@@ -106,7 +104,7 @@ x photo materials
   org 심리청홀딩스 (心里程控股集团) - None monogram
 # zhuhai-yiyuan-semiconductor-phase2-20261205
   org 주하이 이위안과기 (珠海奕源科技) - None monogram
-  ! fetch fail https://laoyaoba.com/n/923316 ConnectTimeout
+  ! fetch fail https://laoyaoba.com/n/923316 ReadTimeout
 # shiseido-shanghai-footprint-20261204
   org 시세이도 (Shiseido) https://corp.shiseido.com/en/ ok wikidata
 # panstar-phx-route-20261203
