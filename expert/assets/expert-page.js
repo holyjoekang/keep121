@@ -4,7 +4,7 @@ const page = document.documentElement.dataset.page;
 try {
   const url = new URL(`../partials/${page}.htm`, import.meta.url);
   url.searchParams.set('v', '20261208-menu');
-  const response = await fetch(url, {cache: 'no-store'});
+  const response = await fetch(url, {cache:'no-cache'});
   if (!response.ok) throw new Error('Content unavailable');
   const fragment = document.createElement('template');
   fragment.innerHTML = await response.text();
