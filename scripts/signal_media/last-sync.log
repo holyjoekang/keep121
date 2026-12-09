@@ -104,7 +104,6 @@ x photo materials
   org 심리청홀딩스 (心里程控股集团) - None monogram
 # zhuhai-yiyuan-semiconductor-phase2-20261205
   org 주하이 이위안과기 (珠海奕源科技) - None monogram
-  ! fetch fail https://laoyaoba.com/n/923316 ReadTimeout
 # shiseido-shanghai-footprint-20261204
   org 시세이도 (Shiseido) https://corp.shiseido.com/en/ ok wikidata
 # panstar-phx-route-20261203
@@ -141,3 +140,55 @@ x photo materials
   org SEW-EURODRIVE https://www.sew-eurodrive.com/ blocked monogram
 # seko-shanghai-20261015
   org SEKO Logistics https://www.sekologistics.com/ ok homepage
+# laplace-shenzhen-industrial-park-20261204
+  ! fetch fail https://www.laplacepv.com/ ConnectionError
+  org 라플라스 신에너지 (拉普拉斯) https://www.laplace-tech.com/ ok homepage
+# fibocom-shenzhen-module-base-20261204
+  org Fibocom (广和通) https://www.fibocom.com/ ok homepage
+# airland-shenzhen-furniture-base-20261204
+  ! fetch fail https://www.airland.com.cn/ ConnectTimeout
+  ! fetch fail https://www.airland.cn/ ConnectTimeout
+  org Airland (雅兰) - None monogram
+# siemens-shenzhen-mri-base-20261204
+  org Siemens Healthineers https://www.siemens-healthineers.com/ ok wikidata
+# zhouliufu-shenzhen-jewelry-center-20261204
+  org 周六福 (Zhouliufu) https://www.zlf.cn/ ok homepage
+# jingding-shenzhen-building-20261204
+  org 深圳市京鼎工业技术 - None monogram
+# snibe-shenzhen-phase4-20261204
+  org Snibe (新产业生物) https://www.snibe.com/ ok monogram
+# gcl-tiexi-zero-carbon-20261206
+  org GCL (协鑫) https://www.gcl-power.com/ ok homepage
+# liandong-tiexi-manufacturing-valley-20261206
+  ! fetch fail https://www.ldugu.com/ SSLError
+  ! fetch fail https://www.liandong.com/ ConnectionError
+  org 联东U谷 (Liandong U Valley) - None monogram
+# huilongsen-tiexi-life-science-20261206
+  org 汇龙森集团 - None monogram
+# xiangyu-tiexi-bci-rehab-20261206
+  ! fetch fail https://www.xiangyumedical.com/ SSLError
+  ! fetch fail https://www.xiangyumed.com/ ConnectionError
+  org 翔宇医疗 (Xiangyu Medical) - None monogram
+# liaoning-carbon-metrology-center-20261206
+  org 国家碳计量中心(辽宁) - None monogram
+# hongdou-northeast-headquarters-20261206
+  org 红豆集团 (Hongdou Group) https://www.hongdou.com.cn/ ok homepage
+# hehe-fuzhou-recycled-nylon-20261203
+  org 福州合和新材料 - None monogram
+# sugon-hainan-ai-ecosystem-20261130
+  org Sugon (中科曙光) https://www.sugon.com/ ok wikidata
+# sugon-nanjing-thermal-lab-20261201
+  ! fetch fail https://www.sugon-de.com/ ConnectionError
+  org Sugon Data Energy (曙光数创) https://www.sugon.com/ ok wikidata
+# huawei-cloud-china-service-partner
+  org Huawei Cloud https://www.huaweicloud.com/ ok homepage
+# alibaba-cloud-global-isv-china-onboarding
+  org Alibaba Cloud https://www.alibabacloud.com/ ok wikidata
+# tencent-cloud-china-isv-partner
+  org Tencent Cloud https://cloud.tencent.com/ ok wikidata
+# byd-china-supplier-recruitment-portal
+  org BYD https://www.byd.com/ ok wikidata
+# haier-china-supplier-cooperation
+  org Haier https://www.haier.com/ ok wikidata
+# baidu-cloud-china-technology-partner
+  org Baidu AI Cloud https://cloud.baidu.com/ ok homepage
