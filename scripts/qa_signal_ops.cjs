@@ -16,7 +16,8 @@ const out=path.resolve(process.env.QA_OUTPUT||'qa-signal');fs.mkdirSync(out,{rec
   assert.equal(await page.locator('#mTotal').textContent(),String(feed.signals.filter(x=>ops.active(x,new Date().toISOString())).length));
   assert(await page.locator('#feedStatus').textContent().then(x=>x.includes('00:00 / 12:00 KST')));
   await page.waitForFunction(()=>document.querySelectorAll('#cards .card.sx-page').length>0);
-  assert.equal(await page.locator('#cards .card:visible').count(),5);
+  assert.equal(await page.locator('#cards .card:visible').count(),0,'main keeps full radar in its dedicated view');
+  assert.equal(await page.locator('#simResults .sim-item:visible').count(),5,'main shows customer top five');
   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);assert(!overflow,width+' horizontal overflow');
   const toggle=page.locator('header button[aria-controls]').first();
   if(await toggle.isVisible()){
@@ -33,7 +34,7 @@ const out=path.resolve(process.env.QA_OUTPUT||'qa-signal');fs.mkdirSync(out,{rec
    const expected=[...feed.signals].filter(x=>ops.active(x,new Date().toISOString())).sort((a,b)=>(a.ranks?.[key]?.rank||999)-(b.ranks?.[key]?.rank||999))[0];
    if(expected.ranks)assert.equal(await page.locator('#cards [data-view]').first().getAttribute('data-view'),expected.id,key+' browser/publisher ranking');
   }
-  await page.locator('#cards .card:visible [data-view]').first().click();
+  await page.locator('#simResults [data-preview]').first().click();
   assert(await page.locator('#briefDialog').isVisible());
   if(feed.schemaVersion===2){assert(await page.locator('.ops-evidence').isVisible());assert((await page.locator('#detail').textContent()).includes('공개 사실'));}
   await page.keyboard.press('Escape');assert(!(await page.locator('#briefDialog').isVisible()));
