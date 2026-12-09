@@ -11,7 +11,21 @@
   },
   "count": 111,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "status": "verified",
+    "verifiedAt": "2026-12-10T04:58:30.423+09:00",
+    "commit": "286177f5d23a0345f02a60d8c4ff1b1c16306685",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/94",
+    "workflow": "https://github.com/holyjoekang/keep121/actions/runs/48391803995",
+    "url": "https://keep121.co.kr/signal/",
+    "feedRunId": "2026-12-10-0000-kst",
+    "feedCount": 111,
+    "desktop": true,
+    "mobile": true,
+    "brief": true,
+    "newSearch": true,
+    "errors": []
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
@@ -7050,6 +7064,10 @@
       ],
       "result": "passed"
     },
-    "ci": "pending"
+    "ci": {
+      "data": "passed",
+      "familyUI": "passed",
+      "head": "75279a516d466bf013c78cf598c02087b8640664"
+    }
   }
 }
