@@ -1018,6 +1018,337 @@
     }
    ],
    "news": []
+  },
+  {
+   "id": "laplace-shenzhen-industrial-park-20261204",
+   "industry": "battery",
+   "orgs": [
+    {
+     "name": "라플라스 신에너지 (拉普拉斯)",
+     "about": "태양광 셀 공정 장비 제조사",
+     "homepage": "",
+     "logo": [],
+     "homepage_try": [
+      "https://www.laplacepv.com/",
+      "https://www.laplace-tech.com/"
+     ]
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "fibocom-shenzhen-module-base-20261204",
+   "industry": "electronics",
+   "orgs": [
+    {
+     "name": "Fibocom (广和通)",
+     "about": "선전 기반 IoT·5G 무선 통신 모듈 기업",
+     "homepage": "https://www.fibocom.com/",
+     "logo": [],
+     "wiki": "Fibocom"
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "airland-shenzhen-furniture-base-20261204",
+   "industry": "factory",
+   "orgs": [
+    {
+     "name": "Airland (雅兰)",
+     "about": "매트리스·침구 가구 제조사",
+     "homepage": "",
+     "logo": [],
+     "homepage_try": [
+      "https://www.airland.com.cn/",
+      "https://www.airland.cn/"
+     ]
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "siemens-shenzhen-mri-base-20261204",
+   "industry": "healthcare",
+   "orgs": [
+    {
+     "name": "Siemens Healthineers",
+     "about": "지멘스 계열 의료영상·진단 장비 기업 (선전 MR 생산 거점)",
+     "homepage": "https://www.siemens-healthineers.com/",
+     "logo": [],
+     "wiki": "Siemens Healthineers"
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "zhouliufu-shenzhen-jewelry-center-20261204",
+   "industry": "retail",
+   "orgs": [
+    {
+     "name": "周六福 (Zhouliufu)",
+     "about": "중국 주얼리 브랜드·가맹 유통 기업",
+     "homepage": "",
+     "logo": [],
+     "homepage_try": [
+      "https://www.zlf.cn/",
+      "https://www.zhouliufu.com/"
+     ]
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "jingding-shenzhen-building-20261204",
+   "industry": "factory",
+   "orgs": [
+    {
+     "name": "深圳市京鼎工业技术",
+     "about": "선전 산업기술 기업",
+     "homepage": "",
+     "logo": []
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "snibe-shenzhen-phase4-20261204",
+   "industry": "biotech",
+   "orgs": [
+    {
+     "name": "Snibe (新产业生物)",
+     "about": "화학발광 면역진단 장비·시약 기업",
+     "homepage": "https://www.snibe.com/",
+     "logo": []
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "gcl-tiexi-zero-carbon-20261206",
+   "industry": "battery",
+   "orgs": [
+    {
+     "name": "GCL (协鑫)",
+     "about": "태양광 소재·신에너지 그룹",
+     "homepage": "",
+     "logo": [],
+     "homepage_try": [
+      "https://www.gcl-power.com/",
+      "https://www.gcltech.com/",
+      "https://www.gclie.com/"
+     ],
+     "wiki": "GCL Technology"
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "liandong-tiexi-manufacturing-valley-20261206",
+   "industry": "industrialpark",
+   "orgs": [
+    {
+     "name": "联东U谷 (Liandong U Valley)",
+     "about": "산업단지 개발·운영 기업",
+     "homepage": "",
+     "logo": [],
+     "homepage_try": [
+      "https://www.ldugu.com/",
+      "https://www.liandong.com/"
+     ]
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "huilongsen-tiexi-life-science-20261206",
+   "industry": "industrialpark",
+   "orgs": [
+    {
+     "name": "汇龙森集团",
+     "about": "생명과학 산업단지 개발 기업",
+     "homepage": "",
+     "logo": []
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "xiangyu-tiexi-bci-rehab-20261206",
+   "industry": "healthcare",
+   "orgs": [
+    {
+     "name": "翔宇医疗 (Xiangyu Medical)",
+     "about": "재활 의료기기 상장사",
+     "homepage": "",
+     "logo": [],
+     "homepage_try": [
+      "https://www.xiangyumedical.com/",
+      "https://www.xiangyumed.com/"
+     ]
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "liaoning-carbon-metrology-center-20261206",
+   "industry": "battery",
+   "orgs": [
+    {
+     "name": "国家碳计量中心(辽宁)",
+     "about": "국가 탄소계량 기술 센터",
+     "homepage": "",
+     "logo": []
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "hongdou-northeast-headquarters-20261206",
+   "industry": "factory",
+   "orgs": [
+    {
+     "name": "红豆集团 (Hongdou Group)",
+     "about": "의류·타이어 등 다각화 그룹",
+     "homepage": "",
+     "logo": [],
+     "homepage_try": [
+      "https://www.hongdou.com.cn/",
+      "https://www.hongdou.com/"
+     ],
+     "wiki": "Hongdou Group"
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "hehe-fuzhou-recycled-nylon-20261203",
+   "industry": "materials",
+   "orgs": [
+    {
+     "name": "福州合和新材料",
+     "about": "재생 나일론 소재 기업",
+     "homepage": "",
+     "logo": []
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "sugon-hainan-ai-ecosystem-20261130",
+   "industry": "datacenter",
+   "orgs": [
+    {
+     "name": "Sugon (中科曙光)",
+     "about": "서버·HPC·AI 컴퓨팅 인프라 기업",
+     "homepage": "https://www.sugon.com/",
+     "logo": [],
+     "wiki": "Sugon"
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "sugon-nanjing-thermal-lab-20261201",
+   "industry": "datacenter",
+   "orgs": [
+    {
+     "name": "Sugon Data Energy (曙光数创)",
+     "about": "데이터센터 액침·액냉 열관리 기업",
+     "homepage": "",
+     "logo": [],
+     "homepage_try": [
+      "https://www.sugon-de.com/",
+      "https://www.sugon.com/"
+     ],
+     "wiki": "Sugon"
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "huawei-cloud-china-service-partner",
+   "industry": "datacenter",
+   "orgs": [
+    {
+     "name": "Huawei Cloud",
+     "about": "화웨이 클라우드 (서비스 파트너 프로그램)",
+     "homepage": "https://www.huaweicloud.com/",
+     "logo": [],
+     "wiki": "Huawei Cloud"
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "alibaba-cloud-global-isv-china-onboarding",
+   "industry": "datacenter",
+   "orgs": [
+    {
+     "name": "Alibaba Cloud",
+     "about": "알리바바 클라우드 (글로벌 ISV 파트너 프로그램)",
+     "homepage": "https://www.alibabacloud.com/",
+     "logo": [],
+     "wiki": "Alibaba Cloud"
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "tencent-cloud-china-isv-partner",
+   "industry": "datacenter",
+   "orgs": [
+    {
+     "name": "Tencent Cloud",
+     "about": "텐센트 클라우드 (ISV 파트너 프로그램)",
+     "homepage": "https://cloud.tencent.com/",
+     "logo": [],
+     "wiki": "Tencent Cloud"
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "byd-china-supplier-recruitment-portal",
+   "industry": "factory",
+   "orgs": [
+    {
+     "name": "BYD",
+     "about": "전기차·배터리 제조사 (공급사 모집 포털)",
+     "homepage": "https://www.byd.com/",
+     "logo": [],
+     "wiki": "BYD Company"
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "haier-china-supplier-cooperation",
+   "industry": "electronics",
+   "orgs": [
+    {
+     "name": "Haier",
+     "about": "가전·IoT 그룹 (공급사 협력 경로)",
+     "homepage": "https://www.haier.com/",
+     "logo": [],
+     "wiki": "Haier"
+    }
+   ],
+   "news": []
+  },
+  {
+   "id": "baidu-cloud-china-technology-partner",
+   "industry": "robotics",
+   "orgs": [
+    {
+     "name": "Baidu AI Cloud",
+     "about": "바이두 AI 클라우드 (기술 파트너 프로그램)",
+     "homepage": "https://cloud.baidu.com/",
+     "logo": [],
+     "wiki": "Baidu"
+    }
+   ],
+   "news": []
   }
  ]
 }
