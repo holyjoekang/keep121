@@ -620,7 +620,7 @@
      "name": "CJ대한통운",
      "about": "국내 1위 택배·계약물류·글로벌 포워딩 기업",
      "homepage": "https://www.cjlogistics.com/ko/main",
-     "homepageStatus": "ok",
+     "homepageStatus": "unreachable",
      "logo": "assets/logos/cjlogistics-com.png",
      "lw": 165,
      "lh": 140,
@@ -804,7 +804,7 @@
      "source": "爱集微 (JiWei)",
      "date": "2024-11-15",
      "url": "https://laoyaoba.com/n/923316",
-     "status": "ok"
+     "status": "unreachable"
     }
    ]
   },
