@@ -1,9 +1,9 @@
 {
   "edition": "2026-12-10",
-  "updatedAt": "2026-12-10T05:57:25.411+09:00",
+  "updatedAt": "2026-12-10T05:58:45.502+09:00",
   "windowStart": "2026-12-09T06:00:00+09:00",
   "windowEnd": "2026-12-10T06:00:00+09:00",
-  "note": "06시 이전 사전판 · 일반 뉴스 7건, GoodNews 1건. 실제 편집 시각 2026-12-10T05:57:25.411+09:00. 06시 직전까지의 모든 신규 보도를 포괄했다고 볼 수 없습니다. Reuters, AP, Guardian, BBC, FT, Nikkei Asia, Al Jazeera 및 국내 매체를 검색했으나 BBC·Nikkei 접근 제한과 일부 매체 원문 발행 시각 미확인으로 채택하지 못했습니다. Reuters 우크라이나 기사는 관련 뉴스 목록에 명시된 20:12 UTC 시각을 사용했습니다. 공개 인기순위는 검증하지 못해 null로 기록했고 중요도와 최신성 및 확인 가능한 관련 보도를 참고해 정렬했습니다. 분야별 기사 및 GoodNews 목표 수 미달: 확인된 기사만 수록.",
+  "note": "06시 이전 증보 사전판 · 일반 뉴스 13건, GoodNews 3건. 편집 시각 2026-12-10T05:58:45.502+09:00. 06시까지의 전체 신규 보도를 모두 포괄하지 못할 수 있습니다. Reuters, AP, Guardian 및 한국 매체의 확인된 기사와 연준 발표를 수록했습니다. BBC·Nikkei Asia·네이버 뉴스 접근 제한, FT·Al Jazeera 등의 원문 시각 확인 부족으로 일부 헤드라인 제외. 인기도 검증 건수 0건으로 null 처리하고 중요도·최신성·확인 가능한 교차 보도를 고려했습니다. GoodNews는 실제 지원 성과가 확인된 기사만 포함했고 목표 및 지역 다양성에 미달합니다. Reuters 우크라이나 보도 시각은 Reuters 뉴스 목록의 UTC 표기를 사용했습니다.",
   "articles": [
     {
       "id": "20261210-1",
@@ -105,6 +105,87 @@
       "related": []
     },
     {
+      "id": "20261210-8",
+      "category": "tech",
+      "title": "네덜란드, 미국의 대중 반도체 장비 규제 확대에 반대",
+      "summary": "네덜란드 통상장관이 9일 미국 의회의 반도체 장비 수출 제한 확대 법안에 반대하기 위해 워싱턴을 방문한다고 AP가 전했다. 법안에는 ASML이 중국에 판매할 수 있는 장비 범위를 추가로 제한하는 방안이 담겼다. 기존 첨단 장비 규제에서 상대적으로 덜 첨단인 장비로 제한이 확대될 수 있지만, 법안은 아직 의회 심의 단계다.",
+      "why": "반도체 장비 공급망의 정책 리스크가 커지고 있으며, 한국 기업도 중국 사업 및 장비 조달 전략을 점검할 필요가 있다.",
+      "source": "The Washington Post (AP)",
+      "url": "https://www.washingtonpost.com/business/2026/12/09/asml-match-act-netherlands-washington-china-nvidia/5c31afe2-f3c1-11f1-86fa-1c77a3d526b5_story.html",
+      "publishedAt": "2026-12-09T20:12:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters ASML 반응",
+          "url": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/"
+        },
+        {
+          "name": "Reuters 미국 법안 보도",
+          "url": "https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/"
+        }
+      ]
+    },
+    {
+      "id": "20261210-9",
+      "category": "tech",
+      "title": "영국 AI안전기관, 공개형 중국 AI의 보안 평가 결과 발표",
+      "summary": "영국 AI 보안연구기관은 중국 문샷AI의 공개 가중치 모델이 모의 기업 네트워크를 대상으로 한 보안 평가에서 미국 앤트로픽의 제한 공개 모델과 유사한 성능을 보였다고 밝혔다. 이번 평가는 통제된 시험 환경에서 수행된 것으로, 실제 기업의 피해 규모를 측정한 것은 아니다. 고성능 AI가 널리 보급될수록 보안 관리가 중요해질 수 있다는 지적이 나온다.",
+      "why": "기업은 모델의 국적이나 공개 여부만으로 안전성을 판단하지 말고 접근권한과 보안 평가 체계를 강화해야 한다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "publishedAt": "2026-12-09T22:41:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261210-10",
+      "category": "health",
+      "title": "짧은 고강도 일상 활동과 치매 위험 감소의 연관성",
+      "summary": "연구진이 별도의 운동을 하지 않는다고 응답한 영국인 3만여명의 활동 추적 자료를 분석한 결과, 하루 약 5분의 비교적 강도 높은 신체 활동과 치매 위험 감소 사이에 연관성이 관찰됐다. 보도에 따르면 위험 감소 폭은 최대 약 50%였으며 계단 오르기 등 일상 움직임도 분석 대상이었다. 관찰 연구 결과이므로 운동의 직접적인 예방 효과를 확정하지는 못한다.",
+      "why": "운동 습관이 없는 사람도 일상에서 활동량을 늘리는 접근을 고려할 근거지만 개인별 건강 상태에 따른 강도 조절이 필요하다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/09/dementia-risk-vigorous-activity-exercise-study",
+      "publishedAt": "2026-12-09T15:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261210-11",
+      "category": "science",
+      "title": "화석연료 생산 관련 탄소 배출량 2025년 최고치",
+      "summary": "새로운 분석 자료에 따르면 화석연료 기업의 연료 생산 및 사용에 따른 2025년 탄소 배출량이 역대 최고치를 기록했다. 가스 관련 배출은 2015년보다 10% 이상 늘었고 석탄 사용 증가도 배출 상승에 영향을 미쳤다. 가스가 석탄을 대체하는 과정에서 배출 감축에 기여할 수 있지만 전체 화석연료 배출량이 줄어든 것은 아니라는 점이 확인됐다.",
+      "why": "에너지 전환의 성과를 개별 연료 전환만이 아니라 전체 배출량 변화와 함께 평가할 필요가 있다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+      "publishedAt": "2026-12-09T19:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261210-12",
+      "category": "culture",
+      "title": "여자 월드컵 상금의 선수 직접 배분 확대 추진",
+      "summary": "국제축구연맹이 내년 여자 월드컵 참가국 축구협회에 대회 상금의 일정 비율을 선수에게 지급하도록 요구할 계획이라고 가디언이 보도했다. 예상 상금 총액은 2억2000만달러이며 선수 몫을 최소 30%로 하는 방안이 논의되고 있다. 선수노조와 원칙적인 합의가 이뤄진 것으로 보도됐지만 구체적 배분 조건은 협의가 진행 중이다.",
+      "why": "여자 스포츠 성장의 수익을 선수에게 어떻게 배분할지가 국제 스포츠의 보상 구조 변화와 연결된다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/09/fifa-will-order-countries-to-pass-on-at-least-30-of-womens-world-cup-prize-fund-to-players",
+      "publishedAt": "2026-12-10T02:04:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261210-13",
+      "category": "economy",
+      "title": "아시아 주식시장, 미국 금리 결정 앞두고 기술주 약세",
+      "summary": "9일 아시아 증시는 미국 연방준비제도의 금리 결정을 앞두고 반도체와 기술주를 중심으로 하락했다. 로이터의 장중 집계에서 일본을 제외한 아시아태평양 MSCI 지수는 0.7% 내렸고 한국과 일본 주요 지수도 약세를 보였다. 이 수치는 미국 금리 결정 전 장중 상황을 반영한 것으로, 이후 발표된 연준의 실제 결정에 대한 시장 반응과 구분해야 한다.",
+      "why": "AI 투자에 대한 기대와 금리 경로가 아시아 주요 증시의 변동성을 함께 높이고 있다.",
+      "source": "MarketScreener (Reuters)",
+      "url": "https://sa.marketscreener.com/news/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh-ce7850dadf8ef12d",
+      "publishedAt": "2026-12-09T11:24:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
       "id": "20261210-good-01",
       "category": "goodnews",
       "title": "무료급식 기금 3천만원과 난방용품 250가구 지원",
@@ -113,6 +194,35 @@
       "source": "뉴시스",
       "url": "https://nwww.newsis.com/view/NISX20261209_0003901529",
       "publishedAt": "2026-12-09T11:16:35+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261210-good-02",
+      "category": "goodnews",
+      "title": "금융투자협회, 전국 아동시설에 학용품 지원",
+      "summary": "금융투자협회는 9일 아동복지단체 초록우산과 함께 지역아동센터 및 사회복지관 이용 아동을 위해 2000만원 상당의 학용품을 전달했다고 밝혔다. 지원 물품은 전국 16개 지역아동센터 등을 통해 배분될 예정이다. 후원금은 신용회복위원회의 새희망힐링펀드를 통해 마련했으며 법인카드 포인트와 기부금 등을 모은 재원을 활용했다.",
+      "why": "금융업계의 공동 재원을 지역 아동의 학습 환경을 돕는 실질적 물품 지원으로 연결했다.",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261209001131",
+      "publishedAt": "2026-12-09T17:19:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "인사이트코리아",
+          "url": "https://www.insightkorea.co.kr/news/articleViewAmp.html?idxno=260955"
+        }
+      ]
+    },
+    {
+      "id": "20261210-good-03",
+      "category": "goodnews",
+      "title": "복지 사각지대 대학생 391명에 생활비 장학금 지급",
+      "summary": "유한재단은 경제적으로 어려운 대학생과 대학원생 391명에게 지난 2일 생활비 장학금을 지급한 사실을 9일 공개했다. 전국 17개 시도 182개 학교의 장학생에게 1인당 300만원씩 총 11억7000만원 이상을 지원했다. 지방자치단체와 한국사회보장정보원이 위기 가구를 발굴하고 재단이 재학 여부 등을 확인하는 방식으로 대상자를 선정했다.",
+      "why": "등록금 외 생활비 부담으로 학업을 이어가기 어려운 청년을 공공기관과 민간재단의 협업으로 지원했다.",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261209000186",
+      "publishedAt": "2026-12-09T11:08:00+09:00",
       "popularity": null,
       "related": []
     }
