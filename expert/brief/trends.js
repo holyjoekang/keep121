@@ -5,7 +5,7 @@ export const firstTrendDay = '2026-12-07';
 function validItem(item, day) {
   if (!item || !['title','fact','implication','sourceTitle','url','date'].every(key => typeof item[key] === 'string' && item[key].trim())) return false;
   try {
-    return new URL(item.url).protocol === 'https:' && dayPattern.test(item.date) && item.date <= day;
+    return new URL(item.url).protocol === 'https:' && dayPattern.test(item.date) && item.date <= day && (item.updatedAt == null || (dayPattern.test(item.updatedAt) && item.updatedAt >= item.date && item.updatedAt <= day));
   } catch {
     return false;
   }
@@ -23,7 +23,12 @@ export async function readTrends(day, owner) {
       (edition.name !== owner.owner && !(owner.person==='harry-kang'&&edition.name==='Harry KANG'&&owner.owner==='Harry (BS) KANG')) || !Array.isArray(items) || items.length !== 10 ||
       !items.every(item => validItem(item, day)) || new Set(items.map(item => item.title)).size !== 10 ||
       new Set(items.map(item => item.url)).size !== 10) throw Error('Trend edition mismatch');
-  return localizedTrends(edition,items);
+  const dated = items.map(item => ({...item, updatedAt: item.updatedAt || (day === firstTrendDay ? firstTrendDay : null)}));
+  return localizedTrends(edition,dated);
+}
+
+export function updateLabel(updatedAt) {
+  return t('업데이트 ','Updated ','更新 ') + (updatedAt || t('날짜 미확인','date unknown','日期未确认'));
 }
 
 export function sourceLabel(published, edition) {
