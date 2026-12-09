@@ -1,0 +1,14 @@
+{
+  "updatedAt": "2026-12-09",
+  "note": "국가별 GTM은 기본 구독에 더하는 부가 모듈입니다. 우선순위는 현재 공개 신호 피드와 한국 기업 진출 수요를 바탕으로 한 제안이며, 고객 요청에 따라 조정합니다.",
+  "includes": ["타깃 기업 우선순위 Top 10", "기업별 원문 근거 원장", "사업 거점·무역 단서", "접촉 순서와 첫 질문"],
+  "pricing": "국가당 추가 요금 · 범위 협의",
+  "countries": [
+    {"code": "CN", "name": "중국", "status": "done", "map": "China", "zoom": 3, "keywords": [], "regions": ["중국"], "summary": "공개 기회 33건 → 우선 조사 Top 10. 근거 원장과 접촉 순서까지 완료", "link": "gtm/"},
+    {"code": "VN", "name": "베트남", "status": "next", "priority": 1, "map": "Vietnam", "zoom": 5, "keywords": ["베트남", "Vietnam", "VSIP", "하노이", "호치민"], "summary": "한국 제조·전자 공급망 이전이 가장 활발한 시장"},
+    {"code": "JP", "name": "일본", "status": "next", "priority": 2, "map": "Japan", "zoom": 4, "keywords": [], "regions": ["일본"], "summary": "피드에 공개 신호가 꾸준히 쌓이는 고가치 B2B 시장"},
+    {"code": "SG", "name": "싱가포르·말레이시아", "status": "plan", "priority": 3, "map": "Singapore", "zoom": 6, "keywords": ["Singapore", "싱가포르", "Malaysia", "말레이시아"], "summary": "동남아 물류·데이터센터 거점 신호가 많은 권역"},
+    {"code": "IN", "name": "인도", "status": "plan", "priority": 4, "map": "India", "zoom": 4, "keywords": ["India", "인도 ", "뭄바이", "첸나이"], "summary": "대형 제조 투자 시장. 공개 소스 수집 확장부터 시작"},
+    {"code": "ID", "name": "인도네시아", "status": "plan", "priority": 5, "map": "Indonesia", "zoom": 4, "keywords": ["Indonesia", "인도네시아", "자카르타"], "summary": "배터리·소재 투자 시장. 수집 소스 확보 후 착수"}
+  ]
+}

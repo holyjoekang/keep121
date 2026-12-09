@@ -1,7 +1,7 @@
 """KeepSignal home restructure (2026-12-09, V0.7).
 
 Main page = concise story:  hero → 01 how it works → 02 results (Top 5 per customer type)
-→ 03 real cases → 04 China GTM → 05 pilot & pricing.
+→ 03 real cases → 04 GTM country modules (add-on) → 05 pilot & pricing.
 Tool views move to hash sub-pages rendered by assets/signal-media.js:
   #radar-all     → industry map + full opportunity radar + related news
   #my-workspace  → watchlist and manual signal workspace
@@ -13,7 +13,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 P = ROOT / 'signal' / 'index.html'
-VER = '20261209-structure'
+VER = '20261209-gtm-module'
 BOOK = 'https://holyjoekang.github.io/joyhouse/global-sales-book.html'
 
 h = P.read_text(encoding='utf-8')
@@ -94,9 +94,21 @@ if 'id="my-workspace"' not in h:
                   '<section id="workspace" class="section sx-sub"><div class="wrap"><span id="my-workspace" class="sx-anchor"></span><a class="sx-view-back" href="#">← KeepSignal 메인으로</a><span class="kicker light">WORKSPACE</span><h2>', 1)
 h = h.replace('<a class="sx-radar-back" href="#">', '<a class="sx-radar-back sx-view-back" href="#">', 1) if 'sx-radar-back sx-view-back' not in h else h
 
+# 6b. GTM becomes a per-country add-on module (content rendered by signal-media.js from gtm-modules.json)
+GTM = ('<section id="gtm-intro" class="section"><div class="wrap"><span class="kicker light">04 / GTM MODULE · ADD-ON</span>'
+       '<h2>국가별 GTM 모듈: 진출할 나라만 더하세요</h2>'
+       '<p class="section-lead">기본 KeepSignal 구독 위에 국가 단위로 추가하는 부가 서비스입니다. 국가마다 타깃 기업 우선순위, 원문 근거, 접촉 순서를 담은 진입 브리프를 만들며, 국가별로 요금이 추가됩니다.</p>'
+       '<div id="sxGtm" class="sx-gtm" aria-live="polite"></div></div></section>')
+h = re.sub(r'<section id="gtm-intro" class="section">.*?</section>', lambda m: GTM, h, count=1, flags=re.S)
+PLAN = ('<article class="plan sx-addon"><span class="tag manual">부가 서비스</span><h3>GTM 국가 모듈</h3><p class="price">국가당 추가<small> · 범위 협의</small></p>'
+        '<ul><li>국가별 타깃 Top 10·근거 원장</li><li>접촉 순서·첫 질문</li></ul><a class="btn" href="#gtm-intro">국가 선택하기</a></article>')
+if 'sx-addon' not in h:
+    i = h.index('</div><p class="small">Free 외 요금제는')
+    h = h[:i] + PLAN + h[i:]
+
 # 7. menu: story order + tools
 NAV = ('<nav class="nav" id="site-nav" aria-label="주 메뉴"><a href="#how">서비스 방식</a><a href="#myprofile">결과 미리보기</a>'
-       '<a href="#cases">실제 사례</a><a href="gtm/">중국 GTM</a><a href="#radar-all">전체 기회</a><a href="#my-workspace">워크스페이스</a>'
+       '<a href="#cases">실제 사례</a><a href="#gtm-intro">GTM 모듈</a><a href="#radar-all">전체 기회</a><a href="#my-workspace">워크스페이스</a>'
        '<a href="#pricing">요금제</a><a href="../related.html">Keep Family ↗</a></nav>')
 h = re.sub(r'<nav class="nav" id="site-nav" aria-label="주 메뉴">.*?</nav>', NAV, h, count=1, flags=re.S)
 
@@ -152,6 +164,34 @@ html[data-sx-view="radar-all"] #dashboard .sx-radar-back{display:none}
 .sx-case-flow small{display:block;color:var(--sx-muted);font-size:12.5px;margin-top:2px}
 .sx-case-actions{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;font-weight:700}
 .sx-cases-more{grid-column:1/-1;margin:4px 0 0;text-align:right}
+.sx-gtm-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:18px;align-items:start}
+.sx-gtm-h{margin:0 0 10px;font-size:16px}
+.sx-gtm-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sx-gtm-row{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;background:#fff;border:1px solid var(--sx-line);border-radius:14px;padding:11px 14px}
+.sx-gtm-row:hover,.sx-gtm-row:focus-visible{border-color:var(--sx-sky)}
+.sx-gtm-row.on{border:2px solid var(--sx-indigo);padding:10px 13px;box-shadow:var(--sx-shadow)}
+.sx-gtm-rank{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--sx-soft);color:var(--sx-indigo);font-weight:800}
+.sx-gtm-row.done .sx-gtm-rank{background:#087d69;color:#fff}
+.sx-gtm-txt b{display:block;font-size:16px}
+.sx-gtm-txt small,.sx-gtm-meta small{display:block;color:var(--sx-muted);font-size:12.5px;line-height:1.45}
+.sx-gtm-meta{text-align:right;white-space:nowrap}
+.sx-gtm-st{display:inline-block;font-style:normal;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:#eef2fa;color:var(--sx-indigo)}
+.sx-gtm-st.done{background:#e7f3ef;color:#086f5b}
+.sx-gtm-st.next{background:#fff1d9;color:#855000}
+.sx-gtm-mapbox{background:#fff;border:1px solid var(--sx-line);border-radius:var(--sx-r);overflow:hidden;box-shadow:var(--sx-shadow)}
+.sx-gtm-map{aspect-ratio:4/3;background:var(--sx-soft)}
+.sx-gtm-map iframe{display:block;width:100%;height:100%;border:0}
+.sx-gtm-cap{padding:10px 16px 0;font-size:13px;color:var(--sx-muted)}
+.sx-gtm-cap b{color:var(--sx-ink)}
+.sx-gtm-inc{display:flex;flex-wrap:wrap;gap:6px;padding:10px 16px 0;align-items:center}
+.sx-gtm-inc span{font-size:12px;font-weight:700;color:var(--sx-sky);margin-right:4px}
+.sx-gtm-inc em{font-style:normal;font-size:12.5px;background:var(--sx-soft);padding:4px 9px;border-radius:6px;color:var(--sx-indigo)}
+.sx-gtm-act{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:14px 16px 16px}
+.sx-gtm-act small{color:var(--sx-muted);font-size:13px}
+#gtm-intro>.wrap>.small{margin-top:12px}
+.plan.sx-addon{border:1px dashed var(--sx-sky);background:#fbfcff}
+@media(max-width:1020px){.sx-gtm-grid{grid-template-columns:1fr}.sx-gtm-mapbox{order:-1}}
+@media(max-width:640px){.sx-gtm-row{grid-template-columns:30px minmax(0,1fr);gap:10px}.sx-gtm-meta{grid-column:2;text-align:left;white-space:normal;display:flex;gap:8px;align-items:center}.sx-gtm-rank{width:30px;height:30px}.sx-gtm-map{aspect-ratio:16/11}}
 @media(max-width:1020px){.sx-how{grid-template-columns:repeat(2,minmax(0,1fr))}.sx-how li:nth-child(2)::after{content:none}.sx-cases{grid-template-columns:1fr 1fr}}
 @media(max-width:820px){.hero-visual:has(.sx-stats){display:block;padding:12px;border-radius:14px}.hero-visual .sx-live{display:none}.sx-stats{margin:0}.sx-stats b{font-size:21px}.sx-stats span{font-size:11.5px}.sx-stats div{padding:9px}}
 @media(max-width:640px){.sx-how,.sx-cases{grid-template-columns:1fr}.sx-how li::after{content:none!important}.sx-how li{padding:14px}.sx-case-media{height:96px}.sx-cases-more{text-align:left}}

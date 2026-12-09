@@ -12,7 +12,7 @@
   const $ = id => document.getElementById(id);
   const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const safe = v => { if (!v) return ''; try { const u = new URL(v, location.href); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch (e) { return ''; } };
-  let M = { photos: {}, companies: {} }, feed = [], ind = '', current = '', newsAll = 6, ready = false, radarLimit = 12, META = {}, CASES = [];
+  let M = { photos: {}, companies: {} }, feed = [], ind = '', current = '', newsAll = 6, ready = false, radarLimit = 12, META = {}, CASES = [], GTMD = {};
   const TOP = 5, PAGE = 12, FULL = 'radar-all', TABS = ['', '한국', '중국', '일본', '동남아', '아시아'];
   const co = id => M.companies[id] || null;
   const sig = id => feed.find(s => s.id === id);
@@ -57,7 +57,32 @@
     const box = $('sxStats');
     if (!box || !feed.length) return;
     const hours = (META.schedule && META.schedule.hours) || [0, 12];
-    box.innerHTML = `<div><b>${feed.length}</b><span>지금 검증된 공개 기회</span></div><div><b>${hours.length}회</b><span>하루 조사 (${hours.map(x => String(x).padStart(2, '0') + '시').join('·')} KST)</span></div><div><b>Top 10</b><span>중국 GTM 우선 계정</span></div><p>자료 기준 ${esc(META.updatedAt || '')} · 점수는 구매 확률이 아닌 조사 우선순위입니다.</p>`;
+    box.innerHTML = `<div><b>${feed.length}</b><span>지금 검증된 공개 기회</span></div><div><b>${hours.length}회</b><span>하루 조사 (${hours.map(x => String(x).padStart(2, '0') + '시').join('·')} KST)</span></div>${GTMD.countries ? `<div><b>${GTMD.countries.filter(c => c.status === 'done').length}개국</b><span>GTM 모듈 완료 · ${GTMD.countries.filter(c => c.status !== 'done').length}개국 예정</span></div>` : ''}<p>자료 기준 ${esc(META.updatedAt || '')} · 점수는 구매 확률이 아닌 조사 우선순위입니다.</p>`;
+  }
+
+  /* GTM country modules (add-on) with Google public map */
+  const mapSrc = c => `https://maps.google.com/maps?q=${encodeURIComponent(c.map || c.name)}&z=${+c.zoom || 4}&hl=ko&output=embed`;
+  const gtmCount = c => (c.regions && c.regions.length) ? feed.filter(s => c.regions.includes(s.region)).length
+    : feed.filter(s => { const t = [s.company, s.title, s.evidence, (s.tags || []).join(' ')].join(' '); return (c.keywords || []).some(k => t.includes(k)); }).length;
+  let gtmSel = '';
+  function gtm() {
+    const host = $('sxGtm'), C = GTMD.countries || [];
+    if (!host || !C.length) return;
+    if (!gtmSel) gtmSel = C[0].code;
+    const cur = C.find(c => c.code === gtmSel) || C[0];
+    const st = { done: '완료', next: '다음 우선순위', plan: '검토 예정' };
+    const rows = C.map(c => `<li><button type="button" class="sx-gtm-row ${c.status}${c.code === cur.code ? ' on' : ''}" data-sx-gtm="${esc(c.code)}" aria-pressed="${c.code === cur.code}">`
+      + `<span class="sx-gtm-rank">${c.status === 'done' ? '✓' : esc(c.priority)}</span><span class="sx-gtm-txt"><b>${esc(c.name)}</b><small>${esc(c.summary)}</small></span>`
+      + `<span class="sx-gtm-meta"><i class="sx-gtm-st ${c.status}">${st[c.status] || ''}</i><small>공개 신호 ${gtmCount(c)}건</small></span></button></li>`).join('');
+    const act = cur.status === 'done' && cur.link
+      ? `<a class="btn primary" href="${esc(cur.link)}">${esc(cur.name)} GTM 브리프 보기 →</a>`
+      : `<a class="btn primary" href="mailto:joekang@naver.com?subject=${encodeURIComponent('KeepSignal GTM 모듈 추가 문의: ' + cur.name)}">${esc(cur.name)} 모듈 추가 문의 →</a>`;
+    host.innerHTML = `<div class="sx-gtm-grid"><div><h3 class="sx-gtm-h">대상 국가와 진행 현황</h3><ol class="sx-gtm-list">${rows}</ol></div>`
+      + `<div class="sx-gtm-mapbox"><div class="sx-gtm-map"><iframe title="${esc(cur.name)} 지도 (Google 지도)" src="${esc(mapSrc(cur))}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>`
+      + `<div class="sx-gtm-cap"><b>${esc(cur.name)}</b> · ${st[cur.status] || ''} · 지도: Google 지도 · <a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(cur.map || cur.name)}" target="_blank" rel="noopener noreferrer">Google 지도에서 열기 ↗</a></div>`
+      + `<div class="sx-gtm-inc"><span>모듈 구성</span>${(GTMD.includes || []).map(x => `<em>${esc(x)}</em>`).join('')}</div>`
+      + `<div class="sx-gtm-act">${act}<small>${esc(GTMD.pricing || '')}</small></div></div></div>`
+      + `<p class="small">${esc(GTMD.note || '')} 자료 기준 ${esc(GTMD.updatedAt || '')}.</p>`;
   }
 
   /* real cases */
@@ -241,13 +266,14 @@
       f.insertAdjacentHTML('beforeend', `<p class="sx-credits">사진: Unsplash 라이선스 — ${users.map(p => `<a href="https://unsplash.com/@${esc(p.user)}?utm_source=keepsignal&utm_medium=referral" target="_blank" rel="noopener">@${esc(p.user)}</a>`).join(', ')}. 기업 로고와 상표는 각 회사의 자산이며 기업 식별 목적으로만 표시합니다.</p>`);
   }
 
-  function all() { hero(); stats(); cases(); industries(); decorateSim(); decorateCards(); news(); bands(); }
+  function all() { hero(); stats(); cases(); gtm(); industries(); decorateSim(); decorateCards(); news(); bands(); }
 
   document.addEventListener('click', e => {
-    const t = e.target.closest('[data-view],[data-preview],[data-sx-open],[data-sx-ind],[data-sx-more],[data-sx-tab],[data-sx-radar-more],[data-sx-radar-less]');
+    const t = e.target.closest('[data-view],[data-preview],[data-sx-open],[data-sx-ind],[data-sx-more],[data-sx-tab],[data-sx-radar-more],[data-sx-radar-less],[data-sx-gtm]');
     if (!t) return;
     if (t.dataset.view || t.dataset.preview) { current = t.dataset.view || t.dataset.preview; return; }
     if (t.hasAttribute('data-sx-tab')) { const rf = $('regionFilter'); rf.value = t.dataset.sxTab; radarLimit = PAGE; rf.dispatchEvent(new Event('change', { bubbles: true })); return; }
+    if (t.hasAttribute('data-sx-gtm')) { gtmSel = t.dataset.sxGtm; gtm(); const b = document.querySelector(`[data-sx-gtm="${CSS.escape(gtmSel)}"]`); if (b) b.focus({ preventScroll: true }); return; }
     if (t.hasAttribute('data-sx-radar-more')) { radarLimit += PAGE * 2; decorateCards(); return; }
     
     if (t.dataset.sxOpen) { current = t.dataset.sxOpen; if (window.keepSignalOpen) window.keepSignalOpen(current, t); return; }
@@ -269,9 +295,10 @@
   Promise.all([
     fetch('media.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
     fetch('signals.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
-    fetch('cases.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
-  ]).then(([m, s, cs]) => {
-    META = s || {}; CASES = (cs && cs.cases) || [];
+    fetch('cases.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+    fetch('gtm-modules.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+  ]).then(([m, s, cs, g]) => {
+    META = s || {}; CASES = (cs && cs.cases) || []; GTMD = g || {};
     M = { photos: (m && m.photos) || {}, companies: (m && m.companies) || {} };
     feed = Array.isArray(s && s.signals) ? s.signals.filter(x=>!window.KeepSignalOps||KeepSignalOps.active(x,new Date().toISOString())) : [];
     feed.forEach(x=>{if(!M.companies[x.id])M.companies[x.id]={industry:x.industry||'consulting',orgs:[{name:x.company}],news:[]};});
