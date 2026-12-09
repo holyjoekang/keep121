@@ -1,345 +1,228 @@
 {
-  "edition": "2026-12-09",
-  "updatedAt": "2026-12-09T06:00:21.392+09:00",
-  "windowStart": "2026-12-08T06:00:00+09:00",
-  "windowEnd": "2026-12-09T06:00:00+09:00",
-  "note": "정규판: 일반 18건, GoodNews 6건. Reuters·AP·Guardian·Al Jazeera·FT 헤드라인과 Google News를 교차 조사했다. BBC·Nikkei Asia 직접 원문 접근 제한, FT 구독 제한, 네이버 랭킹 접근 불가. 원문 또는 명시적 시각이 있는 전재 매체를 사용했다. AP 공개 Most read에서 관련 사건 3건의 순위는 확인했으나 수록 원문과 동일한 기사 URL의 순위·시각을 동시에 확인하지 못해 popularity는 모두 null. 중요도·교차보도·최신성으로 재평가. GoodNews는 6건만 확인해 수록했으며 국내 사례 편중. NASA 최초 공개는 수집 시작 전이므로 제외.",
+  "edition": "2026-12-10",
+  "updatedAt": "2026-12-10T05:58:45.502+09:00",
+  "windowStart": "2026-12-09T06:00:00+09:00",
+  "windowEnd": "2026-12-10T06:00:00+09:00",
+  "note": "06시 이전 증보 사전판 · 일반 뉴스 13건, GoodNews 3건. 편집 시각 2026-12-10T05:58:45.502+09:00. 06시까지의 전체 신규 보도를 모두 포괄하지 못할 수 있습니다. Reuters, AP, Guardian 및 한국 매체의 확인된 기사와 연준 발표를 수록했습니다. BBC·Nikkei Asia·네이버 뉴스 접근 제한, FT·Al Jazeera 등의 원문 시각 확인 부족으로 일부 헤드라인 제외. 인기도 검증 건수 0건으로 null 처리하고 중요도·최신성·확인 가능한 교차 보도를 고려했습니다. GoodNews는 실제 지원 성과가 확인된 기사만 포함했고 목표 및 지역 다양성에 미달합니다. Reuters 우크라이나 보도 시각은 Reuters 뉴스 목록의 UTC 표기를 사용했습니다.",
   "articles": [
     {
-      "id": "20261209-1",
-      "category": "world",
-      "title": "독일 작센안할트 주총리에 AfD 후보 당선",
-      "summary": "독일 작센안할트 주의회가 8일 독일대안당(AfD)의 울리히 지크문트를 주총리로 선출했다. 첫 투표에서는 과반을 얻지 못했지만 두 번째 투표에서 전체 83표 중 44표를 확보해 제2차 세계대전 이후 처음으로 극우 정당이 주정부를 이끌게 됐다. 프리드리히 메르츠 총리는 이번 결과를 중대한 정치적 전환점으로 평가했다.",
-      "why": "기성 정당의 연대 전략과 독일 연방 정치의 향후 구도에 영향을 줄 수 있다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-      "publishedAt": "2026-12-08T20:58:00+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/"
-        },
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/germany-far-right-alternative-for-germany-afd-85c284538c12f85fe6049dab4bfa8ac2"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
-        }
-      ]
-    },
-    {
-      "id": "20261209-2",
-      "category": "korea",
-      "title": "정부, 촉법소년 기준 14세 미만에서 13세 미만으로 하향 추진",
-      "summary": "법무부는 8일 국무회의에서 형사책임을 지지 않는 연령의 상한을 한 살 낮추겠다는 방안을 보고했다. 촉법소년 범죄 가운데 13세가 차지하는 비중과 국민의 불안을 고려했다는 설명으로, 대통령도 추진 방향에 동의했다. 현재는 정부의 법 개정 추진 단계로 형법과 소년법이 개정돼야 실제 적용 기준이 달라진다.",
-      "why": "청소년 범죄 예방과 재사회화, 피해자 보호의 균형이 향후 입법 과정에서 중요하다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/amp/view/AKR20261208072700001",
-      "publishedAt": "2026-12-08T10:35:00+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "연합뉴스 제도 배경",
-          "url": "https://www.yna.co.kr/view/AKR20261208097700004"
-        }
-      ]
-    },
-    {
-      "id": "20261209-3",
+      "id": "20261210-1",
       "category": "economy",
-      "title": "한국은행 총재, 물가 안정 확인까지 긴축 기조 유지 시사",
-      "summary": "신현송 한국은행 총재는 8일 반도체 업종의 호황이 가계와 내수 전반으로 충분히 확산되지 않는다는 진단을 내놓았다. 물가상승률이 목표인 2%로 수렴한다는 확신을 얻기 전까지는 긴축 기조를 유지하겠다는 입장도 밝혔다. 반도체 경기의 강세가 당분간 이어질 것으로 보면서도 2028년 이후에는 불확실성이 있다고 설명했다.",
-      "why": "수출과 내수의 온도 차이가 커지면 일률적인 경기 판단보다 업종별 자금조달 및 수요 전망이 중요해진다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208186300002",
-      "publishedAt": "2026-12-08T20:47:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261209-4",
-      "category": "tech",
-      "title": "미국 검찰, 엔비디아 AI 서버 중국 우회 반출 혐의 추가 기소",
-      "summary": "미국 연방검찰은 8일 중국인 기업 경영자가 싱가포르 클라우드 업체 메가스피드와 관련된 AI 서버 반출 과정에 관여했다며 추가 기소했다. 검찰은 미국 수출통제 대상인 엔비디아 기술이 포함된 서버의 구매와 중국행 운송을 지원한 것으로 보고 있다. 기소 내용은 아직 법원에서 확정된 사실이 아니며 메가스피드 자체는 기소되지 않았다.",
-      "why": "첨단 반도체 공급망에서는 최종 고객 확인과 유통 경로의 수출통제 준수가 핵심 리스크다.",
-      "source": "The Washington Post",
-      "url": "https://www.washingtonpost.com/national-security/2026/12/08/chinese-ceo-helped-smuggle-nvidia-technology-china-doj-alleges/",
-      "publishedAt": "2026-12-09T03:54:00+09:00",
+      "title": "미 연준, 기준금리 4.00~4.25%로 인상",
+      "summary": "미국 연방준비제도는 9일 연방공개시장위원회에서 정책금리 목표 범위를 0.25%포인트 높이기로 만장일치 결정했다. 연준은 소비와 자본투자가 견조하고 실업률 변화가 크지 않은 반면 물가 상승률은 여전히 높은 수준이라고 설명했다. 이번 결정은 물가 상승률을 2% 목표로 되돌리려는 조치이며, 향후 금리 경로는 경제 상황에 따라 달라질 수 있다.",
+      "why": "미국 금리 상승은 달러 자금 조달 비용과 한국의 통화정책, 글로벌 기업의 투자 결정에 영향을 미칠 수 있다.",
+      "source": "미국 연방준비제도",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publishedAt": "2026-12-10T04:00:00+09:00",
       "popularity": null,
       "related": [
         {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/"
-        },
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5"
-        },
-        {
-          "name": "FT",
-          "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122"
+          "name": "AP 보도",
+          "url": "https://apnews.com/article/0fc218e17a32a2ec3a4d9d17aee0137b"
         }
       ]
     },
     {
-      "id": "20261209-5",
-      "category": "industry",
-      "title": "LG에너지솔루션, 생산시설 15곳 중 13곳 재가동",
-      "summary": "LG에너지솔루션은 8일 오전 기준 사이버 공격으로 중단됐던 전 세계 15개 생산시설 가운데 13곳의 가동을 재개했다. 전날까지 복구되지 않았던 시설 중 세 곳이 추가로 정상화됐으며 인도네시아 카라왕 합작공장과 중국 난징 2공장의 복구는 남아 있었다. 회사는 이르면 9일 오전 전체 정상화를 기대했지만 당시에는 완료되지 않은 상태였다.",
-      "why": "배터리 공급 차질 완화 여부와 사이버 복구 속도가 고객사의 생산계획에 영향을 준다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208030600003?section=economy%2Fall",
-      "publishedAt": "2026-12-08T08:52:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261209-6",
-      "category": "economy",
-      "title": "일본 3분기 실질 GDP 연율 0.8% 감소로 하향 수정",
-      "summary": "일본 내각부가 8일 발표한 수정 통계에서 올해 3분기 실질 국내총생산은 전분기보다 0.2% 감소했다. 연율로 환산하면 0.8% 감소로, 앞서 발표된 연율 0.1% 감소보다 위축 폭이 확대됐다. 로이터는 수출 약세와 재고 감소가 수정치에 영향을 줬다고 보도했으며 이 수치만으로 향후 통화정책 방향이 확정되는 것은 아니다.",
-      "why": "일본 시장의 수요 전망과 환율, 금리 변화를 함께 고려할 필요가 있다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208064500073",
-      "publishedAt": "2026-12-08T10:26:00+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/japan-revises-q3-gdp-down-annualised-08-contraction-2026-12-08/"
-        }
-      ]
-    },
-    {
-      "id": "20261209-7",
-      "category": "industry",
-      "title": "IATA, 항공업계 순이익 내년 139억달러로 감소 전망",
-      "summary": "국제항공운송협회(IATA)는 8일 발표한 전망에서 세계 항공사의 합산 순이익이 2026년 216억달러에서 2027년 139억달러로 줄어들 것으로 내다봤다. 중동 전쟁에 따른 항공유 가격 상승이 주요 비용 압박 요인으로 지목됐으며 올해 이익 전망도 지난해 실적의 절반에 못 미친다. 이 수치는 실제 결산 결과가 아니라 협회가 제시한 예상치다.",
-      "why": "항공사 운임과 화물 운송계약에 연료비 변동이 어떻게 반영되는지 살펴볼 필요가 있다.",
-      "source": "GMA News (Reuters)",
-      "url": "https://www.gmanetwork.com/news/money/companies/1012023/global-airline-profits-tumble-on-soaring-jet-fuel-costs-iata-says/story/",
-      "publishedAt": "2026-12-08T18:36:00+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/global-airline-profits-tumble-soaring-jet-fuel-costs-iata-says-2026-12-08/"
-        }
-      ]
-    },
-    {
-      "id": "20261209-8",
-      "category": "tech",
-      "title": "마이크로소프트, 미국 의회에 AI 안전 법제 마련 촉구",
-      "summary": "마이크로소프트의 브래드 스미스 사장은 8일 AI의 급속한 발전과 악용 위험에 대응하기 위해 더욱 강한 규제 체계를 마련해야 한다고 주장했다. 특히 기존 암호 기술을 위협할 수 있는 AI 능력과 안전 문제를 언급하며 미국 의회가 2027년 7월까지 법안을 마련할 것을 요구했다. 이는 기업이 제시한 정책 제안이며 실제 입법이 완료된 것은 아니다.",
-      "why": "AI 도입 확대에 맞춰 보안 검증과 위험 관리의 제도화가 기업 경쟁력의 일부가 될 수 있다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-      "publishedAt": "2026-12-08T23:22:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261209-9",
+      "id": "20261210-2",
       "category": "world",
-      "title": "이스라엘 에이젠코트, 초정통파 정당과 연정 합의안 마련",
-      "summary": "이스라엘의 가디 에이젠코트가 8일 초정통파 정당 통합토라유대교와 협력하는 연정 합의안을 마련했다고 가디언이 보도했다. 해당 정당은 오랫동안 네타냐후 정부의 협력 세력이었으며 군 복무 면제 문제 등이 협상 배경에 놓여 있다. 이번 합의안은 정권 교체 가능성을 높이는 후속 진전이지만 의회 절차가 끝나야 새 정부가 확정된다.",
-      "why": "연정 구성은 중동 외교와 국내 병역 정책의 방향에 중요한 변수가 된다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
-      "publishedAt": "2026-12-09T02:51:00+09:00",
+      "title": "우크라이나·미국·유럽, 평화협상과 안전보장 논의",
+      "summary": "우크라이나 협상단과 미국·유럽 관계자들이 9일 화상회의를 열어 러시아와의 전쟁을 끝내기 위한 후속 협상 방향을 논의했다. 우크라이나 협상단은 재침공을 방지하기 위한 안전보장 문서 초안과 전후 재건 구상도 검토했다고 밝혔다. 지난달 아부다비에서 재개된 협상의 연장선으로, 이번 회의 자체가 러시아와의 최종 합의나 휴전을 의미하지는 않는다.",
+      "why": "종전 가능성은 유럽 안보뿐 아니라 에너지 공급과 흑해 교역, 재건 시장의 불확실성을 좌우한다.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/ukraine-us-european-negotiators-discuss-further-peace-talks-security-guarantees-2026-12-09/",
+      "publishedAt": "2026-12-10T05:12:00+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261209-10",
-      "category": "world",
-      "title": "캐나다 자유당, 보궐선거로 의회 과반 확대했으나 몬트리올 패배",
-      "summary": "캐나다 마크 카니 총리가 이끄는 자유당은 7일 실시된 연방 보궐선거 결과 의회 다수 의석을 확대했다. 하지만 기존 지지 기반이었던 몬트리올의 한 선거구를 신민주당에 내줬으며, 신민주당은 기후정책과 대형 인프라 사업을 둘러싼 유권자 우려를 강조했다. 여섯 선거구의 결과는 여당의 입지 강화와 일부 지역의 반발을 동시에 보여준다.",
-      "why": "캐나다의 에너지 및 인프라 정책은 의회 의석뿐 아니라 지역별 민심에도 영향을 받는다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-      "publishedAt": "2026-12-08T19:24:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261209-11",
-      "category": "world",
-      "title": "미 민주당 오카시오코르테스, 2028년 상원 출마 선언",
-      "summary": "미국 민주당의 알렉산드리아 오카시오코르테스 하원의원은 8일 2028년 대선에 도전하지 않고 뉴욕주 연방 상원의원 선거에 출마하겠다고 밝혔다. 은퇴 의사를 밝힌 척 슈머 상원 민주당 지도자의 자리를 목표로 한다. 이번 발표는 향후 선거에 대한 정치적 의사 표명으로, 당내 후보 선출이나 본선 결과가 확정된 것은 아니다.",
-      "why": "민주당의 차기 대선 후보 구도와 상원 지도부 교체 전망에 영향을 줄 수 있다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208192400071",
-      "publishedAt": "2026-12-08T23:27:00+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news"
-        }
-      ]
-    },
-    {
-      "id": "20261209-12",
-      "category": "tech",
-      "title": "호주 울워스 온라인 판매 중단·호주우편 개인정보 유출",
-      "summary": "호주 대형 유통업체 울워스는 8일 새로운 사이버 공격에 대응해 호주와 뉴질랜드의 온라인 쇼핑 서비스를 일시 중단했다. 별개의 사고를 겪은 호주우편은 고객 약 500만 명과 전현직 직원 약 33만5천 명의 정보가 영향을 받았다고 밝혔다. 호주우편은 서비스 운영에는 지장이 없다고 설명했지만 개인정보 보호에 주의를 요청했다.",
-      "why": "유통과 물류에서 디지털 서비스 복구와 고객 피해 대응을 별도로 설계해야 함을 보여준다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-      "publishedAt": "2026-12-08T13:27:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261209-13",
+      "id": "20261210-3",
       "category": "korea",
-      "title": "철도노조 4차 교섭 중단, 10일 총파업 가능성",
-      "summary": "전국철도노동조합과 사측은 8일 오후 네 번째 본교섭을 진행했지만 주요 쟁점을 해소하지 못하고 협상을 중단했다. 노조는 안전 인력 확충과 승진제도, 근무 관련 시설 개선 등에 이견이 남아 있다고 설명했다. 9일 오후 9시까지 진전된 제안이 없으면 10일부터 파업하겠다는 방침으로, 실제 파업 여부는 남은 협상에 달려 있다.",
-      "why": "철도 이용객과 화물 운송 기업은 협상 결과 및 운행 변경 공지를 확인할 필요가 있다.",
+      "title": "조희대 대법원장 탄핵소추안 국회 본회의 보고",
+      "summary": "국회는 9일 조희대 대법원장에 대한 탄핵소추안을 본회의에 보고했다. 민주당 등 의원 180명이 제출한 소추안에는 비상계엄 당시 대응과 재판 절차, 대법관 제청 등을 둘러싼 여섯 가지 사유가 담겼다. 국회법에 따라 보고 후 24시간부터 72시간 이내에 표결하는 절차가 남아 있으며, 제기된 소추 사유가 헌법재판소에서 인정된 것은 아니다.",
+      "why": "사법부 독립과 헌법상 책임의 경계를 둘러싼 중대한 사안으로, 국회 표결과 사법적 판단을 구별해야 한다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208148300063",
-      "publishedAt": "2026-12-08T16:28:00+09:00",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261209128100001",
+      "publishedAt": "2026-12-09T15:24:00+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261209-14",
-      "category": "health",
-      "title": "한미약품, 차세대 항암 후보물질 전임상 성과 공개",
-      "summary": "한미약품은 8일 표적 단백질 분해 및 메신저RNA 기술을 활용한 항암 후보물질 세 종류의 연구 결과를 발표했다고 밝혔다. 지난달 스페인에서 열린 학술회의에서 공개한 동물실험에서는 일부 암 모델에서 종양 성장 억제가 관찰됐다. 회사 발표에 따른 전임상 성과로 사람을 대상으로 한 치료 효과와 안전성은 아직 추가 연구가 필요하다.",
-      "why": "신약 개발 가능성과 실제 환자 치료에 적용할 수 있는 근거를 구분해서 이해해야 한다.",
+      "id": "20261210-4",
+      "category": "industry",
+      "title": "철도 노사 합의로 10일 예정 총파업 유보",
+      "summary": "전국철도노동조합과 한국철도공사는 9일 밤 교섭에서 주요 쟁점에 합의해 다음 날 예정했던 파업을 유보했다. 양측은 오후부터 실무 협의와 본교섭을 이어가며 안전 인력 확보와 승진제도 개편 문제를 조율했다. 10일 오전 9시 시작할 예정이던 파업은 일단 보류됐으며, 구체적인 합의 이행과 열차 운행 상황은 후속 공지를 확인할 필요가 있다.",
+      "why": "출퇴근과 철도 화물운송의 차질 위험이 줄었지만, 합의 이행과 운행 정상화 여부는 별도 확인이 필요하다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208138800017",
-      "publishedAt": "2026-12-08T16:20:00+09:00",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261209187900063",
+      "publishedAt": "2026-12-09T23:58:00+09:00",
       "popularity": null,
-      "related": []
+      "related": [
+        {
+          "name": "교섭 진행 당시 보도",
+          "url": "https://www.yna.co.kr/view/AKR20261209180600063"
+        }
+      ]
     },
     {
-      "id": "20261209-15",
-      "category": "culture",
-      "title": "영국 카드 소비, GTA VI 출시 등에 힘입어 11월 증가",
-      "summary": "영국 바클레이스의 카드 거래 집계에 따르면 11월 카드 지출은 전년 동월보다 2.6% 늘었다. 대형 게임 그랜드 테프트 오토 VI 출시가 일부 소매 판매를 끌어올렸으나 영국소매업협회 집계에서는 전체 소매 매출 증가율이 0.6%에 그쳤다. 생활비 부담 속에서 식품과 비식품 소비 흐름은 서로 달랐다.",
-      "why": "대형 콘텐츠 출시가 소비를 자극할 수 있지만 전체 가계의 구매력 회복과는 구분해야 한다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/08/grand-theft-auto-vi-uk-card-spending-november-barclays-transactions",
-      "publishedAt": "2026-12-08T15:00:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261209-16",
+      "id": "20261210-5",
       "category": "science",
-      "title": "카보베르데 전통 어업, 어획량 감소와 복합적 환경 압박",
-      "summary": "가디언은 8일 서아프리카 카보베르데의 포구섬 전통 어업 종사자들이 어획량 감소에 대응하는 상황을 소개했다. 산업 규모 어선의 조업, 기후 변화, 상어 개체군 변화 등 여러 요인이 해양 생태계와 어민의 생계에 영향을 미치고 있다는 현지 취재다. 특정 요인 하나만으로 감소 원인을 설명하기는 어려운 상황이다.",
-      "why": "해양 자원 관리에서 생태계 보전과 소규모 어업 공동체의 생계 지원을 함께 고려해야 한다.",
+      "title": "이탈리아와 NASA, 달 거주 모듈 개발 협력",
+      "summary": "이탈리아 우주기관과 미국 항공우주국은 달 표면에서 우주인이 생활할 수 있는 가압 거주 모듈을 개발하기로 협약을 맺었다. 모듈은 이탈리아 토리노에서 설계와 제작, 시험을 거친 뒤 NASA가 발사해 달 남극으로 운반할 계획이다. 우주인이 한 번에 최대 30일 머무르는 것이 목표이며, 이번 협약은 실제 시설 설치가 아니라 개발을 위한 국제 협력 단계다.",
+      "why": "달 탐사가 일회성 착륙에서 장기 체류 인프라 구축으로 확대되면서 우주 건설과 생명유지 기술의 산업적 중요성이 커진다.",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/08/cape-verde-fogo-artisanal-fishing-climate-shark",
-      "publishedAt": "2026-12-08T21:00:00+09:00",
+      "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+      "publishedAt": "2026-12-09T22:47:00+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261209-17",
+      "id": "20261210-6",
+      "category": "industry",
+      "title": "고흥에 제2우주센터 건립 확정",
+      "summary": "우주항공청은 9일 국가우주위원회를 열고 전남광주 고흥군 봉래면을 재사용발사체 전용 제2우주센터의 건립지로 결정했다. 약 1조원의 국비를 투입해 발사장과 회수·정비 시설 등을 마련하고 2034년 완공을 추진할 계획이다. 기존 나로우주센터와의 연계가 기대되는 가운데 지방정부는 투기를 방지하기 위해 주변 토지 거래를 제한하기로 했다.",
+      "why": "민간 우주 발사 서비스와 부품 공급망 육성에 필요한 기반 시설이 될 수 있으며, 사업 일정과 조달 계획에 주목할 필요가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209146851017",
+      "publishedAt": "2026-12-09T17:26:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "고흥 토지거래허가구역 지정",
+          "url": "https://www.yna.co.kr/view/AKR20261209165100054"
+        }
+      ]
+    },
+    {
+      "id": "20261210-7",
       "category": "society",
-      "title": "뉴욕경찰, 지하철 안전 강화를 위해 경찰관 100명 추가 배치",
-      "summary": "뉴욕 경찰은 지하철에서 요리사가 숨진 사건 이후 지하철 순찰에 경찰관 100명을 추가 투입한다고 8일 밝혔다. 피해자의 가족을 대리하는 변호사는 당시 사건이 증오범죄라는 증거는 없다고 설명했다. 범행 동기를 둘러싼 추정과 공식 확인된 수사 사실은 구분해야 하며, 경찰의 추가 배치는 대중교통 안전 대응 조치다.",
-      "why": "대중교통 안전 대책의 효과와 함께 확인되지 않은 범행 동기 확산을 경계할 필요가 있다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
-      "publishedAt": "2026-12-09T02:32:00+09:00",
+      "title": "한국 연간 출입국 건수 처음으로 1억명 돌파",
+      "summary": "법무부는 9일 올해 한국을 오간 출입국 인원이 통계 작성 이후 처음으로 1억명에 도달했다고 밝혔다. 올해 1억번째 출입국자는 일본 국적 입국자로 집계됐으며, 외국인 입국 규모도 전년보다 증가했다. 이 수치는 입국과 출국을 합산한 이동 건수로 동일인이 여러 번 이동할 경우 중복 집계될 수 있어 순방문객 수와는 구별해야 한다.",
+      "why": "국제 이동 증가에 맞춰 공항 운영, 관광 서비스, 외국인 대상 생활 지원의 수요 변화를 살펴볼 필요가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261209113351004",
+      "publishedAt": "2026-12-09T17:53:00+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261209-18",
+      "id": "20261210-8",
+      "category": "tech",
+      "title": "네덜란드, 미국의 대중 반도체 장비 규제 확대에 반대",
+      "summary": "네덜란드 통상장관이 9일 미국 의회의 반도체 장비 수출 제한 확대 법안에 반대하기 위해 워싱턴을 방문한다고 AP가 전했다. 법안에는 ASML이 중국에 판매할 수 있는 장비 범위를 추가로 제한하는 방안이 담겼다. 기존 첨단 장비 규제에서 상대적으로 덜 첨단인 장비로 제한이 확대될 수 있지만, 법안은 아직 의회 심의 단계다.",
+      "why": "반도체 장비 공급망의 정책 리스크가 커지고 있으며, 한국 기업도 중국 사업 및 장비 조달 전략을 점검할 필요가 있다.",
+      "source": "The Washington Post (AP)",
+      "url": "https://www.washingtonpost.com/business/2026/12/09/asml-match-act-netherlands-washington-china-nvidia/5c31afe2-f3c1-11f1-86fa-1c77a3d526b5_story.html",
+      "publishedAt": "2026-12-09T20:12:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters ASML 반응",
+          "url": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/"
+        },
+        {
+          "name": "Reuters 미국 법안 보도",
+          "url": "https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/"
+        }
+      ]
+    },
+    {
+      "id": "20261210-9",
+      "category": "tech",
+      "title": "영국 AI안전기관, 공개형 중국 AI의 보안 평가 결과 발표",
+      "summary": "영국 AI 보안연구기관은 중국 문샷AI의 공개 가중치 모델이 모의 기업 네트워크를 대상으로 한 보안 평가에서 미국 앤트로픽의 제한 공개 모델과 유사한 성능을 보였다고 밝혔다. 이번 평가는 통제된 시험 환경에서 수행된 것으로, 실제 기업의 피해 규모를 측정한 것은 아니다. 고성능 AI가 널리 보급될수록 보안 관리가 중요해질 수 있다는 지적이 나온다.",
+      "why": "기업은 모델의 국적이나 공개 여부만으로 안전성을 판단하지 말고 접근권한과 보안 평가 체계를 강화해야 한다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "publishedAt": "2026-12-09T22:41:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261210-10",
+      "category": "health",
+      "title": "짧은 고강도 일상 활동과 치매 위험 감소의 연관성",
+      "summary": "연구진이 별도의 운동을 하지 않는다고 응답한 영국인 3만여명의 활동 추적 자료를 분석한 결과, 하루 약 5분의 비교적 강도 높은 신체 활동과 치매 위험 감소 사이에 연관성이 관찰됐다. 보도에 따르면 위험 감소 폭은 최대 약 50%였으며 계단 오르기 등 일상 움직임도 분석 대상이었다. 관찰 연구 결과이므로 운동의 직접적인 예방 효과를 확정하지는 못한다.",
+      "why": "운동 습관이 없는 사람도 일상에서 활동량을 늘리는 접근을 고려할 근거지만 개인별 건강 상태에 따른 강도 조절이 필요하다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/09/dementia-risk-vigorous-activity-exercise-study",
+      "publishedAt": "2026-12-09T15:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261210-11",
+      "category": "science",
+      "title": "화석연료 생산 관련 탄소 배출량 2025년 최고치",
+      "summary": "새로운 분석 자료에 따르면 화석연료 기업의 연료 생산 및 사용에 따른 2025년 탄소 배출량이 역대 최고치를 기록했다. 가스 관련 배출은 2015년보다 10% 이상 늘었고 석탄 사용 증가도 배출 상승에 영향을 미쳤다. 가스가 석탄을 대체하는 과정에서 배출 감축에 기여할 수 있지만 전체 화석연료 배출량이 줄어든 것은 아니라는 점이 확인됐다.",
+      "why": "에너지 전환의 성과를 개별 연료 전환만이 아니라 전체 배출량 변화와 함께 평가할 필요가 있다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+      "publishedAt": "2026-12-09T19:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261210-12",
+      "category": "culture",
+      "title": "여자 월드컵 상금의 선수 직접 배분 확대 추진",
+      "summary": "국제축구연맹이 내년 여자 월드컵 참가국 축구협회에 대회 상금의 일정 비율을 선수에게 지급하도록 요구할 계획이라고 가디언이 보도했다. 예상 상금 총액은 2억2000만달러이며 선수 몫을 최소 30%로 하는 방안이 논의되고 있다. 선수노조와 원칙적인 합의가 이뤄진 것으로 보도됐지만 구체적 배분 조건은 협의가 진행 중이다.",
+      "why": "여자 스포츠 성장의 수익을 선수에게 어떻게 배분할지가 국제 스포츠의 보상 구조 변화와 연결된다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/09/fifa-will-order-countries-to-pass-on-at-least-30-of-womens-world-cup-prize-fund-to-players",
+      "publishedAt": "2026-12-10T02:04:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261210-13",
       "category": "economy",
-      "title": "네슬레, 사이버 공격 관련 조사 착수",
-      "summary": "스위스 식품기업 네슬레는 사이버 공격 정황과 관련해 조사에 나섰다고 8일 가디언이 전했다. 공격 주체가 기밀자료의 공개를 위협하며 8천만달러를 요구했다는 보도도 나왔으나, 이는 공격자 측 요구로 실제 지급액이나 확정 손실을 뜻하지 않는다. 기업이 조사에 착수한 단계인 만큼 피해 범위와 사업 영향은 추가 확인이 필요하다.",
-      "why": "글로벌 식품기업도 정보보안과 위기 커뮤니케이션을 공급망 관리에 포함할 필요가 있다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-      "publishedAt": "2026-12-08T21:00:00+09:00",
+      "title": "아시아 주식시장, 미국 금리 결정 앞두고 기술주 약세",
+      "summary": "9일 아시아 증시는 미국 연방준비제도의 금리 결정을 앞두고 반도체와 기술주를 중심으로 하락했다. 로이터의 장중 집계에서 일본을 제외한 아시아태평양 MSCI 지수는 0.7% 내렸고 한국과 일본 주요 지수도 약세를 보였다. 이 수치는 미국 금리 결정 전 장중 상황을 반영한 것으로, 이후 발표된 연준의 실제 결정에 대한 시장 반응과 구분해야 한다.",
+      "why": "AI 투자에 대한 기대와 금리 경로가 아시아 주요 증시의 변동성을 함께 높이고 있다.",
+      "source": "MarketScreener (Reuters)",
+      "url": "https://sa.marketscreener.com/news/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh-ce7850dadf8ef12d",
+      "publishedAt": "2026-12-09T11:24:00+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261209-good-01",
+      "id": "20261210-good-01",
       "category": "goodnews",
-      "title": "폴란드 소방대와 주민, 늪에 빠진 유럽들소 9마리 구조",
-      "summary": "폴란드 서부 미로스와비에츠 인근에서 늪에 갇힌 유럽들소 아홉 마리가 구조됐다. 지나가던 시민의 신고로 자연보전단체가 현장을 확인했고 소방대와 산림관리 인력, 자원봉사자 등이 함께 약 세 시간에 걸쳐 구조 활동을 벌였다. 7일 진행된 구조 작업의 내용은 8일 AP 보도를 전재한 가디언을 통해 소개됐다.",
-      "why": "지역 주민의 관심과 전문 구조인력의 협력이 야생동물 보호로 이어진 사례다.",
-      "source": "The Guardian (AP)",
-      "url": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
-      "publishedAt": "2026-12-08T23:43:00+09:00",
+      "title": "무료급식 기금 3천만원과 난방용품 250가구 지원",
+      "summary": "대한불교조계종 산하 아름다운동행은 8일 서울 종로구에서 무료급식을 운영하는 사단법인 다나에 3000만원을 전달했다고 9일 밝혔다. 홀로 사는 어르신과 쪽방 주민 등 250가구에는 온수매트와 방한용품, 식료품을 담은 겨울나기 물품도 지원했다. 행사에 참석한 종단 관계자들이 직접 배식 봉사에 참여해 도시락을 나눴다.",
+      "why": "식사와 난방이라는 겨울철 기본 생활 필요를 함께 지원하고 지역의 지속적인 무료급식 활동을 뒷받침한 사례다.",
+      "source": "뉴시스",
+      "url": "https://nwww.newsis.com/view/NISX20261209_0003901529",
+      "publishedAt": "2026-12-09T11:16:35+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261209-good-02",
+      "id": "20261210-good-02",
       "category": "goodnews",
-      "title": "박진영, 취약계층 아동 치료비로 5개 병원에 10억원 기부",
-      "summary": "단국대병원은 8일 박진영 JYP 대표 프로듀서로부터 취약계층 환아 치료를 위한 기부금 2억원을 받았다고 밝혔다. 이번 기부는 다섯 병원에 전달된 총 10억원 규모 지원의 일부로, 단국대병원은 검사와 수술, 재활치료 및 의료기기 비용 등에 활용할 예정이다. 지원 대상에는 경제적 어려움을 겪는 국내외 아동과 청소년 환자가 포함된다.",
-      "why": "치료비 부담 때문에 필요한 의료를 놓치는 아이들에게 실질적인 기회를 제공하는 나눔이다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208039100063",
-      "publishedAt": "2026-12-08T09:12:00+09:00",
+      "title": "금융투자협회, 전국 아동시설에 학용품 지원",
+      "summary": "금융투자협회는 9일 아동복지단체 초록우산과 함께 지역아동센터 및 사회복지관 이용 아동을 위해 2000만원 상당의 학용품을 전달했다고 밝혔다. 지원 물품은 전국 16개 지역아동센터 등을 통해 배분될 예정이다. 후원금은 신용회복위원회의 새희망힐링펀드를 통해 마련했으며 법인카드 포인트와 기부금 등을 모은 재원을 활용했다.",
+      "why": "금융업계의 공동 재원을 지역 아동의 학습 환경을 돕는 실질적 물품 지원으로 연결했다.",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261209001131",
+      "publishedAt": "2026-12-09T17:19:00+09:00",
       "popularity": null,
-      "related": []
+      "related": [
+        {
+          "name": "인사이트코리아",
+          "url": "https://www.insightkorea.co.kr/news/articleViewAmp.html?idxno=260955"
+        }
+      ]
     },
     {
-      "id": "20261209-good-03",
+      "id": "20261210-good-03",
       "category": "goodnews",
-      "title": "10살 어린이와 119 대원 협력으로 할머니 구조",
-      "summary": "충남소방본부는 8일 논산에서 어린이의 신고를 받은 소방관이 지도 거리뷰를 활용해 복통을 호소하던 할머니의 위치를 찾아낸 사례를 공개했다. 지난 11월 26일 당시 어린이는 집 주소를 몰랐고 사용하던 전화에는 유심도 없었지만, 주변 모습을 침착하게 설명했다. 구급대는 주소를 확인한 뒤 할머니를 병원으로 이송했으며 생명에는 지장이 없는 것으로 알려졌다.",
-      "why": "긴급한 순간의 침착한 소통과 익숙한 디지털 기술이 구조 활동을 도운 따뜻한 사례다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208049200063",
-      "publishedAt": "2026-12-08T10:00:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261209-good-04",
-      "category": "goodnews",
-      "title": "가천대 학생들, 병원에 헌혈증 1천장 전달",
-      "summary": "가천대 길병원은 8일 대학 동아리연합회와 총학생회가 모은 헌혈증 1천장을 전달받았다고 밝혔다. 학생들의 교내 헌혈 활동은 2017년 시작됐으며 총학생회도 2023년부터 함께하고 있다. 병원에 전달된 누적 헌혈증은 5천장에 이르며 길병원은 이번 기부분을 치료에 어려움을 겪는 환자들을 위해 사용할 계획이다.",
-      "why": "청년들이 꾸준히 참여하는 나눔이 일회성 행사에서 지속적인 지역 의료 지원으로 발전했다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208092700065?section=health%2Fall",
-      "publishedAt": "2026-12-08T11:39:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261209-good-05",
-      "category": "goodnews",
-      "title": "LH와 은행들, 생계 위기 임차인 지원에 4억5천만원 전달",
-      "summary": "한국토지주택공사와 우리은행, 하나은행, 경남은행은 8일 주거복지재단에 생계 위기 가구를 지원할 기부금 4억5천만원을 전달했다. LH가 3억원, 세 은행이 각각 5천만원을 마련했으며 체납 임대료 때문에 퇴거 위기에 놓인 임차인에게 활용할 예정이다. 2020년부터 이어진 사업은 이번 발표 기준 532가구를 지원했다.",
-      "why": "주거를 잃기 전 필요한 지원을 연결하는 방식은 더 큰 사회적 어려움을 예방할 수 있다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208131500003?section=industry%2Findustrial-enterprise",
-      "publishedAt": "2026-12-08T15:14:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261209-good-06",
-      "category": "goodnews",
-      "title": "고려아연, 사랑의열매에 이웃돕기 성금 30억원 전달",
-      "summary": "사회복지공동모금회는 8일 고려아연으로부터 희망나눔캠페인 성금 30억원을 전달받았다고 밝혔다. 2007년부터 이어진 기부의 누적 규모는 427억원이며 이번 성금은 취약계층 물품 지원, 청소년 장학사업, 무료 순회진료 등에 사용될 예정이다. 전달식에서 확인된 기부금과 앞으로 실시될 지원사업의 실제 성과는 구분해서 볼 필요가 있다.",
-      "why": "장기간 이어지는 기부는 지역의 교육 및 의료 지원사업이 안정적으로 운영될 기반을 제공한다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261208132900371",
-      "publishedAt": "2026-12-08T15:37:00+09:00",
+      "title": "복지 사각지대 대학생 391명에 생활비 장학금 지급",
+      "summary": "유한재단은 경제적으로 어려운 대학생과 대학원생 391명에게 지난 2일 생활비 장학금을 지급한 사실을 9일 공개했다. 전국 17개 시도 182개 학교의 장학생에게 1인당 300만원씩 총 11억7000만원 이상을 지원했다. 지방자치단체와 한국사회보장정보원이 위기 가구를 발굴하고 재단이 재학 여부 등을 확인하는 방식으로 대상자를 선정했다.",
+      "why": "등록금 외 생활비 부담으로 학업을 이어가기 어려운 청년을 공공기관과 민간재단의 협업으로 지원했다.",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261209000186",
+      "publishedAt": "2026-12-09T11:08:00+09:00",
       "popularity": null,
       "related": []
     }
