@@ -28,7 +28,13 @@ assert len({editor["beat"] for editor in editors}) == 15
 assert {e["profileId"] for e in editors if e.get("profileEdition") == "global"} == {"boo-yun-cho", "harry-kang"}
 assert all(e.get("profileEdition") == "korean" and e.get("profileLanguages") == ["ko"] for e in editors if e["profileId"] not in {"boo-yun-cho", "harry-kang"})
 trend_dir = ROOT / "brief/trends" / latest["date"]
-assert {f.stem for f in trend_dir.glob("*.json")} == set(registry), "missing or extra personal trend file"
+rolling = latest.get("rolling") is True
+if rolling:
+    changed = latest.get("updatedProfiles")
+    assert isinstance(changed, list) and changed and len(changed) == len(set(changed)) and set(changed) <= set(registry)
+    assert {f.stem for f in trend_dir.glob("*.json")} == set(changed), "wrong changed trend files"
+else:
+    assert {f.stem for f in trend_dir.glob("*.json")} == set(registry), "missing or extra personal trend file"
 all_lists = set()
 for group, roster, folder in [("profiles", owners, ROOT / "demos"), ("showcases", showcases, ROOT)]:
     briefs = latest[group]
@@ -45,8 +51,13 @@ for group, roster, folder in [("profiles", owners, ROOT / "demos"), ("showcases"
         assert f'id="{p["anchorHref"][1:]}"' in page and 'href="brief.html"' in page, slug
         editor = registry[p["profileId"]]
         assert (editor["name"], editor["slug"]) == (p["name"], slug), slug
-        issue = read(trend_dir / (p["profileId"] + ".json"))
-        assert issue["date"] == latest["date"] and issue["schemaVersion"] == 1, slug
+        issue_day = p.get("issueDate", latest["date"])
+        assert date.fromisoformat(issue_day) <= date.fromisoformat(latest["date"]), slug
+        if rolling:
+            assert all(k in p for k in ("issueDate", "asOf", "targetMinutes", "status")), slug
+            assert (issue_day == latest["date"]) == (p["profileId"] in changed), slug
+        issue = read(ROOT / "brief/trends" / issue_day / (p["profileId"] + ".json"))
+        assert issue["date"] == issue_day and issue["schemaVersion"] == 1, slug
         assert all(issue[key] == p[key] for key in ("profileId", "slug", "name")), slug
         trends = issue["trends"]
         assert len(trends) == 10, slug
@@ -57,6 +68,12 @@ for group, roster, folder in [("profiles", owners, ROOT / "demos"), ("showcases"
             parsed = urlsplit(item["url"])
             assert parsed.scheme == "https" and parsed.hostname, slug
             assert date.fromisoformat(item["date"]) <= date.fromisoformat(issue["date"]), (slug, item["date"])
+        if rolling and p["profileId"] in changed:
+            updates = [item["updatedAt"] for item in trends]
+            assert updates == sorted(updates, reverse=True), (slug, "rolling order")
+            assert updates[0] == issue_day, (slug, "no new items")
+            for item in trends:
+                assert date.fromisoformat(item["date"]) <= date.fromisoformat(item["updatedAt"]) <= date.fromisoformat(issue_day), slug
         sources = frozenset(item["url"] for item in trends)
         assert sources not in all_lists, "reused editorial selection: " + slug
         all_lists.add(sources)
@@ -93,7 +110,7 @@ for group, roster, folder in [("profiles", owners, ROOT / "demos"), ("showcases"
                 assert f'data-owner="{p["name"]}"' in localized_page and f'data-owner="{p["name"]}"' in localized_reader
         if p.get("status", latest["status"]) == "regular":
             assert len(p["sourceIds"]) >= 5, slug
-            if latest["targetMinutes"] == 10:
+            if p.get("targetMinutes", latest["targetMinutes"]) == 10:
                 total = " ".join([s["body"] for s in p["sections"]] + [item["fact"] + " " + item["implication"] for item in trends])
                 if editor.get("language") == "en":
                     assert 1500 <= len(total.split()) <= 2200, (slug, "10-minute word count")

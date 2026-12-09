@@ -1,6 +1,6 @@
 import {personalEdition, readEdition} from './edition.js?v=harry-bs2';
 
-import {readTrends} from './trends.js?v=harry-bs2';
+import {readTrends,updateLabel} from './trends.js?v=rolling10';
 
 import {t,briefPath,translationNotice} from './localization.js?v=2';
 async function showTrendIndex(card, day) {
@@ -9,7 +9,7 @@ async function showTrendIndex(card, day) {
   const details = document.createElement('details');
   details.className = 'daily-index';
   const summary = document.createElement('summary');
-  summary.textContent = t('오늘의 핵심 동향 10건','Today’s 10 key developments','今日十大动态');
+  summary.textContent = t('최신 핵심 동향 10건','Latest 10 key developments','最新十大动态');
   const list = document.createElement('ol');
   const href = briefPath()+'?date=' + encodeURIComponent(day);
   for (const [index, item] of items.entries()) {
@@ -17,7 +17,11 @@ async function showTrendIndex(card, day) {
     const a = document.createElement('a');
     a.href = href + '#trend-' + (index + 1);
     a.textContent = item.title;
-    li.append(a);
+    const stamp = document.createElement('time');
+    stamp.className = 'trend-updated';
+    if (item.updatedAt) stamp.dateTime = item.updatedAt;
+    stamp.textContent = updateLabel(item.updatedAt);
+    li.append(a, stamp);
     list.append(li);
   }
   details.append(summary, list);
@@ -34,7 +38,8 @@ if (card) {
     const data = await readEdition();
     const brief = personalEdition(data, card.dataset);
     if (!brief) throw Error('No personal edition');
-    card.querySelector('[data-date]').textContent = data.date + ((brief.status || data.status) === 'preview' ? t(' · 프리뷰',' · Preview',' · 预览') : '');
+    const issueDay = brief.issueDate || data.date;
+    card.querySelector('[data-date]').textContent = issueDay + ((brief.status || data.status) === 'preview' ? t(' · 프리뷰',' · Preview',' · 预览') : '');
     signal.textContent = brief.summary.signal;
     if(brief.translationMissing){const notice=document.createElement('p');notice.className='reader-notice';notice.textContent=translationNotice();signal.before(notice);}
     const action = card.querySelector('[data-action]');
@@ -42,7 +47,7 @@ if (card) {
     label.textContent = t('오늘 할 일','Today’s action','今日行动');
     action.replaceChildren(label, document.createTextNode(brief.summary.action));
     action.hidden = false;
-    showTrendIndex(card, data.date).catch(() => { /* Keep the verified summary available. */ });
+    showTrendIndex(card, issueDay).catch(() => { /* Keep the verified summary available. */ });
   } catch {
     signal.textContent = t(card.dataset.owner + '의 개인 요약을 현재 불러올 수 없습니다.','The personal summary is temporarily unavailable.','暂时无法加载个人摘要。');
   }
