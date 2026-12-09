@@ -1,6 +1,6 @@
 # KeepExpert 개인 Daily Brief
 
-매일 06:30 KST에 실행하여 검증 및 발행까지 수행한다. 수동 실행 시 실제 실행 시점까지 취재하고 asOf에 실제 기준 시각을 기록한다. 15명 전원 150건과 다국어 검증이 완료되지 않으면 직전 정상판을 유지하며 실패 사유를 보고한다. 각 개인의 디지털 프로필에서 Executive Summary 두 문장과 개인 상세판을 제공한다. KeepExpert 하단과 /expert/brief/는 서비스와 편집 방식을 소개한다.
+매일 06:30 KST에 실행하여 검증 및 발행까지 수행한다. 수동 실행 시 실제 실행 시점까지 취재하고 asOf에 실제 기준 시각을 기록한다. 15명 전원을 매일 조사하되 실제 신규 동향이 확인되고 개인별 검증을 통과한 프로필만 발행한다. 변경이 없거나 검증에 실패한 프로필은 이전 정상판과 실제 발행일을 유지한다. 각 개인의 디지털 프로필에서 Executive Summary 두 문장과 개인 상세판을 제공한다. KeepExpert 하단과 /expert/brief/는 서비스와 편집 방식을 소개한다.
 
 ## 편집 기준
 
@@ -13,17 +13,17 @@
 
 schemaVersion 2. latest.json 및 archive/YYYY-MM-DD.json은 같은 판의 동일한 문서다. 기존 date, asOf, edition, status, targetMinutes, note, sources는 유지한다. profiles에는 12개 시연 인물, showcases에는 별도 조부연·송명주·Harry (BS) KANG를 둔다. 각 항목의 필수 키는 slug, profileId, name, role, anchor(프로필에 실제 있는 활동명), anchorHref(그 활동의 로컬 앵커), headline, summary {signal, action}, sourceIds, sections [{title, body} × 6]이다. 보관판에서도 인물 ID·이름·경로가 맞아야 표시한다. 다른 사람 또는 직군 원고를 대체 노출하지 않는다.
 
-브라우저는 개인 카드와 상세판 모두 같은 발행본을 읽는다. 구형 ?profile= 링크는 고정된 개인 경로로 이동하며 날짜를 보존한다. 오늘 날짜의 아카이브와 latest.json을 단일 커밋에 발행한다. python scripts/qa_personal_briefs.py 및 공통 UI QA를 실행한다. 검증 실패 시 직전 정상판을 유지한다.
+브라우저는 개인 카드와 상세판 모두 해당 프로필의 실제 발행본을 읽는다. 새 롤링 발행본에는 rolling=true, 각 프로필에 issueDate, asOf, targetMinutes, status를 명시한다. 최신 스냅샷에는 15명 전원을 유지하고 변경 없는 개인 원고를 그대로 복사한다. 기존 sources 키와 자료를 보존하고 신규 출처 키는 충돌 없이 추가한다. 개인별 issueDate의 trends 파일을 참조한다. 과거 판에는 issueDate가 없으면 스냅샷의 date를 사용한다. 구형 ?profile= 링크는 고정된 개인 경로로 이동하며 날짜를 보존한다. 오늘 날짜의 아카이브와 latest.json을 단일 커밋에 발행한다. python scripts/qa_personal_briefs.py 및 공통 UI QA를 실행한다. 개인 검증 실패 시 해당 개인의 직전 정상판을 유지한다. 공통 회귀검사 실패 시 병합하지 않는다.
 
-## 매일 10건을 편집하는 전담 에이전트
+## 전문가별 롤링 10건 편집
 
 `editors.json`의 15개 profileId마다 별도 작업을 시작한다. 담당자는 배정된 인물의 홈페이지와 대표 활동, beat, priority, sources, editorialQuestion을 읽는다. 시연 12명과 제작 시안 3명의 원고를 서로 바꾸지 않는다. 직전 발행본에서 그대로 가져온 사실에는 새로 확인한 변화가 있는지 검토한다.
 
-1. 편집장은 전날 06:30부터 오늘 06:30 KST까지를 취재 범위로 정한다. 15개 작업은 사용 가능한 슬롯만큼 동시에 시작하고, 먼저 끝나는 대로 다음 인물을 배정한다. 원문 URL·발행일·확인한 사실은 공유해도 선별, 순서, 적용 문장은 인물별로 편집한다.
-2. 각 담당자는 서로 다른 변화 10건을 중요도순으로 정리한다. 원문을 열고 발행·갱신일, 수치, 실제 사건과 계획을 대조한다. 당일 공개가 부족하면 날짜를 명시한 관련 배경 자료를 포함한다. 같은 자료의 재전재, 단일 정책의 인위적인 분할, 제목만 바꾼 중복을 제거한다.
-3. 담당자 출력은 `brief/trends/YYYY-MM-DD/<profileId>.json` 한 건이다. 형식은 `{schemaVersion:1,date,profileId,slug,name,trends:[{title,fact,implication,sourceTitle,url,date}]}`이다. fact는 확인한 변화, implication은 해당 인물의 판단 또는 행동, 항목의 date는 원문 발행·실질 갱신일이다. 10개 모두 검증된 HTTPS 원문에 직접 연결한다. 전담자는 개인 원고와 두 문장 요약도 함께 편집장에게 반환한다.
-4. 편집장은 15개 결과를 모아 당일의 latest.json, 동일한 날짜 아카이브, 동향 파일 15개를 한 PR에 담는다. 날짜·신원·10건·출처·중복과 브라우저 QA 통과 후 한 번만 발행한다. 검증이 안 된 자리는 추가 취재한다.
-5. 홈페이지는 ‘이름님을 위한 Daily Brief’와 두 문장 요약을 먼저 표시한다. 접힌 목록에서 제목을 누르면 동일 인물·동일 날짜 상세판의 그 번호로 이동한다. 상세판에서는 10건의 사실, 프로필에 주는 의미, 출처와 날짜를 읽는다. 이전 날짜의 목록은 해당 날짜의 파일에서 조회한다.
+1. 편집장은 전날 06:30부터 오늘 06:30 KST까지를 취재 범위로 정한다. 15개 작업은 사용 가능한 슬롯만큼 동시에 시작하고, 독립 실행 수단이 없으면 직접 편집한다. 원문 URL·발행일·확인한 사실은 공유해도 선별, 순서, 적용 문장은 인물별로 편집한다.
+2. 각 담당자는 직전 개인 목록과 비교해 실질적 신규·변경 동향을 선별한다. 신규·변경 N건(최대 10)을 위에 배치하고, 기존 동향 중 최근 10-N건을 유지한다. 목록은 항상 정확히 10건이며 가장 오래된 항목부터 제외한다. 동일 사건의 실질 후속 변화는 기존 항목을 갱신하고 중복시키지 않는다. 신규 항목이 없으면 개인판을 갱신하지 않는다. 업데이트 날짜 내림차순, 같은 날짜는 중요도순으로 정렬한다. 원문을 열고 발행·갱신일, 수치, 실제 사건과 계획을 대조한다. 당일 공개가 부족하면 날짜를 명시한 관련 배경 자료를 포함한다. 같은 자료의 재전재, 단일 정책의 인위적인 분할, 제목만 바꾼 중복을 제거한다.
+3. 담당자 출력은 `brief/trends/YYYY-MM-DD/<profileId>.json` 한 건이다. 형식은 `{schemaVersion:1,date,profileId,slug,name,trends:[{title,fact,implication,sourceTitle,url,date,updatedAt}]}`이다. fact는 확인한 변화, implication은 해당 인물의 판단 또는 행동, 항목의 date는 원문 발행·실질 갱신일, updatedAt은 KeepExpert에 실제 추가 또는 실질 갱신한 KST 날짜(YYYY-MM-DD)다. 유지 항목의 updatedAt은 그대로 보존하며 첫 목록(2026-12-07)의 기존 항목은 확인 가능한 최초 공개일인 2026-12-07을 사용한다. 확인되지 않는 날짜를 당일 날짜로 대체하지 않는다. 10개 모두 검증된 HTTPS 원문에 직접 연결한다. 전담자는 개인 원고와 두 문장 요약도 함께 편집장에게 반환한다.
+4. 편집장은 갱신된 개인 원고만 교체한 latest.json 및 동일한 날짜 아카이브와 변경 개인의 동향 파일만 한 PR에 담는다. 신규 스냅샷에는 변경된 프로필 목록 updatedProfiles를 기록한다. 날짜·신원·10건·updatedAt 내림차순·유지 날짜 보존·출처·중복과 브라우저 QA 통과 후 발행한다. 검증 실패 또는 신규 동향이 없는 개인은 이전 issueDate를 유지한다. 전체가 미변경이면 콘텐츠 커밋 없이 종료한다.
+5. 홈페이지는 ‘이름님을 위한 Daily Brief’와 두 문장 요약을 먼저 표시한다. 접힌 목록에서 제목을 누르면 동일 인물·동일 날짜 상세판의 그 번호로 이동한다. 상세판에서는 10건의 사실, 프로필에 주는 의미, 출처 날짜와 각 뉴스의 KeepExpert 업데이트 날짜를 별도로 읽는다. 이전 날짜의 목록은 해당 날짜의 파일에서 조회한다.
 
 ## Harry (BS) KANG 다국어
 기본 영문 원고를 유지한다. 한·중문은 동일 영문 원고의 번역으로 별도 편집한다. latest/archive의 Harry 항목에는 translations.ko 및 translations.zh 각각 {role,anchor,headline,summary:{signal,action},sections:[{title,body}×6]}를 둔다. 해당 인물 trends 파일에는 translations.ko 및 translations.zh 각각 10개 {title,fact,implication,sourceTitle} 배열을 원래 동향과 같은 순서로 둔다. URL과 날짜는 영문 원본을 공유한다. 이름은 Harry (BS) KANG, profileId는 harry-kang, slug는 harry로 고정한다. 과거 미번역 원고는 영문임을 명시하고 표시한다.
