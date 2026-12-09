@@ -69,5 +69,12 @@ fs.mkdirSync(out,{recursive:true});
   const m=await page.locator('#site-nav').evaluate(e=>({h:e.getBoundingClientRect().height,links:[...e.querySelectorAll('a')].map(a=>{const b=a.getBoundingClientRect();return [b.width,b.height]})}));
   assert(m.h<=216+2);assert(m.links.every(([w,h])=>w>=43&&h>=43));await page.keyboard.press('Escape');assert.equal(await page.locator('.menu-toggle').getAttribute('aria-expanded'),'false');
  }
- assert.deepEqual(errors,[]);await browser.close();fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({accountViews:60,sections:300,profiles:3,layout,offline:'passed',csv:'passed',fullscreen:'passed',errors},null,2));console.log('PASS: 60 account/language/profile views, 300 section checks, 4 widths, CSV, fullscreen, offline');
+ // Interactive layer: charts, industry/city filters, Google map, logos and official links.
+ await page.setViewportSize({width:1440,height:1000});await page.goto(base+'/signal/gtm/');await page.locator('#gx-dash .gx-bar-row').first().waitFor();
+ assert.equal(await page.locator('#gx-dash .gx-bar-row').count(),10);await page.click('[data-gx-view="all"]');assert.equal(await page.locator('#gx-dash .gx-bar-row').count(),data.accounts.length);
+ assert.equal(await page.locator('#gx-dash .gx-card').count(),data.accounts.length);assert(await page.locator('#gx-dash iframe[src*="google.com/maps"]').count()===1);
+ await page.locator('#gx-dash [data-gx-city="Shenzhen"]').click();const sz=await page.locator('#gx-dash .gx-card').count();assert(sz>0&&sz<data.accounts.length);assert((await page.locator('#gx-dash iframe').getAttribute('src')).includes('Shenzhen'));
+ await page.locator('#gx-dash [data-gx-clear]').click();await page.locator('#gx-dash [data-gx-ind]').first().click();assert(await page.locator('#gx-dash .gx-card').count()<data.accounts.length);await page.locator('#gx-dash [data-gx-clear]').click();
+ await page.locator('#gx-dash .gx-bar-row').first().click();await page.locator('#company .gx-brand').waitFor();assert(await page.locator('#company .gx-radar svg').count()===1);assert(await page.locator('#s-nodes .gx-cmap iframe').count()===1);
+ assert.deepEqual(errors,[]);await browser.close();fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({accountViews:60,sections:300,profiles:3,layout,offline:'passed',csv:'passed',fullscreen:'passed',errors},null,2));console.log('PASS: 60 account/language/profile views, 300 section checks, 4 widths, CSV, fullscreen, offline, interactive charts/map/logos');
 })().catch(e=>{console.error(e);process.exit(1)});

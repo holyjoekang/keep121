@@ -112,6 +112,8 @@ def bundle(ops, template, data):
     for src, path in [('../assets/signal-ops.js',ops),('model.js',OUT/'model.js'),('app.js',OUT/'app.js')]:
         text=path.read_text(encoding='utf-8').replace('</script','<\\/script')
         html=html.replace(f'<script src="{src}"></script>','<script>'+text+'</script>')
+    # The online-only interactive layer (media.json logos, Google map) is not part of the offline bundle.
+    html=re.sub(r'<link rel="stylesheet" href="gtm-visual\.css[^"]*">|<script src="gtm-visual\.js[^"]*"></script>','',html)
     html=html.replace('<!-- INLINE_DATA -->','<script id="gtm-data" type="application/json">'+json.dumps(data,ensure_ascii=False).replace('<','\\u003c')+'</script>')
     html=html.replace('href="/signal/"','href="https://keep121.co.kr/signal/"')
     html=html.replace('href="../"','href="https://keep121.co.kr/signal/"')
