@@ -23,3 +23,5 @@ jobs:
       - run: node --check signal/gtm/model.js
       - run: node --check signal/gtm/app.js
       - run: python3 scripts/gtm/build.py && git diff --exit-code -- signal/gtm/data.json signal/gtm/china-top10-brief.html
+      - run: node --check signal/gtm/vietnam/vn.js
+      - run: python3 scripts/gtm/build_vietnam.py && git diff --exit-code -- signal/gtm/vietnam/data.json signal/gtm-modules.json
