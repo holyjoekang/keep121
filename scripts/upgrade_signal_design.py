@@ -30,7 +30,7 @@ if 'id="industries"' not in h:
 if 'id="news"' not in h:
     h = h.replace('<section id="workspace" class="section">', NEWS + '<section id="workspace" class="section">', 1)
 # radar eyebrow for consistent numbering
-if '03 / OPPORTUNITY RADAR' not in h:
+if 'OPPORTUNITY RADAR' not in h:
     h = h.replace('<section id="dashboard" class="section"><div class="wrap"><h2>', '<section id="dashboard" class="section"><div class="wrap"><span class="kicker light">03 / OPPORTUNITY RADAR</span><h2>', 1)
 if 'href="#news"' not in h:
     h = h.replace('<a href="#dashboard">기회 레이더</a>', '<a href="#dashboard">기회 레이더</a><a href="#news">관련 뉴스</a>', 1)

@@ -12,7 +12,7 @@
   const $ = id => document.getElementById(id);
   const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const safe = v => { if (!v) return ''; try { const u = new URL(v, location.href); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch (e) { return ''; } };
-  let M = { photos: {}, companies: {} }, feed = [], ind = '', current = '', newsAll = 6, ready = false, radarLimit = 12;
+  let M = { photos: {}, companies: {} }, feed = [], ind = '', current = '', newsAll = 6, ready = false, radarLimit = 12, META = {}, CASES = [];
   const TOP = 5, PAGE = 12, FULL = 'radar-all', TABS = ['', '한국', '중국', '일본', '동남아', '아시아'];
   const co = id => M.companies[id] || null;
   const sig = id => feed.find(s => s.id === id);
@@ -47,10 +47,37 @@
     }
     const v = document.querySelector('.hero-visual');
     if (!v || !feed.length) return;
-    const latest = [...feed].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 4);
+    const latest = [...feed].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
     let box = v.querySelector('.sx-live');
-    if (!box) { v.insertAdjacentHTML('afterbegin', '<div class="sx-live"></div>'); box = v.querySelector('.sx-live'); v.classList.add('sx-has-live'); }
+    if (!box) { v.insertAdjacentHTML('beforeend', '<div class="sx-live"></div>'); box = v.querySelector('.sx-live'); v.classList.add('sx-has-live'); }
     box.innerHTML = '<h3>LATEST SIGNALS</h3><ul>' + latest.map(s => `<li><button type="button" data-sx-open="${esc(s.id)}">${logo(mainOrg(s.id))}<div><b>${esc(short(s.company))}</b><span>${esc(window.KeepSignalOps?KeepSignalOps.dateLabel(s):s.date)} · ${esc(s.title)}</span></div></button></li>`).join('') + '</ul>';
+  }
+
+  function stats() {
+    const box = $('sxStats');
+    if (!box || !feed.length) return;
+    const hours = (META.schedule && META.schedule.hours) || [0, 12];
+    box.innerHTML = `<div><b>${feed.length}</b><span>지금 검증된 공개 기회</span></div><div><b>${hours.length}회</b><span>하루 조사 (${hours.map(x => String(x).padStart(2, '0') + '시').join('·')} KST)</span></div><div><b>Top 10</b><span>중국 GTM 우선 계정</span></div><p>자료 기준 ${esc(META.updatedAt || '')} · 점수는 구매 확률이 아닌 조사 우선순위입니다.</p>`;
+  }
+
+  /* real cases */
+  function cases() {
+    const host = $('sxCases');
+    if (!host || !feed.length) return;
+    const used = new Set(), picked = [];
+    (CASES || []).forEach(c => { const s = sig(c.id); if (s && !used.has(s.id)) { used.add(s.id); picked.push({ s, label: c.label }); } });
+    for (const s of feed) { if (picked.length >= 3) break; const o = mainOrg(s.id); if (!used.has(s.id) && o && o.logo && s.opportunity) { used.add(s.id); picked.push({ s, label: s.region }); } }
+    host.innerHTML = picked.slice(0, 3).map(({ s, label }) => {
+      const c = co(s.id) || {}, o = mainOrg(s.id), op = s.opportunity || {}, k = IND[c.industry] ? c.industry : '';
+      const hp = o && safe(o.homepage), nw = (c.news || [])[0];
+      return `<article class="sx-case"><div class="sx-case-media" style="${k ? bg(k) : ''}">${logo(o)}<span class="sx-ind-label">${esc(label)}</span></div><div class="sx-case-body">`
+        + `<h3>${esc(short(s.company))}</h3><ol class="sx-case-flow">`
+        + `<li><b>신호</b><span>${esc(s.title)} <small>${esc(window.KeepSignalOps ? KeepSignalOps.dateLabel(s) : s.date)} · <a href="${esc(safe(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.source)} 원문 ↗</a></small></span></li>`
+        + (op.needHypothesis ? `<li><b>판단</b><span>${esc(op.needHypothesis)}</span></li>` : '')
+        + (op.proposal ? `<li><b>제안</b><span>${esc(op.proposal)}</span></li>` : '')
+        + (op.firstQuestion ? `<li><b>첫 질문</b><span>${esc(op.firstQuestion)}</span></li>` : '')
+        + `</ol><div class="sx-case-actions"><button type="button" class="primary" data-sx-open="${esc(s.id)}">브리프 전체 보기</button>${hp ? `<a href="${esc(hp)}" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>` : ''}${nw && safe(nw.url) ? `<a href="${esc(safe(nw.url))}" target="_blank" rel="noopener noreferrer">관련 뉴스 ↗</a>` : ''}</div></div></article>`;
+    }).join('') + `<p class="sx-cases-more"><a class="sx-full-link" href="#radar-all">검증 기회 ${feed.length}건 전체 보기 →</a></p>`;
   }
 
   /* industry tiles */
@@ -119,12 +146,19 @@
     if (note && ind) note.innerHTML = `<span><b>${esc(IND[ind][0])}</b> 산업 신호 ${cards.length - hidden}건 표시 중</span><button type="button" data-sx-ind="">전체 보기</button>`;
   }
 
-  const isFull = () => location.hash === '#' + FULL;
+  /* hash sub-pages: main story vs tool views */
+  const VIEWS = { 'radar-all': ['industries', 'dashboard', 'news'], 'my-workspace': ['workspace'] };
+  const LEGACY = { dashboard: 'radar-all', news: 'radar-all', industries: 'radar-all', workspace: 'my-workspace' };
+  const hashId = () => decodeURIComponent(location.hash.slice(1));
+  const viewOf = () => VIEWS[hashId()] ? hashId() : (LEGACY[hashId()] || '');
+  const isFull = () => viewOf() === FULL;
   function applyMode(scroll) {
-    const full = isFull(), root = document.documentElement, was = root.classList.contains('sx-radar-full');
+    const view = viewOf(), full = view === FULL, root = document.documentElement, was = root.classList.contains('sx-radar-full'), wasView = root.dataset.sxView || '';
     root.classList.toggle('sx-radar-full', full);
+    if (view) root.dataset.sxView = view; else delete root.dataset.sxView;
+    document.querySelectorAll('main>section').forEach(sec => sec.classList.toggle('sx-in-view', !!view && VIEWS[view].includes(sec.id)));
     const h = $('sxRadarTitle');
-    if (h) h.textContent = full ? '전체 영업기회' : 'Top 5 영업기회';
+    if (h) h.textContent = '전체 영업기회';
     if (was && !full) {
       ind = ''; radarLimit = PAGE;
       ['search', 'regionFilter', 'typeFilter'].forEach(id => { const el = $(id); if (el) el.value = ''; });
@@ -132,7 +166,11 @@
       industries();
     }
     decorateCards();
-    if (scroll && (full || was)) { const tgt = !full && location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null; const d = tgt || $('dashboard'); if (full) scrollTo({ top: 0, behavior: 'instant' }); else if (d) d.scrollIntoView({ block: 'start', behavior: 'instant' }); }
+    if (!scroll && !view) return;
+    const tgt = hashId() && !VIEWS[hashId()] ? document.getElementById(hashId()) : null;
+    if (view && !tgt) scrollTo({ top: 0, behavior: 'instant' });
+    else if (tgt) tgt.scrollIntoView({ block: 'start', behavior: 'instant' });
+    else if (wasView) { const d = $('how'); if (d) scrollTo({ top: 0, behavior: 'instant' }); }
   }
   window.addEventListener('hashchange', () => applyMode(true));
 
@@ -203,7 +241,7 @@
       f.insertAdjacentHTML('beforeend', `<p class="sx-credits">사진: Unsplash 라이선스 — ${users.map(p => `<a href="https://unsplash.com/@${esc(p.user)}?utm_source=keepsignal&utm_medium=referral" target="_blank" rel="noopener">@${esc(p.user)}</a>`).join(', ')}. 기업 로고와 상표는 각 회사의 자산이며 기업 식별 목적으로만 표시합니다.</p>`);
   }
 
-  function all() { hero(); industries(); decorateSim(); decorateCards(); news(); bands(); }
+  function all() { hero(); stats(); cases(); industries(); decorateSim(); decorateCards(); news(); bands(); }
 
   document.addEventListener('click', e => {
     const t = e.target.closest('[data-view],[data-preview],[data-sx-open],[data-sx-ind],[data-sx-more],[data-sx-tab],[data-sx-radar-more],[data-sx-radar-less]');
@@ -230,8 +268,10 @@
 
   Promise.all([
     fetch('media.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
-    fetch('signals.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
-  ]).then(([m, s]) => {
+    fetch('signals.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+    fetch('cases.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+  ]).then(([m, s, cs]) => {
+    META = s || {}; CASES = (cs && cs.cases) || [];
     M = { photos: (m && m.photos) || {}, companies: (m && m.companies) || {} };
     feed = Array.isArray(s && s.signals) ? s.signals.filter(x=>!window.KeepSignalOps||KeepSignalOps.active(x,new Date().toISOString())) : [];
     feed.forEach(x=>{if(!M.companies[x.id])M.companies[x.id]={industry:x.industry||'consulting',orgs:[{name:x.company}],news:[]};});
