@@ -5,7 +5,7 @@
   "pricing": "국가당 추가 요금 · 범위 협의",
   "countries": [
     {"code": "CN", "name": "중국", "status": "done", "map": "China", "zoom": 3, "keywords": [], "regions": ["중국"], "summary": "공개 기회 33건 → 우선 조사 Top 10. 근거 원장과 접촉 순서까지 완료", "link": "gtm/"},
-    {"code": "VN", "name": "베트남", "status": "next", "priority": 1, "map": "Vietnam", "zoom": 5, "keywords": ["베트남", "Vietnam", "VSIP", "하노이", "호치민"], "summary": "한국 제조·전자 공급망 이전이 가장 활발한 시장"},
+    {"code": "VN", "name": "베트남", "status": "done", "map": "Vietnam", "zoom": 5, "keywords": ["베트남", "Vietnam", "VSIP", "하노이", "호치민"], "summary": "공개 기회 13건 → 우선 조사 Top 10. 반도체·식품·항만·산단 근거 원장 완료", "link": "gtm/vietnam/"},
     {"code": "JP", "name": "일본", "status": "next", "priority": 2, "map": "Japan", "zoom": 4, "keywords": [], "regions": ["일본"], "summary": "피드에 공개 신호가 꾸준히 쌓이는 고가치 B2B 시장"},
     {"code": "SG", "name": "싱가포르·말레이시아", "status": "plan", "priority": 3, "map": "Singapore", "zoom": 6, "keywords": ["Singapore", "싱가포르", "Malaysia", "말레이시아"], "summary": "동남아 물류·데이터센터 거점 신호가 많은 권역"},
     {"code": "IN", "name": "인도", "status": "plan", "priority": 4, "map": "India", "zoom": 4, "keywords": ["India", "인도 ", "뭄바이", "첸나이"], "summary": "대형 제조 투자 시장. 공개 소스 수집 확장부터 시작"},
