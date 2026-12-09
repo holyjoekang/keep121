@@ -2,7 +2,7 @@
    1) #sx3dMap      structure map: opportunity targets (left) → KeepSignal engine (middle) → our customers (right)
    2) #sx3dExplore  opportunity explorer by customer type: time / country / industry layouts
    Data: signals.json (ranks[profile].score per signal). Falls back to a static note without WebGL. */
-import * as THREE from '../../home/assets/vendor/three.module.min.js';
+let THREE = null; // loaded on demand so a failed load or missing WebGL2 falls back to 2D
 
 const $ = id => document.getElementById(id);
 const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -30,8 +30,13 @@ const regOf = s => REG[s.region] ? s.region : '기타';
 const short = n => String(n || '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
 const open = (id, el) => { if (window.keepSignalOpen) window.keepSignalOpen(id, el); };
 
-function webgl() {
-  try { const c = document.createElement('canvas'); return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl'))); } catch (e) { return false; }
+function webgl2() { // three.js r17x needs WebGL 2; release the probe context right away
+  try {
+    const c = document.createElement('canvas'), gl = window.WebGL2RenderingContext && c.getContext('webgl2');
+    if (!gl) return false;
+    const x = gl.getExtension('WEBGL_lose_context'); if (x) x.loseContext();
+    return true;
+  } catch (e) { return false; }
 }
 
 /* shared stage: renderer + resize + visibility-driven loop + HTML label overlay */
@@ -40,7 +45,8 @@ function stage(host, { fov = 40, bg = null } = {}) {
   canvas.className = 'sx3d-canvas'; canvas.setAttribute('aria-hidden', 'true');
   const labels = document.createElement('div'); labels.className = 'sx3d-labels'; labels.setAttribute('aria-hidden', 'true');
   host.append(canvas, labels);
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: !bg });
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: !bg, powerPreference: 'low-power' });
+  canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); S.visible = false; S.lost && S.lost(); });
   renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
   const scene = new THREE.Scene(); if (bg) scene.background = new THREE.Color(bg);
   const camera = new THREE.PerspectiveCamera(fov, 1, 0.1, 200);
@@ -63,11 +69,13 @@ function stage(host, { fov = 40, bg = null } = {}) {
   S.render = () => { renderer.render(scene, camera); S.place(); };
   let last = 0;
   const loop = now => {
-    if (!S.visible) { S.running = false; return; }
-    const dt = Math.min(0.05, (now - last) / 1000 || 0.016); last = now;
-    S.tick && S.tick(dt, now / 1000); S.render();
+    if (!S.visible || document.hidden) { S.running = false; return; }
     requestAnimationFrame(loop);
+    if (now - last < 31) return; // ~30 fps is plenty for these scenes and keeps PCs cool
+    const dt = Math.min(0.05, (now - last) / 1000 || 0.033); last = now;
+    try { S.tick && S.tick(dt, now / 1000); S.render(); } catch (e) { S.visible = false; S.lost && S.lost(e); }
   };
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && S.visible) S.start(); });
   S.start = () => { if (S.running || REDUCED) { S.render(); return; } S.running = true; last = performance.now(); requestAnimationFrame(loop); };
   new ResizeObserver(resize).observe(host);
   new IntersectionObserver(es => { S.visible = es[0].isIntersecting; if (S.visible) S.start(); }, { rootMargin: '80px' }).observe(host);
@@ -97,8 +105,8 @@ function rotator(S, group, { yaw = 0, pitch = 0.25, minP = -0.2, maxP = 0.9, aut
 }
 
 /* ================= 1) structure map ================= */
-function structureMap(host) {
-  const S = stage(host, { fov: 38 });
+function structureMap(host, onFail) {
+  const S = stage(host, { fov: 38 }); S.lost = onFail;
   const { scene, camera } = S;
   scene.add(new THREE.AmbientLight(0xffffff, 0.75));
   const key = new THREE.DirectionalLight(0xffffff, 1.1); key.position.set(4, 6, 8); scene.add(key);
@@ -254,8 +262,8 @@ function structureMap(host) {
 }
 
 /* ================= 2) opportunity explorer ================= */
-function explorer(host, panel) {
-  const S = stage(host, { fov: 42 });
+function explorer(host, panel, onFail) {
+  const S = stage(host, { fov: 42 }); S.lost = onFail;
   const { scene, camera } = S;
   scene.add(new THREE.AmbientLight(0xffffff, 0.8));
   const dl = new THREE.DirectionalLight(0xffffff, 1.0); dl.position.set(5, 9, 7); scene.add(dl);
@@ -430,6 +438,30 @@ function explorer(host, panel) {
 }
 
 /* ================= boot ================= */
+/* 2D fallbacks (no WebGL 2, failed load, lost context) */
+function flatMap(host) {
+  host.classList.add('flat'); host.innerHTML = '';
+  const counts = {}; feed.forEach(s => { counts[s.industry] = (counts[s.industry] || 0) + 1; });
+  const inds = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 8);
+  host.innerHTML = `<div class="sx3d-flat"><ul>${inds.map(([k, n]) => `<li>${esc(IND[k] || k)} <b>${n}</b></li>`).join('')}</ul>`
+    + `<ol class="mid">${['수집', '평가', '제안', '실행'].map((x, i) => `<li><b>${i + 1}</b> ${x}</li>`).join('')}<li class="core">KeepSignal</li></ol>`
+    + `<ul class="r">${TYPES.map(t => `<li>${esc(t[1])}<small>${esc(t[2])}</small></li>`).join('')}</ul></div>`;
+  const info = host.parentElement.querySelector('.sx3d-info'); if (info) info.hidden = true;
+}
+function flatExplorer(host, box) {
+  host.classList.add('flat');
+  const draw = () => {
+    const top = [...feed].sort((a, b) => score(b) - score(a)).slice(0, 10), label = (TYPES.find(t => t[0] === profile) || [])[1] || '';
+    host.innerHTML = `<div class="sx3d-bars"><h4>${esc(label)} 기준 적합도 Top 10</h4>${top.map(s => `<button type="button" data-sx-open="${esc(s.id)}"><span>${esc(short(s.company))}<small>${esc(s.region)} · ${esc(IND[s.industry] || s.industry)} · ${esc(s.date)}</small></span><i style="width:${score(s)}%;background:${REG[regOf(s)].c}"></i><b>${score(s)}</b></button>`).join('')}</div>`;
+    box.querySelectorAll('[data-sx3d-type]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.sx3dType === profile)));
+    const t5 = box.querySelector('.sx3d-top'); if (t5) t5.innerHTML = '';
+  };
+  box.querySelectorAll('[data-sx3d-mode],[data-sx3d-min],[data-sx3d-zoom]').forEach(b => { b.closest('.sx3d-group').hidden = true; });
+  box.addEventListener('click', e => { const t = e.target.closest('[data-sx3d-type]'); if (t) { profile = t.dataset.sx3dType; draw(); } });
+  draw();
+  return { setProfile: p => { if (TYPES.some(t => t[0] === p)) { profile = p; draw(); } } };
+}
+
 async function boot() {
   const mapHost = $('sx3dMap'), expHost = $('sx3dExplore');
   if (!mapHost && !expHost) return;
@@ -440,22 +472,25 @@ async function boot() {
   if (!feed.length) return;
   const pressed = document.querySelector('.preset-row button[aria-pressed="true"]');
   if (pressed && TYPES.some(t => t[0] === pressed.dataset.preset)) profile = pressed.dataset.preset;
-  if (!webgl()) {
-    document.documentElement.classList.add('sx3d-off');
-    const top = expHost && expHost.closest('.sx3d-explorer').querySelector('.sx3d-top');
-    if (top) top.innerHTML = '<h4>적합도 Top 5</h4><ol>' + [...feed].sort((a, b) => score(b) - score(a)).slice(0, 5).map(s => `<li><button type="button" data-sx-open="${esc(s.id)}"><i style="background:${REG[regOf(s)].c}"></i><span>${esc(short(s.company))}<small>${esc(s.region)} · ${esc(s.date)}</small></span><b>${score(s)}</b></button></li>`).join('') + '</ol>';
-    return;
-  }
-  document.documentElement.classList.add('sx3d-on');
-  let ex = null;
-  if (mapHost) structureMap(mapHost);
-  if (expHost) {
-    const box = expHost.closest('.sx3d-explorer');
+  const box = expHost && expHost.closest('.sx3d-explorer');
+  if (box) {
     box.querySelector('.sx3d-controls').innerHTML = `<div class="sx3d-group" role="group" aria-label="고객 유형"><span>고객 유형</span>${TYPES.map(([k, l]) => `<button type="button" data-sx3d-type="${k}" aria-pressed="${k === profile}">${esc(l)}</button>`).join('')}</div>`
       + `<div class="sx3d-group" role="group" aria-label="보기"><span>보기</span><button type="button" data-sx3d-mode="time" aria-pressed="true">시간</button><button type="button" data-sx3d-mode="globe" aria-pressed="false">국가</button><button type="button" data-sx3d-mode="industry" aria-pressed="false">업종</button></div>`
       + `<div class="sx3d-group" role="group" aria-label="점수 필터"><span>점수</span><button type="button" data-sx3d-min="0" aria-pressed="true">전체</button><button type="button" data-sx3d-min="50" aria-pressed="false">50+</button><button type="button" data-sx3d-min="70" aria-pressed="false">70+</button><button type="button" data-sx3d-zoom="0.85" aria-label="확대">＋</button><button type="button" data-sx3d-zoom="1.18" aria-label="축소">－</button></div>`;
     box.querySelector('.sx3d-legend').innerHTML = REG_ORDER.filter(r => feed.some(s => regOf(s) === r)).map(r => `<span><i style="background:${REG[r].c}"></i>${r}</span>`).join('') + '<span>● 클수록·높을수록 적합</span>';
-    ex = explorer(expHost, box);
+  }
+  let ok = webgl2() && !/[?&]flat3d\b/.test(location.search);
+  if (ok) { try { THREE = await import('../../home/assets/vendor/three.module.min.js'); } catch (e) { ok = false; } }
+  document.documentElement.classList.add(ok ? 'sx3d-on' : 'sx3d-off');
+  let ex = null;
+  const fail = (host, fn) => e => { if (e) console.warn('KeepSignal 3D fallback:', e && e.message || e); host.querySelectorAll('canvas,.sx3d-labels,.sx3d-tip').forEach(n => n.remove()); return fn(); };
+  if (mapHost) {
+    const fb = fail(mapHost, () => flatMap(mapHost));
+    if (!ok) fb(); else { try { structureMap(mapHost, fb); } catch (e) { fb(e); } }
+  }
+  if (expHost) {
+    const fb = fail(expHost, () => (ex = flatExplorer(expHost, box)));
+    if (!ok) fb(); else { try { ex = explorer(expHost, box, fb); } catch (e) { fb(e); } }
   }
   document.addEventListener('click', e => {
     const p = e.target.closest('[data-preset]'); if (p && ex) ex.setProfile(p.dataset.preset);

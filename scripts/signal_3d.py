@@ -10,7 +10,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 P = ROOT / 'signal' / 'index.html'
 CSSP = ROOT / 'signal' / 'assets' / 'signal-look.css'
-VER = '20261209-3d'
+VER = '20261209-3d2'
 h = P.read_text(encoding='utf-8')
 
 MAP = ('<div class="sx3d-map-wrap"><div class="sx3d-cols" aria-hidden="true"><span>사업기회 타깃 기업<small>공개 발표가 난 회사 · 산업별</small></span>'
@@ -100,8 +100,21 @@ css += '\n' + MARK + '\n' + r'''.sx3d-map-wrap{position:relative;margin:6px 0 22
 .sx3d-legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;color:var(--sx-muted);border-top:1px solid var(--sx-line);margin-top:12px;padding-top:10px}
 .sx3d-tip{position:absolute;left:0;top:0;width:240px;background:#141a2ef2;color:#fff;border-radius:12px;padding:10px 12px;font-size:12.5px;pointer-events:none;z-index:2;box-shadow:0 10px 30px rgba(0,0,0,.2)}
 .sx3d-tip b{display:block;font-size:14px}.sx3d-tip span{display:block;color:#d7def0;margin:2px 0}.sx3d-tip small{display:block;color:#aab4d4}.sx3d-tip em{display:block;font-style:normal;color:var(--sx-dawn);font-weight:700;margin-top:4px}
-html.sx3d-off .sx3d-map,html.sx3d-off .sx3d-exp,html.sx3d-off .sx3d-info{display:none}
-html.sx3d-off .sx3d-body{grid-template-columns:1fr}
+.sx3d-stage.flat{height:auto;background:none;border:0}
+.sx3d-flat{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;padding:18px 20px}
+.sx3d-flat ul,.sx3d-flat ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.sx3d-flat li{background:#fff;border:1px solid var(--sx-line);border-radius:10px;padding:7px 12px;font-weight:700;font-size:14px}
+.sx3d-flat li b{color:var(--sx-sky);margin-left:4px}.sx3d-flat li small{display:block;font-weight:500;color:var(--sx-muted);font-size:12px}
+.sx3d-flat .mid li{background:var(--sx-indigo);color:#fff;border:0;text-align:center}.sx3d-flat .mid li b{color:var(--sx-dawn)}
+.sx3d-flat .mid .core{background:#fff;color:var(--sx-indigo);border:2px solid var(--sx-indigo)}
+.sx3d-flat ul.r li{text-align:right}
+.sx3d-bars{background:#fff;border:1px solid var(--sx-line);border-radius:var(--sx-r);padding:16px;display:grid;gap:4px}
+.sx3d-bars h4{margin:0 0 6px}
+.sx3d-bars button{all:unset;cursor:pointer;display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) 34px;gap:10px;align-items:center;padding:6px;border-radius:8px}
+.sx3d-bars button:hover,.sx3d-bars button:focus-visible{background:var(--sx-soft)}
+.sx3d-bars span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}.sx3d-bars small{display:block;font-weight:500;color:var(--sx-muted);font-size:12px}
+.sx3d-bars i{display:block;height:12px;border-radius:6px}.sx3d-bars b{text-align:right;color:var(--sx-indigo)}
+@media(max-width:640px){.sx3d-flat{grid-template-columns:1fr}.sx3d-flat ul.r li{text-align:left}.sx3d-bars button{grid-template-columns:minmax(0,1fr) 60px 30px}}
 @media(max-width:1020px){.sx3d-body{grid-template-columns:1fr}.sx3d-chips{max-width:none}.sx3d-info{position:static;width:auto;margin:0 16px 12px}}
 @media(max-width:640px){.sx3d-map{height:560px}.sx3d-exp{height:420px}.sx3d-cols{grid-template-columns:1fr;gap:2px;text-align:left!important;padding:12px 14px 0;font-size:13px}.sx3d-cols span{text-align:left!important}.sx3d-cols small{display:inline;margin-left:6px}.sx3d-tag{font-size:11px}.sx3d-tag small{font-size:10px}.sx3d-tag.step{display:none}.sx3d-tag.left,.sx3d-tag.right{opacity:0!important}.sx3d-tag.left.on,.sx3d-tag.right.on{opacity:1!important;background:#fff;padding:2px 6px;border-radius:6px;box-shadow:var(--sx-shadow);z-index:2}.sx3d-tag.axis{font-size:10.5px}.sx3d-group button{min-height:34px;padding:3px 10px;font-size:12.5px}}
 '''
