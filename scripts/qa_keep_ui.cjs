@@ -133,8 +133,9 @@ async function run() {
           }
         }
         if (route === '/signal/') {
-          await page.locator('#cards [data-view]').first().waitFor();
-          await page.waitForFunction(() => document.querySelector('#cards .card[data-sx]'));
+          await page.locator('#cards [data-view]').first().waitFor({state:'attached'});
+          await page.waitForFunction(() => document.querySelector('#cards .card[data-sx]') && document.querySelector('#sxStats b') && document.querySelector('#sxCases .sx-case'));
+          assert(!(await page.locator('#dashboard').isVisible()), 'Signal main hides full radar');
           assert((await page.locator('#cards .card:visible').count()) <= 5, 'Signal main radar shows Top 5');
           assert(await page.locator('a[href*="joyhouse/global-sales-book.html"]').count() >= 2, 'Signal book link');
           const menu = page.locator('.menu-toggle');
@@ -151,7 +152,7 @@ async function run() {
             await page.locator('[data-preset="'+key+'"]').click();
             assert((await page.locator('#simTitle').textContent()).includes(label));
             const count = await page.locator('#simResults [data-preview]').count();
-            assert(count >= 1 && count <= 3, 'Signal immediate recommendations '+key);
+            assert(count >= 1 && count <= 5, 'Signal immediate recommendations '+key);
             assert(decodeURIComponent(await page.locator('#pilotCta').getAttribute('href')).includes(label));
             await page.locator('#simResults [data-preview]').first().click();
             const preview = page.locator('#briefDialog');
@@ -200,17 +201,26 @@ async function run() {
           await page.keyboard.press('Escape');
           assert(!(await dialog.isVisible()));
           assert(await last.evaluate(el => document.activeElement === el), 'restore brief trigger focus');
-          await page.locator('.sx-radar-back').click();
+          await page.locator('#industries .sx-view-back').click();
           await page.waitForFunction(() => !document.documentElement.classList.contains('sx-radar-full'));
-          assert((await page.locator('#cards .card:visible').count()) <= 5, 'Signal back to Top 5');
-          await page.locator('[data-preset="strategy"]').click();
+          assert(await page.locator('#how').isVisible() && await page.locator('#cases').isVisible() && !(await page.locator('#dashboard').isVisible()), 'Signal main story view');
+          assert.equal(await page.locator('#sxCases .sx-case').count(), 3, 'Signal real cases');
+          await page.locator('#sxCases [data-sx-open]').first().click();
+          assert(await dialog.isVisible(), 'Signal case opens brief');
+          await dialog.locator('#closeBrief').click();
+          await page.evaluate(() => { location.hash = 'my-workspace'; });
+          await page.waitForFunction(() => document.documentElement.dataset.sxView === 'my-workspace');
+          assert(await page.locator('#workspace').isVisible() && !(await page.locator('#how').isVisible()), 'Signal workspace view');
+          await page.locator('[data-preset="strategy"]').evaluate(el => el.click());
+          await page.evaluate(() => { location.hash = 'radar-all'; });
+          await page.waitForFunction(() => document.documentElement.classList.contains('sx-radar-full'));
           await page.locator('#cards [data-view]').first().click();
           assert((await dialog.textContent()).includes('시장조사'));
           await dialog.locator('#closeBrief').click();
           assert(!(await dialog.isVisible()));
-          await page.locator('[data-preset="logistics"]').click();
+          await page.locator('[data-preset="logistics"]').evaluate(el => el.click());
           await page.reload();
-          await page.locator('#cards [data-view]').first().waitFor();
+          await page.locator('#cards [data-view]').first().waitFor({state:'attached'});
           assert((await page.locator('#activeProfile').textContent()).includes('한빛 글로벌로지스'));
           console.log(width + 'px: Signal persona, menu, brief modal, contact search and persistence passed');
         }

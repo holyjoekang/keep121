@@ -1,0 +1,8 @@
+{
+ "note": "메인 '실제 사례'에 보여 줄 공개 신호 ID. 고객 계약 사례가 아니라 실제 공개 발표에 대한 KeepSignal의 판단·제안 예시다. ID가 피드에서 빠지면 자동으로 다른 검증 신호로 대체된다.",
+ "cases": [
+  {"id": "cj-aam-20261203", "label": "한국 · 물류"},
+  {"id": "boe-shenyang-terminal-base-20261206", "label": "중국 · 전자 제조"},
+  {"id": "vsip-vietnam-network-expansion-20261204", "label": "동남아 · 산업단지"}
+ ]
+}
