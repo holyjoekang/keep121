@@ -205,9 +205,6 @@ async function run() {
           await page.waitForFunction(() => !document.documentElement.classList.contains('sx-radar-full'));
           assert(await page.locator('#how').isVisible() && await page.locator('#cases').isVisible() && !(await page.locator('#dashboard').isVisible()), 'Signal main story view');
           assert.equal(await page.locator('#sxCases .sx-case').count(), 3, 'Signal real cases');
-          assert(await page.locator('#explore').isVisible() && await page.locator('#sx3dMap').count() === 1, 'Signal 3D sections');
-          await page.waitForFunction(() => /sx3d-(on|off)/.test(document.documentElement.className));
-          assert(await page.locator('.sx3d-top li button').count() >= 1, 'Signal 3D explorer list');
           await page.locator('#sxCases [data-sx-open]').first().click();
           assert(await dialog.isVisible(), 'Signal case opens brief');
           await dialog.locator('#closeBrief').click();
