@@ -1,0 +1,7055 @@
+{
+  "runId": "2026-12-10-0000-kst",
+  "generatedAt": "2026-12-10T04:50:56.873951+09:00",
+  "inputHash": "b718c9887228eed1b52facd239dc5a707efe37edb0a999eb1515451bf1db28e3",
+  "scoringVersion": "2026-12-09.1",
+  "changes": {
+    "new": 4,
+    "updated": 46,
+    "held": 0,
+    "closed": 0
+  },
+  "count": 111,
+  "validation": "passed",
+  "deployment": "pending",
+  "rankings": {
+    "logistics": {
+      "toshiba-wingarc-delivery-slip-poc-20261204": {
+        "rank": 1,
+        "score": 75,
+        "previousRank": 1,
+        "previousScore": 75,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "sats-pallet-dollies-ct2612x103": {
+        "rank": 2,
+        "score": 73,
+        "previousRank": 2,
+        "previousScore": 73,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "schneider-tuas-20260917": {
+        "rank": 3,
+        "score": 68,
+        "previousRank": 3,
+        "previousScore": 68,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "izumi-chouei-logistics-acquisition-20261202": {
+        "rank": 4,
+        "score": 66,
+        "previousRank": 4,
+        "previousScore": 66,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "baycosmetics-kaizuka-20261201": {
+        "rank": 5,
+        "score": 65,
+        "previousRank": 5,
+        "previousScore": 65,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "tp-stm-bisulphite-104000115": {
+        "rank": 6,
+        "score": 64,
+        "previousRank": 6,
+        "previousScore": 64,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "vsip-vietnam-network-expansion-20261204": {
+        "rank": 7,
+        "score": 63,
+        "previousRank": 7,
+        "previousScore": 63,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "bmm-spill-control-0658-na": {
+        "rank": 8,
+        "score": 62,
+        "previousRank": 8,
+        "previousScore": 62,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "hema-changde-fulfillment-20261206": {
+        "rank": 9,
+        "score": 62,
+        "previousRank": 9,
+        "previousScore": 62,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "miyoshi-johor-plant-20261201": {
+        "rank": 10,
+        "score": 58,
+        "previousRank": 10,
+        "previousScore": 58,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "bpa-smart-logistics-20261130": {
+        "rank": 11,
+        "score": 57,
+        "previousRank": 11,
+        "previousScore": 57,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "cj-aam-20261203": {
+        "rank": 12,
+        "score": 57,
+        "previousRank": 12,
+        "previousScore": 57,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "korloy-cheongju-plant2-20261201": {
+        "rank": 13,
+        "score": 56,
+        "previousRank": 13,
+        "previousScore": 56,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "mec-humanoid-cargo-poc-20261202": {
+        "rank": 14,
+        "score": 55,
+        "previousRank": 14,
+        "previousScore": 55,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "payco-welfare-seller-intake": {
+        "rank": 15,
+        "score": 51,
+        "previousRank": 15,
+        "previousScore": 51,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "posco-sourcing-supplier-registration": {
+        "rank": 16,
+        "score": 51,
+        "previousRank": 16,
+        "previousScore": 51,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "shiseido-shanghai-footprint-20261204": {
+        "rank": 17,
+        "score": 51,
+        "previousRank": 17,
+        "previousScore": 51,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "haier-china-supplier-cooperation": {
+        "rank": 18,
+        "score": 49,
+        "previousRank": 18,
+        "previousScore": 49,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "boe-shenyang-terminal-base-20261206": {
+        "rank": 19,
+        "score": 49,
+        "previousRank": 21,
+        "previousScore": 49,
+        "delta": 2,
+        "change": "up",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hengrong-fuzhou-biodegradable-materials-20261203": {
+        "rank": 20,
+        "score": 49,
+        "previousRank": 19,
+        "previousScore": 49,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sew-suzhou-drive-smart-factory-20261201": {
+        "rank": 21,
+        "score": 49,
+        "previousRank": 20,
+        "previousScore": 49,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenzhen-jlc-digital-headquarters-20261204": {
+        "rank": 22,
+        "score": 49,
+        "previousRank": 22,
+        "previousScore": 49,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "zhuhai-yiyuan-semiconductor-phase2-20261205": {
+        "rank": 23,
+        "score": 49,
+        "previousRank": 23,
+        "previousScore": 49,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "coupang-cls-busan-logistics-20261029": {
+        "rank": 24,
+        "score": 48,
+        "previousRank": 24,
+        "previousScore": 48,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "yanmu-songjiang-atomic-optics-20261209": {
+        "rank": 25,
+        "score": 47,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "byd-china-supplier-recruitment-portal": {
+        "rank": 26,
+        "score": 46,
+        "previousRank": 25,
+        "previousScore": 46,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hongdou-northeast-headquarters-20261206": {
+        "rank": 27,
+        "score": 43,
+        "previousRank": 26,
+        "previousScore": 43,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liandong-tiexi-manufacturing-valley-20261206": {
+        "rank": 28,
+        "score": 43,
+        "previousRank": 27,
+        "previousScore": 43,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "airland-shenzhen-furniture-base-20261204": {
+        "rank": 29,
+        "score": 41,
+        "previousRank": 28,
+        "previousScore": 41,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "heyuan-wuhan-biopharma-smart-plant-20261206": {
+        "rank": 30,
+        "score": 40,
+        "previousRank": 29,
+        "previousScore": 40,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "fibocom-shenzhen-module-base-20261204": {
+        "rank": 31,
+        "score": 39,
+        "previousRank": 30,
+        "previousScore": 39,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "snibe-shenzhen-phase4-20261204": {
+        "rank": 32,
+        "score": 38,
+        "previousRank": 31,
+        "previousScore": 38,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "psa-operator-seats-4019555": {
+        "rank": 33,
+        "score": 70,
+        "previousRank": 32,
+        "previousScore": 70,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hitachi-builmirai-open-innovation-20261208": {
+        "rank": 34,
+        "score": 67,
+        "previousRank": 33,
+        "previousScore": 67,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "dlenc-supplier-intake-2026": {
+        "rank": 35,
+        "score": 67,
+        "previousRank": 34,
+        "previousScore": 67,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hecto-open-innovation-meetup-2026": {
+        "rank": 36,
+        "score": 67,
+        "previousRank": 35,
+        "previousScore": 67,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "incheon-startuppark-mwc-2027": {
+        "rank": 37,
+        "score": 66,
+        "previousRank": 37,
+        "previousScore": 66,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "psa-ev-maintenance-4019546": {
+        "rank": 38,
+        "score": 66,
+        "previousRank": 36,
+        "previousScore": 66,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-development-suppliers-2027": {
+        "rank": 39,
+        "score": 65,
+        "previousRank": 39,
+        "previousScore": 65,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "samsung-welstory-interior-suppliers-2027": {
+        "rank": 40,
+        "score": 65,
+        "previousRank": 38,
+        "previousScore": 65,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "aicluster-ax-valley-rnd-2027-20261135": {
+        "rank": 41,
+        "score": 64,
+        "previousRank": 40,
+        "previousScore": 64,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bkr-facility-suppliers-2027": {
+        "rank": 42,
+        "score": 64,
+        "previousRank": 41,
+        "previousScore": 64,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "passlogy-4login-partners-20261120": {
+        "rank": 43,
+        "score": 64,
+        "previousRank": 42,
+        "previousScore": 64,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-construction-suppliers-2027": {
+        "rank": 44,
+        "score": 64,
+        "previousRank": 43,
+        "previousScore": 64,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "moht-power-platform-rfp-2026-4066": {
+        "rank": 45,
+        "score": 63,
+        "previousRank": 44,
+        "previousScore": 63,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sushitech-challenge-2027": {
+        "rank": 46,
+        "score": 63,
+        "previousRank": 45,
+        "previousScore": 63,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "chabio-kbio-cic-2027": {
+        "rank": 47,
+        "score": 63,
+        "previousRank": 46,
+        "previousScore": 63,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "seoul-tech-trade-on-2026": {
+        "rank": 48,
+        "score": 63,
+        "previousRank": 47,
+        "previousScore": 63,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-smart-lighting-2026-00787": {
+        "rank": 49,
+        "score": 62,
+        "previousRank": 48,
+        "previousScore": 62,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sach-rfid-r13y2026": {
+        "rank": 50,
+        "score": 62,
+        "previousRank": 49,
+        "previousScore": 62,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-fire-simulator-2026-00788": {
+        "rank": 51,
+        "score": 61,
+        "previousRank": 50,
+        "previousScore": 61,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-smoke-control-2026-00808": {
+        "rank": 52,
+        "score": 61,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "mandai-security-wrs-it-t26-11-02179": {
+        "rank": 53,
+        "score": 61,
+        "previousRank": 51,
+        "previousScore": 61,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "camtic-prototype-bm-open-lab-20261204": {
+        "rank": 54,
+        "score": 61,
+        "previousRank": 52,
+        "previousScore": 61,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-humidity-rfq-26-094": {
+        "rank": 55,
+        "score": 60,
+        "previousRank": 53,
+        "previousScore": 60,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-ups-2026-00803": {
+        "rank": 56,
+        "score": 60,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "mandai-glider-wheels-q26-11-02164": {
+        "rank": 57,
+        "score": 59,
+        "previousRank": 54,
+        "previousScore": 59,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ecredible-learning-platform-rfp-20261207": {
+        "rank": 58,
+        "score": 59,
+        "previousRank": 55,
+        "previousScore": 59,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-testing-rfp-26-096": {
+        "rank": 59,
+        "score": 58,
+        "previousRank": 56,
+        "previousScore": 58,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ai-picasso-3dgs-poc-20261124": {
+        "rank": 60,
+        "score": 58,
+        "previousRank": 57,
+        "previousScore": 58,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-dining-chairs-2026-00807": {
+        "rank": 61,
+        "score": 58,
+        "previousRank": 58,
+        "previousScore": 58,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "dnp-kuki-tgv-20261203": {
+        "rank": 62,
+        "score": 58,
+        "previousRank": 59,
+        "previousScore": 58,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tuas-ccp6-esia-40008313r1": {
+        "rank": 63,
+        "score": 58,
+        "previousRank": 61,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "spacedata-ai-native-20261119": {
+        "rank": 64,
+        "score": 58,
+        "previousRank": 60,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hldni-suppliers-2027": {
+        "rank": 65,
+        "score": 58,
+        "previousRank": 62,
+        "previousScore": 58,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "proterial-aircraft-materials-20261202": {
+        "rank": 66,
+        "score": 58,
+        "previousRank": 63,
+        "previousScore": 58,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "panstar-phx-route-20261203": {
+        "rank": 67,
+        "score": 56,
+        "previousRank": 64,
+        "previousScore": 56,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "starmason-hcmc-datacenter-20261203": {
+        "rank": 68,
+        "score": 54,
+        "previousRank": 65,
+        "previousScore": 54,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hanwha-ocean-inhouse-design-partners-20261209": {
+        "rank": 69,
+        "score": 53,
+        "previousRank": 66,
+        "previousScore": 53,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ey-korea-physical-ai-lab-20261201": {
+        "rank": 70,
+        "score": 53,
+        "previousRank": 67,
+        "previousScore": 53,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kakao-lottemart-grocery-20261202": {
+        "rank": 71,
+        "score": 52,
+        "previousRank": 68,
+        "previousScore": 52,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lgchem-sustainable-partnership": {
+        "rank": 72,
+        "score": 50,
+        "previousRank": 69,
+        "previousScore": 50,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "neoaicloud-pohang-phase2-20261201": {
+        "rank": 73,
+        "score": 50,
+        "previousRank": 70,
+        "previousScore": 50,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "toadkk-iwate-factory-20261202": {
+        "rank": 74,
+        "score": 49,
+        "previousRank": 71,
+        "previousScore": 49,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jeju-ongoing-open-innovation": {
+        "rank": 75,
+        "score": 48,
+        "previousRank": 72,
+        "previousScore": 48,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sia-supplier-network": {
+        "rank": 76,
+        "score": 47,
+        "previousRank": 73,
+        "previousScore": 47,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-electronics-supplier-proposals": {
+        "rank": 77,
+        "score": 47,
+        "previousRank": 74,
+        "previousScore": 47,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "petronas-malaysia-vendor-licensing": {
+        "rank": 78,
+        "score": 46,
+        "previousRank": 75,
+        "previousScore": 46,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-cloud-solution-partner": {
+        "rank": 79,
+        "score": 46,
+        "previousRank": 76,
+        "previousScore": 46,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-business-partnership-proposals": {
+        "rank": 80,
+        "score": 45,
+        "previousRank": 82,
+        "previousScore": 45,
+        "delta": 2,
+        "change": "up",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "eml-saemangeum-phase2-20261204": {
+        "rank": 81,
+        "score": 45,
+        "previousRank": 77,
+        "previousScore": 45,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "renesas-partner-program": {
+        "rank": 82,
+        "score": 45,
+        "previousRank": 78,
+        "previousScore": 45,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "iksan-hologram-ai-collaboration-20261204": {
+        "rank": 83,
+        "score": 45,
+        "previousRank": 79,
+        "previousScore": 45,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ipark-hub-supplier-pool": {
+        "rank": 84,
+        "score": 45,
+        "previousRank": 80,
+        "previousScore": 45,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ls-power-solutions-busan-transformer-20261029": {
+        "rank": 85,
+        "score": 45,
+        "previousRank": 81,
+        "previousScore": 45,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "judeding-changzhou-special-cable-phase1-20261209": {
+        "rank": 86,
+        "score": 44,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "keppel-infrastructure-supplier": {
+        "rank": 87,
+        "score": 44,
+        "previousRank": 83,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "vanseok-suppliers-2027": {
+        "rank": 88,
+        "score": 44,
+        "previousRank": 84,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lg-electronics-supplier-registration": {
+        "rank": 89,
+        "score": 42,
+        "previousRank": 85,
+        "previousScore": 42,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "readypost-busan-office-20261029": {
+        "rank": 90,
+        "score": 42,
+        "previousRank": 86,
+        "previousScore": 42,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-nanjing-thermal-lab-20261201": {
+        "rank": 91,
+        "score": 42,
+        "previousRank": 87,
+        "previousScore": 42,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lingang-bci-data-center-20261206": {
+        "rank": 92,
+        "score": 41,
+        "previousRank": 91,
+        "previousScore": 41,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "alibaba-cloud-global-isv-china-onboarding": {
+        "rank": 93,
+        "score": 41,
+        "previousRank": 88,
+        "previousScore": 41,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baidu-cloud-china-technology-partner": {
+        "rank": 94,
+        "score": 41,
+        "previousRank": 89,
+        "previousScore": 41,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huawei-cloud-china-service-partner": {
+        "rank": 95,
+        "score": 41,
+        "previousRank": 90,
+        "previousScore": 41,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shanghai-hym-animation-collaboration-20261206": {
+        "rank": 96,
+        "score": 41,
+        "previousRank": 92,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tencent-cloud-china-isv-partner": {
+        "rank": 97,
+        "score": 41,
+        "previousRank": 93,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xinlicheng-liaoning-health-20261206": {
+        "rank": 98,
+        "score": 41,
+        "previousRank": 94,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hehe-fuzhou-recycled-nylon-20261203": {
+        "rank": 99,
+        "score": 40,
+        "previousRank": 96,
+        "previousScore": 40,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenshan-electronic-chemicals-pilot-base-20261208": {
+        "rank": 100,
+        "score": 40,
+        "previousRank": 95,
+        "previousScore": 40,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-hainan-ai-ecosystem-20261130": {
+        "rank": 101,
+        "score": 40,
+        "previousRank": 97,
+        "previousScore": 40,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kairos-materials-ai-instruments-20261208": {
+        "rank": 102,
+        "score": 39,
+        "previousRank": 98,
+        "previousScore": 39,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hyundai-cradle-oi-hiring-20261203": {
+        "rank": 103,
+        "score": 37,
+        "previousRank": 99,
+        "previousScore": 37,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "laplace-shenzhen-industrial-park-20261204": {
+        "rank": 104,
+        "score": 36,
+        "previousRank": 100,
+        "previousScore": 36,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "siemens-shenzhen-mri-base-20261204": {
+        "rank": 105,
+        "score": 36,
+        "previousRank": 101,
+        "previousScore": 36,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "gcl-tiexi-zero-carbon-20261206": {
+        "rank": 106,
+        "score": 35,
+        "previousRank": 102,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huilongsen-tiexi-life-science-20261206": {
+        "rank": 107,
+        "score": 35,
+        "previousRank": 103,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liaoning-carbon-metrology-center-20261206": {
+        "rank": 108,
+        "score": 35,
+        "previousRank": 104,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xiangyu-tiexi-bci-rehab-20261206": {
+        "rank": 109,
+        "score": 35,
+        "previousRank": 105,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jingding-shenzhen-building-20261204": {
+        "rank": 110,
+        "score": 33,
+        "previousRank": 106,
+        "previousScore": 33,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "zhouliufu-shenzhen-jewelry-center-20261204": {
+        "rank": 111,
+        "score": 33,
+        "previousRank": 107,
+        "previousScore": 33,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      }
+    },
+    "it": {
+      "yanmu-songjiang-atomic-optics-20261209": {
+        "rank": 1,
+        "score": 64,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "boe-shenyang-terminal-base-20261206": {
+        "rank": 2,
+        "score": 63,
+        "previousRank": 1,
+        "previousScore": 63,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "zhuhai-yiyuan-semiconductor-phase2-20261205": {
+        "rank": 3,
+        "score": 63,
+        "previousRank": 2,
+        "previousScore": 63,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hengrong-fuzhou-biodegradable-materials-20261203": {
+        "rank": 4,
+        "score": 60,
+        "previousRank": 3,
+        "previousScore": 60,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sew-suzhou-drive-smart-factory-20261201": {
+        "rank": 5,
+        "score": 60,
+        "previousRank": 4,
+        "previousScore": 60,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "judeding-changzhou-special-cable-phase1-20261209": {
+        "rank": 6,
+        "score": 59,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "heyuan-wuhan-biopharma-smart-plant-20261206": {
+        "rank": 7,
+        "score": 54,
+        "previousRank": 5,
+        "previousScore": 54,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenzhen-jlc-digital-headquarters-20261204": {
+        "rank": 8,
+        "score": 54,
+        "previousRank": 6,
+        "previousScore": 54,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lingang-bci-data-center-20261206": {
+        "rank": 9,
+        "score": 51,
+        "previousRank": 8,
+        "previousScore": 51,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "laplace-shenzhen-industrial-park-20261204": {
+        "rank": 10,
+        "score": 51,
+        "previousRank": 7,
+        "previousScore": 51,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xinlicheng-liaoning-health-20261206": {
+        "rank": 11,
+        "score": 51,
+        "previousRank": 9,
+        "previousScore": 51,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "haier-china-supplier-cooperation": {
+        "rank": 12,
+        "score": 49,
+        "previousRank": 10,
+        "previousScore": 49,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kairos-materials-ai-instruments-20261208": {
+        "rank": 13,
+        "score": 49,
+        "previousRank": 11,
+        "previousScore": 49,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "fibocom-shenzhen-module-base-20261204": {
+        "rank": 14,
+        "score": 49,
+        "previousRank": 12,
+        "previousScore": 49,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shiseido-shanghai-footprint-20261204": {
+        "rank": 15,
+        "score": 46,
+        "previousRank": 17,
+        "previousScore": 46,
+        "delta": 2,
+        "change": "up",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hema-changde-fulfillment-20261206": {
+        "rank": 16,
+        "score": 46,
+        "previousRank": 15,
+        "previousScore": 46,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "airland-shenzhen-furniture-base-20261204": {
+        "rank": 17,
+        "score": 46,
+        "previousRank": 13,
+        "previousScore": 46,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baidu-cloud-china-technology-partner": {
+        "rank": 18,
+        "score": 46,
+        "previousRank": 14,
+        "previousScore": 46,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huawei-cloud-china-service-partner": {
+        "rank": 19,
+        "score": 46,
+        "previousRank": 16,
+        "previousScore": 46,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tencent-cloud-china-isv-partner": {
+        "rank": 20,
+        "score": 46,
+        "previousRank": 18,
+        "previousScore": 46,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-hainan-ai-ecosystem-20261130": {
+        "rank": 21,
+        "score": 45,
+        "previousRank": 19,
+        "previousScore": 45,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liandong-tiexi-manufacturing-valley-20261206": {
+        "rank": 22,
+        "score": 43,
+        "previousRank": 20,
+        "previousScore": 43,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "siemens-shenzhen-mri-base-20261204": {
+        "rank": 23,
+        "score": 41,
+        "previousRank": 21,
+        "previousScore": 41,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hongdou-northeast-headquarters-20261206": {
+        "rank": 24,
+        "score": 40,
+        "previousRank": 22,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jingding-shenzhen-building-20261204": {
+        "rank": 25,
+        "score": 38,
+        "previousRank": 23,
+        "previousScore": 38,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "zhouliufu-shenzhen-jewelry-center-20261204": {
+        "rank": 26,
+        "score": 38,
+        "previousRank": 24,
+        "previousScore": 38,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "moht-power-platform-rfp-2026-4066": {
+        "rank": 27,
+        "score": 67,
+        "previousRank": 25,
+        "previousScore": 67,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hitachi-builmirai-open-innovation-20261208": {
+        "rank": 28,
+        "score": 66,
+        "previousRank": 26,
+        "previousScore": 66,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "psa-operator-seats-4019555": {
+        "rank": 29,
+        "score": 64,
+        "previousRank": 27,
+        "previousScore": 64,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "toshiba-wingarc-delivery-slip-poc-20261204": {
+        "rank": 30,
+        "score": 64,
+        "previousRank": 28,
+        "previousScore": 64,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sats-pallet-dollies-ct2612x103": {
+        "rank": 31,
+        "score": 62,
+        "previousRank": 29,
+        "previousScore": 62,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "spacedata-ai-native-20261119": {
+        "rank": 32,
+        "score": 62,
+        "previousRank": 30,
+        "previousScore": 62,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "proterial-aircraft-materials-20261202": {
+        "rank": 33,
+        "score": 62,
+        "previousRank": 31,
+        "previousScore": 62,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sach-rfid-r13y2026": {
+        "rank": 34,
+        "score": 61,
+        "previousRank": 32,
+        "previousScore": 61,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "dlenc-supplier-intake-2026": {
+        "rank": 35,
+        "score": 61,
+        "previousRank": 33,
+        "previousScore": 61,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hecto-open-innovation-meetup-2026": {
+        "rank": 36,
+        "score": 61,
+        "previousRank": 34,
+        "previousScore": 61,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "mandai-security-wrs-it-t26-11-02179": {
+        "rank": 37,
+        "score": 60,
+        "previousRank": 35,
+        "previousScore": 60,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "incheon-startuppark-mwc-2027": {
+        "rank": 38,
+        "score": 60,
+        "previousRank": 39,
+        "previousScore": 60,
+        "delta": 1,
+        "change": "up",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "camtic-prototype-bm-open-lab-20261204": {
+        "rank": 39,
+        "score": 60,
+        "previousRank": 36,
+        "previousScore": 60,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "psa-ev-maintenance-4019546": {
+        "rank": 40,
+        "score": 60,
+        "previousRank": 37,
+        "previousScore": 60,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "chabio-kbio-cic-2027": {
+        "rank": 41,
+        "score": 60,
+        "previousRank": 38,
+        "previousScore": 60,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baycosmetics-kaizuka-20261201": {
+        "rank": 42,
+        "score": 59,
+        "previousRank": 40,
+        "previousScore": 59,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-development-suppliers-2027": {
+        "rank": 43,
+        "score": 59,
+        "previousRank": 42,
+        "previousScore": 59,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-welstory-interior-suppliers-2027": {
+        "rank": 44,
+        "score": 59,
+        "previousRank": 41,
+        "previousScore": 59,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "aicluster-ax-valley-rnd-2027-20261135": {
+        "rank": 45,
+        "score": 58,
+        "previousRank": 43,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bkr-facility-suppliers-2027": {
+        "rank": 46,
+        "score": 58,
+        "previousRank": 44,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-construction-suppliers-2027": {
+        "rank": 47,
+        "score": 58,
+        "previousRank": 45,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-humidity-rfq-26-094": {
+        "rank": 48,
+        "score": 57,
+        "previousRank": 46,
+        "previousScore": 57,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ai-picasso-3dgs-poc-20261124": {
+        "rank": 49,
+        "score": 57,
+        "previousRank": 47,
+        "previousScore": 57,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "schneider-tuas-20260917": {
+        "rank": 50,
+        "score": 57,
+        "previousRank": 48,
+        "previousScore": 57,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "vsip-vietnam-network-expansion-20261204": {
+        "rank": 51,
+        "score": 57,
+        "previousRank": 49,
+        "previousScore": 57,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sushitech-challenge-2027": {
+        "rank": 52,
+        "score": 57,
+        "previousRank": 50,
+        "previousScore": 57,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "seoul-tech-trade-on-2026": {
+        "rank": 53,
+        "score": 57,
+        "previousRank": 51,
+        "previousScore": 57,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-smart-lighting-2026-00787": {
+        "rank": 54,
+        "score": 56,
+        "previousRank": 52,
+        "previousScore": 56,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "panstar-phx-route-20261203": {
+        "rank": 55,
+        "score": 56,
+        "previousRank": 53,
+        "previousScore": 56,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-testing-rfp-26-096": {
+        "rank": 56,
+        "score": 55,
+        "previousRank": 54,
+        "previousScore": 55,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-fire-simulator-2026-00788": {
+        "rank": 57,
+        "score": 55,
+        "previousRank": 55,
+        "previousScore": 55,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-smoke-control-2026-00808": {
+        "rank": 58,
+        "score": 55,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "dnp-kuki-tgv-20261203": {
+        "rank": 59,
+        "score": 55,
+        "previousRank": 56,
+        "previousScore": 55,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "korloy-cheongju-plant2-20261201": {
+        "rank": 60,
+        "score": 55,
+        "previousRank": 57,
+        "previousScore": 55,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "passlogy-4login-partners-20261120": {
+        "rank": 61,
+        "score": 55,
+        "previousRank": 58,
+        "previousScore": 55,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-ups-2026-00803": {
+        "rank": 62,
+        "score": 54,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "mandai-glider-wheels-q26-11-02164": {
+        "rank": 63,
+        "score": 53,
+        "previousRank": 59,
+        "previousScore": 53,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "starmason-hcmc-datacenter-20261203": {
+        "rank": 64,
+        "score": 53,
+        "previousRank": 60,
+        "previousScore": 53,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tp-stm-bisulphite-104000115": {
+        "rank": 65,
+        "score": 53,
+        "previousRank": 61,
+        "previousScore": 53,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "toadkk-iwate-factory-20261202": {
+        "rank": 66,
+        "score": 53,
+        "previousRank": 62,
+        "previousScore": 53,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ecredible-learning-platform-rfp-20261207": {
+        "rank": 67,
+        "score": 53,
+        "previousRank": 63,
+        "previousScore": 53,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-dining-chairs-2026-00807": {
+        "rank": 68,
+        "score": 52,
+        "previousRank": 64,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "miyoshi-johor-plant-20261201": {
+        "rank": 69,
+        "score": 52,
+        "previousRank": 65,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tuas-ccp6-esia-40008313r1": {
+        "rank": 70,
+        "score": 52,
+        "previousRank": 66,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hldni-suppliers-2027": {
+        "rank": 71,
+        "score": 52,
+        "previousRank": 67,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ey-korea-physical-ai-lab-20261201": {
+        "rank": 72,
+        "score": 52,
+        "previousRank": 68,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bmm-spill-control-0658-na": {
+        "rank": 73,
+        "score": 51,
+        "previousRank": 69,
+        "previousScore": 51,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bpa-smart-logistics-20261130": {
+        "rank": 74,
+        "score": 51,
+        "previousRank": 70,
+        "previousScore": 51,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "eml-saemangeum-phase2-20261204": {
+        "rank": 75,
+        "score": 49,
+        "previousRank": 71,
+        "previousScore": 49,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lgchem-sustainable-partnership": {
+        "rank": 76,
+        "score": 49,
+        "previousRank": 72,
+        "previousScore": 49,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "neoaicloud-pohang-phase2-20261201": {
+        "rank": 77,
+        "score": 49,
+        "previousRank": 73,
+        "previousScore": 49,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "iksan-hologram-ai-collaboration-20261204": {
+        "rank": 78,
+        "score": 49,
+        "previousRank": 74,
+        "previousScore": 49,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hanwha-ocean-inhouse-design-partners-20261209": {
+        "rank": 79,
+        "score": 47,
+        "previousRank": 75,
+        "previousScore": 47,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "payco-welfare-seller-intake": {
+        "rank": 80,
+        "score": 47,
+        "previousRank": 76,
+        "previousScore": 47,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sia-supplier-network": {
+        "rank": 81,
+        "score": 46,
+        "previousRank": 77,
+        "previousScore": 46,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-nanjing-thermal-lab-20261201": {
+        "rank": 82,
+        "score": 45,
+        "previousRank": 78,
+        "previousScore": 45,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "mec-humanoid-cargo-poc-20261202": {
+        "rank": 83,
+        "score": 44,
+        "previousRank": 79,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ls-power-solutions-busan-transformer-20261029": {
+        "rank": 84,
+        "score": 44,
+        "previousRank": 80,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cj-aam-20261203": {
+        "rank": 85,
+        "score": 43,
+        "previousRank": 81,
+        "previousScore": 43,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kakao-lottemart-grocery-20261202": {
+        "rank": 86,
+        "score": 43,
+        "previousRank": 82,
+        "previousScore": 43,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "izumi-chouei-logistics-acquisition-20261202": {
+        "rank": 87,
+        "score": 42,
+        "previousRank": 83,
+        "previousScore": 42,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "renesas-partner-program": {
+        "rank": 88,
+        "score": 42,
+        "previousRank": 84,
+        "previousScore": 42,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jeju-ongoing-open-innovation": {
+        "rank": 89,
+        "score": 42,
+        "previousRank": 85,
+        "previousScore": 42,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-electronics-supplier-proposals": {
+        "rank": 90,
+        "score": 41,
+        "previousRank": 86,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "alibaba-cloud-global-isv-china-onboarding": {
+        "rank": 91,
+        "score": 41,
+        "previousRank": 87,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "byd-china-supplier-recruitment-portal": {
+        "rank": 92,
+        "score": 41,
+        "previousRank": 88,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shanghai-hym-animation-collaboration-20261206": {
+        "rank": 93,
+        "score": 41,
+        "previousRank": 89,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "posco-sourcing-supplier-registration": {
+        "rank": 94,
+        "score": 40,
+        "previousRank": 94,
+        "previousScore": 40,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "hehe-fuzhou-recycled-nylon-20261203": {
+        "rank": 95,
+        "score": 40,
+        "previousRank": 91,
+        "previousScore": 40,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenshan-electronic-chemicals-pilot-base-20261208": {
+        "rank": 96,
+        "score": 40,
+        "previousRank": 90,
+        "previousScore": 40,
+        "delta": -6,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "petronas-malaysia-vendor-licensing": {
+        "rank": 97,
+        "score": 40,
+        "previousRank": 92,
+        "previousScore": 40,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-cloud-solution-partner": {
+        "rank": 98,
+        "score": 40,
+        "previousRank": 93,
+        "previousScore": 40,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-business-partnership-proposals": {
+        "rank": 99,
+        "score": 39,
+        "previousRank": 96,
+        "previousScore": 39,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ipark-hub-supplier-pool": {
+        "rank": 100,
+        "score": 39,
+        "previousRank": 95,
+        "previousScore": 39,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "keppel-infrastructure-supplier": {
+        "rank": 101,
+        "score": 38,
+        "previousRank": 97,
+        "previousScore": 38,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "vanseok-suppliers-2027": {
+        "rank": 102,
+        "score": 38,
+        "previousRank": 98,
+        "previousScore": 38,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huilongsen-tiexi-life-science-20261206": {
+        "rank": 103,
+        "score": 38,
+        "previousRank": 99,
+        "previousScore": 38,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "coupang-cls-busan-logistics-20261029": {
+        "rank": 104,
+        "score": 37,
+        "previousRank": 100,
+        "previousScore": 37,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hyundai-cradle-oi-hiring-20261203": {
+        "rank": 105,
+        "score": 36,
+        "previousRank": 101,
+        "previousScore": 36,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lg-electronics-supplier-registration": {
+        "rank": 106,
+        "score": 36,
+        "previousRank": 102,
+        "previousScore": 36,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "readypost-busan-office-20261029": {
+        "rank": 107,
+        "score": 36,
+        "previousRank": 103,
+        "previousScore": 36,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "snibe-shenzhen-phase4-20261204": {
+        "rank": 108,
+        "score": 36,
+        "previousRank": 104,
+        "previousScore": 36,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "gcl-tiexi-zero-carbon-20261206": {
+        "rank": 109,
+        "score": 35,
+        "previousRank": 105,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liaoning-carbon-metrology-center-20261206": {
+        "rank": 110,
+        "score": 35,
+        "previousRank": 106,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xiangyu-tiexi-bci-rehab-20261206": {
+        "rank": 111,
+        "score": 35,
+        "previousRank": 107,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      }
+    },
+    "partner": {
+      "vsip-vietnam-network-expansion-20261204": {
+        "rank": 1,
+        "score": 68,
+        "previousRank": 1,
+        "previousScore": 68,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "bmm-spill-control-0658-na": {
+        "rank": 2,
+        "score": 62,
+        "previousRank": 2,
+        "previousScore": 62,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "schneider-tuas-20260917": {
+        "rank": 3,
+        "score": 61,
+        "previousRank": 3,
+        "previousScore": 61,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "miyoshi-johor-plant-20261201": {
+        "rank": 4,
+        "score": 58,
+        "previousRank": 4,
+        "previousScore": 58,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "sia-supplier-network": {
+        "rank": 5,
+        "score": 52,
+        "previousRank": 5,
+        "previousScore": 52,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "petronas-malaysia-vendor-licensing": {
+        "rank": 6,
+        "score": 51,
+        "previousRank": 6,
+        "previousScore": 51,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "keppel-infrastructure-supplier": {
+        "rank": 7,
+        "score": 49,
+        "previousRank": 7,
+        "previousScore": 49,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "sats-pallet-dollies-ct2612x103": {
+        "rank": 8,
+        "score": 71,
+        "previousRank": 8,
+        "previousScore": 71,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "psa-operator-seats-4019555": {
+        "rank": 9,
+        "score": 70,
+        "previousRank": 9,
+        "previousScore": 70,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "toshiba-wingarc-delivery-slip-poc-20261204": {
+        "rank": 10,
+        "score": 69,
+        "previousRank": 10,
+        "previousScore": 69,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "passlogy-4login-partners-20261120": {
+        "rank": 11,
+        "score": 68,
+        "previousRank": 11,
+        "previousScore": 68,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "hitachi-builmirai-open-innovation-20261208": {
+        "rank": 12,
+        "score": 66,
+        "previousRank": 12,
+        "previousScore": 66,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "hecto-open-innovation-meetup-2026": {
+        "rank": 13,
+        "score": 66,
+        "previousRank": 13,
+        "previousScore": 66,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "psa-ev-maintenance-4019546": {
+        "rank": 14,
+        "score": 66,
+        "previousRank": 14,
+        "previousScore": 66,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "moht-power-platform-rfp-2026-4066": {
+        "rank": 15,
+        "score": 63,
+        "previousRank": 15,
+        "previousScore": 63,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "aicluster-ax-valley-rnd-2027-20261135": {
+        "rank": 16,
+        "score": 63,
+        "previousRank": 16,
+        "previousScore": 63,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "cag-smart-lighting-2026-00787": {
+        "rank": 17,
+        "score": 62,
+        "previousRank": 17,
+        "previousScore": 62,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "sach-rfid-r13y2026": {
+        "rank": 18,
+        "score": 62,
+        "previousRank": 18,
+        "previousScore": 62,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "tp-stm-bisulphite-104000115": {
+        "rank": 19,
+        "score": 62,
+        "previousRank": 19,
+        "previousScore": 62,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "sushitech-challenge-2027": {
+        "rank": 20,
+        "score": 62,
+        "previousRank": 20,
+        "previousScore": 62,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "chabio-kbio-cic-2027": {
+        "rank": 21,
+        "score": 62,
+        "previousRank": 21,
+        "previousScore": 62,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "seoul-tech-trade-on-2026": {
+        "rank": 22,
+        "score": 62,
+        "previousRank": 22,
+        "previousScore": 62,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "cag-fire-simulator-2026-00788": {
+        "rank": 23,
+        "score": 61,
+        "previousRank": 23,
+        "previousScore": 61,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "cag-smoke-control-2026-00808": {
+        "rank": 24,
+        "score": 61,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "mandai-security-wrs-it-t26-11-02179": {
+        "rank": 25,
+        "score": 61,
+        "previousRank": 24,
+        "previousScore": 61,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "dlenc-supplier-intake-2026": {
+        "rank": 26,
+        "score": 61,
+        "previousRank": 25,
+        "previousScore": 61,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-humidity-rfq-26-094": {
+        "rank": 27,
+        "score": 60,
+        "previousRank": 26,
+        "previousScore": 60,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-ups-2026-00803": {
+        "rank": 28,
+        "score": 60,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "incheon-startuppark-mwc-2027": {
+        "rank": 29,
+        "score": 60,
+        "previousRank": 28,
+        "previousScore": 60,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "camtic-prototype-bm-open-lab-20261204": {
+        "rank": 30,
+        "score": 60,
+        "previousRank": 27,
+        "previousScore": 60,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baycosmetics-kaizuka-20261201": {
+        "rank": 31,
+        "score": 59,
+        "previousRank": 29,
+        "previousScore": 59,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "mandai-glider-wheels-q26-11-02164": {
+        "rank": 32,
+        "score": 59,
+        "previousRank": 30,
+        "previousScore": 59,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-development-suppliers-2027": {
+        "rank": 33,
+        "score": 59,
+        "previousRank": 32,
+        "previousScore": 59,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-welstory-interior-suppliers-2027": {
+        "rank": 34,
+        "score": 59,
+        "previousRank": 31,
+        "previousScore": 59,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "panstar-phx-route-20261203": {
+        "rank": 35,
+        "score": 59,
+        "previousRank": 33,
+        "previousScore": 59,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-testing-rfp-26-096": {
+        "rank": 36,
+        "score": 58,
+        "previousRank": 34,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-dining-chairs-2026-00807": {
+        "rank": 37,
+        "score": 58,
+        "previousRank": 35,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tuas-ccp6-esia-40008313r1": {
+        "rank": 38,
+        "score": 58,
+        "previousRank": 36,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bkr-facility-suppliers-2027": {
+        "rank": 39,
+        "score": 58,
+        "previousRank": 37,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-construction-suppliers-2027": {
+        "rank": 40,
+        "score": 58,
+        "previousRank": 38,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ai-picasso-3dgs-poc-20261124": {
+        "rank": 41,
+        "score": 57,
+        "previousRank": 39,
+        "previousScore": 57,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "spacedata-ai-native-20261119": {
+        "rank": 42,
+        "score": 57,
+        "previousRank": 40,
+        "previousScore": 57,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "payco-welfare-seller-intake": {
+        "rank": 43,
+        "score": 55,
+        "previousRank": 41,
+        "previousScore": 55,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "starmason-hcmc-datacenter-20261203": {
+        "rank": 44,
+        "score": 54,
+        "previousRank": 42,
+        "previousScore": 54,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ecredible-learning-platform-rfp-20261207": {
+        "rank": 45,
+        "score": 53,
+        "previousRank": 43,
+        "previousScore": 53,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "dnp-kuki-tgv-20261203": {
+        "rank": 46,
+        "score": 52,
+        "previousRank": 44,
+        "previousScore": 52,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hldni-suppliers-2027": {
+        "rank": 47,
+        "score": 52,
+        "previousRank": 45,
+        "previousScore": 52,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "mec-humanoid-cargo-poc-20261202": {
+        "rank": 48,
+        "score": 52,
+        "previousRank": 46,
+        "previousScore": 52,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "proterial-aircraft-materials-20261202": {
+        "rank": 49,
+        "score": 52,
+        "previousRank": 47,
+        "previousScore": 52,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ey-korea-physical-ai-lab-20261201": {
+        "rank": 50,
+        "score": 52,
+        "previousRank": 48,
+        "previousScore": 52,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kakao-lottemart-grocery-20261202": {
+        "rank": 51,
+        "score": 51,
+        "previousRank": 49,
+        "previousScore": 51,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "izumi-chouei-logistics-acquisition-20261202": {
+        "rank": 52,
+        "score": 50,
+        "previousRank": 50,
+        "previousScore": 50,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lgchem-sustainable-partnership": {
+        "rank": 53,
+        "score": 49,
+        "previousRank": 51,
+        "previousScore": 49,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "posco-sourcing-supplier-registration": {
+        "rank": 54,
+        "score": 48,
+        "previousRank": 53,
+        "previousScore": 48,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "korloy-cheongju-plant2-20261201": {
+        "rank": 55,
+        "score": 48,
+        "previousRank": 52,
+        "previousScore": 48,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hanwha-ocean-inhouse-design-partners-20261209": {
+        "rank": 56,
+        "score": 47,
+        "previousRank": 54,
+        "previousScore": 47,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jeju-ongoing-open-innovation": {
+        "rank": 57,
+        "score": 47,
+        "previousRank": 55,
+        "previousScore": 47,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cj-aam-20261203": {
+        "rank": 58,
+        "score": 46,
+        "previousRank": 56,
+        "previousScore": 46,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-cloud-solution-partner": {
+        "rank": 59,
+        "score": 45,
+        "previousRank": 57,
+        "previousScore": 45,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "byd-china-supplier-recruitment-portal": {
+        "rank": 60,
+        "score": 45,
+        "previousRank": 58,
+        "previousScore": 45,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-business-partnership-proposals": {
+        "rank": 61,
+        "score": 44,
+        "previousRank": 65,
+        "previousScore": 44,
+        "delta": 4,
+        "change": "up",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "neoaicloud-pohang-phase2-20261201": {
+        "rank": 62,
+        "score": 44,
+        "previousRank": 59,
+        "previousScore": 44,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenshan-electronic-chemicals-pilot-base-20261208": {
+        "rank": 63,
+        "score": 44,
+        "previousRank": 60,
+        "previousScore": 44,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "renesas-partner-program": {
+        "rank": 64,
+        "score": 44,
+        "previousRank": 61,
+        "previousScore": 44,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bpa-smart-logistics-20261130": {
+        "rank": 65,
+        "score": 44,
+        "previousRank": 62,
+        "previousScore": 44,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "iksan-hologram-ai-collaboration-20261204": {
+        "rank": 66,
+        "score": 44,
+        "previousRank": 63,
+        "previousScore": 44,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ipark-hub-supplier-pool": {
+        "rank": 67,
+        "score": 44,
+        "previousRank": 64,
+        "previousScore": 44,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shiseido-shanghai-footprint-20261204": {
+        "rank": 68,
+        "score": 43,
+        "previousRank": 71,
+        "previousScore": 43,
+        "delta": 3,
+        "change": "up",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "haier-china-supplier-cooperation": {
+        "rank": 69,
+        "score": 43,
+        "previousRank": 66,
+        "previousScore": 43,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "boe-shenyang-terminal-base-20261206": {
+        "rank": 70,
+        "score": 43,
+        "previousRank": 67,
+        "previousScore": 43,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "toadkk-iwate-factory-20261202": {
+        "rank": 71,
+        "score": 43,
+        "previousRank": 68,
+        "previousScore": 43,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-electronics-supplier-proposals": {
+        "rank": 72,
+        "score": 43,
+        "previousRank": 69,
+        "previousScore": 43,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "vanseok-suppliers-2027": {
+        "rank": 73,
+        "score": 43,
+        "previousRank": 70,
+        "previousScore": 43,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liandong-tiexi-manufacturing-valley-20261206": {
+        "rank": 74,
+        "score": 42,
+        "previousRank": 72,
+        "previousScore": 42,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "zhuhai-yiyuan-semiconductor-phase2-20261205": {
+        "rank": 75,
+        "score": 41,
+        "previousRank": 73,
+        "previousScore": 41,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-nanjing-thermal-lab-20261201": {
+        "rank": 76,
+        "score": 41,
+        "previousRank": 74,
+        "previousScore": 41,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenzhen-jlc-digital-headquarters-20261204": {
+        "rank": 77,
+        "score": 40,
+        "previousRank": 75,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "coupang-cls-busan-logistics-20261029": {
+        "rank": 78,
+        "score": 40,
+        "previousRank": 76,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "alibaba-cloud-global-isv-china-onboarding": {
+        "rank": 79,
+        "score": 40,
+        "previousRank": 77,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baidu-cloud-china-technology-partner": {
+        "rank": 80,
+        "score": 40,
+        "previousRank": 78,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hongdou-northeast-headquarters-20261206": {
+        "rank": 81,
+        "score": 40,
+        "previousRank": 79,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huawei-cloud-china-service-partner": {
+        "rank": 82,
+        "score": 40,
+        "previousRank": 80,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shanghai-hym-animation-collaboration-20261206": {
+        "rank": 83,
+        "score": 40,
+        "previousRank": 81,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tencent-cloud-china-isv-partner": {
+        "rank": 84,
+        "score": 40,
+        "previousRank": 82,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "eml-saemangeum-phase2-20261204": {
+        "rank": 85,
+        "score": 39,
+        "previousRank": 83,
+        "previousScore": 39,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ls-power-solutions-busan-transformer-20261029": {
+        "rank": 86,
+        "score": 39,
+        "previousRank": 84,
+        "previousScore": 39,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-hainan-ai-ecosystem-20261130": {
+        "rank": 87,
+        "score": 39,
+        "previousRank": 85,
+        "previousScore": 39,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hema-changde-fulfillment-20261206": {
+        "rank": 88,
+        "score": 38,
+        "previousRank": 90,
+        "previousScore": 38,
+        "delta": 2,
+        "change": "up",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "judeding-changzhou-special-cable-phase1-20261209": {
+        "rank": 89,
+        "score": 38,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "yanmu-songjiang-atomic-optics-20261209": {
+        "rank": 90,
+        "score": 38,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "hengrong-fuzhou-biodegradable-materials-20261203": {
+        "rank": 91,
+        "score": 38,
+        "previousRank": 87,
+        "previousScore": 38,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sew-suzhou-drive-smart-factory-20261201": {
+        "rank": 92,
+        "score": 38,
+        "previousRank": 88,
+        "previousScore": 38,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kairos-materials-ai-instruments-20261208": {
+        "rank": 93,
+        "score": 38,
+        "previousRank": 86,
+        "previousScore": 38,
+        "delta": -7,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lg-electronics-supplier-registration": {
+        "rank": 94,
+        "score": 38,
+        "previousRank": 89,
+        "previousScore": 38,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "laplace-shenzhen-industrial-park-20261204": {
+        "rank": 95,
+        "score": 38,
+        "previousRank": 91,
+        "previousScore": 38,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "readypost-busan-office-20261029": {
+        "rank": 96,
+        "score": 36,
+        "previousRank": 92,
+        "previousScore": 36,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lingang-bci-data-center-20261206": {
+        "rank": 97,
+        "score": 35,
+        "previousRank": 93,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xinlicheng-liaoning-health-20261206": {
+        "rank": 98,
+        "score": 35,
+        "previousRank": 94,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hehe-fuzhou-recycled-nylon-20261203": {
+        "rank": 99,
+        "score": 34,
+        "previousRank": 95,
+        "previousScore": 34,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "airland-shenzhen-furniture-base-20261204": {
+        "rank": 100,
+        "score": 33,
+        "previousRank": 96,
+        "previousScore": 33,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "heyuan-wuhan-biopharma-smart-plant-20261206": {
+        "rank": 101,
+        "score": 32,
+        "previousRank": 97,
+        "previousScore": 32,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "fibocom-shenzhen-module-base-20261204": {
+        "rank": 102,
+        "score": 30,
+        "previousRank": 98,
+        "previousScore": 30,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "siemens-shenzhen-mri-base-20261204": {
+        "rank": 103,
+        "score": 30,
+        "previousRank": 99,
+        "previousScore": 30,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "snibe-shenzhen-phase4-20261204": {
+        "rank": 104,
+        "score": 30,
+        "previousRank": 100,
+        "previousScore": 30,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "gcl-tiexi-zero-carbon-20261206": {
+        "rank": 105,
+        "score": 29,
+        "previousRank": 101,
+        "previousScore": 29,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huilongsen-tiexi-life-science-20261206": {
+        "rank": 106,
+        "score": 29,
+        "previousRank": 102,
+        "previousScore": 29,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liaoning-carbon-metrology-center-20261206": {
+        "rank": 107,
+        "score": 29,
+        "previousRank": 103,
+        "previousScore": 29,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xiangyu-tiexi-bci-rehab-20261206": {
+        "rank": 108,
+        "score": 29,
+        "previousRank": 104,
+        "previousScore": 29,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hyundai-cradle-oi-hiring-20261203": {
+        "rank": 109,
+        "score": 28,
+        "previousRank": 105,
+        "previousScore": 28,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jingding-shenzhen-building-20261204": {
+        "rank": 110,
+        "score": 27,
+        "previousRank": 106,
+        "previousScore": 27,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "zhouliufu-shenzhen-jewelry-center-20261204": {
+        "rank": 111,
+        "score": 27,
+        "previousRank": 107,
+        "previousScore": 27,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      }
+    },
+    "buy": {
+      "zhuhai-yiyuan-semiconductor-phase2-20261205": {
+        "rank": 1,
+        "score": 62,
+        "previousRank": 1,
+        "previousScore": 62,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "yanmu-songjiang-atomic-optics-20261209": {
+        "rank": 2,
+        "score": 59,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "hengrong-fuzhou-biodegradable-materials-20261203": {
+        "rank": 3,
+        "score": 57,
+        "previousRank": 2,
+        "previousScore": 57,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "haier-china-supplier-cooperation": {
+        "rank": 4,
+        "score": 54,
+        "previousRank": 3,
+        "previousScore": 54,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenzhen-jlc-digital-headquarters-20261204": {
+        "rank": 5,
+        "score": 54,
+        "previousRank": 4,
+        "previousScore": 54,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hehe-fuzhou-recycled-nylon-20261203": {
+        "rank": 6,
+        "score": 53,
+        "previousRank": 5,
+        "previousScore": 53,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shiseido-shanghai-footprint-20261204": {
+        "rank": 7,
+        "score": 51,
+        "previousRank": 7,
+        "previousScore": 51,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "hema-changde-fulfillment-20261206": {
+        "rank": 8,
+        "score": 51,
+        "previousRank": 6,
+        "previousScore": 51,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-nanjing-thermal-lab-20261201": {
+        "rank": 9,
+        "score": 50,
+        "previousRank": 8,
+        "previousScore": 50,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "judeding-changzhou-special-cable-phase1-20261209": {
+        "rank": 10,
+        "score": 49,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "boe-shenyang-terminal-base-20261206": {
+        "rank": 11,
+        "score": 49,
+        "previousRank": 10,
+        "previousScore": 49,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sew-suzhou-drive-smart-factory-20261201": {
+        "rank": 12,
+        "score": 49,
+        "previousRank": 9,
+        "previousScore": 49,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "fibocom-shenzhen-module-base-20261204": {
+        "rank": 13,
+        "score": 49,
+        "previousRank": 11,
+        "previousScore": 49,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenshan-electronic-chemicals-pilot-base-20261208": {
+        "rank": 14,
+        "score": 48,
+        "previousRank": 12,
+        "previousScore": 48,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liandong-tiexi-manufacturing-valley-20261206": {
+        "rank": 15,
+        "score": 48,
+        "previousRank": 13,
+        "previousScore": 48,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kairos-materials-ai-instruments-20261208": {
+        "rank": 16,
+        "score": 47,
+        "previousRank": 14,
+        "previousScore": 47,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lingang-bci-data-center-20261206": {
+        "rank": 17,
+        "score": 46,
+        "previousRank": 17,
+        "previousScore": 46,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "airland-shenzhen-furniture-base-20261204": {
+        "rank": 18,
+        "score": 46,
+        "previousRank": 15,
+        "previousScore": 46,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "byd-china-supplier-recruitment-portal": {
+        "rank": 19,
+        "score": 46,
+        "previousRank": 16,
+        "previousScore": 46,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "heyuan-wuhan-biopharma-smart-plant-20261206": {
+        "rank": 20,
+        "score": 45,
+        "previousRank": 18,
+        "previousScore": 45,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "snibe-shenzhen-phase4-20261204": {
+        "rank": 21,
+        "score": 43,
+        "previousRank": 19,
+        "previousScore": 43,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "laplace-shenzhen-industrial-park-20261204": {
+        "rank": 22,
+        "score": 41,
+        "previousRank": 20,
+        "previousScore": 41,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "siemens-shenzhen-mri-base-20261204": {
+        "rank": 23,
+        "score": 41,
+        "previousRank": 21,
+        "previousScore": 41,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "gcl-tiexi-zero-carbon-20261206": {
+        "rank": 24,
+        "score": 40,
+        "previousRank": 22,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hongdou-northeast-headquarters-20261206": {
+        "rank": 25,
+        "score": 40,
+        "previousRank": 23,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huilongsen-tiexi-life-science-20261206": {
+        "rank": 26,
+        "score": 40,
+        "previousRank": 24,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liaoning-carbon-metrology-center-20261206": {
+        "rank": 27,
+        "score": 40,
+        "previousRank": 25,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xiangyu-tiexi-bci-rehab-20261206": {
+        "rank": 28,
+        "score": 40,
+        "previousRank": 26,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jingding-shenzhen-building-20261204": {
+        "rank": 29,
+        "score": 38,
+        "previousRank": 27,
+        "previousScore": 38,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "zhouliufu-shenzhen-jewelry-center-20261204": {
+        "rank": 30,
+        "score": 38,
+        "previousRank": 28,
+        "previousScore": 38,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "toshiba-wingarc-delivery-slip-poc-20261204": {
+        "rank": 31,
+        "score": 69,
+        "previousRank": 29,
+        "previousScore": 69,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sats-pallet-dollies-ct2612x103": {
+        "rank": 32,
+        "score": 67,
+        "previousRank": 30,
+        "previousScore": 67,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hitachi-builmirai-open-innovation-20261208": {
+        "rank": 33,
+        "score": 66,
+        "previousRank": 31,
+        "previousScore": 66,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "dnp-kuki-tgv-20261203": {
+        "rank": 34,
+        "score": 65,
+        "previousRank": 32,
+        "previousScore": 65,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "psa-operator-seats-4019555": {
+        "rank": 35,
+        "score": 64,
+        "previousRank": 33,
+        "previousScore": 64,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bkr-facility-suppliers-2027": {
+        "rank": 36,
+        "score": 63,
+        "previousRank": 34,
+        "previousScore": 63,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "dlenc-supplier-intake-2026": {
+        "rank": 37,
+        "score": 61,
+        "previousRank": 35,
+        "previousScore": 61,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hecto-open-innovation-meetup-2026": {
+        "rank": 38,
+        "score": 61,
+        "previousRank": 36,
+        "previousScore": 61,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-smoke-control-2026-00808": {
+        "rank": 39,
+        "score": 60,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "incheon-startuppark-mwc-2027": {
+        "rank": 40,
+        "score": 60,
+        "previousRank": 38,
+        "previousScore": 60,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "psa-ev-maintenance-4019546": {
+        "rank": 41,
+        "score": 60,
+        "previousRank": 37,
+        "previousScore": 60,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-humidity-rfq-26-094": {
+        "rank": 42,
+        "score": 59,
+        "previousRank": 39,
+        "previousScore": 59,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baycosmetics-kaizuka-20261201": {
+        "rank": 43,
+        "score": 59,
+        "previousRank": 40,
+        "previousScore": 59,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-development-suppliers-2027": {
+        "rank": 44,
+        "score": 59,
+        "previousRank": 42,
+        "previousScore": 59,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-welstory-interior-suppliers-2027": {
+        "rank": 45,
+        "score": 59,
+        "previousRank": 41,
+        "previousScore": 59,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tp-stm-bisulphite-104000115": {
+        "rank": 46,
+        "score": 58,
+        "previousRank": 43,
+        "previousScore": 58,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "aicluster-ax-valley-rnd-2027-20261135": {
+        "rank": 47,
+        "score": 58,
+        "previousRank": 44,
+        "previousScore": 58,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-construction-suppliers-2027": {
+        "rank": 48,
+        "score": 58,
+        "previousRank": 45,
+        "previousScore": 58,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "moht-power-platform-rfp-2026-4066": {
+        "rank": 49,
+        "score": 57,
+        "previousRank": 46,
+        "previousScore": 57,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "schneider-tuas-20260917": {
+        "rank": 50,
+        "score": 57,
+        "previousRank": 47,
+        "previousScore": 57,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "vsip-vietnam-network-expansion-20261204": {
+        "rank": 51,
+        "score": 57,
+        "previousRank": 48,
+        "previousScore": 57,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "proterial-aircraft-materials-20261202": {
+        "rank": 52,
+        "score": 57,
+        "previousRank": 49,
+        "previousScore": 57,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sushitech-challenge-2027": {
+        "rank": 53,
+        "score": 57,
+        "previousRank": 50,
+        "previousScore": 57,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "chabio-kbio-cic-2027": {
+        "rank": 54,
+        "score": 57,
+        "previousRank": 51,
+        "previousScore": 57,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "seoul-tech-trade-on-2026": {
+        "rank": 55,
+        "score": 57,
+        "previousRank": 52,
+        "previousScore": 57,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-smart-lighting-2026-00787": {
+        "rank": 56,
+        "score": 56,
+        "previousRank": 53,
+        "previousScore": 56,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sach-rfid-r13y2026": {
+        "rank": 57,
+        "score": 56,
+        "previousRank": 54,
+        "previousScore": 56,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "panstar-phx-route-20261203": {
+        "rank": 58,
+        "score": 56,
+        "previousRank": 55,
+        "previousScore": 56,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-fire-simulator-2026-00788": {
+        "rank": 59,
+        "score": 55,
+        "previousRank": 56,
+        "previousScore": 55,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "mandai-security-wrs-it-t26-11-02179": {
+        "rank": 60,
+        "score": 55,
+        "previousRank": 57,
+        "previousScore": 55,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "camtic-prototype-bm-open-lab-20261204": {
+        "rank": 61,
+        "score": 55,
+        "previousRank": 58,
+        "previousScore": 55,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "korloy-cheongju-plant2-20261201": {
+        "rank": 62,
+        "score": 55,
+        "previousRank": 59,
+        "previousScore": 55,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "passlogy-4login-partners-20261120": {
+        "rank": 63,
+        "score": 55,
+        "previousRank": 60,
+        "previousScore": 55,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-ups-2026-00803": {
+        "rank": 64,
+        "score": 54,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "mandai-glider-wheels-q26-11-02164": {
+        "rank": 65,
+        "score": 53,
+        "previousRank": 61,
+        "previousScore": 53,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "starmason-hcmc-datacenter-20261203": {
+        "rank": 66,
+        "score": 53,
+        "previousRank": 62,
+        "previousScore": 53,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cj-aam-20261203": {
+        "rank": 67,
+        "score": 53,
+        "previousRank": 63,
+        "previousScore": 53,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ecredible-learning-platform-rfp-20261207": {
+        "rank": 68,
+        "score": 53,
+        "previousRank": 64,
+        "previousScore": 53,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-testing-rfp-26-096": {
+        "rank": 69,
+        "score": 52,
+        "previousRank": 65,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ai-picasso-3dgs-poc-20261124": {
+        "rank": 70,
+        "score": 52,
+        "previousRank": 66,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-dining-chairs-2026-00807": {
+        "rank": 71,
+        "score": 52,
+        "previousRank": 67,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "miyoshi-johor-plant-20261201": {
+        "rank": 72,
+        "score": 52,
+        "previousRank": 68,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tuas-ccp6-esia-40008313r1": {
+        "rank": 73,
+        "score": 52,
+        "previousRank": 70,
+        "previousScore": 52,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "spacedata-ai-native-20261119": {
+        "rank": 74,
+        "score": 52,
+        "previousRank": 69,
+        "previousScore": 52,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hldni-suppliers-2027": {
+        "rank": 75,
+        "score": 52,
+        "previousRank": 71,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bmm-spill-control-0658-na": {
+        "rank": 76,
+        "score": 51,
+        "previousRank": 72,
+        "previousScore": 51,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bpa-smart-logistics-20261130": {
+        "rank": 77,
+        "score": 51,
+        "previousRank": 73,
+        "previousScore": 51,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "posco-sourcing-supplier-registration": {
+        "rank": 78,
+        "score": 50,
+        "previousRank": 74,
+        "previousScore": 50,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "neoaicloud-pohang-phase2-20261201": {
+        "rank": 79,
+        "score": 49,
+        "previousRank": 75,
+        "previousScore": 49,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "mec-humanoid-cargo-poc-20261202": {
+        "rank": 80,
+        "score": 49,
+        "previousRank": 76,
+        "previousScore": 49,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "toadkk-iwate-factory-20261202": {
+        "rank": 81,
+        "score": 48,
+        "previousRank": 77,
+        "previousScore": 48,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "izumi-chouei-logistics-acquisition-20261202": {
+        "rank": 82,
+        "score": 47,
+        "previousRank": 78,
+        "previousScore": 47,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hanwha-ocean-inhouse-design-partners-20261209": {
+        "rank": 83,
+        "score": 47,
+        "previousRank": 79,
+        "previousScore": 47,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "renesas-partner-program": {
+        "rank": 84,
+        "score": 47,
+        "previousRank": 80,
+        "previousScore": 47,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "coupang-cls-busan-logistics-20261029": {
+        "rank": 85,
+        "score": 47,
+        "previousRank": 81,
+        "previousScore": 47,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ey-korea-physical-ai-lab-20261201": {
+        "rank": 86,
+        "score": 47,
+        "previousRank": 82,
+        "previousScore": 47,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "eml-saemangeum-phase2-20261204": {
+        "rank": 87,
+        "score": 44,
+        "previousRank": 83,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lgchem-sustainable-partnership": {
+        "rank": 88,
+        "score": 44,
+        "previousRank": 84,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ls-power-solutions-busan-transformer-20261029": {
+        "rank": 89,
+        "score": 44,
+        "previousRank": 85,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kakao-lottemart-grocery-20261202": {
+        "rank": 90,
+        "score": 43,
+        "previousRank": 86,
+        "previousScore": 43,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "payco-welfare-seller-intake": {
+        "rank": 91,
+        "score": 42,
+        "previousRank": 88,
+        "previousScore": 42,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jeju-ongoing-open-innovation": {
+        "rank": 92,
+        "score": 42,
+        "previousRank": 87,
+        "previousScore": 42,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sia-supplier-network": {
+        "rank": 93,
+        "score": 41,
+        "previousRank": 89,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "readypost-busan-office-20261029": {
+        "rank": 94,
+        "score": 41,
+        "previousRank": 90,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-electronics-supplier-proposals": {
+        "rank": 95,
+        "score": 41,
+        "previousRank": 91,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "alibaba-cloud-global-isv-china-onboarding": {
+        "rank": 96,
+        "score": 41,
+        "previousRank": 92,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baidu-cloud-china-technology-partner": {
+        "rank": 97,
+        "score": 41,
+        "previousRank": 93,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huawei-cloud-china-service-partner": {
+        "rank": 98,
+        "score": 41,
+        "previousRank": 94,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shanghai-hym-animation-collaboration-20261206": {
+        "rank": 99,
+        "score": 41,
+        "previousRank": 95,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tencent-cloud-china-isv-partner": {
+        "rank": 100,
+        "score": 41,
+        "previousRank": 96,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xinlicheng-liaoning-health-20261206": {
+        "rank": 101,
+        "score": 41,
+        "previousRank": 97,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "petronas-malaysia-vendor-licensing": {
+        "rank": 102,
+        "score": 40,
+        "previousRank": 98,
+        "previousScore": 40,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-cloud-solution-partner": {
+        "rank": 103,
+        "score": 40,
+        "previousRank": 99,
+        "previousScore": 40,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-hainan-ai-ecosystem-20261130": {
+        "rank": 104,
+        "score": 40,
+        "previousRank": 100,
+        "previousScore": 40,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-business-partnership-proposals": {
+        "rank": 105,
+        "score": 39,
+        "previousRank": 103,
+        "previousScore": 39,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "iksan-hologram-ai-collaboration-20261204": {
+        "rank": 106,
+        "score": 39,
+        "previousRank": 101,
+        "previousScore": 39,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ipark-hub-supplier-pool": {
+        "rank": 107,
+        "score": 39,
+        "previousRank": 102,
+        "previousScore": 39,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "keppel-infrastructure-supplier": {
+        "rank": 108,
+        "score": 38,
+        "previousRank": 104,
+        "previousScore": 38,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "vanseok-suppliers-2027": {
+        "rank": 109,
+        "score": 38,
+        "previousRank": 105,
+        "previousScore": 38,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lg-electronics-supplier-registration": {
+        "rank": 110,
+        "score": 36,
+        "previousRank": 106,
+        "previousScore": 36,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hyundai-cradle-oi-hiring-20261203": {
+        "rank": 111,
+        "score": 31,
+        "previousRank": 107,
+        "previousScore": 31,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      }
+    },
+    "strategy": {
+      "sats-pallet-dollies-ct2612x103": {
+        "rank": 1,
+        "score": 76,
+        "previousRank": 1,
+        "previousScore": 76,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "hitachi-builmirai-open-innovation-20261208": {
+        "rank": 2,
+        "score": 75,
+        "previousRank": 2,
+        "previousScore": 75,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "toshiba-wingarc-delivery-slip-poc-20261204": {
+        "rank": 3,
+        "score": 75,
+        "previousRank": 3,
+        "previousScore": 75,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "starmason-hcmc-datacenter-20261203": {
+        "rank": 4,
+        "score": 72,
+        "previousRank": 4,
+        "previousScore": 72,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "dnp-kuki-tgv-20261203": {
+        "rank": 5,
+        "score": 71,
+        "previousRank": 5,
+        "previousScore": 71,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "vsip-vietnam-network-expansion-20261204": {
+        "rank": 6,
+        "score": 71,
+        "previousRank": 7,
+        "previousScore": 71,
+        "delta": 1,
+        "change": "up",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "spacedata-ai-native-20261119": {
+        "rank": 7,
+        "score": 71,
+        "previousRank": 6,
+        "previousScore": 71,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "neoaicloud-pohang-phase2-20261201": {
+        "rank": 8,
+        "score": 71,
+        "previousRank": 8,
+        "previousScore": 71,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "moht-power-platform-rfp-2026-4066": {
+        "rank": 9,
+        "score": 68,
+        "previousRank": 9,
+        "previousScore": 68,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "proterial-aircraft-materials-20261202": {
+        "rank": 10,
+        "score": 68,
+        "previousRank": 10,
+        "previousScore": 68,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "sach-rfid-r13y2026": {
+        "rank": 11,
+        "score": 67,
+        "previousRank": 11,
+        "previousScore": 67,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "tp-stm-bisulphite-104000115": {
+        "rank": 12,
+        "score": 67,
+        "previousRank": 12,
+        "previousScore": 67,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "ai-picasso-3dgs-poc-20261124": {
+        "rank": 13,
+        "score": 66,
+        "previousRank": 13,
+        "previousScore": 66,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "mandai-security-wrs-it-t26-11-02179": {
+        "rank": 14,
+        "score": 66,
+        "previousRank": 14,
+        "previousScore": 66,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "schneider-tuas-20260917": {
+        "rank": 15,
+        "score": 66,
+        "previousRank": 15,
+        "previousScore": 66,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "zhuhai-yiyuan-semiconductor-phase2-20261205": {
+        "rank": 16,
+        "score": 65,
+        "previousRank": 16,
+        "previousScore": 65,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "korloy-cheongju-plant2-20261201": {
+        "rank": 17,
+        "score": 64,
+        "previousRank": 17,
+        "previousScore": 64,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "miyoshi-johor-plant-20261201": {
+        "rank": 18,
+        "score": 63,
+        "previousRank": 18,
+        "previousScore": 63,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "yanmu-songjiang-atomic-optics-20261209": {
+        "rank": 19,
+        "score": 63,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "lingang-bci-data-center-20261206": {
+        "rank": 20,
+        "score": 62,
+        "previousRank": 19,
+        "previousScore": 62,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ey-korea-physical-ai-lab-20261201": {
+        "rank": 21,
+        "score": 61,
+        "previousRank": 20,
+        "previousScore": 61,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "judeding-changzhou-special-cable-phase1-20261209": {
+        "rank": 22,
+        "score": 60,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "boe-shenyang-terminal-base-20261206": {
+        "rank": 23,
+        "score": 60,
+        "previousRank": 23,
+        "previousScore": 60,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "hengrong-fuzhou-biodegradable-materials-20261203": {
+        "rank": 24,
+        "score": 60,
+        "previousRank": 21,
+        "previousScore": 60,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sew-suzhou-drive-smart-factory-20261201": {
+        "rank": 25,
+        "score": 60,
+        "previousRank": 22,
+        "previousScore": 60,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xinlicheng-liaoning-health-20261206": {
+        "rank": 26,
+        "score": 59,
+        "previousRank": 24,
+        "previousScore": 59,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lgchem-sustainable-partnership": {
+        "rank": 27,
+        "score": 58,
+        "previousRank": 25,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "mec-humanoid-cargo-poc-20261202": {
+        "rank": 28,
+        "score": 58,
+        "previousRank": 26,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-nanjing-thermal-lab-20261201": {
+        "rank": 29,
+        "score": 58,
+        "previousRank": 27,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cj-aam-20261203": {
+        "rank": 30,
+        "score": 57,
+        "previousRank": 28,
+        "previousScore": 57,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "izumi-chouei-logistics-acquisition-20261202": {
+        "rank": 31,
+        "score": 56,
+        "previousRank": 29,
+        "previousScore": 56,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "coupang-cls-busan-logistics-20261029": {
+        "rank": 32,
+        "score": 56,
+        "previousRank": 30,
+        "previousScore": 56,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-hainan-ai-ecosystem-20261130": {
+        "rank": 33,
+        "score": 56,
+        "previousRank": 31,
+        "previousScore": 56,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sia-supplier-network": {
+        "rank": 34,
+        "score": 55,
+        "previousRank": 32,
+        "previousScore": 55,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bpa-smart-logistics-20261130": {
+        "rank": 35,
+        "score": 55,
+        "previousRank": 33,
+        "previousScore": 55,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "posco-sourcing-supplier-registration": {
+        "rank": 36,
+        "score": 54,
+        "previousRank": 37,
+        "previousScore": 54,
+        "delta": 1,
+        "change": "up",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "haier-china-supplier-cooperation": {
+        "rank": 37,
+        "score": 54,
+        "previousRank": 34,
+        "previousScore": 54,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "heyuan-wuhan-biopharma-smart-plant-20261206": {
+        "rank": 38,
+        "score": 54,
+        "previousRank": 35,
+        "previousScore": 54,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "toadkk-iwate-factory-20261202": {
+        "rank": 39,
+        "score": 54,
+        "previousRank": 36,
+        "previousScore": 54,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "payco-welfare-seller-intake": {
+        "rank": 40,
+        "score": 53,
+        "previousRank": 40,
+        "previousScore": 53,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "renesas-partner-program": {
+        "rank": 41,
+        "score": 53,
+        "previousRank": 38,
+        "previousScore": 53,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "iksan-hologram-ai-collaboration-20261204": {
+        "rank": 42,
+        "score": 53,
+        "previousRank": 39,
+        "previousScore": 53,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kairos-materials-ai-instruments-20261208": {
+        "rank": 43,
+        "score": 52,
+        "previousRank": 41,
+        "previousScore": 52,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "laplace-shenzhen-industrial-park-20261204": {
+        "rank": 44,
+        "score": 51,
+        "previousRank": 42,
+        "previousScore": 51,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liandong-tiexi-manufacturing-valley-20261206": {
+        "rank": 45,
+        "score": 51,
+        "previousRank": 43,
+        "previousScore": 51,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "eml-saemangeum-phase2-20261204": {
+        "rank": 46,
+        "score": 50,
+        "previousRank": 44,
+        "previousScore": 50,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ls-power-solutions-busan-transformer-20261029": {
+        "rank": 47,
+        "score": 50,
+        "previousRank": 45,
+        "previousScore": 50,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shiseido-shanghai-footprint-20261204": {
+        "rank": 48,
+        "score": 49,
+        "previousRank": 50,
+        "previousScore": 49,
+        "delta": 2,
+        "change": "up",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hema-changde-fulfillment-20261206": {
+        "rank": 49,
+        "score": 49,
+        "previousRank": 48,
+        "previousScore": 49,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "airland-shenzhen-furniture-base-20261204": {
+        "rank": 50,
+        "score": 49,
+        "previousRank": 46,
+        "previousScore": 49,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baidu-cloud-china-technology-partner": {
+        "rank": 51,
+        "score": 49,
+        "previousRank": 47,
+        "previousScore": 49,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huawei-cloud-china-service-partner": {
+        "rank": 52,
+        "score": 49,
+        "previousRank": 49,
+        "previousScore": 49,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tencent-cloud-china-isv-partner": {
+        "rank": 53,
+        "score": 49,
+        "previousRank": 51,
+        "previousScore": 49,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenzhen-jlc-digital-headquarters-20261204": {
+        "rank": 54,
+        "score": 46,
+        "previousRank": 52,
+        "previousScore": 46,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hehe-fuzhou-recycled-nylon-20261203": {
+        "rank": 55,
+        "score": 45,
+        "previousRank": 53,
+        "previousScore": 45,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "readypost-busan-office-20261029": {
+        "rank": 56,
+        "score": 44,
+        "previousRank": 54,
+        "previousScore": 44,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hongdou-northeast-headquarters-20261206": {
+        "rank": 57,
+        "score": 43,
+        "previousRank": 55,
+        "previousScore": 43,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenshan-electronic-chemicals-pilot-base-20261208": {
+        "rank": 58,
+        "score": 42,
+        "previousRank": 56,
+        "previousScore": 42,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hyundai-cradle-oi-hiring-20261203": {
+        "rank": 59,
+        "score": 42,
+        "previousRank": 57,
+        "previousScore": 42,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "fibocom-shenzhen-module-base-20261204": {
+        "rank": 60,
+        "score": 41,
+        "previousRank": 58,
+        "previousScore": 41,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "siemens-shenzhen-mri-base-20261204": {
+        "rank": 61,
+        "score": 41,
+        "previousRank": 59,
+        "previousScore": 41,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "snibe-shenzhen-phase4-20261204": {
+        "rank": 62,
+        "score": 41,
+        "previousRank": 60,
+        "previousScore": 41,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "gcl-tiexi-zero-carbon-20261206": {
+        "rank": 63,
+        "score": 40,
+        "previousRank": 61,
+        "previousScore": 40,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jingding-shenzhen-building-20261204": {
+        "rank": 64,
+        "score": 38,
+        "previousRank": 62,
+        "previousScore": 38,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "psa-operator-seats-4019555": {
+        "rank": 65,
+        "score": 70,
+        "previousRank": 63,
+        "previousScore": 70,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "dlenc-supplier-intake-2026": {
+        "rank": 66,
+        "score": 67,
+        "previousRank": 64,
+        "previousScore": 67,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hecto-open-innovation-meetup-2026": {
+        "rank": 67,
+        "score": 67,
+        "previousRank": 65,
+        "previousScore": 67,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "incheon-startuppark-mwc-2027": {
+        "rank": 68,
+        "score": 66,
+        "previousRank": 67,
+        "previousScore": 66,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "psa-ev-maintenance-4019546": {
+        "rank": 69,
+        "score": 66,
+        "previousRank": 66,
+        "previousScore": 66,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-development-suppliers-2027": {
+        "rank": 70,
+        "score": 65,
+        "previousRank": 69,
+        "previousScore": 65,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-welstory-interior-suppliers-2027": {
+        "rank": 71,
+        "score": 65,
+        "previousRank": 68,
+        "previousScore": 65,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "aicluster-ax-valley-rnd-2027-20261135": {
+        "rank": 72,
+        "score": 64,
+        "previousRank": 70,
+        "previousScore": 64,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bkr-facility-suppliers-2027": {
+        "rank": 73,
+        "score": 64,
+        "previousRank": 71,
+        "previousScore": 64,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-construction-suppliers-2027": {
+        "rank": 74,
+        "score": 64,
+        "previousRank": 72,
+        "previousScore": 64,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sushitech-challenge-2027": {
+        "rank": 75,
+        "score": 63,
+        "previousRank": 73,
+        "previousScore": 63,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "chabio-kbio-cic-2027": {
+        "rank": 76,
+        "score": 63,
+        "previousRank": 74,
+        "previousScore": 63,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "seoul-tech-trade-on-2026": {
+        "rank": 77,
+        "score": 63,
+        "previousRank": 75,
+        "previousScore": 63,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-smart-lighting-2026-00787": {
+        "rank": 78,
+        "score": 62,
+        "previousRank": 76,
+        "previousScore": 62,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-fire-simulator-2026-00788": {
+        "rank": 79,
+        "score": 61,
+        "previousRank": 77,
+        "previousScore": 61,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-smoke-control-2026-00808": {
+        "rank": 80,
+        "score": 61,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "camtic-prototype-bm-open-lab-20261204": {
+        "rank": 81,
+        "score": 61,
+        "previousRank": 78,
+        "previousScore": 61,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "passlogy-4login-partners-20261120": {
+        "rank": 82,
+        "score": 61,
+        "previousRank": 79,
+        "previousScore": 61,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-humidity-rfq-26-094": {
+        "rank": 83,
+        "score": 60,
+        "previousRank": 80,
+        "previousScore": 60,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baycosmetics-kaizuka-20261201": {
+        "rank": 84,
+        "score": 60,
+        "previousRank": 81,
+        "previousScore": 60,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-ups-2026-00803": {
+        "rank": 85,
+        "score": 60,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "mandai-glider-wheels-q26-11-02164": {
+        "rank": 86,
+        "score": 59,
+        "previousRank": 82,
+        "previousScore": 59,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ecredible-learning-platform-rfp-20261207": {
+        "rank": 87,
+        "score": 59,
+        "previousRank": 83,
+        "previousScore": 59,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-testing-rfp-26-096": {
+        "rank": 88,
+        "score": 58,
+        "previousRank": 84,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-dining-chairs-2026-00807": {
+        "rank": 89,
+        "score": 58,
+        "previousRank": 85,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tuas-ccp6-esia-40008313r1": {
+        "rank": 90,
+        "score": 58,
+        "previousRank": 86,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hldni-suppliers-2027": {
+        "rank": 91,
+        "score": 58,
+        "previousRank": 87,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bmm-spill-control-0658-na": {
+        "rank": 92,
+        "score": 57,
+        "previousRank": 88,
+        "previousScore": 57,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "panstar-phx-route-20261203": {
+        "rank": 93,
+        "score": 56,
+        "previousRank": 89,
+        "previousScore": 56,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hanwha-ocean-inhouse-design-partners-20261209": {
+        "rank": 94,
+        "score": 53,
+        "previousRank": 90,
+        "previousScore": 53,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kakao-lottemart-grocery-20261202": {
+        "rank": 95,
+        "score": 49,
+        "previousRank": 91,
+        "previousScore": 49,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jeju-ongoing-open-innovation": {
+        "rank": 96,
+        "score": 48,
+        "previousRank": 92,
+        "previousScore": 48,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "petronas-malaysia-vendor-licensing": {
+        "rank": 97,
+        "score": 46,
+        "previousRank": 93,
+        "previousScore": 46,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-cloud-solution-partner": {
+        "rank": 98,
+        "score": 46,
+        "previousRank": 94,
+        "previousScore": 46,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-business-partnership-proposals": {
+        "rank": 99,
+        "score": 45,
+        "previousRank": 96,
+        "previousScore": 45,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ipark-hub-supplier-pool": {
+        "rank": 100,
+        "score": 45,
+        "previousRank": 95,
+        "previousScore": 45,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "keppel-infrastructure-supplier": {
+        "rank": 101,
+        "score": 44,
+        "previousRank": 97,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-electronics-supplier-proposals": {
+        "rank": 102,
+        "score": 44,
+        "previousRank": 98,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "vanseok-suppliers-2027": {
+        "rank": 103,
+        "score": 44,
+        "previousRank": 99,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "alibaba-cloud-global-isv-china-onboarding": {
+        "rank": 104,
+        "score": 41,
+        "previousRank": 100,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "byd-china-supplier-recruitment-portal": {
+        "rank": 105,
+        "score": 41,
+        "previousRank": 101,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shanghai-hym-animation-collaboration-20261206": {
+        "rank": 106,
+        "score": 41,
+        "previousRank": 102,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lg-electronics-supplier-registration": {
+        "rank": 107,
+        "score": 39,
+        "previousRank": 103,
+        "previousScore": 39,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huilongsen-tiexi-life-science-20261206": {
+        "rank": 108,
+        "score": 35,
+        "previousRank": 104,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liaoning-carbon-metrology-center-20261206": {
+        "rank": 109,
+        "score": 35,
+        "previousRank": 105,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xiangyu-tiexi-bci-rehab-20261206": {
+        "rank": 110,
+        "score": 35,
+        "previousRank": 106,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "zhouliufu-shenzhen-jewelry-center-20261204": {
+        "rank": 111,
+        "score": 33,
+        "previousRank": 107,
+        "previousScore": 33,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      }
+    },
+    "export": {
+      "psa-operator-seats-4019555": {
+        "rank": 1,
+        "score": 75,
+        "previousRank": 1,
+        "previousScore": 75,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "cag-smoke-control-2026-00808": {
+        "rank": 2,
+        "score": 66,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "actris-humidity-rfq-26-094": {
+        "rank": 3,
+        "score": 65,
+        "previousRank": 2,
+        "previousScore": 65,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "mandai-glider-wheels-q26-11-02164": {
+        "rank": 4,
+        "score": 64,
+        "previousRank": 3,
+        "previousScore": 64,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "yanmu-songjiang-atomic-optics-20261209": {
+        "rank": 5,
+        "score": 64,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "miyoshi-johor-plant-20261201": {
+        "rank": 6,
+        "score": 63,
+        "previousRank": 4,
+        "previousScore": 63,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "zhuhai-yiyuan-semiconductor-phase2-20261205": {
+        "rank": 7,
+        "score": 63,
+        "previousRank": 5,
+        "previousScore": 63,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "vsip-vietnam-network-expansion-20261204": {
+        "rank": 8,
+        "score": 61,
+        "previousRank": 6,
+        "previousScore": 61,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "starmason-hcmc-datacenter-20261203": {
+        "rank": 9,
+        "score": 59,
+        "previousRank": 7,
+        "previousScore": 59,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenzhen-jlc-digital-headquarters-20261204": {
+        "rank": 10,
+        "score": 59,
+        "previousRank": 8,
+        "previousScore": 59,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "schneider-tuas-20260917": {
+        "rank": 11,
+        "score": 58,
+        "previousRank": 9,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-nanjing-thermal-lab-20261201": {
+        "rank": 12,
+        "score": 55,
+        "previousRank": 10,
+        "previousScore": 55,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "haier-china-supplier-cooperation": {
+        "rank": 13,
+        "score": 54,
+        "previousRank": 11,
+        "previousScore": 54,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "judeding-changzhou-special-cable-phase1-20261209": {
+        "rank": 14,
+        "score": 54,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "hengrong-fuzhou-biodegradable-materials-20261203": {
+        "rank": 15,
+        "score": 54,
+        "previousRank": 12,
+        "previousScore": 54,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sew-suzhou-drive-smart-factory-20261201": {
+        "rank": 16,
+        "score": 54,
+        "previousRank": 13,
+        "previousScore": 54,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "fibocom-shenzhen-module-base-20261204": {
+        "rank": 17,
+        "score": 54,
+        "previousRank": 14,
+        "previousScore": 54,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "byd-china-supplier-recruitment-portal": {
+        "rank": 18,
+        "score": 51,
+        "previousRank": 15,
+        "previousScore": 51,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hehe-fuzhou-recycled-nylon-20261203": {
+        "rank": 19,
+        "score": 50,
+        "previousRank": 16,
+        "previousScore": 50,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "boe-shenyang-terminal-base-20261206": {
+        "rank": 20,
+        "score": 49,
+        "previousRank": 17,
+        "previousScore": 49,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenshan-electronic-chemicals-pilot-base-20261208": {
+        "rank": 21,
+        "score": 48,
+        "previousRank": 18,
+        "previousScore": 48,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shiseido-shanghai-footprint-20261204": {
+        "rank": 22,
+        "score": 46,
+        "previousRank": 23,
+        "previousScore": 46,
+        "delta": 1,
+        "change": "up",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hema-changde-fulfillment-20261206": {
+        "rank": 23,
+        "score": 46,
+        "previousRank": 20,
+        "previousScore": 46,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lingang-bci-data-center-20261206": {
+        "rank": 24,
+        "score": 46,
+        "previousRank": 22,
+        "previousScore": 46,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "airland-shenzhen-furniture-base-20261204": {
+        "rank": 25,
+        "score": 46,
+        "previousRank": 19,
+        "previousScore": 46,
+        "delta": -6,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liandong-tiexi-manufacturing-valley-20261206": {
+        "rank": 26,
+        "score": 46,
+        "previousRank": 21,
+        "previousScore": 46,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "siemens-shenzhen-mri-base-20261204": {
+        "rank": 27,
+        "score": 46,
+        "previousRank": 24,
+        "previousScore": 46,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kairos-materials-ai-instruments-20261208": {
+        "rank": 28,
+        "score": 44,
+        "previousRank": 25,
+        "previousScore": 44,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "laplace-shenzhen-industrial-park-20261204": {
+        "rank": 29,
+        "score": 44,
+        "previousRank": 26,
+        "previousScore": 44,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "heyuan-wuhan-biopharma-smart-plant-20261206": {
+        "rank": 30,
+        "score": 40,
+        "previousRank": 27,
+        "previousScore": 40,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "gcl-tiexi-zero-carbon-20261206": {
+        "rank": 31,
+        "score": 40,
+        "previousRank": 28,
+        "previousScore": 40,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huilongsen-tiexi-life-science-20261206": {
+        "rank": 32,
+        "score": 40,
+        "previousRank": 29,
+        "previousScore": 40,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liaoning-carbon-metrology-center-20261206": {
+        "rank": 33,
+        "score": 40,
+        "previousRank": 30,
+        "previousScore": 40,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xiangyu-tiexi-bci-rehab-20261206": {
+        "rank": 34,
+        "score": 40,
+        "previousRank": 31,
+        "previousScore": 40,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jingding-shenzhen-building-20261204": {
+        "rank": 35,
+        "score": 38,
+        "previousRank": 32,
+        "previousScore": 38,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "snibe-shenzhen-phase4-20261204": {
+        "rank": 36,
+        "score": 38,
+        "previousRank": 33,
+        "previousScore": 38,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "zhouliufu-shenzhen-jewelry-center-20261204": {
+        "rank": 37,
+        "score": 38,
+        "previousRank": 34,
+        "previousScore": 38,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sats-pallet-dollies-ct2612x103": {
+        "rank": 38,
+        "score": 68,
+        "previousRank": 35,
+        "previousScore": 68,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hitachi-builmirai-open-innovation-20261208": {
+        "rank": 39,
+        "score": 66,
+        "previousRank": 36,
+        "previousScore": 66,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "psa-ev-maintenance-4019546": {
+        "rank": 40,
+        "score": 66,
+        "previousRank": 37,
+        "previousScore": 66,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "dnp-kuki-tgv-20261203": {
+        "rank": 41,
+        "score": 65,
+        "previousRank": 38,
+        "previousScore": 65,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "incheon-startuppark-mwc-2027": {
+        "rank": 42,
+        "score": 65,
+        "previousRank": 39,
+        "previousScore": 65,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "toshiba-wingarc-delivery-slip-poc-20261204": {
+        "rank": 43,
+        "score": 64,
+        "previousRank": 40,
+        "previousScore": 64,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "moht-power-platform-rfp-2026-4066": {
+        "rank": 44,
+        "score": 63,
+        "previousRank": 41,
+        "previousScore": 63,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bkr-facility-suppliers-2027": {
+        "rank": 45,
+        "score": 63,
+        "previousRank": 42,
+        "previousScore": 63,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-smart-lighting-2026-00787": {
+        "rank": 46,
+        "score": 62,
+        "previousRank": 43,
+        "previousScore": 62,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sach-rfid-r13y2026": {
+        "rank": 47,
+        "score": 62,
+        "previousRank": 44,
+        "previousScore": 62,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "proterial-aircraft-materials-20261202": {
+        "rank": 48,
+        "score": 62,
+        "previousRank": 45,
+        "previousScore": 62,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-fire-simulator-2026-00788": {
+        "rank": 49,
+        "score": 61,
+        "previousRank": 46,
+        "previousScore": 61,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "mandai-security-wrs-it-t26-11-02179": {
+        "rank": 50,
+        "score": 61,
+        "previousRank": 47,
+        "previousScore": 61,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "dlenc-supplier-intake-2026": {
+        "rank": 51,
+        "score": 61,
+        "previousRank": 48,
+        "previousScore": 61,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hecto-open-innovation-meetup-2026": {
+        "rank": 52,
+        "score": 61,
+        "previousRank": 49,
+        "previousScore": 61,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-ups-2026-00803": {
+        "rank": 53,
+        "score": 60,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "camtic-prototype-bm-open-lab-20261204": {
+        "rank": 54,
+        "score": 60,
+        "previousRank": 50,
+        "previousScore": 60,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baycosmetics-kaizuka-20261201": {
+        "rank": 55,
+        "score": 59,
+        "previousRank": 51,
+        "previousScore": 59,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tp-stm-bisulphite-104000115": {
+        "rank": 56,
+        "score": 59,
+        "previousRank": 52,
+        "previousScore": 59,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-development-suppliers-2027": {
+        "rank": 57,
+        "score": 59,
+        "previousRank": 54,
+        "previousScore": 59,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-welstory-interior-suppliers-2027": {
+        "rank": 58,
+        "score": 59,
+        "previousRank": 53,
+        "previousScore": 59,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-testing-rfp-26-096": {
+        "rank": 59,
+        "score": 58,
+        "previousRank": 55,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-dining-chairs-2026-00807": {
+        "rank": 60,
+        "score": 58,
+        "previousRank": 56,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tuas-ccp6-esia-40008313r1": {
+        "rank": 61,
+        "score": 58,
+        "previousRank": 57,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "aicluster-ax-valley-rnd-2027-20261135": {
+        "rank": 62,
+        "score": 58,
+        "previousRank": 58,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-construction-suppliers-2027": {
+        "rank": 63,
+        "score": 58,
+        "previousRank": 59,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bmm-spill-control-0658-na": {
+        "rank": 64,
+        "score": 57,
+        "previousRank": 60,
+        "previousScore": 57,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "eml-saemangeum-phase2-20261204": {
+        "rank": 65,
+        "score": 57,
+        "previousRank": 61,
+        "previousScore": 57,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sushitech-challenge-2027": {
+        "rank": 66,
+        "score": 57,
+        "previousRank": 62,
+        "previousScore": 57,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "chabio-kbio-cic-2027": {
+        "rank": 67,
+        "score": 57,
+        "previousRank": 63,
+        "previousScore": 57,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "seoul-tech-trade-on-2026": {
+        "rank": 68,
+        "score": 57,
+        "previousRank": 64,
+        "previousScore": 57,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "panstar-phx-route-20261203": {
+        "rank": 69,
+        "score": 56,
+        "previousRank": 65,
+        "previousScore": 56,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "passlogy-4login-partners-20261120": {
+        "rank": 70,
+        "score": 55,
+        "previousRank": 66,
+        "previousScore": 55,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ecredible-learning-platform-rfp-20261207": {
+        "rank": 71,
+        "score": 53,
+        "previousRank": 67,
+        "previousScore": 53,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ai-picasso-3dgs-poc-20261124": {
+        "rank": 72,
+        "score": 52,
+        "previousRank": 68,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "spacedata-ai-native-20261119": {
+        "rank": 73,
+        "score": 52,
+        "previousRank": 69,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hldni-suppliers-2027": {
+        "rank": 74,
+        "score": 52,
+        "previousRank": 70,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "korloy-cheongju-plant2-20261201": {
+        "rank": 75,
+        "score": 50,
+        "previousRank": 71,
+        "previousScore": 50,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lgchem-sustainable-partnership": {
+        "rank": 76,
+        "score": 49,
+        "previousRank": 72,
+        "previousScore": 49,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "neoaicloud-pohang-phase2-20261201": {
+        "rank": 77,
+        "score": 49,
+        "previousRank": 73,
+        "previousScore": 49,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "toadkk-iwate-factory-20261202": {
+        "rank": 78,
+        "score": 48,
+        "previousRank": 74,
+        "previousScore": 48,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cj-aam-20261203": {
+        "rank": 79,
+        "score": 48,
+        "previousRank": 75,
+        "previousScore": 48,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sia-supplier-network": {
+        "rank": 80,
+        "score": 47,
+        "previousRank": 76,
+        "previousScore": 47,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hanwha-ocean-inhouse-design-partners-20261209": {
+        "rank": 81,
+        "score": 47,
+        "previousRank": 77,
+        "previousScore": 47,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "renesas-partner-program": {
+        "rank": 82,
+        "score": 47,
+        "previousRank": 78,
+        "previousScore": 47,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ey-korea-physical-ai-lab-20261201": {
+        "rank": 83,
+        "score": 47,
+        "previousRank": 79,
+        "previousScore": 47,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "petronas-malaysia-vendor-licensing": {
+        "rank": 84,
+        "score": 46,
+        "previousRank": 80,
+        "previousScore": 46,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bpa-smart-logistics-20261130": {
+        "rank": 85,
+        "score": 46,
+        "previousRank": 81,
+        "previousScore": 46,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "posco-sourcing-supplier-registration": {
+        "rank": 86,
+        "score": 45,
+        "previousRank": 82,
+        "previousScore": 45,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "keppel-infrastructure-supplier": {
+        "rank": 87,
+        "score": 44,
+        "previousRank": 83,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "mec-humanoid-cargo-poc-20261202": {
+        "rank": 88,
+        "score": 44,
+        "previousRank": 84,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ls-power-solutions-busan-transformer-20261029": {
+        "rank": 89,
+        "score": 44,
+        "previousRank": 85,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kakao-lottemart-grocery-20261202": {
+        "rank": 90,
+        "score": 43,
+        "previousRank": 86,
+        "previousScore": 43,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "izumi-chouei-logistics-acquisition-20261202": {
+        "rank": 91,
+        "score": 42,
+        "previousRank": 87,
+        "previousScore": 42,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "payco-welfare-seller-intake": {
+        "rank": 92,
+        "score": 42,
+        "previousRank": 90,
+        "previousScore": 42,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "coupang-cls-busan-logistics-20261029": {
+        "rank": 93,
+        "score": 42,
+        "previousRank": 88,
+        "previousScore": 42,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jeju-ongoing-open-innovation": {
+        "rank": 94,
+        "score": 42,
+        "previousRank": 89,
+        "previousScore": 42,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lg-electronics-supplier-registration": {
+        "rank": 95,
+        "score": 41,
+        "previousRank": 91,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "readypost-busan-office-20261029": {
+        "rank": 96,
+        "score": 41,
+        "previousRank": 92,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-electronics-supplier-proposals": {
+        "rank": 97,
+        "score": 41,
+        "previousRank": 93,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "alibaba-cloud-global-isv-china-onboarding": {
+        "rank": 98,
+        "score": 41,
+        "previousRank": 94,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baidu-cloud-china-technology-partner": {
+        "rank": 99,
+        "score": 41,
+        "previousRank": 95,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huawei-cloud-china-service-partner": {
+        "rank": 100,
+        "score": 41,
+        "previousRank": 96,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shanghai-hym-animation-collaboration-20261206": {
+        "rank": 101,
+        "score": 41,
+        "previousRank": 97,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tencent-cloud-china-isv-partner": {
+        "rank": 102,
+        "score": 41,
+        "previousRank": 98,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xinlicheng-liaoning-health-20261206": {
+        "rank": 103,
+        "score": 41,
+        "previousRank": 99,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-cloud-solution-partner": {
+        "rank": 104,
+        "score": 40,
+        "previousRank": 100,
+        "previousScore": 40,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-hainan-ai-ecosystem-20261130": {
+        "rank": 105,
+        "score": 40,
+        "previousRank": 101,
+        "previousScore": 40,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-business-partnership-proposals": {
+        "rank": 106,
+        "score": 39,
+        "previousRank": 104,
+        "previousScore": 39,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "iksan-hologram-ai-collaboration-20261204": {
+        "rank": 107,
+        "score": 39,
+        "previousRank": 102,
+        "previousScore": 39,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ipark-hub-supplier-pool": {
+        "rank": 108,
+        "score": 39,
+        "previousRank": 103,
+        "previousScore": 39,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "vanseok-suppliers-2027": {
+        "rank": 109,
+        "score": 38,
+        "previousRank": 105,
+        "previousScore": 38,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hongdou-northeast-headquarters-20261206": {
+        "rank": 110,
+        "score": 35,
+        "previousRank": 106,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hyundai-cradle-oi-hiring-20261203": {
+        "rank": 111,
+        "score": 31,
+        "previousRank": 107,
+        "previousScore": 31,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      }
+    },
+    "institution": {
+      "toshiba-wingarc-delivery-slip-poc-20261204": {
+        "rank": 1,
+        "score": 77,
+        "previousRank": 1,
+        "previousScore": 77,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "vsip-vietnam-network-expansion-20261204": {
+        "rank": 2,
+        "score": 76,
+        "previousRank": 2,
+        "previousScore": 76,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "hitachi-builmirai-open-innovation-20261208": {
+        "rank": 3,
+        "score": 75,
+        "previousRank": 3,
+        "previousScore": 75,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "sats-pallet-dollies-ct2612x103": {
+        "rank": 4,
+        "score": 73,
+        "previousRank": 4,
+        "previousScore": 73,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "ai-picasso-3dgs-poc-20261124": {
+        "rank": 5,
+        "score": 71,
+        "previousRank": 5,
+        "previousScore": 71,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "spacedata-ai-native-20261119": {
+        "rank": 6,
+        "score": 71,
+        "previousRank": 6,
+        "previousScore": 71,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "moht-power-platform-rfp-2026-4066": {
+        "rank": 7,
+        "score": 68,
+        "previousRank": 7,
+        "previousScore": 68,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "sach-rfid-r13y2026": {
+        "rank": 8,
+        "score": 67,
+        "previousRank": 8,
+        "previousScore": 67,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "cag-fire-simulator-2026-00788": {
+        "rank": 9,
+        "score": 66,
+        "previousRank": 9,
+        "previousScore": 66,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "mandai-security-wrs-it-t26-11-02179": {
+        "rank": 10,
+        "score": 66,
+        "previousRank": 10,
+        "previousScore": 66,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "ey-korea-physical-ai-lab-20261201": {
+        "rank": 11,
+        "score": 66,
+        "previousRank": 11,
+        "previousScore": 66,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "tp-stm-bisulphite-104000115": {
+        "rank": 12,
+        "score": 64,
+        "previousRank": 12,
+        "previousScore": 64,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "proterial-aircraft-materials-20261202": {
+        "rank": 13,
+        "score": 63,
+        "previousRank": 13,
+        "previousScore": 63,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "starmason-hcmc-datacenter-20261203": {
+        "rank": 14,
+        "score": 62,
+        "previousRank": 14,
+        "previousScore": 62,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "korloy-cheongju-plant2-20261201": {
+        "rank": 15,
+        "score": 61,
+        "previousRank": 15,
+        "previousScore": 61,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "neoaicloud-pohang-phase2-20261201": {
+        "rank": 16,
+        "score": 61,
+        "previousRank": 16,
+        "previousScore": 61,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "hengrong-fuzhou-biodegradable-materials-20261203": {
+        "rank": 17,
+        "score": 60,
+        "previousRank": 17,
+        "previousScore": 60,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "sew-suzhou-drive-smart-factory-20261201": {
+        "rank": 18,
+        "score": 60,
+        "previousRank": 18,
+        "previousScore": 60,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "zhuhai-yiyuan-semiconductor-phase2-20261205": {
+        "rank": 19,
+        "score": 60,
+        "previousRank": 19,
+        "previousScore": 60,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "judeding-changzhou-special-cable-phase1-20261209": {
+        "rank": 20,
+        "score": 59,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "yanmu-songjiang-atomic-optics-20261209": {
+        "rank": 21,
+        "score": 59,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "boe-shenyang-terminal-base-20261206": {
+        "rank": 22,
+        "score": 59,
+        "previousRank": 20,
+        "previousScore": 59,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "miyoshi-johor-plant-20261201": {
+        "rank": 23,
+        "score": 58,
+        "previousRank": 21,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "schneider-tuas-20260917": {
+        "rank": 24,
+        "score": 58,
+        "previousRank": 22,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lgchem-sustainable-partnership": {
+        "rank": 25,
+        "score": 58,
+        "previousRank": 23,
+        "previousScore": 58,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lingang-bci-data-center-20261206": {
+        "rank": 26,
+        "score": 57,
+        "previousRank": 24,
+        "previousScore": 57,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xinlicheng-liaoning-health-20261206": {
+        "rank": 27,
+        "score": 57,
+        "previousRank": 25,
+        "previousScore": 57,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "payco-welfare-seller-intake": {
+        "rank": 28,
+        "score": 56,
+        "previousRank": 26,
+        "previousScore": 56,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liandong-tiexi-manufacturing-valley-20261206": {
+        "rank": 29,
+        "score": 56,
+        "previousRank": 27,
+        "previousScore": 56,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shanghai-hym-animation-collaboration-20261206": {
+        "rank": 30,
+        "score": 56,
+        "previousRank": 28,
+        "previousScore": 56,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sia-supplier-network": {
+        "rank": 31,
+        "score": 55,
+        "previousRank": 29,
+        "previousScore": 55,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "mec-humanoid-cargo-poc-20261202": {
+        "rank": 32,
+        "score": 55,
+        "previousRank": 30,
+        "previousScore": 55,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "toadkk-iwate-factory-20261202": {
+        "rank": 33,
+        "score": 54,
+        "previousRank": 31,
+        "previousScore": 54,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cj-aam-20261203": {
+        "rank": 34,
+        "score": 54,
+        "previousRank": 32,
+        "previousScore": 54,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "laplace-shenzhen-industrial-park-20261204": {
+        "rank": 35,
+        "score": 54,
+        "previousRank": 33,
+        "previousScore": 54,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "izumi-chouei-logistics-acquisition-20261202": {
+        "rank": 36,
+        "score": 53,
+        "previousRank": 34,
+        "previousScore": 53,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "iksan-hologram-ai-collaboration-20261204": {
+        "rank": 37,
+        "score": 53,
+        "previousRank": 35,
+        "previousScore": 53,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bpa-smart-logistics-20261130": {
+        "rank": 38,
+        "score": 52,
+        "previousRank": 36,
+        "previousScore": 52,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "posco-sourcing-supplier-registration": {
+        "rank": 39,
+        "score": 51,
+        "previousRank": 40,
+        "previousScore": 51,
+        "delta": 1,
+        "change": "up",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "haier-china-supplier-cooperation": {
+        "rank": 40,
+        "score": 51,
+        "previousRank": 37,
+        "previousScore": 51,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "heyuan-wuhan-biopharma-smart-plant-20261206": {
+        "rank": 41,
+        "score": 51,
+        "previousRank": 38,
+        "previousScore": 51,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenzhen-jlc-digital-headquarters-20261204": {
+        "rank": 42,
+        "score": 51,
+        "previousRank": 39,
+        "previousScore": 51,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-hainan-ai-ecosystem-20261130": {
+        "rank": 43,
+        "score": 51,
+        "previousRank": 41,
+        "previousScore": 51,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-business-partnership-proposals": {
+        "rank": 44,
+        "score": 50,
+        "previousRank": 42,
+        "previousScore": 50,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baidu-cloud-china-technology-partner": {
+        "rank": 45,
+        "score": 49,
+        "previousRank": 43,
+        "previousScore": 49,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huawei-cloud-china-service-partner": {
+        "rank": 46,
+        "score": 49,
+        "previousRank": 44,
+        "previousScore": 49,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tencent-cloud-china-isv-partner": {
+        "rank": 47,
+        "score": 49,
+        "previousRank": 45,
+        "previousScore": 49,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "coupang-cls-busan-logistics-20261029": {
+        "rank": 48,
+        "score": 48,
+        "previousRank": 46,
+        "previousScore": 48,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kairos-materials-ai-instruments-20261208": {
+        "rank": 49,
+        "score": 47,
+        "previousRank": 47,
+        "previousScore": 47,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shiseido-shanghai-footprint-20261204": {
+        "rank": 50,
+        "score": 46,
+        "previousRank": 50,
+        "previousScore": 46,
+        "delta": 0,
+        "change": "stable",
+        "reason": "순위 유지"
+      },
+      "hema-changde-fulfillment-20261206": {
+        "rank": 51,
+        "score": 46,
+        "previousRank": 49,
+        "previousScore": 46,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "airland-shenzhen-furniture-base-20261204": {
+        "rank": 52,
+        "score": 46,
+        "previousRank": 48,
+        "previousScore": 46,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hongdou-northeast-headquarters-20261206": {
+        "rank": 53,
+        "score": 43,
+        "previousRank": 51,
+        "previousScore": 43,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hyundai-cradle-oi-hiring-20261203": {
+        "rank": 54,
+        "score": 42,
+        "previousRank": 52,
+        "previousScore": 42,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "fibocom-shenzhen-module-base-20261204": {
+        "rank": 55,
+        "score": 41,
+        "previousRank": 53,
+        "previousScore": 41,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "siemens-shenzhen-mri-base-20261204": {
+        "rank": 56,
+        "score": 41,
+        "previousRank": 54,
+        "previousScore": 41,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jingding-shenzhen-building-20261204": {
+        "rank": 57,
+        "score": 38,
+        "previousRank": 55,
+        "previousScore": 38,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "snibe-shenzhen-phase4-20261204": {
+        "rank": 58,
+        "score": 38,
+        "previousRank": 56,
+        "previousScore": 38,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "psa-operator-seats-4019555": {
+        "rank": 59,
+        "score": 70,
+        "previousRank": 57,
+        "previousScore": 70,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "dlenc-supplier-intake-2026": {
+        "rank": 60,
+        "score": 67,
+        "previousRank": 58,
+        "previousScore": 67,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hecto-open-innovation-meetup-2026": {
+        "rank": 61,
+        "score": 67,
+        "previousRank": 59,
+        "previousScore": 67,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "incheon-startuppark-mwc-2027": {
+        "rank": 62,
+        "score": 66,
+        "previousRank": 61,
+        "previousScore": 66,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "psa-ev-maintenance-4019546": {
+        "rank": 63,
+        "score": 66,
+        "previousRank": 60,
+        "previousScore": 66,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-development-suppliers-2027": {
+        "rank": 64,
+        "score": 65,
+        "previousRank": 63,
+        "previousScore": 65,
+        "delta": -1,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-welstory-interior-suppliers-2027": {
+        "rank": 65,
+        "score": 65,
+        "previousRank": 62,
+        "previousScore": 65,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "aicluster-ax-valley-rnd-2027-20261135": {
+        "rank": 66,
+        "score": 64,
+        "previousRank": 64,
+        "previousScore": 64,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bkr-facility-suppliers-2027": {
+        "rank": 67,
+        "score": 64,
+        "previousRank": 65,
+        "previousScore": 64,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "passlogy-4login-partners-20261120": {
+        "rank": 68,
+        "score": 64,
+        "previousRank": 66,
+        "previousScore": 64,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "daebang-construction-suppliers-2027": {
+        "rank": 69,
+        "score": 64,
+        "previousRank": 67,
+        "previousScore": 64,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sushitech-challenge-2027": {
+        "rank": 70,
+        "score": 63,
+        "previousRank": 68,
+        "previousScore": 63,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "chabio-kbio-cic-2027": {
+        "rank": 71,
+        "score": 63,
+        "previousRank": 69,
+        "previousScore": 63,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "seoul-tech-trade-on-2026": {
+        "rank": 72,
+        "score": 63,
+        "previousRank": 70,
+        "previousScore": 63,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-smart-lighting-2026-00787": {
+        "rank": 73,
+        "score": 62,
+        "previousRank": 71,
+        "previousScore": 62,
+        "delta": -2,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-smoke-control-2026-00808": {
+        "rank": 74,
+        "score": 61,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "camtic-prototype-bm-open-lab-20261204": {
+        "rank": 75,
+        "score": 61,
+        "previousRank": 72,
+        "previousScore": 61,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-humidity-rfq-26-094": {
+        "rank": 76,
+        "score": 60,
+        "previousRank": 73,
+        "previousScore": 60,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "baycosmetics-kaizuka-20261201": {
+        "rank": 77,
+        "score": 60,
+        "previousRank": 74,
+        "previousScore": 60,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-ups-2026-00803": {
+        "rank": 78,
+        "score": 60,
+        "previousRank": null,
+        "previousScore": null,
+        "delta": null,
+        "change": "new",
+        "reason": "이번 평가 기준으로 최초 등록"
+      },
+      "mandai-glider-wheels-q26-11-02164": {
+        "rank": 79,
+        "score": 59,
+        "previousRank": 75,
+        "previousScore": 59,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ecredible-learning-platform-rfp-20261207": {
+        "rank": 80,
+        "score": 59,
+        "previousRank": 76,
+        "previousScore": 59,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "actris-testing-rfp-26-096": {
+        "rank": 81,
+        "score": 58,
+        "previousRank": 77,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "cag-dining-chairs-2026-00807": {
+        "rank": 82,
+        "score": 58,
+        "previousRank": 78,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "dnp-kuki-tgv-20261203": {
+        "rank": 83,
+        "score": 58,
+        "previousRank": 79,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "tuas-ccp6-esia-40008313r1": {
+        "rank": 84,
+        "score": 58,
+        "previousRank": 80,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hldni-suppliers-2027": {
+        "rank": 85,
+        "score": 58,
+        "previousRank": 81,
+        "previousScore": 58,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "bmm-spill-control-0658-na": {
+        "rank": 86,
+        "score": 57,
+        "previousRank": 82,
+        "previousScore": 57,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "panstar-phx-route-20261203": {
+        "rank": 87,
+        "score": 56,
+        "previousRank": 83,
+        "previousScore": 56,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hanwha-ocean-inhouse-design-partners-20261209": {
+        "rank": 88,
+        "score": 53,
+        "previousRank": 84,
+        "previousScore": 53,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "kakao-lottemart-grocery-20261202": {
+        "rank": 89,
+        "score": 52,
+        "previousRank": 85,
+        "previousScore": 52,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "jeju-ongoing-open-innovation": {
+        "rank": 90,
+        "score": 48,
+        "previousRank": 86,
+        "previousScore": 48,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "petronas-malaysia-vendor-licensing": {
+        "rank": 91,
+        "score": 46,
+        "previousRank": 87,
+        "previousScore": 46,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "naver-cloud-solution-partner": {
+        "rank": 92,
+        "score": 46,
+        "previousRank": 88,
+        "previousScore": 46,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "eml-saemangeum-phase2-20261204": {
+        "rank": 93,
+        "score": 45,
+        "previousRank": 89,
+        "previousScore": 45,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "renesas-partner-program": {
+        "rank": 94,
+        "score": 45,
+        "previousRank": 90,
+        "previousScore": 45,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ipark-hub-supplier-pool": {
+        "rank": 95,
+        "score": 45,
+        "previousRank": 91,
+        "previousScore": 45,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "ls-power-solutions-busan-transformer-20261029": {
+        "rank": 96,
+        "score": 45,
+        "previousRank": 92,
+        "previousScore": 45,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "sugon-nanjing-thermal-lab-20261201": {
+        "rank": 97,
+        "score": 45,
+        "previousRank": 93,
+        "previousScore": 45,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "keppel-infrastructure-supplier": {
+        "rank": 98,
+        "score": 44,
+        "previousRank": 94,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "samsung-electronics-supplier-proposals": {
+        "rank": 99,
+        "score": 44,
+        "previousRank": 95,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "vanseok-suppliers-2027": {
+        "rank": 100,
+        "score": 44,
+        "previousRank": 96,
+        "previousScore": 44,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "alibaba-cloud-global-isv-china-onboarding": {
+        "rank": 101,
+        "score": 41,
+        "previousRank": 97,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "byd-china-supplier-recruitment-portal": {
+        "rank": 102,
+        "score": 41,
+        "previousRank": 98,
+        "previousScore": 41,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "hehe-fuzhou-recycled-nylon-20261203": {
+        "rank": 103,
+        "score": 40,
+        "previousRank": 100,
+        "previousScore": 40,
+        "delta": -3,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "shenshan-electronic-chemicals-pilot-base-20261208": {
+        "rank": 104,
+        "score": 40,
+        "previousRank": 99,
+        "previousScore": 40,
+        "delta": -5,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "lg-electronics-supplier-registration": {
+        "rank": 105,
+        "score": 39,
+        "previousRank": 101,
+        "previousScore": 39,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "readypost-busan-office-20261029": {
+        "rank": 106,
+        "score": 39,
+        "previousRank": 102,
+        "previousScore": 39,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "gcl-tiexi-zero-carbon-20261206": {
+        "rank": 107,
+        "score": 35,
+        "previousRank": 103,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "huilongsen-tiexi-life-science-20261206": {
+        "rank": 108,
+        "score": 35,
+        "previousRank": 104,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "liaoning-carbon-metrology-center-20261206": {
+        "rank": 109,
+        "score": 35,
+        "previousRank": 105,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "xiangyu-tiexi-bci-rehab-20261206": {
+        "rank": 110,
+        "score": 35,
+        "previousRank": 106,
+        "previousScore": 35,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      },
+      "zhouliufu-shenzhen-jewelry-center-20261204": {
+        "rank": 111,
+        "score": 33,
+        "previousRank": 107,
+        "previousScore": 33,
+        "delta": -4,
+        "change": "down",
+        "reason": "다른 기회의 신규 등록·상태·점수 변화"
+      }
+    }
+  },
+  "execution": {
+    "scheduledFor": "2026-12-10T00:00:00+09:00",
+    "triggeredAt": "2026-12-10T04:44:26.948+09:00",
+    "delayed": true,
+    "delayCause": "unknown"
+  },
+  "research": {
+    "new": 4,
+    "reverified": 46,
+    "regions": {
+      "korea": 10,
+      "china": 11,
+      "japanAndSoutheastAsia": 25
+    },
+    "unresolvedCandidateHolds": 1,
+    "notes": "DL 공고상 접수기간 시작; 실제 포털 제출 미확인. SATS 상세/PDF 마감 유지. 전남대 후보는 공식 최신 정정 대조 미완료로 편입 보류."
+  },
+  "checks": {
+    "data": "passed",
+    "regression": "passed",
+    "ui": {
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "result": "passed"
+    },
+    "ci": "pending"
+  }
+}
