@@ -13,7 +13,7 @@ import json, pathlib, html
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CASE = ROOT / 'signal' / 'cases' / 'smart-btu'
-VER = '20261210-deck4'
+VER = '20261210-deck5'
 
 IMG = {
     "hotel": "https://smartbtu.ai/wp-content/uploads/2020/11/btu_main_con03s-4.png", "hotel@size": "contain",
@@ -198,9 +198,13 @@ NARITA = {
 }
 
 ENGINE_PATCHES = [
+    # KeepSignal-style menu: from data-menu on the stage (no Keep121 flash), or from the deck JSON's menu
+    ("  document.body.prepend(top);\n",
+     "  const menuHTML = m => `<a class=\"dk-brand\" href=\"${E(m.brand[1])}\" aria-label=\"${E(m.brand[0])} 홈\"><svg aria-hidden=\"true\"><use href=\"/assets/brand/keep-family.svg#Signal-mark\"/></svg><b>${E(m.brand[0])}</b></a><nav aria-label=\"제안 메뉴\">${m.links.map(([t, h]) => `<a href=\"${E(h)}\">${E(t)}</a>`).join('')}</nav>`;\n"
+     "  if (stage.dataset.menu) try { top.innerHTML = menuHTML(JSON.parse(stage.dataset.menu)); } catch (_) {}\n"
+     "  document.body.prepend(top);\n"),
     ("    I = d.img;\n",
-     "    I = d.img;\n    // 데이터에 menu 가 있으면 상단 메뉴를 그 브랜드·링크로 바꾼다 (예: KeepSignal 사례 제안서)\n"
-     "    if (d.menu) top.innerHTML = `<a class=\"dk-brand\" href=\"${E(d.menu.brand[1])}\" aria-label=\"${E(d.menu.brand[0])} 홈\"><svg aria-hidden=\"true\"><use href=\"/assets/brand/keep-family.svg#Signal-mark\"/></svg><b>${E(d.menu.brand[0])}</b></a><nav aria-label=\"제안 메뉴\">${d.menu.links.map(([t, h]) => `<a href=\"${E(h)}\">${E(t)}</a>`).join('')}</nav>`;\n"),
+     "    I = d.img;\n    if (d.menu) top.innerHTML = menuHTML(d.menu);\n"),
     ("const bg = k => `style=\"background-image:url('${img(k)}')",
      "const bg = k => !k ? 'style=\"background-image:linear-gradient(135deg,#1B2550,#3B4F9E)\"' : `style=\"background-image:url('${img(k)}')"),
     ("top.innerHTML = `<a class=\"dk-brand\" href=\"index.html\"",
@@ -213,6 +217,9 @@ ENGINE_PATCHES = [
 def patch_engine():
     src = ROOT / 'scripts' / 'wyd-slides.js'
     s = src.read_text()
+    k = s.find('    // 데이터에 menu 가 있으면')  # drop the v1 menu patch (replaced by menuHTML)
+    if k > 0:
+        s = s[:k] + s[s.index('\n', s.index('if (d.menu)', k)) + 1:]
     for a, b in ENGINE_PATCHES:
         if b in s:
             continue
@@ -254,7 +261,7 @@ def page(d):
 </head>
 <body>
 <!-- 본문은 decks/{d["id"]}.json → /assets/js/wyd-slides.js 가 그린다. 원본 생성: scripts/build_cases_decks.py -->
-<div class="deck"><div class="stage" data-deck data-base="/" data-src="/signal/cases/smart-btu/decks/{d["id"]}.json?v={VER}"></div></div>
+<div class="deck"><div class="stage" data-deck data-base="/" data-menu='{html.escape(json.dumps(MENU, ensure_ascii=False), quote=True)}' data-src="/signal/cases/smart-btu/decks/{d["id"]}.json?v={VER}"></div></div>
 <div class="ui"><button data-prev aria-label="이전">←</button><span class="cnt">1 / 1</span><button data-next aria-label="다음">→</button><div class="bar"><i></i></div><button data-print>PDF 저장</button><a href="/signal/cases/smart-btu/#proposal">사례로 돌아가기</a></div>
 <script src="/assets/js/wyd-slides.js?v={VER}"></script>
 </body>

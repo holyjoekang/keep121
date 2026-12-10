@@ -127,12 +127,13 @@
   top.className = 'dk-top';
   const B = stage.dataset.base || '';
   top.innerHTML = `<a class="dk-brand" href="${B}index.html" aria-label="Keep121 홈"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#23306B"/><path d="M9 26V15a7 7 0 0 1 14 0v11" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><circle cx="16" cy="20.5" r="3" fill="#F2A541"/></svg><b>Keep121</b></a><nav aria-label="제안 메뉴"><a href="${B}index.html">홈</a><a href="${B}proposals.html">맞춤 제안</a><a href="${B}company.html#contact">문의</a></nav>`;
+  const menuHTML = m => `<a class="dk-brand" href="${E(m.brand[1])}" aria-label="${E(m.brand[0])} 홈"><svg aria-hidden="true"><use href="/assets/brand/keep-family.svg#Signal-mark"/></svg><b>${E(m.brand[0])}</b></a><nav aria-label="제안 메뉴">${m.links.map(([t, h]) => `<a href="${E(h)}">${E(t)}</a>`).join('')}</nav>`;
+  if (stage.dataset.menu) try { top.innerHTML = menuHTML(JSON.parse(stage.dataset.menu)); } catch (_) {}
   document.body.prepend(top);
 
   fetch(stage.dataset.src || 'data/wyd2027.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
     I = d.img;
-    // 데이터에 menu 가 있으면 상단 메뉴를 그 브랜드·링크로 바꾼다 (예: KeepSignal 사례 제안서)
-    if (d.menu) top.innerHTML = `<a class="dk-brand" href="${E(d.menu.brand[1])}" aria-label="${E(d.menu.brand[0])} 홈"><svg aria-hidden="true"><use href="/assets/brand/keep-family.svg#Signal-mark"/></svg><b>${E(d.menu.brand[0])}</b></a><nav aria-label="제안 메뉴">${d.menu.links.map(([t, h]) => `<a href="${E(h)}">${E(t)}</a>`).join('')}</nav>`;
+    if (d.menu) top.innerHTML = menuHTML(d.menu);
     // 1분 3D 버전이 있는 제안은 상단 메뉴에 링크
     if (d.link3d) top.querySelector('nav').insertAdjacentHTML('beforeend', `<a class="dk-3d" href="${E(d.link3d)}">▶ 3D 1분 제안서 보기</a>`);
     const N = d.slides.length;
