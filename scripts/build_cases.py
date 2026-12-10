@@ -13,7 +13,7 @@ import json, pathlib, html
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'signal' / 'cases'
-VER = '20261210-cases3'
+VER = '20261210-cases4'
 
 # ---------------------------------------------------------------- directory
 CASES = {
@@ -250,6 +250,8 @@ def main():
                                                         'https://keep121.co.kr/signal/cases/smart-btu/', 'case', '/signal/cases/smart-btu/data.json',
                                                         DATA['meta']['lead'] + ' ' + DATA['meta']['badge']))
     print('built', VER)
+    import build_cases_decks  # 10-slide tailored decks + data.json links
+    build_cases_decks.main()
 
 
 if __name__ == '__main__':

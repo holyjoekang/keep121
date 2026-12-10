@@ -1,5 +1,5 @@
 {
- "ver": "20261210-cases3",
+ "ver": "20261210-cases4",
  "meta": {
   "badge": "공개자료 기반 실전 사례 · 2026-12-10 · 계약 고객 사례 아님",
   "eyebrow": "CAS × Bluestone DXT",
@@ -430,7 +430,12 @@
     "수하물 관련 문의 감소",
     "투숙객 만족 코멘트"
    ],
-   "weeks": 8
+   "weeks": 8,
+   "deck": {
+    "href": "/signal/cases/smart-btu/fairmont-seoul.html",
+    "title": "Smart BTU 맞춤 제안 · 페어몬트 앰배서더 서울",
+    "slides": 10
+   }
   },
   {
    "name": "콘래드 서울",
@@ -545,7 +550,12 @@
     "카운터 대기시간",
     "장비 가동률"
    ],
-   "weeks": 16
+   "weeks": 16,
+   "deck": {
+    "href": "/signal/cases/smart-btu/narita-kansai.html",
+    "title": "Smart BTU 맞춤 제안 · 나리타국제공항 · 간사이공항",
+    "slides": 10
+   }
   },
   {
    "name": "APA·도요코인",
