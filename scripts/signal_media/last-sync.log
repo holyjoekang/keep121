@@ -60,6 +60,63 @@
 ✓ photo consulting WEKYnsgn0x8 @felixv143
   photo fallback search materials chemical plant industry
 x photo materials
+  unsplash napi Accg0bUgp7k 403
+  photo page check btu-lobby 401 no-page-match
+✓ photo btu-lobby Accg0bUgp7k @aalolens
+  unsplash napi 8BYahZcwYgI 403
+  photo page check btu-reception 401 no-page-match
+✓ photo btu-reception 8BYahZcwYgI @dylancalluy
+  unsplash napi pt0nGH-NvoA 403
+  photo page check btu-lounge 401 no-page-match
+✓ photo btu-lounge pt0nGH-NvoA @aalolens
+  unsplash napi Is2xP3QGb74 403
+  photo page check btu-desk 401 no-page-match
+✓ photo btu-desk Is2xP3QGb74 @neonwangphotography
+  unsplash napi TVllFyGaLEA 403
+  photo page check btu-suitcase 401 no-page-match
+✓ photo btu-suitcase TVllFyGaLEA @marissacristina
+  unsplash napi C-o9HNzQ_rA 403
+  photo page check btu-packing 401 no-page-match
+✓ photo btu-packing C-o9HNzQ_rA @surface
+  unsplash napi cDTKjvIJ-Ic 403
+  photo page check btu-room 401 no-page-match
+✓ photo btu-room cDTKjvIJ-Ic @eugeniqa
+  unsplash napi W4ZctsWkveU 403
+  photo page check btu-luggage 401 no-page-match
+✓ photo btu-luggage W4ZctsWkveU @dkfra19
+  unsplash napi MIFqvbuDOUk 403
+  photo page check btu-river 401 no-page-match
+✓ photo btu-river MIFqvbuDOUk @dotgae
+  unsplash napi 7IHHoNL1otQ 403
+  photo page check btu-checkin 401 no-page-match
+✓ photo btu-checkin 7IHHoNL1otQ @ep_petrus
+  unsplash napi 5YRc3AHgogY 403
+  photo page check btu-queue 401 no-page-match
+✓ photo btu-queue 5YRc3AHgogY @ep_petrus
+  unsplash napi YN_gwgee8nw 403
+  photo page check btu-terminal 401 no-page-match
+✓ photo btu-terminal YN_gwgee8nw @ep_petrus
+  unsplash napi _QA8W30w8PQ 403
+  photo page check btu-jpterminal 401 no-page-match
+✓ photo btu-jpterminal _QA8W30w8PQ @ludavid
+  unsplash napi voUDb9evALI 403
+  photo page check btu-jpsign 401 no-page-match
+✓ photo btu-jpsign voUDb9evALI @kimsuzi08
+  unsplash napi Sw0oPtfFv9g 403
+  photo page check btu-jet 401 no-page-match
+✓ photo btu-jet Sw0oPtfFv9g @layaarzy
+  unsplash napi S0u5ugYRNFo 403
+  photo page check btu-conveyor 401 no-page-match
+✓ photo btu-conveyor S0u5ugYRNFo @alschim
+  unsplash napi jbQvJx2EWnU 403
+  photo page check btu-board 401 no-page-match
+✓ photo btu-board jbQvJx2EWnU @odiin
+  unsplash napi uSGAy3Bjm0U 403
+  photo page check btu-walk 401 no-page-match
+✓ photo btu-walk uSGAy3Bjm0U @ohhlourdt
+  unsplash napi hS_C-7nwqhU 403
+  photo page check btu-sunset 401 no-page-match
+✓ photo btu-sunset hS_C-7nwqhU @vanija
 # hema-changde-fulfillment-20261206
   org 허마 (Freshippo) https://www.freshippo.com/ ok homepage
 # lingang-bci-data-center-20261206
@@ -85,6 +142,7 @@ x photo materials
   org 상하이 미술영화제작소 (上美影) https://www.ani-sh.com/ blocked wikidata
 # shenzhen-jlc-digital-headquarters-20261204
   org 자리창 (JLC, 嘉立创) https://www.jlc.com/ ok official
+  ! fetch fail https://news.10jqka.com.cn/20261008/c680494572.shtml ReadTimeout
 # starmason-hcmc-datacenter-20261203
   org Sembcorp https://www.sembcorp.com/ blocked monogram
 # cj-aam-20261203
@@ -96,7 +154,9 @@ x photo materials
 # miyoshi-johor-plant-20261201
   org 미요시유지 (Miyoshi Oil & Fat) https://www.miyoshi-yushi.co.jp/ ok official
 # bpa-smart-logistics-20261130
-  org 부산항만공사 https://www.busanpa.com/ ok homepage
+  ! fetch fail https://www.busanpa.com/ ConnectTimeout
+  ! fetch fail https://www.busanpa.com/ ConnectTimeout
+  org 부산항만공사 https://www.busanpa.com/ unreachable monogram
 # dhl-shenzhen-20260811
   ! fetch fail https://www.dhl.com/ ReadTimeout
   ! fetch fail https://www.dhl.com/ ReadTimeout
@@ -105,7 +165,7 @@ x photo materials
   org 심리청홀딩스 (心里程控股集团) - None monogram
 # zhuhai-yiyuan-semiconductor-phase2-20261205
   org 주하이 이위안과기 (珠海奕源科技) - None monogram
-  ! fetch fail https://laoyaoba.com/n/923316 ReadTimeout
+  ! fetch fail https://laoyaoba.com/n/923316 ConnectTimeout
 # shiseido-shanghai-footprint-20261204
   org 시세이도 (Shiseido) https://corp.shiseido.com/en/ ok wikidata
 # panstar-phx-route-20261203

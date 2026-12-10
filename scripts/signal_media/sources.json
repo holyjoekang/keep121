@@ -143,6 +143,139 @@
   },
   "materials": {
    "query": "chemical plant industry"
+  },
+  "btu-lobby": {
+   "id": "photo-1758193783649-13371d7fb8dd",
+   "page": "Accg0bUgp7k",
+   "user": "aalolens",
+   "alt": "리셉션 데스크와 라운지가 있는 모던한 호텔 로비",
+   "query": "hotel lobby"
+  },
+  "btu-reception": {
+   "id": "photo-1660557989695-14fac79c086d",
+   "page": "8BYahZcwYgI",
+   "user": "dylancalluy",
+   "alt": "골드 장식의 검은 대리석 호텔 리셉션 데스크",
+   "query": "hotel reception desk"
+  },
+  "btu-lounge": {
+   "id": "photo-1758448500688-3ababa93fd67",
+   "page": "pt0nGH-NvoA",
+   "user": "aalolens",
+   "alt": "대리석 데스크와 식물이 있는 호텔 로비",
+   "query": "hotel lounge"
+  },
+  "btu-desk": {
+   "id": "photo-1759038086832-795644825e3a",
+   "page": "Is2xP3QGb74",
+   "user": "neonwangphotography",
+   "alt": "가죽 의자와 리셉션 데스크가 있는 호텔 로비",
+   "query": "hotel front desk"
+  },
+  "btu-suitcase": {
+   "id": "photo-1502301197179-65228ab57f78",
+   "page": "TVllFyGaLEA",
+   "user": "marissacristina",
+   "alt": "여행 짐이 담긴 열린 여행가방",
+   "query": "open suitcase"
+  },
+  "btu-packing": {
+   "id": "photo-1648737967037-96967e9151b5",
+   "page": "C-o9HNzQ_rA",
+   "user": "surface",
+   "alt": "여행가방을 싸는 모습",
+   "query": "packing suitcase"
+  },
+  "btu-room": {
+   "id": "photo-1760095435041-3957a2fa220e",
+   "page": "cDTKjvIJ-Ic",
+   "user": "eugeniqa",
+   "alt": "객실 안 옷이 담긴 열린 여행가방",
+   "query": "suitcase hotel room"
+  },
+  "btu-luggage": {
+   "id": "photo-1569512850669-7baa648e82d8",
+   "page": "W4ZctsWkveU",
+   "user": "dkfra19",
+   "alt": "회색 하드케이스 여행가방",
+   "query": "luggage"
+  },
+  "btu-river": {
+   "id": "photo-1611501936984-1408890049b3",
+   "page": "MIFqvbuDOUk",
+   "user": "dotgae",
+   "alt": "강 위의 다리와 도시 풍경",
+   "query": "seoul river bridge"
+  },
+  "btu-checkin": {
+   "id": "photo-1652874457719-b48e0d7af327",
+   "page": "7IHHoNL1otQ",
+   "user": "ep_petrus",
+   "alt": "공항의 셀프 체크인 카운터 행렬",
+   "query": "airport check-in counters"
+  },
+  "btu-queue": {
+   "id": "photo-1730288278805-42d46b17438d",
+   "page": "5YRc3AHgogY",
+   "user": "ep_petrus",
+   "alt": "공항에서 줄을 서서 기다리는 여객",
+   "query": "airport queue"
+  },
+  "btu-terminal": {
+   "id": "photo-1783768815105-086a0da68782",
+   "page": "YN_gwgee8nw",
+   "user": "ep_petrus",
+   "alt": "현대적인 공항 터미널에서 짐과 함께 기다리는 여행객",
+   "query": "airport terminal luggage"
+  },
+  "btu-jpterminal": {
+   "id": "photo-1725111503165-2f9f0db0f55d",
+   "page": "_QA8W30w8PQ",
+   "user": "ludavid",
+   "alt": "전광판이 많은 공항 터미널",
+   "query": "airport terminal screens"
+  },
+  "btu-jpsign": {
+   "id": "photo-1688092807424-8f1ee617d5ed",
+   "page": "voUDb9evALI",
+   "user": "kimsuzi08",
+   "alt": "안내 문구가 가득한 공항 대형 표지판",
+   "query": "airport sign"
+  },
+  "btu-jet": {
+   "id": "photo-1694932845925-89c418c85c72",
+   "page": "Sw0oPtfFv9g",
+   "user": "layaarzy",
+   "alt": "공항 계류장의 대형 여객기",
+   "query": "jetliner tarmac"
+  },
+  "btu-conveyor": {
+   "id": "photo-1762965119363-af950b523dca",
+   "page": "S0u5ugYRNFo",
+   "user": "alschim",
+   "alt": "공항 컨베이어 벨트 위의 수하물",
+   "query": "airport baggage conveyor"
+  },
+  "btu-board": {
+   "id": "photo-1517400508447-f8dd518b86db",
+   "page": "jbQvJx2EWnU",
+   "user": "odiin",
+   "alt": "운항 정보판을 올려다보는 여객",
+   "query": "flight schedule board"
+  },
+  "btu-walk": {
+   "id": "photo-1649047029822-fb8f05890cad",
+   "page": "uSGAy3Bjm0U",
+   "user": "ohhlourdt",
+   "alt": "공항을 걸어가는 여객들",
+   "query": "people walking airport"
+  },
+  "btu-sunset": {
+   "id": "photo-1706525452290-50a06e80b50c",
+   "page": "hS_C-7nwqhU",
+   "user": "vanija",
+   "alt": "노을 하늘을 나는 비행기",
+   "query": "airplane sunset"
   }
  },
  "signals": [
