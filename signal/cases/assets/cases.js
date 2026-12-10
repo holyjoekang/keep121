@@ -102,7 +102,7 @@
 
     var f = d.field;
     var field = sec('field', f.tag, f.title, '<p>' + esc(f.body) + '</p><div class="cx-orbit"><div class="cx-orbit-vis" aria-hidden="true"><svg viewBox="0 0 220 220"><circle class="o3" cx="110" cy="110" r="100"/><circle class="o2" cx="110" cy="110" r="72"/><circle class="o1" cx="110" cy="110" r="44"/><circle class="o0" cx="110" cy="110" r="20"/><text x="110" y="114">더현대</text></svg></div><div>' +
-      seg('ring', f.rings.map(function (r) { return r.k; }), 0) + '<div class="cx-panel" id="ringOut" aria-live="polite"></div></div></div><p class="cx-note">' + esc(f.note) + '</p>');
+      seg('ring', f.rings.map(function (r) { return r.k; }), 0) + '<div class="cx-panel" id="ringOut" aria-live="polite"></div></div></div>' + (f.photos ? '<div class="cx-field-ph">' + f.photos.map(function (p) { return '<figure><img src="' + esc(p.src) + '" alt="' + esc(p.alt) + '" loading="lazy"></figure>'; }).join('') + '</div><p class="cx-small">' + esc(f.photoNote || '') + '</p>' : '') + '<p class="cx-note">' + esc(f.note) + '</p>' + (f.deck ? '<a class="cx-deck cx-deck-wide" href="' + esc(f.deck.href) + '"><span class="cx-deck-k">SLIDE CASE · ' + f.deck.slides + '장</span><b>더현대 서울 현장 사례 슬라이드</b><span>' + esc(f.deck.title) + '</span><em>슬라이드로 보기 →</em></a>' : ''));
 
     var e = d.entry;
     var market = sec('market', 'MARKET ENTRY', '시장 진입 전략', '<p>' + esc(e.lead) + '</p><ol class="cx-steps">' + e.steps.map(function (s, i) { return '<li><button type="button" data-c="' + esc(s.c) + '"><b>' + (i + 1) + '</b><strong>' + esc(s.c) + '</strong><span>' + esc(s.k) + '</span></button></li>'; }).join('') + '</ol>' +
