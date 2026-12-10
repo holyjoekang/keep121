@@ -13,7 +13,7 @@ import json, pathlib, html
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CASE = ROOT / 'signal' / 'cases' / 'smart-btu'
-VER = '20261210-deck4'
+VER = '20261210-deck6'
 
 IMG = {
     "hotel": "https://smartbtu.ai/wp-content/uploads/2020/11/btu_main_con03s-4.png", "hotel@size": "contain",
@@ -22,7 +22,11 @@ IMG = {
 }
 PHOTOS = ["btu-lobby", "btu-reception", "btu-lounge", "btu-desk", "btu-suitcase", "btu-packing", "btu-room", "btu-luggage", "btu-river",
           "btu-checkin", "btu-queue", "btu-terminal", "btu-jpterminal", "btu-jpsign", "btu-jet", "btu-conveyor", "btu-board", "btu-walk", "btu-sunset"]
-IMG.update({k: f"/signal/assets/photos/{k}.webp" for k in PHOTOS})  # vendored by scripts/signal_media (Unsplash License)
+IMG.update({k: f"/signal/assets/photos/{k}.webp" for k in PHOTOS})
+# 더현대 서울 현장 사진 (2026-12-10 사용자 제공, EXIF 제거·리사이즈: signal/cases/assets/field/)
+IMG.update({f"f-{k}": f"/signal/cases/assets/field/hyundai-{k}.webp" for k in ("hall", "desk", "btu", "measure")})
+IMG.update({"f-desk@pos": "center 55%", "f-btu@pos": "center 45%", "f-measure@pos": "center 40%", "f-top": "/signal/cases/assets/field/hyundai-btu.webp", "f-top@pos": "center 22%", "f-screen": "/signal/cases/assets/field/hyundai-measure.webp", "f-screen@pos": "center 32%"})
+FSRC = "현장 사진: 2026-12-10 사용자 제공 · 독립 검증 전"  # vendored by scripts/signal_media (Unsplash License)
 USRC = "사진: Unsplash (Unsplash License) · 실제 고객 현장 사진 아님"
 MENU = {"brand": ["KeepSignal", "/signal/"], "links": [["홈", "/signal/"], ["사례", "/signal/cases/"],
                                                       ["맞춤 제안", "/signal/cases/smart-btu/#proposal"], ["도입 문의", "/signal/#pricing"]]}
@@ -197,10 +201,85 @@ NARITA = {
     ],
 }
 
+
+L = lambda h, t: f'<a href="{h}" style="color:inherit;text-decoration:underline;text-underline-offset:4px">{t}</a>'
+HYUNDAI = {
+    "id": "thehyundai-seoul", "field": True,
+    "title": "Smart BTU 현장 사례 · 더현대 서울 — 공항 밖 영업 접점 확대",
+    "desc": "더현대 서울 Tourist Desk 앞 Smart BTU 설치 제보를 바탕으로 관광객·호텔·체인·유통으로 영업 접점을 넓히는 10장 슬라이드 사례.",
+    "footer": "Smart BTU 현장 사례 · 더현대 서울 · 사용자 제공 현장 정보(독립 검증 전) · 공개자료 기반",
+    "slides": [
+        {"type": "cover", "img": "f-hall", "src": FSRC, "k": "Field Reference · 2026.12.10 · 제보 사진 기반", "brands": BRANDS,
+         "title": "공항 밖에서 시작되는<br><em>수하물 확인 서비스.</em>",
+         "sub": "더현대 서울 1층 Tourist Desk 앞 Smart BTU 설치 사례로 본 관광객·호텔·유통 영업 접점 확대 전략",
+         "meta": [["현장", "여의도 더현대 서울 1층 Tourist Desk"], ["정보 출처", "2026-12-10 사용자 제공 현장 사진"], ["검증 상태", "설치 성과·이용률 미확인"]]},
+        {"type": "glance", "img": "f-measure", "src": FSRC, "k": "Field Reference", "title": "공항에서 쓰던 장비가<br><em>쇼핑 동선 위에 섰습니다.</em>",
+         "lead": "2026년 12월 10일 여의도 더현대 서울 1층 Tourist Desk 앞에 CAS Smart BTU가 설치되었다는 사용자 제공 현장 정보입니다. 인천공항 운영 장비가 공항 밖 관광객 접점으로 나온 첫 국내 사례로 봅니다.",
+         "stats": [["244", "대", "인천공항 운영 장비"], ["약 20", "%", "최근 3년 출발여객 이용률 · 회사 발표"],
+                   ["1", "층", "더현대 서울 Tourist Desk 앞 (제보)"], ["4", "개 링", "관광객·호텔·체인·유통 확장"]],
+         "days": [["2026.04", "홍콩 대형 측정 시스템 설치 (보도)"], ["2026.12.08", "리야드 추가 설치 · 베트남 협의 (보도)"],
+                  ["2026.12.10", "더현대 서울 Tourist Desk 설치 (제보)"], ["2027 Q1", "인접 호텔 실증 (제안)"]],
+         "note": "현장 사진은 사용자 제공 자료이며 독립 검증 전입니다. 설치 성과나 이용률은 아직 확인되지 않았습니다."},
+        {"type": "problems", "k": "What We Saw", "title": "사진으로 확인된 <em>네 가지 구성.</em>",
+         "lead": "2026년 12월 10일 사용자 제공 현장 사진에서 확인한 구성입니다. 화면은 한국어·English·中文·日本語 선택과 무게·크기(3면 합) 결과를 보여 줍니다.",
+         "items": [["f-btu", "터치스크린", "‘스마트 수하물 저울’ 안내와 측정 결과를 보여 주는 <b>세로형 터치스크린</b>."],
+                   ["f-measure", "계량 플랫폼", "가방을 올려 <b>무게</b>를 재는 바닥 플랫폼과 손잡이 가드."],
+                   ["f-top", "상부 측정 구조", "CAS 로고가 있는 상부 암에서 가방의 <b>크기</b>를 측정."],
+                   ["f-screen", "수하물 측정 화면", "예: 백팩 <b>3.0kg · 94cm</b>, ‘수하물 적합여부 확인하기’ 버튼."]]},
+        {"type": "eco", "k": "Touchpoint Map", "title": "쇼핑 → 측정 → 호텔, <em>새 영업 동선.</em>",
+         "nodes": [{"c": "trip", "img": "btu-packing", "who": "관광객", "h": "쇼핑 후 확인", "p": "쇼핑 후 공항 출발 전 수하물 무게와 크기를 확인하는 서비스.", "f": ["무게·크기", "규정 안내", "다국어"]},
+                   {"c": "guide", "img": "f-desk", "who": "더현대 서울 · Tourist Desk", "h": "현장 시연 거점", "p": "도보권 호텔 담당자에게 실제 장비를 보여 주는 국내 영업 출발점.", "f": ["현장 시연", "레퍼런스", "사진 권한 확인"]},
+                   {"c": "ent", "img": "btu-lobby", "who": "호텔 · 체인 · 유통", "h": "확장 대상", "p": "인접 호텔, 호텔 체인, 백화점·면세점·관광안내소·보관·배송 사업자.", "f": ["인접 호텔", "체인", "유통·관광"]}],
+         "base": [["tag", "현장", "Tourist Desk 안에 수하물 보관·배송 안내판 (사진상) → 보관·배송 사업자와 연계 여지"], ["tr", "주의", "후보는 구매 의사나 계약이 확인된 고객이 아님"]], "src": PSRC},
+        {"type": "benefit", "k": "Expansion Rings", "title": "현장 한 곳에서 <em>네 개의 링으로.</em>",
+         "who": [["btu-suitcase", "① 관광객 편의", ["쇼핑 후 공항 출발 전 확인", "무게·크기 동시 측정", "다국어 셀프 안내", "재포장 시간 절약"]],
+                 ["btu-reception", "② 호텔 확장", ["페어몬트 앰배서더 서울", "콘래드 서울", "컨시어지·객실 운영·구매", "현장 방문 및 실증 제안"]],
+                 ["btu-desk", "③ 체인 확대", ["롯데호텔·L7·롯데시티호텔", "신라스테이", "앰배서더 호텔 그룹", "외국인 이용률·문의량 확인"]],
+                 ["btu-river", "④ 유통·관광 확장", ["백화점·면세점", "복합쇼핑몰·관광안내소", "수하물 보관·배송 사업자", "신규 탐색 대상"]]],
+         "kpi": [["", "이용 건수", "현장 운영사 협조 시 확인"], ["", "설치 공간", "동선·전원·네트워크"], ["", "문의량", "호텔 수하물 문의 빈도"], ["", "유지보수", "점검·검교정 조건"]],
+         "note": "확인 항목은 영업 검증 질문이며 현재 성과가 아닙니다. 체인 후보는 외국인 이용률, 수하물 문의량, 설치 공간, 전원과 유지보수 조건을 확인합니다."},
+        {"type": "cases", "k": "Priority Accounts", "title": "도보권 호텔부터, <em>체인으로.</em>",
+         "items": [["btu-lobby", "인접 우선", "페어몬트 앰배서더 서울", "객실운영·컨시어지 (가설)", "더현대 현장 시연 → 30분 미팅 · " + L("/signal/cases/smart-btu/fairmont-seoul.html", "10장 제안서")],
+                   ["btu-reception", "인접 우선", "콘래드 서울", "프런트·구매 (가설)", "수하물 문의 빈도 확인 → 로비 실측 · " + L("https://www.hilton.com/", "hilton.com")],
+                   ["btu-lounge", "체인", "롯데호텔·L7·롯데시티", "본사 운영·구매 (가설)", "외국인 다빈도 2개 지점 선정 → 체인 제안 · " + L("https://www.lottehotel.com/", "lottehotel.com")],
+                   ["btu-room", "체인", "신라스테이", "본사 운영 (가설)", "명동·공항 인접 지점 후보 확인 · " + L("https://www.shillastay.com/", "shillastay.com")],
+                   ["btu-desk", "체인", "앰배서더 호텔 그룹", "본사 운영·구매 (가설)", "호텔별 운영사와 구매 권한 확인 · " + L("https://www.ambatel.com/", "ambatel.com")]],
+         "gap": {"b": "주의", "t": "후보는 구매 의사나 계약이 확인된 고객이 아닙니다. 공식 홈페이지는 접촉 경로 탐색 출발점이며 실제 담당자 정보는 확인되지 않았습니다."}},
+        {"type": "scenario", "k": "Tourist Journey", "title": "쇼핑에서 출국까지, <em>세 번의 확인 지점.</em>",
+         "steps": [{"img": "f-hall", "when": "D-1 · 오후", "h": "여의도 쇼핑", "p": "더현대 서울에서 쇼핑 후 Tourist Desk 앞에서 무게·크기 확인.", "apps": [["trip", "Smart BTU"]]},
+                   {"img": "btu-room", "when": "D-1 · 밤", "h": "호텔 재포장", "p": "초과가 걱정되면 객실에서 미리 재포장. 호텔 로비 장비로 재확인 (제안).", "apps": [["guide", "Hotel Stand"]]},
+                   {"img": "btu-lobby", "when": "D-day · 아침", "h": "체크아웃 전 확인", "p": "로비에서 30초 확인 후 출발. 필요할 때만 컨시어지 응대.", "apps": [["guide", "Hotel Stand"]]},
+                   {"img": "btu-checkin", "when": "D-day · 공항", "h": "체크인", "p": "공항 Smart BTU 또는 카운터에서 최종 확인. 재포장 없이 통과.", "apps": [["ent", "공항"]]}]},
+        {"type": "rules", "k": "First 30 Days", "title": "현장을 근거로 <em>30일 안에 첫 미팅.</em>",
+         "items": [["사진 공개 권한", "더현대 현장 사진의 공개·제안서 사용 권한을 먼저 확인합니다."],
+                   ["시연 가능 시간", "Tourist Desk 운영 시간과 방문 시연 가능 시간을 확인합니다."],
+                   ["성과 미검증 명시", "이용률·성과가 확인되기 전까지 모든 자료에 '제보 기반·미검증'을 표기합니다."]],
+         "road": [["D1–2", "영업 준비", "견적·인증·설치조건, 사진 권한", False], ["D3–5", "접점 발굴", "호텔 운영·구매 담당 연결", False],
+                  ["D6–10", "미팅·시연", "15~30분 현장 시연", False], ["D11–15", "현장 조사", "위치·안전 동선 실측", False],
+                  ["D16–20", "제안·견적", "렌털·CMS·유지보수 옵션", False], ["D21–30", "후속 및 전환", "실증 합의·결정일", True]]},
+        {"type": "story", "k": "Links", "title": "관련 자료와 <em>바로 가기.</em>",
+         "lead": "사례 상세, 고객별 제안서, 제품과 보도 출처로 이동합니다.",
+         "beats": [["사례", L("/signal/cases/smart-btu/#field", "Smart BTU 사례 · 더현대 현장 섹션")],
+                   ["제안서", L("/signal/cases/smart-btu/fairmont-seoul.html", "페어몬트 서울 10장 제안서") + " · " + L("/signal/cases/smart-btu/narita-kansai.html", "나리타·간사이 제안서")],
+                   ["제품", L("https://smartbtu.ai/", "Smart BTU 공식") + " · " + L("https://blustone.co.kr/", "블루스톤디엑스티")],
+                   ["보도", L("https://www.hankyung.com/article/202612074059O", "한국경제 12.08") + " · " + L("https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02027046645676552", "이데일리 12.08")],
+                   ["현장", L("https://www.thehyundai.com/", "더현대 (현대백화점)") + " · 현장 정보는 사용자 제보"]],
+         "imgs": ["f-measure", "f-desk", "f-btu", "f-hall", "btu-lobby", "btu-checkin"]},
+        {"type": "close", "img": "f-hall", "src": FSRC, "k": "Next Step", "title": "더현대 현장을 <em>첫 영업 무대로.</em>",
+         "ask": ["현장 사진 공개 권한과 시연 가능 시간 확인", "페어몬트·콘래드 담당 조직과 30분 미팅", "체인 2곳 외국인 다빈도 지점 후보 선정", "30일 실행 캘린더 착수 · 결과로 실증 결정"],
+         "close": "공항 밖 첫 접점을,<br><em>호텔과 유통으로.</em>",
+         "contact": "KeepSignal 사례 · keep121.co.kr/signal/cases/smart-btu · 제보 기반 · 구매 의사·계약 미확인"},
+    ],
+}
+
 ENGINE_PATCHES = [
+    # KeepSignal-style menu: from data-menu on the stage (no Keep121 flash), or from the deck JSON's menu
+    ("  document.body.prepend(top);\n",
+     "  const menuHTML = m => `<a class=\"dk-brand\" href=\"${E(m.brand[1])}\" aria-label=\"${E(m.brand[0])} 홈\"><svg aria-hidden=\"true\"><use href=\"/assets/brand/keep-family.svg#Signal-mark\"/></svg><b>${E(m.brand[0])}</b></a><nav aria-label=\"제안 메뉴\">${m.links.map(([t, h]) => `<a href=\"${E(h)}\">${E(t)}</a>`).join('')}</nav>`;\n"
+     "  if (stage.dataset.menu) try { top.innerHTML = menuHTML(JSON.parse(stage.dataset.menu)); } catch (_) {}\n"
+     "  document.body.prepend(top);\n"),
     ("    I = d.img;\n",
-     "    I = d.img;\n    // 데이터에 menu 가 있으면 상단 메뉴를 그 브랜드·링크로 바꾼다 (예: KeepSignal 사례 제안서)\n"
-     "    if (d.menu) top.innerHTML = `<a class=\"dk-brand\" href=\"${E(d.menu.brand[1])}\" aria-label=\"${E(d.menu.brand[0])} 홈\"><svg aria-hidden=\"true\"><use href=\"/assets/brand/keep-family.svg#Signal-mark\"/></svg><b>${E(d.menu.brand[0])}</b></a><nav aria-label=\"제안 메뉴\">${d.menu.links.map(([t, h]) => `<a href=\"${E(h)}\">${E(t)}</a>`).join('')}</nav>`;\n"),
+     "    I = d.img;\n    if (d.menu) top.innerHTML = menuHTML(d.menu);\n"),
     ("const bg = k => `style=\"background-image:url('${img(k)}')",
      "const bg = k => !k ? 'style=\"background-image:linear-gradient(135deg,#1B2550,#3B4F9E)\"' : `style=\"background-image:url('${img(k)}')"),
     ("top.innerHTML = `<a class=\"dk-brand\" href=\"index.html\"",
@@ -213,6 +292,9 @@ ENGINE_PATCHES = [
 def patch_engine():
     src = ROOT / 'scripts' / 'wyd-slides.js'
     s = src.read_text()
+    k = s.find('    // 데이터에 menu 가 있으면')  # drop the v1 menu patch (replaced by menuHTML)
+    if k > 0:
+        s = s[:k] + s[s.index('\n', s.index('if (d.menu)', k)) + 1:]
     for a, b in ENGINE_PATCHES:
         if b in s:
             continue
@@ -254,7 +336,7 @@ def page(d):
 </head>
 <body>
 <!-- 본문은 decks/{d["id"]}.json → /assets/js/wyd-slides.js 가 그린다. 원본 생성: scripts/build_cases_decks.py -->
-<div class="deck"><div class="stage" data-deck data-base="/" data-src="/signal/cases/smart-btu/decks/{d["id"]}.json?v={VER}"></div></div>
+<div class="deck"><div class="stage" data-deck data-base="/" data-menu='{html.escape(json.dumps(MENU, ensure_ascii=False), quote=True)}' data-src="/signal/cases/smart-btu/decks/{d["id"]}.json?v={VER}"></div></div>
 <div class="ui"><button data-prev aria-label="이전">←</button><span class="cnt">1 / 1</span><button data-next aria-label="다음">→</button><div class="bar"><i></i></div><button data-print>PDF 저장</button><a href="/signal/cases/smart-btu/#proposal">사례로 돌아가기</a></div>
 <script src="/assets/js/wyd-slides.js?v={VER}"></script>
 </body>
@@ -267,13 +349,16 @@ def main():
     (CASE / 'decks').mkdir(exist_ok=True)
     data_p = CASE / 'data.json'
     data = json.loads(data_p.read_text())
-    for d in (FAIRMONT, NARITA):
+    for d in (FAIRMONT, NARITA, HYUNDAI):
         assert len(d['slides']) == 10, d['id']
         deck = {"updated": "2026-12-10", "footer": d['footer'], "img": IMG, "menu": MENU, "slides": d['slides'], "refs": REFS}
         (CASE / 'decks' / f"{d['id']}.json").write_text(json.dumps(deck, ensure_ascii=False, indent=1) + '\n')
         (CASE / f"{d['id']}.html").write_text(page(d))
-        acc = next(a for a in data['accounts'] if a['name'] == d['account'])
-        acc['deck'] = {"href": f"/signal/cases/smart-btu/{d['id']}.html", "title": d['title'], "slides": 10}
+        link = {"href": f"/signal/cases/smart-btu/{d['id']}.html", "title": d['title'], "slides": 10}
+        if d.get('field'):
+            data['field']['deck'] = link
+        else:
+            next(a for a in data['accounts'] if a['name'] == d['account'])['deck'] = link
     data_p.write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n')
     print('decks', VER)
 

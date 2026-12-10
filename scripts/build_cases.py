@@ -13,7 +13,7 @@ import json, pathlib, html
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'signal' / 'cases'
-VER = '20261210-cases4'
+VER = '20261210-cases5'
 
 # ---------------------------------------------------------------- directory
 CASES = {
@@ -145,7 +145,12 @@ DATA = {
                   {"k": "호텔 확장", "d": "페어몬트 앰배서더 서울·콘래드 서울을 인접 우선 제안 후보로 선정. 컨시어지·객실 운영·구매 조직에 현장 방문 및 실증을 제안한다."},
                   {"k": "체인 확대", "d": "롯데호텔·L7·롯데시티호텔·신라스테이·앰배서더 호텔 그룹을 후보로 검토. 외국인 이용률, 수하물 문의량, 설치 공간, 전원과 유지보수 조건을 확인한다."},
                   {"k": "유통·관광 확장", "d": "백화점·면세점·복합쇼핑몰·관광안내소·수하물 보관 및 배송 사업자를 신규 탐색 대상으로 추가한다."}],
-              "note": "후보는 구매 의사나 계약이 확인된 고객이 아니다. 현장 사진은 사용자 제공 자료이며 독립 검증 전이다."},
+              "note": "후보는 구매 의사나 계약이 확인된 고객이 아니다. 현장 사진은 사용자 제공 자료이며 독립 검증 전이다.",
+              "photos": [{"src": "/signal/cases/assets/field/hyundai-measure.webp", "alt": "더현대 서울 Tourist Desk 앞 Smart BTU가 백팩을 3.0kg, 94cm로 측정한 화면"},
+                         {"src": "/signal/cases/assets/field/hyundai-btu.webp", "alt": "CAS 로고 상부 측정 암과 스마트 수하물 저울 화면이 있는 Smart BTU"},
+                         {"src": "/signal/cases/assets/field/hyundai-desk.webp", "alt": "Tourist Desk 입구 옆에 설치된 Smart BTU와 안내판"},
+                         {"src": "/signal/cases/assets/field/hyundai-hall.webp", "alt": "더현대 서울 1층 매장 홀과 Tourist Desk 방향 안내"}],
+              "photoNote": "현장 사진: 2026-12-10 사용자 제공 · 독립 검증 전"},
     "entry": {"lead": "일본 KOTRA 연계 공항·호텔, 한국 호텔 렌털 실증, 사우디 기존 공급 확대, 베트남 신규공항 협의, 인도 PoC 전환 순으로 검토한다.",
               "steps": [{"c": "일본", "k": "KOTRA 연계 공항·호텔"}, {"c": "한국", "k": "호텔 렌털 실증"},
                         {"c": "사우디", "k": "기존 공급 확대"}, {"c": "베트남", "k": "신규공항 협의"},

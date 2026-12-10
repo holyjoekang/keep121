@@ -26,7 +26,18 @@
   "btu-conveyor": "/signal/assets/photos/btu-conveyor.webp",
   "btu-board": "/signal/assets/photos/btu-board.webp",
   "btu-walk": "/signal/assets/photos/btu-walk.webp",
-  "btu-sunset": "/signal/assets/photos/btu-sunset.webp"
+  "btu-sunset": "/signal/assets/photos/btu-sunset.webp",
+  "f-hall": "/signal/cases/assets/field/hyundai-hall.webp",
+  "f-desk": "/signal/cases/assets/field/hyundai-desk.webp",
+  "f-btu": "/signal/cases/assets/field/hyundai-btu.webp",
+  "f-measure": "/signal/cases/assets/field/hyundai-measure.webp",
+  "f-desk@pos": "center 55%",
+  "f-btu@pos": "center 45%",
+  "f-measure@pos": "center 40%",
+  "f-top": "/signal/cases/assets/field/hyundai-btu.webp",
+  "f-top@pos": "center 22%",
+  "f-screen": "/signal/cases/assets/field/hyundai-measure.webp",
+  "f-screen@pos": "center 32%"
  },
  "menu": {
   "brand": [

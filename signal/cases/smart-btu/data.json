@@ -1,5 +1,5 @@
 {
- "ver": "20261210-cases4",
+ "ver": "20261210-cases5",
  "meta": {
   "badge": "공개자료 기반 실전 사례 · 2026-12-10 · 계약 고객 사례 아님",
   "eyebrow": "CAS × Bluestone DXT",
@@ -95,7 +95,31 @@
     "d": "백화점·면세점·복합쇼핑몰·관광안내소·수하물 보관 및 배송 사업자를 신규 탐색 대상으로 추가한다."
    }
   ],
-  "note": "후보는 구매 의사나 계약이 확인된 고객이 아니다. 현장 사진은 사용자 제공 자료이며 독립 검증 전이다."
+  "note": "후보는 구매 의사나 계약이 확인된 고객이 아니다. 현장 사진은 사용자 제공 자료이며 독립 검증 전이다.",
+  "photos": [
+   {
+    "src": "/signal/cases/assets/field/hyundai-measure.webp",
+    "alt": "더현대 서울 Tourist Desk 앞 Smart BTU가 백팩을 3.0kg, 94cm로 측정한 화면"
+   },
+   {
+    "src": "/signal/cases/assets/field/hyundai-btu.webp",
+    "alt": "CAS 로고 상부 측정 암과 스마트 수하물 저울 화면이 있는 Smart BTU"
+   },
+   {
+    "src": "/signal/cases/assets/field/hyundai-desk.webp",
+    "alt": "Tourist Desk 입구 옆에 설치된 Smart BTU와 안내판"
+   },
+   {
+    "src": "/signal/cases/assets/field/hyundai-hall.webp",
+    "alt": "더현대 서울 1층 매장 홀과 Tourist Desk 방향 안내"
+   }
+  ],
+  "photoNote": "현장 사진: 2026-12-10 사용자 제공 · 독립 검증 전",
+  "deck": {
+   "href": "/signal/cases/smart-btu/thehyundai-seoul.html",
+   "title": "Smart BTU 현장 사례 · 더현대 서울 — 공항 밖 영업 접점 확대",
+   "slides": 10
+  }
  },
  "entry": {
   "lead": "일본 KOTRA 연계 공항·호텔, 한국 호텔 렌털 실증, 사우디 기존 공급 확대, 베트남 신규공항 협의, 인도 PoC 전환 순으로 검토한다.",
