@@ -9,11 +9,11 @@ links them from data.json (accounts[].deck), and patches the shared slide engine
 Every figure is an analysis assumption taken from the case simulator; no purchase intent is implied.
 Run: python3 scripts/build_cases_decks.py   (after scripts/build_cases.py)
 """
-import json, pathlib, html
+import json, pathlib, html, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CASE = ROOT / 'signal' / 'cases' / 'smart-btu'
-VER = '20261210-deck6'
+VER = '20261210-deck8'
 
 IMG = {
     "hotel": "https://smartbtu.ai/wp-content/uploads/2020/11/btu_main_con03s-4.png", "hotel@size": "contain",
@@ -45,6 +45,7 @@ def budget(units, title, lead, funds, unit, tot_note):
                      [f"CMS 구독 1년 ({units}대)", units * CMS, f"대당 연 {CMS}만원 가정 · 모니터링·콘텐츠·데이터"],
                      [f"유지보수 1년 ({units}대)", units * MRO, f"대당 연 {MRO}만원 가정 · 정기 점검·검교정"]],
             "totNote": tot_note, "funds": funds, "unit": unit,
+            "heads": ["항목", "금액(만원)", "산출 근거"], "totLabel": "합계 (1년 차 시점)", "fundsH": "재원 조합",
             "note": "모든 금액은 KeepSignal 사례 계산기의 분석용 가정이며 실제 가격·견적이 아닙니다. 설치·운송·인증·세금은 제외했습니다. 실제 조건은 현장 조사와 공식 견적으로 확정합니다."}
 
 
@@ -272,40 +273,98 @@ HYUNDAI = {
     ],
 }
 
-ENGINE_PATCHES = [
-    # KeepSignal-style menu: from data-menu on the stage (no Keep121 flash), or from the deck JSON's menu
-    ("  document.body.prepend(top);\n",
-     "  const menuHTML = m => `<a class=\"dk-brand\" href=\"${E(m.brand[1])}\" aria-label=\"${E(m.brand[0])} 홈\"><svg aria-hidden=\"true\"><use href=\"/assets/brand/keep-family.svg#Signal-mark\"/></svg><b>${E(m.brand[0])}</b></a><nav aria-label=\"제안 메뉴\">${m.links.map(([t, h]) => `<a href=\"${E(h)}\">${E(t)}</a>`).join('')}</nav>`;\n"
-     "  if (stage.dataset.menu) try { top.innerHTML = menuHTML(JSON.parse(stage.dataset.menu)); } catch (_) {}\n"
-     "  document.body.prepend(top);\n"),
-    ("    I = d.img;\n",
-     "    I = d.img;\n    if (d.menu) top.innerHTML = menuHTML(d.menu);\n"),
+ENGINE_PATCHES = [  # applied in order to the pristine engine scripts/wyd-slides.base.js
+    # budget labels come from data when given (translated decks)
+    ("<th>항목</th><th>금액(만원)</th><th>산출 근거</th>", "${(s.heads || ['항목', '금액(만원)', '산출 근거']).map(h => `<th>${E(h)}</th>`).join('')}"),
+    ("<th>합계 (1년 차 시범)</th>", "<th>${E(s.totLabel || '합계 (1년 차 시범)')}</th>"),
+    ("<h3 class=\"bh\">재원 조합</h3>", "<h3 class=\"bh\">${E(s.fundsH || '재원 조합')}</h3>"),
+    # a slide without an image gets a navy gradient
     ("const bg = k => `style=\"background-image:url('${img(k)}')",
      "const bg = k => !k ? 'style=\"background-image:linear-gradient(135deg,#1B2550,#3B4F9E)\"' : `style=\"background-image:url('${img(k)}')"),
+    # [data-base] makes the default menu absolute; [data-langs] picks the language (?lang=) and its JSON + menu
     ("top.innerHTML = `<a class=\"dk-brand\" href=\"index.html\"",
-     "const B = stage.dataset.base || '';\n  top.innerHTML = `<a class=\"dk-brand\" href=\"${B}index.html\""),
+     "const B = stage.dataset.base || '';\n"
+     "  const LANGS = stage.dataset.langs ? JSON.parse(stage.dataset.langs) : null;\n"
+     "  const qLang = new URLSearchParams(location.search).get('lang');\n"
+     "  const LANG = LANGS ? (LANGS[qLang] ? qLang : Object.keys(LANGS)[0]) : null;\n"
+     "  if (LANG) document.documentElement.lang = LANG;\n"
+     "  top.innerHTML = `<a class=\"dk-brand\" href=\"${B}index.html\""),
     ("<a href=\"index.html\">홈</a><a href=\"proposals.html\">맞춤 제안</a><a href=\"company.html#contact\">문의</a>",
      "<a href=\"${B}index.html\">홈</a><a href=\"${B}proposals.html\">맞춤 제안</a><a href=\"${B}company.html#contact\">문의</a>"),
+    # KeepSignal-style menu + language toggle, drawn before the JSON loads (no Keep121 flash)
+    ("  document.body.prepend(top);\n",
+     "  const menuHTML = m => `<a class=\"dk-brand\" href=\"${E(m.brand[1])}\" aria-label=\"${E(m.brand[0])}\"><svg aria-hidden=\"true\"><use href=\"/assets/brand/keep-family.svg#Signal-mark\"/></svg><b>${E(m.brand[0])}</b></a><nav aria-label=\"menu\">${m.links.map(([t, h]) => `<a href=\"${E(h)}\">${E(t)}</a>`).join('')}</nav>`;\n"
+     "  const langHTML = () => LANGS ? `<span class=\"dk-lang\" role=\"group\" aria-label=\"Language\">${Object.entries(LANGS).map(([k, v]) => `<a href=\"?lang=${k}\" data-l=\"${k}\"${k === LANG ? ' aria-current=\"true\"' : ''}>${E(v[0])}</a>`).join('')}</span>` : '';\n"
+     "  const setMenu = m => { top.innerHTML = menuHTML(m) + langHTML(); };\n"
+     "  if (LANGS && LANGS[LANG][2]) setMenu(LANGS[LANG][2]); else if (stage.dataset.menu) try { setMenu(JSON.parse(stage.dataset.menu)); } catch (_) {}\n"
+     "  top.addEventListener('click', e => { const a = e.target.closest('.dk-lang a'); if (a) { e.preventDefault(); location.href = '?lang=' + a.dataset.l + location.hash; } });\n"
+     "  document.body.prepend(top);\n"),
+    ("fetch(stage.dataset.src || 'data/wyd2027.json'",
+     "fetch((LANGS && LANGS[LANG][1]) || stage.dataset.src || 'data/wyd2027.json'"),
+    ("    I = d.img;\n",
+     "    I = d.img;\n"
+     "    if (d.menu) setMenu(d.menu);\n"
+     "    if (d.ui) { const p = document.querySelector('[data-print]'), bk = document.querySelector('.ui [data-back]'); if (p) p.textContent = d.ui.print; if (bk) bk.textContent = d.ui.back; }\n"),
 ]
 
 
 def patch_engine():
-    src = ROOT / 'scripts' / 'wyd-slides.js'
-    s = src.read_text()
-    k = s.find('    // 데이터에 menu 가 있으면')  # drop the v1 menu patch (replaced by menuHTML)
-    if k > 0:
-        s = s[:k] + s[s.index('\n', s.index('if (d.menu)', k)) + 1:]
+    s = (ROOT / 'scripts' / 'wyd-slides.base.js').read_text()
     for a, b in ENGINE_PATCHES:
-        if b in s:
-            continue
         assert s.count(a) == 1, a
         s = s.replace(a, b)
-    src.write_text(s)
+    (ROOT / 'scripts' / 'wyd-slides.js').write_text(s)
     (ROOT / 'assets' / 'js' / 'wyd-slides.js').write_text(s)
+
+
+# ---------------- languages ----------------
+I18N = ROOT / 'scripts' / 'cases_i18n'
+LANG_NAMES = {"ko": "한국어", "en": "English", "ja": "日本語"}
+DECK_LANGS = {"thehyundai-seoul": ["ko", "en"], "fairmont-seoul": ["ko", "en"], "narita-kansai": ["ko", "ja"]}
+MENUS = {"ko": MENU,
+         "en": {"brand": ["KeepSignal", "/signal/"], "links": [["Home", "/signal/"], ["Cases", "/signal/cases/"],
+                                                             ["Proposals", "/signal/cases/smart-btu/#proposal"], ["Contact", "/signal/#pricing"]]},
+         "ja": {"brand": ["KeepSignal", "/signal/"], "links": [["ホーム", "/signal/"], ["事例", "/signal/cases/"],
+                                                             ["ご提案", "/signal/cases/smart-btu/#proposal"], ["お問い合わせ", "/signal/#pricing"]]}}
+UI = {"ko": {"print": "PDF 저장", "back": "사례로 돌아가기"}, "en": {"print": "Save PDF", "back": "Back to the case"},
+      "ja": {"print": "PDF保存", "back": "事例に戻る"}}
+CODES = {'tag', 'tr', 'trip', 'guide', 'ent', 'cn', 'edu', 'ok', 'now', 'nx', 'no', 'g', 'r', 'y',
+         'item', 'alert', 'btns', 'lang', 'me', 'you', 'mic', 'ring', 'map', 'sos', 'txt'}  # CSS class tokens in slide data
+KEEP = re.compile(r'^(https?://|/|[\d\s.,~:%\-–+/·×]*$)')
+
+
+def translate(deck, lang):
+    """Swap every Korean string for its scripts/cases_i18n/*.<lang>.json entry; fail on anything missing."""
+    tr = {}
+    for f in sorted(I18N.glob(f'*.{lang}.json')):
+        tr.update(json.loads(f.read_text()))
+    missing = []
+
+    def walk(x, key=None):
+        if isinstance(x, str):
+            if key in ('img', 'type', 'c', 'tone', 'st') or x in IMG or x in CODES or KEEP.match(x):
+                return x
+            if x in tr:
+                return tr[x]
+            missing.append(x)
+            return x
+        if isinstance(x, list):
+            y = [walk(v, key) for v in x]
+            if lang == 'en' and len(y) == 3 and y[0] == '103' and y[1] == 'bn':
+                y[0] = '10.3'  # 103억 명 → 10.3 bn
+            return y
+        if isinstance(x, dict):
+            return {k: (v if k in ('img', 'menu', 'ui') else walk(v, k)) for k, v in x.items()}
+        return x
+    out = walk(deck)
+    assert not missing, (lang, missing[:5])
+    out['menu'], out['ui'] = MENUS[lang], UI[lang]
+    return out
 
 
 def page(d):
     e = html.escape
+    langs = {l: [LANG_NAMES[l], f"/signal/cases/smart-btu/decks/{d['id']}" + ('' if l == 'ko' else '.' + l) + f'.json?v={VER}', MENUS[l]] for l in DECK_LANGS[d['id']]}
     return f'''<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -327,6 +386,11 @@ def page(d):
     .im[style*="linear-gradient"]{{flex:none!important;height:96px!important;min-height:0!important;position:relative}}
     .im[style*="linear-gradient"]::after{{content:"";position:absolute;right:18px;bottom:16px;width:56px;height:56px;border:3px solid rgba(242,165,65,.7);border-radius:14px;transform:rotate(-8deg)}}
     .ph[style*="linear-gradient"]{{display:none}}
+    .dk-lang{{display:flex;gap:2px;margin-left:6px;padding-left:8px;border-left:1px solid rgba(255,255,255,.2)}}
+    .dk-lang a{{padding:6px 10px;border-radius:9px;opacity:.75;font-weight:700}}
+    .dk-lang a[aria-current]{{background:#F2A541;color:#14213D!important;opacity:1}}
+    .m .dk-top{{gap:4px}}.m .dk-top nav{{flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}}.m .dk-top nav a{{padding:6px 6px;white-space:nowrap}}
+    @media(max-width:899px){{.dk-lang{{margin-left:2px;padding-left:4px}}.dk-lang a{{font-size:0;padding:6px 7px}}.dk-lang a::after{{content:attr(data-l);font-size:12px;text-transform:uppercase}}}}
     html:not(.m) .g4 .im[style*="linear-gradient"],html:not(.m) .ben .im[style*="linear-gradient"]{{flex:1!important;height:auto!important}}
     .card:has(.im[style*="linear-gradient"]) .tx{{flex:1}}
     .card:has(.im[style*="linear-gradient"]) .tx h3{{font-size:28px!important}}
@@ -336,8 +400,8 @@ def page(d):
 </head>
 <body>
 <!-- 본문은 decks/{d["id"]}.json → /assets/js/wyd-slides.js 가 그린다. 원본 생성: scripts/build_cases_decks.py -->
-<div class="deck"><div class="stage" data-deck data-base="/" data-menu='{html.escape(json.dumps(MENU, ensure_ascii=False), quote=True)}' data-src="/signal/cases/smart-btu/decks/{d["id"]}.json?v={VER}"></div></div>
-<div class="ui"><button data-prev aria-label="이전">←</button><span class="cnt">1 / 1</span><button data-next aria-label="다음">→</button><div class="bar"><i></i></div><button data-print>PDF 저장</button><a href="/signal/cases/smart-btu/#proposal">사례로 돌아가기</a></div>
+<div class="deck"><div class="stage" data-deck data-base="/" data-langs='{html.escape(json.dumps(langs, ensure_ascii=False), quote=True)}' data-src="/signal/cases/smart-btu/decks/{d["id"]}.json?v={VER}"></div></div>
+<div class="ui"><button data-prev aria-label="이전">←</button><span class="cnt">1 / 1</span><button data-next aria-label="다음">→</button><div class="bar"><i></i></div><button data-print>PDF 저장</button><a data-back href="/signal/cases/smart-btu/{'#field' if d.get('field') else '#proposal'}">사례로 돌아가기</a></div>
 <script src="/assets/js/wyd-slides.js?v={VER}"></script>
 </body>
 </html>
@@ -351,8 +415,10 @@ def main():
     data = json.loads(data_p.read_text())
     for d in (FAIRMONT, NARITA, HYUNDAI):
         assert len(d['slides']) == 10, d['id']
-        deck = {"updated": "2026-12-10", "footer": d['footer'], "img": IMG, "menu": MENU, "slides": d['slides'], "refs": REFS}
+        deck = {"updated": "2026-12-10", "footer": d['footer'], "img": IMG, "menu": MENU, "ui": UI["ko"], "slides": d['slides'], "refs": REFS}
         (CASE / 'decks' / f"{d['id']}.json").write_text(json.dumps(deck, ensure_ascii=False, indent=1) + '\n')
+        for lang in DECK_LANGS[d['id']][1:]:
+            (CASE / 'decks' / f"{d['id']}.{lang}.json").write_text(json.dumps(translate(deck, lang), ensure_ascii=False, indent=1) + '\n')
         (CASE / f"{d['id']}.html").write_text(page(d))
         link = {"href": f"/signal/cases/smart-btu/{d['id']}.html", "title": d['title'], "slides": 10}
         if d.get('field'):

@@ -63,6 +63,10 @@
    ]
   ]
  },
+ "ui": {
+  "print": "PDF 저장",
+  "back": "사례로 돌아가기"
+ },
  "slides": [
   {
    "type": "cover",

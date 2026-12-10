@@ -1,0 +1,554 @@
+{
+ "updated": "2026-12-10",
+ "footer": "Smart BTU ご提案（ドラフト）· 成田国際空港 · 関西エアポート · 公開資料ベース · 購買意向未確認",
+ "img": {
+  "hotel": "https://smartbtu.ai/wp-content/uploads/2020/11/btu_main_con03s-4.png",
+  "hotel@size": "contain",
+  "cam": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/btu_main_con07s-1.png",
+  "cam@size": "contain",
+  "cms": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/imac2.png",
+  "cms@size": "contain",
+  "btu-lobby": "/signal/assets/photos/btu-lobby.webp",
+  "btu-reception": "/signal/assets/photos/btu-reception.webp",
+  "btu-lounge": "/signal/assets/photos/btu-lounge.webp",
+  "btu-desk": "/signal/assets/photos/btu-desk.webp",
+  "btu-suitcase": "/signal/assets/photos/btu-suitcase.webp",
+  "btu-packing": "/signal/assets/photos/btu-packing.webp",
+  "btu-room": "/signal/assets/photos/btu-room.webp",
+  "btu-luggage": "/signal/assets/photos/btu-luggage.webp",
+  "btu-river": "/signal/assets/photos/btu-river.webp",
+  "btu-checkin": "/signal/assets/photos/btu-checkin.webp",
+  "btu-queue": "/signal/assets/photos/btu-queue.webp",
+  "btu-terminal": "/signal/assets/photos/btu-terminal.webp",
+  "btu-jpterminal": "/signal/assets/photos/btu-jpterminal.webp",
+  "btu-jpsign": "/signal/assets/photos/btu-jpsign.webp",
+  "btu-jet": "/signal/assets/photos/btu-jet.webp",
+  "btu-conveyor": "/signal/assets/photos/btu-conveyor.webp",
+  "btu-board": "/signal/assets/photos/btu-board.webp",
+  "btu-walk": "/signal/assets/photos/btu-walk.webp",
+  "btu-sunset": "/signal/assets/photos/btu-sunset.webp",
+  "f-hall": "/signal/cases/assets/field/hyundai-hall.webp",
+  "f-desk": "/signal/cases/assets/field/hyundai-desk.webp",
+  "f-btu": "/signal/cases/assets/field/hyundai-btu.webp",
+  "f-measure": "/signal/cases/assets/field/hyundai-measure.webp",
+  "f-desk@pos": "center 55%",
+  "f-btu@pos": "center 45%",
+  "f-measure@pos": "center 40%",
+  "f-top": "/signal/cases/assets/field/hyundai-btu.webp",
+  "f-top@pos": "center 22%",
+  "f-screen": "/signal/cases/assets/field/hyundai-measure.webp",
+  "f-screen@pos": "center 32%"
+ },
+ "menu": {
+  "brand": [
+   "KeepSignal",
+   "/signal/"
+  ],
+  "links": [
+   [
+    "ホーム",
+    "/signal/"
+   ],
+   [
+    "事例",
+    "/signal/cases/"
+   ],
+   [
+    "ご提案",
+    "/signal/cases/smart-btu/#proposal"
+   ],
+   [
+    "お問い合わせ",
+    "/signal/#pricing"
+   ]
+  ]
+ },
+ "ui": {
+  "print": "PDF保存",
+  "back": "事例に戻る"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "img": "btu-jpterminal",
+   "src": "写真: Unsplash (Unsplash License) · 実際のお客様の現場写真ではありません",
+   "k": "Tailored Proposal · 2026.12 · ドラフト",
+   "brands": [
+    [
+     "CAS × Bluestone DXT",
+     "Smart BTU · スマート手荷物計測"
+    ],
+    [
+     "KeepSignal",
+     "グローバル営業機会分析 · Keep121"
+    ]
+   ],
+   "title": "チェックインカウンター前の<em>詰め直し</em>を<br>減らす、日本の玄関口へ。",
+   "sub": "成田国際空港・関西空港向け Smart BTU 3Dカメラ型 事前手荷物計測 · KOTRA連携ターミナル実証のご提案",
+   "meta": [
+    [
+     "ご提案先",
+     "Narita International Airport · Kansai Airports"
+    ],
+    [
+     "想定窓口（仮説）",
+     "旅客運営 · 調達"
+    ],
+    [
+     "ご提案形態",
+     "ターミナル別 実証4台 → 本導入"
+    ]
+   ]
+  },
+  {
+   "type": "glance",
+   "img": "btu-jet",
+   "src": "写真: Unsplash (Unsplash License) · 実際のお客様の現場写真ではありません",
+   "k": "Why Now",
+   "title": "仁川で実証され、<br><em>アジア・中東へ広がる装置。</em>",
+   "lead": "Smart BTU は仁川空港で244台が稼働しており、直近3年の出発旅客利用率は約20%と発表されています。香港・リヤドへの設置やハイデラバードでのPoCが続いています。",
+   "stats": [
+    [
+     "244",
+     "台",
+     "仁川空港の稼働台数"
+    ],
+    [
+     "約 20",
+     "%",
+     "直近3年の出発旅客利用率 · 企業発表"
+    ],
+    [
+     "103",
+     "億人",
+     "2027年 世界の空港旅客 · ACI予測"
+    ],
+    [
+     "200",
+     "kg",
+     "3Dカメラ型 最大計測"
+    ]
+   ],
+   "days": [
+    [
+     "2026.04",
+     "香港 大型計測システム設置（報道）"
+    ],
+    [
+     "2026.12.08",
+     "リヤド 追加設置（報道）"
+    ],
+    [
+     "2026.12.08",
+     "ハイデラバード PoC 完了（報道）"
+    ],
+    [
+     "2027",
+     "KOTRA連携 日本の空港での実証（ご提案）"
+    ]
+   ],
+   "note": "海外設置・PoCは2026年12月8日の企業発表報道に基づきます。日本の空港との協議・購買意向は確認されていません。"
+  },
+  {
+   "type": "problems",
+   "k": "Operational Pain（仮説）",
+   "title": "カウンター前で<em>時間が失われる場所。</em>",
+   "items": [
+    [
+     "btu-checkin",
+     "カウンターでの詰め直し",
+     "超過手荷物にカウンターで気づくと、<b>詰め直し・再計量</b>で列が止まります。"
+    ],
+    [
+     "btu-queue",
+     "待ち時間のばらつき",
+     "ピーク時の1〜2件の詰め直しが<b>チェックイン全体の待ち時間</b>を延ばします。"
+    ],
+    [
+     "btu-board",
+     "多言語案内の負担",
+     "訪日旅客からの規定に関する質問が、<b>地上スタッフ</b>の繰り返し説明につながります。"
+    ],
+    [
+     "btu-conveyor",
+     "規格 · 調達手続き",
+     "空港機器は<b>認証・セキュリティ・現地保守</b>の条件を先にクリアする必要があります。"
+    ]
+   ]
+  },
+  {
+   "type": "demo",
+   "img": "btu-terminal",
+   "src": "写真: Unsplash (Unsplash License) · 実際のお客様の現場写真ではありません",
+   "k": "Passenger Flow",
+   "title": "カウンターの前に一度、<br><em>超過を事前に。</em>",
+   "points": [
+    "チェックインエリアに入る前に<b>重量と3D体積</b>を同時に計測",
+    "航空会社・運賃規定に基づき<b>超過の有無と対応</b>をご案内",
+    "日本語・英語・中国語・韓国語などの<b>多言語画面</b>（構成は協議）",
+    "計測データをCMSに集約し<b>混雑時間帯を分析</b>"
+   ],
+   "note": "画面はご提案用の例です。航空会社規定との連携範囲と言語構成は空港・航空会社との協議で決定します。",
+   "phones": [
+    {
+     "tone": "guide",
+     "app": "Smart BTU · Terminal 1",
+     "head": "手荷物チェック · Bag Check",
+     "body": [
+      {
+       "t": "item",
+       "tm": "STEP 1",
+       "b": "手荷物を置いてください",
+       "s": "Place your bag on the platform",
+       "st": "ok",
+       "lab": "✓"
+      },
+      {
+       "t": "item",
+       "tm": "STEP 2",
+       "b": "航空会社を選択",
+       "s": "Select your airline",
+       "st": "ok",
+       "lab": "✓"
+      },
+      {
+       "t": "ring",
+       "v": "24.8",
+       "b": "kg · 23kg 超過",
+       "s": "3D体積 計測完了"
+      },
+      {
+       "t": "alert",
+       "red": true,
+       "b": "⚠ 重量超過 · Overweight",
+       "s": "1.8kg 超過 · 詰め直しエリアまたはカウンターへご案内"
+      },
+      {
+       "t": "btns",
+       "items": [
+        "再測定",
+        "案内を見る"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "eco",
+   "k": "Solution",
+   "title": "計測装置、運用ダッシュボード、<em>現地サービス体制。</em>",
+   "nodes": [
+    {
+     "c": "trip",
+     "img": "cam",
+     "who": "旅客 · チェックインエリア",
+     "h": "3D Camera Volume Type",
+     "p": "最大200kg、43インチ画面、床埋め込み型計量部。チェックインエリア手前で事前計測。",
+     "f": [
+      "重量 · 3D体積",
+      "規定判定",
+      "多言語"
+     ]
+    },
+    {
+     "c": "guide",
+     "img": "cms",
+     "who": "旅客運営",
+     "h": "CMS Dashboard",
+     "p": "稼働状況、時間帯別の利用、超過率を確認し、案内コンテンツを運用します。",
+     "f": [
+      "稼働モニタリング",
+      "混雑分析",
+      "コンテンツ"
+     ]
+    },
+    {
+     "c": "ent",
+     "img": "btu-walk",
+     "who": "調達 · 施設",
+     "h": "現地校正 · MRO",
+     "p": "日本国内の校正・保守パートナーとSLAを整え、空港の運用基準に合わせます。",
+     "f": [
+      "現地パートナー",
+      "校正",
+      "SLA"
+     ]
+    }
+   ],
+   "base": [
+    [
+     "tag",
+     "KOTRA連携",
+     "KOTRAのご紹介で空港運営会社の旅客・調達部門と最初の接点（ご提案）"
+    ],
+    [
+     "tr",
+     "日本語パッケージ",
+     "日本語の製品資料・認証書類・導入実績資料を一式でご用意"
+    ]
+   ],
+   "src": "製品画像: Smart BTU 公式サイト (smartbtu.ai) · 外部リンク、再利用許諾は未確認"
+  },
+  {
+   "type": "segments",
+   "k": "Two Airports",
+   "title": "二つの空港、<em>異なる出発点。</em>",
+   "items": [
+    {
+     "c": "cn",
+     "img": "btu-jpsign",
+     "tag": "Narita International Airport",
+     "stats": [
+      [
+       "候補",
+       "営業ステータス"
+      ],
+      [
+       "旅客運営",
+       "窓口仮説"
+      ]
+     ],
+     "h": "国際線チェックイン前の事前計測",
+     "pain": [
+      "国際線チェックインカウンター前の<b>詰め直し・超過手荷物</b>による遅延",
+      "出国旅客への多言語の規定案内",
+      "ターミナル別の設置場所・動線の検討が必要"
+     ],
+     "fix": "→ チェックインエリア入口で2台実証 + CMS混雑分析"
+    },
+    {
+     "c": "edu",
+     "img": "btu-terminal",
+     "tag": "Kansai Airports",
+     "stats": [
+      [
+       "候補",
+       "営業ステータス"
+      ],
+      [
+       "運営 · 調達",
+       "窓口仮説"
+      ]
+     ],
+     "h": "ターミナル実証",
+     "pain": [
+      "運営会社の調達手続きと<b>規格・認証</b>の確認",
+      "訪日観光客の出国手荷物案内",
+      "現地保守体制の要件"
+     ],
+     "fix": "→ ターミナルで2台実証 + 現地MROパートナー選定"
+    }
+   ],
+   "note": "両空港とも、公式ウェブサイト以外の担当者・入札情報は確認されていません。実証台数はご提案上の仮定です。"
+  },
+  {
+   "type": "rules",
+   "k": "Pilot Design · 16週",
+   "title": "認証は省かず、<em>時間は短く。</em>",
+   "items": [
+    [
+     "規格 · 認証を優先",
+     "空港の電気・電波・計量に関する現地認証とセキュリティ要件を実証前に確認し、省略しません。"
+    ],
+    [
+     "実証済みパッケージ",
+     "完成品パッケージと仁川空港の運用資料で重複するPoCを減らし、標準CMSを並行して準備します。"
+    ],
+    [
+     "成功基準の事前合意",
+     "チェックイン時の詰め直し件数、カウンター待ち時間、装置稼働率をベースラインとともに定めます。"
+    ]
+   ],
+   "road": [
+    [
+     "1〜2週",
+     "KOTRA紹介",
+     "旅客運営・調達部門との接点、調達スケジュール・規格の確認",
+     false
+    ],
+    [
+     "3〜6週",
+     "要求仕様の整理",
+     "設置場所・認証・セキュリティ・航空会社規定の範囲",
+     false
+    ],
+    [
+     "7〜10週",
+     "設置 · 校正",
+     "ターミナル別2台、日本語画面、現地パートナー",
+     false
+    ],
+    [
+     "11〜16週",
+     "実証運用",
+     "CMS週次レポート、運用部門のフィードバック",
+     false
+    ],
+    [
+     "16週末",
+     "結果報告",
+     "本導入の仕様・台数・調達スケジュールのご提案",
+     true
+    ]
+   ],
+   "imgs": [
+    "btu-checkin",
+    "btu-jpterminal",
+    "btu-conveyor",
+    "btu-jet"
+   ]
+  },
+  {
+   "type": "budget",
+   "k": "Investment（仮定）",
+   "title": "実証4台ベースの<em>投資規模（仮定）。</em>",
+   "lead": "成田2台 + 関西2台の実証を仮定した規模です。本導入の台数は実証結果で決定します。",
+   "rows": [
+    [
+     "Smart BTU 装置 4台（購入の仮定）",
+     8000,
+     "1台あたり2,000万ウォンの分析上の仮定 · レンタル実証は別途協議"
+    ],
+    [
+     "CMS 利用 1年（4台）",
+     480,
+     "1台あたり年120万ウォンの仮定 · モニタリング・コンテンツ・データ"
+    ],
+    [
+     "保守 1年（4台）",
+     400,
+     "1台あたり年100万ウォンの仮定 · 定期点検・校正"
+    ]
+   ],
+   "totNote": "初年度（4台購入の仮定）",
+   "funds": [
+    [
+     "第1段階 実証",
+     "4台",
+     "ターミナル別2台 · レンタルまたは実証条件を協議"
+    ],
+    [
+     "第2段階 本導入",
+     "台数は協議",
+     "実証データに基づく仕様・台数、空港の調達手続き"
+    ],
+    [
+     "50台以上（仮説）",
+     "1,800万ウォン",
+     "大規模供給時の1台あたり割引の仮説 · 確定ではありません"
+    ]
+   ],
+   "unit": [
+    [
+     "8,880万ウォン",
+     "4台購入の仮定 初年度総額"
+    ],
+    [
+     "880万ウォン/年",
+     "2年目以降 CMS + 保守（仮定）"
+    ]
+   ],
+   "heads": [
+    "項目",
+    "金額（万ウォン）",
+    "算出根拠"
+   ],
+   "totLabel": "合計（1年目時点）",
+   "fundsH": "財源の組み合わせ",
+   "note": "金額はすべて KeepSignal 事例計算機の分析上の仮定であり、実際の価格・見積もりではありません。設置・輸送・認証・税金は除いています。実際の条件は現地調査と正式見積もりで確定します。"
+  },
+  {
+   "type": "benefit",
+   "k": "Value",
+   "title": "誰に<em>何が良くなるか。</em>",
+   "who": [
+    [
+     "btu-walk",
+     "出国旅客",
+     [
+      "カウンター前に超過を確認",
+      "詰め直しのストレス軽減",
+      "多言語のセルフ案内",
+      "超過料金を事前に把握"
+     ]
+    ],
+    [
+     "btu-checkin",
+     "航空会社 · グランドハンドリング",
+     [
+      "カウンターでの再計量・詰め直しの削減",
+      "規定案内の繰り返し業務の削減",
+      "ピーク時の処理量の安定",
+      "お客様の不満の軽減"
+     ]
+    ],
+    [
+     "btu-board",
+     "空港運営",
+     [
+      "チェックイン待ち時間の管理指標",
+      "時間帯別の混雑データ",
+      "旅客体験の改善事例",
+      "段階的拡大の根拠"
+     ]
+    ],
+    [
+     "cam",
+     "調達 · 施設",
+     [
+      "仁川空港での運用実績",
+      "現地MRO・SLA体制",
+      "実証後に仕様確定",
+      "標準CMSの運用"
+     ]
+    ]
+   ],
+   "kpi": [
+    [
+     "",
+     "詰め直し件数",
+     "カウンター記録の実証前後比較"
+    ],
+    [
+     "",
+     "待ち時間",
+     "ピーク時間帯に計測"
+    ],
+    [
+     "",
+     "利用率",
+     "CMSで自動集計"
+    ],
+    [
+     "",
+     "稼働率",
+     "CMS 装置ステータスログ"
+    ]
+   ],
+   "note": "効果は実証で測定する仮説であり、現在の日本の空港での成果や契約実績ではありません。仁川空港の利用率は企業発表に基づきます。"
+  },
+  {
+   "type": "close",
+   "img": "btu-sunset",
+   "src": "写真: Unsplash (Unsplash License) · 実際のお客様の現場写真ではありません",
+   "k": "Next Step",
+   "title": "成田・関西空港の皆さまへ<em>ご提案します。</em>",
+   "ask": [
+    "KOTRAのご紹介で旅客運営・調達部門と初回ミーティング",
+    "調達スケジュール・規格・認証要件の確認",
+    "ターミナル別2台の実証範囲と成功基準の合意",
+    "現地の校正・保守パートナーの確定"
+   ],
+   "close": "カウンターに着く前に、<br><em>手荷物はもう準備完了。</em>",
+   "contact": "ご提案ドラフト · KeepSignal (keep121.co.kr/signal) · 公開資料ベース · 購買意向・契約は未確認"
+  }
+ ],
+ "refs": [
+  "Smart BTU 公式製品 — smartbtu.ai",
+  "Bluestone DXT 公式 — blustone.co.kr",
+  "韓国経済 2026-12-08 · イーデイリー 2026-12-08 — 香港・リヤド・ベトナム・ハイデラバードに関する企業発表の報道",
+  "ACI World 2026-12-09 — 2027年 世界の空港旅客 103億人の予測",
+  "ザ・現代ソウル設置情報 — 2026-12-10 ユーザー提供の現場写真、独立検証前"
+ ]
+}

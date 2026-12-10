@@ -1,0 +1,556 @@
+{
+ "updated": "2026-12-10",
+ "footer": "Smart BTU tailored proposal (draft) · Fairmont Ambassador Seoul · Based on public sources · Purchase not confirmed",
+ "img": {
+  "hotel": "https://smartbtu.ai/wp-content/uploads/2020/11/btu_main_con03s-4.png",
+  "hotel@size": "contain",
+  "cam": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/btu_main_con07s-1.png",
+  "cam@size": "contain",
+  "cms": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/imac2.png",
+  "cms@size": "contain",
+  "btu-lobby": "/signal/assets/photos/btu-lobby.webp",
+  "btu-reception": "/signal/assets/photos/btu-reception.webp",
+  "btu-lounge": "/signal/assets/photos/btu-lounge.webp",
+  "btu-desk": "/signal/assets/photos/btu-desk.webp",
+  "btu-suitcase": "/signal/assets/photos/btu-suitcase.webp",
+  "btu-packing": "/signal/assets/photos/btu-packing.webp",
+  "btu-room": "/signal/assets/photos/btu-room.webp",
+  "btu-luggage": "/signal/assets/photos/btu-luggage.webp",
+  "btu-river": "/signal/assets/photos/btu-river.webp",
+  "btu-checkin": "/signal/assets/photos/btu-checkin.webp",
+  "btu-queue": "/signal/assets/photos/btu-queue.webp",
+  "btu-terminal": "/signal/assets/photos/btu-terminal.webp",
+  "btu-jpterminal": "/signal/assets/photos/btu-jpterminal.webp",
+  "btu-jpsign": "/signal/assets/photos/btu-jpsign.webp",
+  "btu-jet": "/signal/assets/photos/btu-jet.webp",
+  "btu-conveyor": "/signal/assets/photos/btu-conveyor.webp",
+  "btu-board": "/signal/assets/photos/btu-board.webp",
+  "btu-walk": "/signal/assets/photos/btu-walk.webp",
+  "btu-sunset": "/signal/assets/photos/btu-sunset.webp",
+  "f-hall": "/signal/cases/assets/field/hyundai-hall.webp",
+  "f-desk": "/signal/cases/assets/field/hyundai-desk.webp",
+  "f-btu": "/signal/cases/assets/field/hyundai-btu.webp",
+  "f-measure": "/signal/cases/assets/field/hyundai-measure.webp",
+  "f-desk@pos": "center 55%",
+  "f-btu@pos": "center 45%",
+  "f-measure@pos": "center 40%",
+  "f-top": "/signal/cases/assets/field/hyundai-btu.webp",
+  "f-top@pos": "center 22%",
+  "f-screen": "/signal/cases/assets/field/hyundai-measure.webp",
+  "f-screen@pos": "center 32%"
+ },
+ "menu": {
+  "brand": [
+   "KeepSignal",
+   "/signal/"
+  ],
+  "links": [
+   [
+    "Home",
+    "/signal/"
+   ],
+   [
+    "Cases",
+    "/signal/cases/"
+   ],
+   [
+    "Proposals",
+    "/signal/cases/smart-btu/#proposal"
+   ],
+   [
+    "Contact",
+    "/signal/#pricing"
+   ]
+  ]
+ },
+ "ui": {
+  "print": "Save PDF",
+  "back": "Back to the case"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "img": "btu-lobby",
+   "src": "Photos: Unsplash (Unsplash License) · Not photos of the actual customer site",
+   "k": "Tailored Proposal · 2026.12 · Draft",
+   "brands": [
+    [
+     "CAS × Bluestone DXT",
+     "Smart BTU · Smart baggage measurement"
+    ],
+    [
+     "KeepSignal",
+     "Global business opportunity analysis · Keep121"
+    ]
+   ],
+   "title": "A hotel that ends <em>baggage worries</em><br>in the lobby, before checkout.",
+   "sub": "Smart BTU hotel-type self baggage measurement for Fairmont Ambassador Seoul · 8-week rental pilot proposal",
+   "meta": [
+    [
+     "Prepared for",
+     "Fairmont Ambassador Seoul"
+    ],
+    [
+     "Receiving team (hypothesis)",
+     "Rooms division · concierge"
+    ],
+    [
+     "Format",
+     "1-unit rental pilot → purchase"
+    ]
+   ]
+  },
+  {
+   "type": "glance",
+   "img": "btu-river",
+   "src": "Photos: Unsplash (Unsplash License) · Not photos of the actual customer site",
+   "k": "Why Now",
+   "title": "Equipment proven at the airport<br><em>is coming into the city.</em>",
+   "lead": "Field information shows that Smart BTU, in operation at Incheon Airport, was installed in front of The Hyundai Seoul Tourist Desk in Yeouido in December 2026. Fairmont Ambassador Seoul is in the same Yeouido district.",
+   "stats": [
+    [
+     "244",
+     "units",
+     "Units operating at Incheon Airport"
+    ],
+    [
+     "approx. 20",
+     "%",
+     "Departing-passenger usage, last 3 years · company statement"
+    ],
+    [
+     "10.3",
+     "bn",
+     "World airport passengers 2027 · ACI forecast"
+    ],
+    [
+     "4",
+     "languages",
+     "Hotel-type screen guidance"
+    ]
+   ],
+   "days": [
+    [
+     "2026.04",
+     "Large measurement system installed in Hong Kong (press)"
+    ],
+    [
+     "2026.12.08",
+     "More units in Riyadh · talks in Vietnam (press)"
+    ],
+    [
+     "2026.12.10",
+     "Installed at The Hyundai Seoul Tourist Desk (user report)"
+    ],
+    [
+     "2027 Q1",
+     "Fairmont lobby pilot (proposed)"
+    ]
+   ],
+   "note": "The Hyundai Seoul installation is based on user-provided photos and not independently verified. Usage is per the company; overseas installations are per press reports of company announcements."
+  },
+  {
+   "type": "problems",
+   "k": "Guest Pain (hypothesis)",
+   "title": "The night before departure, <em>what guests ask.</em>",
+   "items": [
+    [
+     "btu-suitcase",
+     "“How many kg is my bag?”",
+     "Weight questions from international guests right before checkout pile up at the <b>concierge and front desk</b>."
+    ],
+    [
+     "btu-reception",
+     "Scale lending and response time",
+     "Lending and collecting hand scales and repeated explanations stretch <b>peak-time response</b>."
+    ],
+    [
+     "btu-packing",
+     "Repacking after shopping",
+     "Worried about weight and size after shopping nearby, guests <b>repack in their rooms</b> again and again."
+    ],
+    [
+     "btu-luggage",
+     "A gap in the luxury experience",
+     "Learning about excess fees at the airport counter becomes <b>the last memory of the hotel stay</b>."
+    ]
+   ]
+  },
+  {
+   "type": "demo",
+   "img": "btu-lounge",
+   "src": "Photos: Unsplash (Unsplash License) · Not photos of the actual customer site",
+   "k": "Guest Experience",
+   "title": "30 seconds in the lobby,<br><em>airline rules included.</em>",
+   "points": [
+    "Place the bag to measure <b>weight and 3D size</b> together",
+    "Choose airline and cabin class to see <b>whether it exceeds the allowance</b> at once",
+    "Screens in <b>4 languages</b>: Korean, English, Chinese, Japanese",
+    "Results shown on screen only · no personal data required"
+   ],
+   "note": "Screen layout is an example for this proposal; actual UI and languages follow the product spec and agreement.",
+   "phones": [
+    {
+     "tone": "trip",
+     "app": "Smart BTU · Lobby",
+     "head": "Baggage Check",
+     "body": [
+      {
+       "t": "item",
+       "tm": "STEP 1",
+       "b": "Place your bag on the platform",
+       "s": "Place your bag on the scale",
+       "st": "ok",
+       "lab": "✓ Done"
+      },
+      {
+       "t": "item",
+       "tm": "STEP 2",
+       "b": "Choose airline · cabin class",
+       "s": "Korean Air · Economy",
+       "st": "ok",
+       "lab": "✓ Done"
+      },
+      {
+       "t": "ring",
+       "v": "22.4",
+       "b": "kg · within 23kg checked allowance",
+       "s": "Sum of three sides 154cm · within limit"
+      },
+      {
+       "t": "alert",
+       "b": "✓ Within the allowance",
+       "s": "Within the airline allowance. Have a pleasant flight."
+      },
+      {
+       "t": "btns",
+       "items": [
+        "Measure again",
+        "Call concierge"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "eco",
+   "k": "Solution",
+   "title": "One unit, one dashboard, <em>run the hotel’s way.</em>",
+   "nodes": [
+    {
+     "c": "trip",
+     "img": "hotel",
+     "who": "Guests · lobby",
+     "h": "Hotel Stand Type",
+     "p": "Up to 200kg, 27-inch screen, 3D camera, 4 languages. Self measurement next to the lobby and concierge.",
+     "f": [
+      "Weight · size",
+      "Allowance check",
+      "4 languages"
+     ]
+    },
+    {
+     "c": "guide",
+     "img": "cms",
+     "who": "Rooms division · concierge",
+     "h": "CMS Dashboard",
+     "p": "Monitor unit status, usage and hourly patterns, and run guidance content.",
+     "f": [
+      "Uptime monitoring",
+      "Usage statistics",
+      "Content"
+     ]
+    },
+    {
+     "c": "ent",
+     "img": "btu-desk",
+     "who": "Purchasing · facilities",
+     "h": "Operations · maintenance",
+     "p": "Regular inspection, calibration and incident response (SLA) are written into the contract.",
+     "f": [
+      "Regular inspection",
+      "Calibration",
+      "SLA"
+     ]
+    }
+   ],
+   "base": [
+    [
+     "tag",
+     "The Hyundai Seoul live demo",
+     "See the unit within walking distance first, then judge lobby fit (user report)"
+    ],
+    [
+     "tr",
+     "Brand fit",
+     "Discuss matching the screens and exterior wrap to the hotel’s look"
+    ]
+   ],
+   "src": "Product images: Smart BTU official site (smartbtu.ai) · external links, reuse rights not yet confirmed"
+  },
+  {
+   "type": "scenario",
+   "k": "Scenario · Checkout day",
+   "title": "It fits <em>naturally into the guest journey.</em>",
+   "steps": [
+    {
+     "img": "btu-room",
+     "when": "D-1 · 21:00",
+     "h": "Check after shopping",
+     "p": "After shopping nearby, check weight and size in the lobby and repack in the room ahead of time.",
+     "apps": [
+      [
+       "trip",
+       "Hotel Stand"
+      ]
+     ]
+    },
+    {
+     "img": "hotel",
+     "when": "D-day · 07:30",
+     "h": "Self measurement before checkout",
+     "p": "Check against airline rules in 30 seconds without asking the concierge.",
+     "apps": [
+      [
+       "trip",
+       "Hotel Stand"
+      ]
+     ]
+    },
+    {
+     "img": "btu-reception",
+     "when": "D-day · 08:00",
+     "h": "Help only when needed",
+     "p": "The concierge offers packing or delivery only to guests told they are over.",
+     "apps": [
+      [
+       "guide",
+       "Concierge"
+      ]
+     ]
+    },
+    {
+     "img": "cms",
+     "when": "Weekly",
+     "h": "Operations report",
+     "p": "Check hourly usage and uptime in the CMS and adjust placement and guidance.",
+     "apps": [
+      [
+       "ent",
+       "CMS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "rules",
+   "k": "Pilot Design · 8 weeks",
+   "title": "Start small, <em>decide with data.</em>",
+   "items": [
+    [
+     "Space · safety",
+     "Measure the lobby for flow, power and network, and place one unit where it does not block guests."
+    ],
+    [
+     "Minimal personal data",
+     "Only bag weight and size are measured; by default no name, passport or other personal data is collected."
+    ],
+    [
+     "Success criteria agreed first",
+     "Usage, fewer baggage inquiries and guest comments are set with a baseline before the pilot."
+    ]
+   ],
+   "road": [
+    [
+     "Week 1",
+     "Live demo · meeting",
+     "The Hyundai demo, 30-min meeting, confirm owners",
+     false
+    ],
+    [
+     "Week 2",
+     "Lobby survey",
+     "Location · power · network · safe flow",
+     false
+    ],
+    [
+     "Weeks 3–4",
+     "Install · calibrate",
+     "Install the rental unit, set languages and branding",
+     false
+    ],
+    [
+     "Weeks 5–8",
+     "Pilot operation",
+     "Weekly CMS reports, concierge feedback",
+     false
+    ],
+    [
+     "End of week 8",
+     "Decision meeting",
+     "Purchase · expand · hold",
+     true
+    ]
+   ],
+   "imgs": [
+    "btu-lobby",
+    "btu-lounge",
+    "btu-luggage",
+    "btu-desk"
+   ]
+  },
+  {
+   "type": "budget",
+   "k": "Investment (assumption)",
+   "title": "Per unit, <em>the investment size up front.</em>",
+   "lead": "The pilot starts as a rental; on purchase, terms are discussed based on the figures below.",
+   "rows": [
+    [
+     "Smart BTU unit ×1 (purchase assumption)",
+     2000,
+     "KRW 20M per unit, analysis assumption · rental pilot terms separate"
+    ],
+    [
+     "CMS subscription, 1 year (1 unit)",
+     120,
+     "KRW 1.2M per unit per year, assumption · monitoring · content · data"
+    ],
+    [
+     "Maintenance, 1 year (1 unit)",
+     100,
+     "KRW 1M per unit per year, assumption · inspection · calibration"
+    ]
+   ],
+   "totNote": "Year 1 (purchase assumption)",
+   "funds": [
+    [
+     "Step 1 rental pilot",
+     "8 weeks",
+     "1-unit rental terms agreed separately · purchase if success criteria are met"
+    ],
+    [
+     "Step 2 purchase",
+     "1 unit",
+     "Permanent lobby operation · CMS subscription and maintenance contract"
+    ],
+    [
+     "Step 3 expansion (optional)",
+     "+α",
+     "Add a concierge desk unit or expand to sister hotels"
+    ]
+   ],
+   "unit": [
+    [
+     "KRW 22.2M",
+     "Year-1 total on purchase (assumption)"
+    ],
+    [
+     "KRW 2.2M / yr",
+     "CMS + maintenance from year 2 (assumption)"
+    ]
+   ],
+   "heads": [
+    "Item",
+    "Amount (KRW 10k)",
+    "Basis"
+   ],
+   "totLabel": "Total (year 1)",
+   "fundsH": "Funding mix",
+   "note": "All amounts are analysis assumptions from the KeepSignal case calculator, not actual prices or quotes. Installation, shipping, certification and taxes are excluded. Actual terms are set by a site survey and an official quote."
+  },
+  {
+   "type": "benefit",
+   "k": "Value",
+   "title": "Who gains <em>what.</em>",
+   "who": [
+    [
+     "btu-suitcase",
+     "Guests",
+     [
+      "Pre-departure worries solved in the lobby",
+      "Fewer surprise excess fees at the airport",
+      "Self-service in 4 languages",
+      "Less repacking after shopping"
+     ]
+    ],
+    [
+     "btu-reception",
+     "Concierge · front desk",
+     [
+      "Fewer repeated weight questions",
+      "Scale lending and collection simplified",
+      "Focus on high-value help like packing and delivery",
+      "Shorter peak-time waits"
+     ]
+    ],
+    [
+     "btu-lounge",
+     "Hotel operations",
+     [
+      "A distinctive ‘we care until departure’ experience",
+      "Hourly usage data",
+      "Brand-matched screens",
+      "Evidence for sister-hotel rollout"
+     ]
+    ],
+    [
+     "hotel",
+     "Purchasing · facilities",
+     [
+      "Low upfront burden with a rental pilot",
+      "Clear SLA and calibration terms",
+      "Start with one unit, expand on data",
+      "Equipment with airport operation references"
+     ]
+    ]
+   ],
+   "kpi": [
+    [
+     "",
+     "Usage count",
+     "Daily and weekly CMS totals"
+    ],
+    [
+     "",
+     "Fewer inquiries",
+     "Concierge logs before vs. after the pilot"
+    ],
+    [
+     "",
+     "Guest response",
+     "Guest comments · short survey"
+    ],
+    [
+     "",
+     "Uptime",
+     "CMS unit status logs"
+    ]
+   ],
+   "note": "Effects are hypotheses to be measured in the pilot, not current results or contracts. Numeric targets are set with the hotel at the first meeting."
+  },
+  {
+   "type": "close",
+   "img": "btu-desk",
+   "src": "Photos: Unsplash (Unsplash License) · Not photos of the actual customer site",
+   "k": "Next Step",
+   "title": "To Fairmont Ambassador Seoul, <em>our proposal.</em>",
+   "ask": [
+    "The Hyundai Seoul live demo + 30-min meeting (rooms division · concierge)",
+    "Lobby survey: location · power · network · safe flow",
+    "Agree on the 8-week rental pilot scope and success criteria",
+    "Set the decision meeting date (purchase · expand · hold)"
+   ],
+   "close": "Down to the last memory of checkout,<br><em>the Fairmont way.</em>",
+   "contact": "Proposal draft · KeepSignal (keep121.co.kr/signal) · Based on public sources · Purchase intent and contracts not confirmed"
+  }
+ ],
+ "refs": [
+  "Smart BTU official product — smartbtu.ai",
+  "Bluestone DXT official — blustone.co.kr",
+  "Korea Economic Daily 2026-12-08 · Edaily 2026-12-08 — company announcements on Hong Kong, Riyadh, Vietnam and Hyderabad",
+  "ACI World 2026-12-09 — 10.3 billion airport passengers forecast for 2027",
+  "The Hyundai Seoul installation — user-provided field photos, 2026-12-10, not independently verified"
+ ]
+}
