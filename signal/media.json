@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-10",
  "license": "Photos: Unsplash License (https://unsplash.com/license). Logos are trademarks of their owners, shown only to identify the company.",
  "photos": {
   "hero": {
@@ -200,6 +200,196 @@
    "user": "felixv143",
    "name": "",
    "alt": "회의 테이블에 둘러앉아 전략을 논의하는 비즈니스 팀",
+   "verified": "cdn"
+  },
+  "btu-lobby": {
+   "src": "assets/photos/btu-lobby.webp",
+   "w": 1100,
+   "h": 660,
+   "page": "Accg0bUgp7k",
+   "user": "aalolens",
+   "name": "",
+   "alt": "리셉션 데스크와 라운지가 있는 모던한 호텔 로비",
+   "verified": "cdn"
+  },
+  "btu-reception": {
+   "src": "assets/photos/btu-reception.webp",
+   "w": 1100,
+   "h": 1375,
+   "page": "8BYahZcwYgI",
+   "user": "dylancalluy",
+   "name": "",
+   "alt": "골드 장식의 검은 대리석 호텔 리셉션 데스크",
+   "verified": "cdn"
+  },
+  "btu-lounge": {
+   "src": "assets/photos/btu-lounge.webp",
+   "w": 1100,
+   "h": 619,
+   "page": "pt0nGH-NvoA",
+   "user": "aalolens",
+   "name": "",
+   "alt": "대리석 데스크와 식물이 있는 호텔 로비",
+   "verified": "cdn"
+  },
+  "btu-desk": {
+   "src": "assets/photos/btu-desk.webp",
+   "w": 1100,
+   "h": 1467,
+   "page": "Is2xP3QGb74",
+   "user": "neonwangphotography",
+   "name": "",
+   "alt": "가죽 의자와 리셉션 데스크가 있는 호텔 로비",
+   "verified": "cdn"
+  },
+  "btu-suitcase": {
+   "src": "assets/photos/btu-suitcase.webp",
+   "w": 1100,
+   "h": 1661,
+   "page": "TVllFyGaLEA",
+   "user": "marissacristina",
+   "name": "",
+   "alt": "여행 짐이 담긴 열린 여행가방",
+   "verified": "cdn"
+  },
+  "btu-packing": {
+   "src": "assets/photos/btu-packing.webp",
+   "w": 1100,
+   "h": 734,
+   "page": "C-o9HNzQ_rA",
+   "user": "surface",
+   "name": "",
+   "alt": "여행가방을 싸는 모습",
+   "verified": "cdn"
+  },
+  "btu-room": {
+   "src": "assets/photos/btu-room.webp",
+   "w": 1100,
+   "h": 1469,
+   "page": "cDTKjvIJ-Ic",
+   "user": "eugeniqa",
+   "name": "",
+   "alt": "객실 안 옷이 담긴 열린 여행가방",
+   "verified": "cdn"
+  },
+  "btu-luggage": {
+   "src": "assets/photos/btu-luggage.webp",
+   "w": 1100,
+   "h": 733,
+   "page": "W4ZctsWkveU",
+   "user": "dkfra19",
+   "name": "",
+   "alt": "회색 하드케이스 여행가방",
+   "verified": "cdn"
+  },
+  "btu-river": {
+   "src": "assets/photos/btu-river.webp",
+   "w": 1100,
+   "h": 1650,
+   "page": "MIFqvbuDOUk",
+   "user": "dotgae",
+   "name": "",
+   "alt": "강 위의 다리와 도시 풍경",
+   "verified": "cdn"
+  },
+  "btu-checkin": {
+   "src": "assets/photos/btu-checkin.webp",
+   "w": 1100,
+   "h": 520,
+   "page": "7IHHoNL1otQ",
+   "user": "ep_petrus",
+   "name": "",
+   "alt": "공항의 셀프 체크인 카운터 행렬",
+   "verified": "cdn"
+  },
+  "btu-queue": {
+   "src": "assets/photos/btu-queue.webp",
+   "w": 1100,
+   "h": 619,
+   "page": "5YRc3AHgogY",
+   "user": "ep_petrus",
+   "name": "",
+   "alt": "공항에서 줄을 서서 기다리는 여객",
+   "verified": "cdn"
+  },
+  "btu-terminal": {
+   "src": "assets/photos/btu-terminal.webp",
+   "w": 1100,
+   "h": 619,
+   "page": "YN_gwgee8nw",
+   "user": "ep_petrus",
+   "name": "",
+   "alt": "현대적인 공항 터미널에서 짐과 함께 기다리는 여행객",
+   "verified": "cdn"
+  },
+  "btu-jpterminal": {
+   "src": "assets/photos/btu-jpterminal.webp",
+   "w": 1100,
+   "h": 734,
+   "page": "_QA8W30w8PQ",
+   "user": "ludavid",
+   "name": "",
+   "alt": "전광판이 많은 공항 터미널",
+   "verified": "cdn"
+  },
+  "btu-jpsign": {
+   "src": "assets/photos/btu-jpsign.webp",
+   "w": 1100,
+   "h": 825,
+   "page": "voUDb9evALI",
+   "user": "kimsuzi08",
+   "name": "",
+   "alt": "안내 문구가 가득한 공항 대형 표지판",
+   "verified": "cdn"
+  },
+  "btu-jet": {
+   "src": "assets/photos/btu-jet.webp",
+   "w": 1100,
+   "h": 1955,
+   "page": "Sw0oPtfFv9g",
+   "user": "layaarzy",
+   "name": "",
+   "alt": "공항 계류장의 대형 여객기",
+   "verified": "cdn"
+  },
+  "btu-conveyor": {
+   "src": "assets/photos/btu-conveyor.webp",
+   "w": 1100,
+   "h": 732,
+   "page": "S0u5ugYRNFo",
+   "user": "alschim",
+   "name": "",
+   "alt": "공항 컨베이어 벨트 위의 수하물",
+   "verified": "cdn"
+  },
+  "btu-board": {
+   "src": "assets/photos/btu-board.webp",
+   "w": 1100,
+   "h": 734,
+   "page": "jbQvJx2EWnU",
+   "user": "odiin",
+   "name": "",
+   "alt": "운항 정보판을 올려다보는 여객",
+   "verified": "cdn"
+  },
+  "btu-walk": {
+   "src": "assets/photos/btu-walk.webp",
+   "w": 1100,
+   "h": 619,
+   "page": "uSGAy3Bjm0U",
+   "user": "ohhlourdt",
+   "name": "",
+   "alt": "공항을 걸어가는 여객들",
+   "verified": "cdn"
+  },
+  "btu-sunset": {
+   "src": "assets/photos/btu-sunset.webp",
+   "w": 1100,
+   "h": 733,
+   "page": "hS_C-7nwqhU",
+   "user": "vanija",
+   "name": "",
+   "alt": "노을 하늘을 나는 비행기",
    "verified": "cdn"
   }
  },
@@ -582,7 +772,7 @@
      "source": "央广财经 (via 同花顺)",
      "date": "2026-10-08",
      "url": "https://news.10jqka.com.cn/20261008/c680494572.shtml",
-     "status": "ok"
+     "status": "unreachable"
     }
    ]
   },
@@ -724,13 +914,7 @@
      "name": "부산항만공사",
      "about": "부산항 개발·운영을 맡은 항만 공기업",
      "homepage": "https://www.busanpa.com/",
-     "homepageStatus": "ok",
-     "logo": "assets/logos/busanpa-com.png",
-     "lw": 360,
-     "lh": 41,
-     "light": false,
-     "logoSource": "https://www.busanpa.com/images/kor/assets/img/common/svg/logo.svg",
-     "logoKind": "homepage"
+     "homepageStatus": "unreachable"
     }
    ],
    "news": [
