@@ -1,0 +1,44 @@
+[
+  {
+    "candidate": "ams OSRAM 우시 EVIYOS microLED 모듈 협약",
+    "urls": [
+      "https://www.zgjssw.gov.cn/shixianchuanzhen/wuxi/202612/t20261210_8600734.shtml",
+      "https://zgjssw.gov.cn/shixianchuanzhen/wuxi/202612/t20261210_8600734.shtml"
+    ],
+    "attempts": 3,
+    "status": "candidate-excluded",
+    "reason": "공식 상세 open Internal Error. 검색 발견 내용으로 원문 검증을 대체하지 않고 신규 편입에서 제외.",
+    "attemptedDate": "2026-12-11"
+  },
+  {
+    "candidate": "Shudao 칭바이장 물류단지 착공",
+    "urls": [
+      "https://wap.sasac.gov.cn/n2588025/n2588129/c36321813/content.html",
+      "https://www.sasac.gov.cn/n2588025/n2588129/c36321813/content.html"
+    ],
+    "attempts": 3,
+    "status": "candidate-excluded",
+    "reason": "공식 상세 open Internal Error. 검색 발견 내용으로 원문 검증을 대체하지 않고 신규 편입에서 제외.",
+    "attemptedDate": "2026-12-11"
+  },
+  {
+    "candidate": "룽강 AI Hub 1기",
+    "urls": [
+      "https://www.lg.gov.cn/bmzz/lcjdb/csjs/content/post_13106434.html"
+    ],
+    "attempts": 1,
+    "status": "candidate-excluded",
+    "reason": "공식 상세 open Internal Error. 검색 발견 내용으로 원문 검증을 대체하지 않고 신규 편입에서 제외.",
+    "attemptedDate": "2026-12-11"
+  },
+  {
+    "candidate": "광밍 과학기기 개념검증 협약",
+    "urls": [
+      "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13106831.html"
+    ],
+    "attempts": 1,
+    "status": "candidate-excluded",
+    "reason": "공식 상세 open Internal Error. 검색 발견 내용으로 원문 검증을 대체하지 않고 신규 편입에서 제외.",
+    "attemptedDate": "2026-12-11"
+  }
+]
