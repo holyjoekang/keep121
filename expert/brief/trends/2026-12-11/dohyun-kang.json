@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "profileId": "dohyun-kang",
+  "slug": "executive",
+  "name": "강도현",
+  "trends": [
+    {
+      "title": "관세청, AI 통관 중장기 이행계획 공개",
+      "fact": "관세청은 12월 9일 정보화전략계획 완료보고회를 열고 10일 통관 심사·국경 위험관리·상담에 AI를 적용하는 계획을 발표했다. 2030년까지 단계 적용을 추진한다.",
+      "implication": "한국 수입 화주 대상 GTM에서 신고 자료의 완전성, 원본 증빙 추적, 예외 승인 책임을 먼저 평가하고 정책 계획을 이미 시행된 기능과 구분한다.",
+      "sourceTitle": "관세청 · 인공지능(AI) 기반 미래형 관세행정 청사진 마련",
+      "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10186185&nttSnUrl=7974362cc5e3d0ca774d22372029d3b4",
+      "date": "2026-12-10",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "title": "북극 항로 논의를 아시아 물류 고객의 질문으로 바꾸기",
+      "fact": "외교부와 해양수산부가 12월 7~9일 부산에서 북극협력주간을 연다고 발표했다.",
+      "implication": "북유럽향 화주 인터뷰에는 계절별 대체 노선과 허용 가능한 납기 편차를 넣으세요. 행사 계획과 실제 운항 확정은 제안서에서 구분해야 합니다.",
+      "sourceTitle": "협력으로 열어가는 북극의 미래, ‘2026 북극협력주간’ 부산에서 개최",
+      "url": "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377862",
+      "date": "2026-12-06",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "AI 투자와 에너지 비용의 서로 다른 영업 신호",
+      "fact": "OECD는 12월 전망에서 AI 투자가 에너지 충격 속 성장을 지탱했지만 충격 흡수 여력은 줄었다고 평가했다.",
+      "implication": "아시아 GTM 계정표에서 데이터센터 설비 화주와 에너지 집약 제조사를 분리하고, 전자는 긴급 조달을, 후자는 운송비 변동을 첫 상담 주제로 삼으세요.",
+      "sourceTitle": "OECD Economic Outlook: Growth holds, but buffers are wearing thin",
+      "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
+      "date": "2026-12-04",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "아시아–유럽 노선의 단계적 수에즈 전환",
+      "fact": "머스크는 12월부터 1월 중순까지 AE2·AE3·AE1 서비스를 단계적으로 수에즈 경로로 옮길 계획이며 운항 경로는 바뀔 수 있다고 안내했다.",
+      "implication": "물류 통합 화면에서 계획 항로, 선사 확정 항로, 실제 이동을 따로 표시해 환적 고객에게 약속한 도착일을 언제 다시 계산할지 정하세요.",
+      "sourceTitle": "Maersk Asia Pacific Market Update December | Maersk",
+      "url": "https://www.maersk.com/news/articles/2026/12/03/maersk-asia-pacific-market-update-december",
+      "date": "2026-12-03",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "동아시아 전자제품 교역에 집중되는 성장",
+      "fact": "UNCTAD는 2026년 세계 상품·서비스 교역이 약 41조 달러에 이를 것으로 예상했고, 동아시아와 전자산업에 성장세가 집중된다고 분석했다.",
+      "implication": "지역 총교역 전망을 개별 영업 목표로 바로 쓰기보다 전자부품 고객의 실제 출하 횟수와 출발·도착국 조합부터 검증하세요.",
+      "sourceTitle": "Global trade set to reach a record $41 trillion in 2026 | UN Trade and Development (UNCTAD)",
+      "url": "https://unctad.org/news/global-trade-set-reach-record-41-trillion-2026",
+      "date": "2026-12-03",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "싱가포르에 자동차 운반선 합작 터미널 가동",
+      "fact": "PSA 싱가포르와 일본 미쓰이상선은 차량이 직접 승하선하는 합작 로로 터미널의 운영 개시를 발표했다.",
+      "implication": "완성차 물류 제안에 차량 식별번호별 선적 대기·하역·반출 시간을 넣고, 터미널에서 받을 수 있는 실제 이벤트를 확인하세요.",
+      "sourceTitle": "PSA Singapore and Mitsui O.S.K. Lines Commence Operations at Joint Venture Ro-Ro Terminal in Singapore",
+      "url": "https://www.singaporepsa.com/2026/12/01/psa-singapore-and-mitsui-o-s-k-lines-commence-operations-at-joint-venture-ro-ro-terminal-in-singapore/",
+      "date": "2026-12-01",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "중국 제조업 민간 조사에서 신규 주문 둔화",
+      "fact": "11월 레이팅독 중국 제조업 PMI는 10월 52.0에서 51.6으로 낮아졌으며 신규 주문과 수출 판매 증가세가 둔화했다.",
+      "implication": "중국발 출하를 예상하는 계정에는 견적 요청 건수와 실제 선복 예약 건수를 나란히 놓고 영업 예측의 취소율을 점검하세요.",
+      "sourceTitle": "China factory activity expands at slowest pace in 3 months, private PMI shows",
+      "url": "https://www.reuters.com/world/china/china-factory-activity-expands-slowest-pace-3-months-private-pmi-shows-2026-12-01/",
+      "date": "2026-12-01",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "아태 항공화물 수요 증가율이 공급 증가율 상회",
+      "fact": "IATA 집계에서 10월 아태 항공사의 화물 수요는 전년 동월 대비 5.5%, 공급 능력은 2.3% 증가했다.",
+      "implication": "납기가 고정된 전자부품 계정에는 예약 시점별 적재 확정률과 대체 출발편을 함께 제시해 운임 이외의 차별점을 보여주세요.",
+      "sourceTitle": "IATA - Air Cargo Demand Up 4.6% in October",
+      "url": "https://www.iata.org/en/pressroom/2026-releases/11-30-air-cargo-demand-up-in-october/",
+      "date": "2026-11-30",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "해상 물동량 정체와 항차 길이 증가의 동시 발생",
+      "fact": "UNCTAD는 주요 항로 교란과 무역 불확실성으로 2026년 해상 교역량이 정체될 것으로 전망했으며 우회 운항이 항해 거리와 비용을 늘린다고 설명했다.",
+      "implication": "노선별 수익성을 볼 때 컨테이너 수 옆에 항해 일수와 장비 회수 일수를 붙이면 동일 물량의 원가 차이를 설명할 수 있습니다.",
+      "sourceTitle": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty | UN Trade and Development (UNCTAD)",
+      "url": "https://unctad.org/news/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty",
+      "date": "2026-11-26",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "홍콩 항공화물 거점의 실제 처리 실적",
+      "fact": "캐세이그룹은 캐세이카고가 10월 16만 톤 이상의 화물을 운송했으며 전년 동월보다 8% 늘었다고 발표했다.",
+      "implication": "홍콩 환적을 제안하는 고객에게 항공사 전체 실적과 해당 고객의 마감 후 반입 가능 시각·연결편 성공률을 분리해 제시하세요.",
+      "sourceTitle": "The Cathay Group releases traffic figures for October 2026",
+      "url": "https://news.cathaypacific.com/the-cathay-group-releases-traffic-figures-for-october-2026-esll57",
+      "date": "2026-11-19",
+      "updatedAt": "2026-12-07"
+    }
+  ]
+}
