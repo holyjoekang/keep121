@@ -1,0 +1,523 @@
+{
+ "updated": "2026-12-10",
+ "footer": "Smart BTU field case · The Hyundai Seoul · User-provided field information (not independently verified) · Based on public sources",
+ "img": {
+  "hotel": "https://smartbtu.ai/wp-content/uploads/2020/11/btu_main_con03s-4.png",
+  "hotel@size": "contain",
+  "cam": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/btu_main_con07s-1.png",
+  "cam@size": "contain",
+  "cms": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/imac2.png",
+  "cms@size": "contain",
+  "btu-lobby": "/signal/assets/photos/btu-lobby.webp",
+  "btu-reception": "/signal/assets/photos/btu-reception.webp",
+  "btu-lounge": "/signal/assets/photos/btu-lounge.webp",
+  "btu-desk": "/signal/assets/photos/btu-desk.webp",
+  "btu-suitcase": "/signal/assets/photos/btu-suitcase.webp",
+  "btu-packing": "/signal/assets/photos/btu-packing.webp",
+  "btu-room": "/signal/assets/photos/btu-room.webp",
+  "btu-luggage": "/signal/assets/photos/btu-luggage.webp",
+  "btu-river": "/signal/assets/photos/btu-river.webp",
+  "btu-checkin": "/signal/assets/photos/btu-checkin.webp",
+  "btu-queue": "/signal/assets/photos/btu-queue.webp",
+  "btu-terminal": "/signal/assets/photos/btu-terminal.webp",
+  "btu-jpterminal": "/signal/assets/photos/btu-jpterminal.webp",
+  "btu-jpsign": "/signal/assets/photos/btu-jpsign.webp",
+  "btu-jet": "/signal/assets/photos/btu-jet.webp",
+  "btu-conveyor": "/signal/assets/photos/btu-conveyor.webp",
+  "btu-board": "/signal/assets/photos/btu-board.webp",
+  "btu-walk": "/signal/assets/photos/btu-walk.webp",
+  "btu-sunset": "/signal/assets/photos/btu-sunset.webp",
+  "f-hall": "/signal/cases/assets/field/hyundai-hall.webp",
+  "f-desk": "/signal/cases/assets/field/hyundai-desk.webp",
+  "f-btu": "/signal/cases/assets/field/hyundai-btu.webp",
+  "f-measure": "/signal/cases/assets/field/hyundai-measure.webp",
+  "f-desk@pos": "center 55%",
+  "f-btu@pos": "center 45%",
+  "f-measure@pos": "center 40%",
+  "f-top": "/signal/cases/assets/field/hyundai-btu.webp",
+  "f-top@pos": "center 22%",
+  "f-screen": "/signal/cases/assets/field/hyundai-measure.webp",
+  "f-screen@pos": "center 32%"
+ },
+ "menu": {
+  "brand": [
+   "KeepSignal",
+   "/signal/"
+  ],
+  "links": [
+   [
+    "Home",
+    "/signal/"
+   ],
+   [
+    "Cases",
+    "/signal/cases/"
+   ],
+   [
+    "Proposals",
+    "/signal/cases/smart-btu/#proposal"
+   ],
+   [
+    "Contact",
+    "/signal/#pricing"
+   ]
+  ]
+ },
+ "ui": {
+  "print": "Save PDF",
+  "back": "Back to the case"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "img": "f-hall",
+   "src": "Field photos: user-provided, 2026-12-10 · Not independently verified",
+   "k": "Field Reference · 2026.12.10 · Based on user-provided photos",
+   "brands": [
+    [
+     "CAS × Bluestone DXT",
+     "Smart BTU · Smart baggage measurement"
+    ],
+    [
+     "KeepSignal",
+     "Global business opportunity analysis · Keep121"
+    ]
+   ],
+   "title": "A baggage check service<br><em>that starts outside the airport.</em>",
+   "sub": "Expanding sales touchpoints to tourists, hotels and retail — based on the Smart BTU at the 1F Tourist Desk of The Hyundai Seoul",
+   "meta": [
+    [
+     "Site",
+     "1F Tourist Desk, The Hyundai Seoul, Yeouido"
+    ],
+    [
+     "Source",
+     "User-provided field photos, 2026-12-10"
+    ],
+    [
+     "Verification",
+     "Installation results and usage not confirmed"
+    ]
+   ]
+  },
+  {
+   "type": "glance",
+   "img": "f-measure",
+   "src": "Field photos: user-provided, 2026-12-10 · Not independently verified",
+   "k": "Field Reference",
+   "title": "Airport equipment<br><em>now stands on the shopping path.</em>",
+   "lead": "User-provided field information says CAS Smart BTU was installed in front of the 1F Tourist Desk of The Hyundai Seoul in Yeouido on December 10, 2026. We treat it as the first domestic case of equipment used at Incheon Airport reaching tourists outside the airport.",
+   "stats": [
+    [
+     "244",
+     "units",
+     "Units operating at Incheon Airport"
+    ],
+    [
+     "approx. 20",
+     "%",
+     "Departing-passenger usage, last 3 years · company statement"
+    ],
+    [
+     "1",
+     "F",
+     "The Hyundai Seoul, Tourist Desk (user report)"
+    ],
+    [
+     "4",
+     "rings",
+     "Tourists · hotels · chains · retail"
+    ]
+   ],
+   "days": [
+    [
+     "2026.04",
+     "Large measurement system installed in Hong Kong (press)"
+    ],
+    [
+     "2026.12.08",
+     "More units in Riyadh · talks in Vietnam (press)"
+    ],
+    [
+     "2026.12.10",
+     "Installed at The Hyundai Seoul Tourist Desk (user report)"
+    ],
+    [
+     "2027 Q1",
+     "Pilot at nearby hotels (proposed)"
+    ]
+   ],
+   "note": "Field photos are user-provided and not independently verified. Installation results and usage have not been confirmed."
+  },
+  {
+   "type": "problems",
+   "k": "What We Saw",
+   "title": "Four components <em>visible in the photos.</em>",
+   "lead": "Components confirmed in the user-provided field photos of December 10, 2026. The screen offers 한국어 · English · 中文 · 日本語 and shows weight and size (sum of three sides).",
+   "items": [
+    [
+     "f-btu",
+     "Touchscreen",
+     "A <b>vertical touchscreen</b> showing the ‘Smart Baggage Scale’ guide and results."
+    ],
+    [
+     "f-measure",
+     "Weighing platform",
+     "A floor platform that measures <b>weight</b>, with a handle guard."
+    ],
+    [
+     "f-top",
+     "Overhead sensor arm",
+     "An upper arm with the CAS logo that measures bag <b>size</b>."
+    ],
+    [
+     "f-screen",
+     "Measurement screen",
+     "Example: backpack <b>3.0kg · 94cm</b>, with a ‘check baggage eligibility’ button."
+    ]
+   ]
+  },
+  {
+   "type": "eco",
+   "k": "Touchpoint Map",
+   "title": "Shopping → measuring → hotel, <em>a new sales path.</em>",
+   "nodes": [
+    {
+     "c": "trip",
+     "img": "btu-packing",
+     "who": "Tourists",
+     "h": "Check after shopping",
+     "p": "A service to check baggage weight and size after shopping, before leaving for the airport.",
+     "f": [
+      "Weight · size",
+      "Rule guidance",
+      "Multilingual"
+     ]
+    },
+    {
+     "c": "guide",
+     "img": "f-desk",
+     "who": "The Hyundai Seoul · Tourist Desk",
+     "h": "Live demo base",
+     "p": "A domestic sales starting point that shows the real unit to managers of hotels within walking distance.",
+     "f": [
+      "Live demo",
+      "Reference",
+      "Photo rights check"
+     ]
+    },
+    {
+     "c": "ent",
+     "img": "btu-lobby",
+     "who": "Hotels · chains · retail",
+     "h": "Expansion targets",
+     "p": "Nearby hotels, hotel chains, department and duty-free stores, tourist information centers, storage and delivery operators.",
+     "f": [
+      "Nearby hotels",
+      "Chains",
+      "Retail · tourism"
+     ]
+    }
+   ],
+   "base": [
+    [
+     "tag",
+     "Site",
+     "Baggage storage and delivery signs inside the Tourist Desk (in the photo) → room to partner with storage and delivery operators"
+    ],
+    [
+     "tr",
+     "Note",
+     "Candidates are not customers with confirmed purchase intent or contracts"
+    ]
+   ],
+   "src": "Product images: Smart BTU official site (smartbtu.ai) · external links, reuse rights not yet confirmed"
+  },
+  {
+   "type": "benefit",
+   "k": "Expansion Rings",
+   "title": "From one site <em>to four rings.</em>",
+   "who": [
+    [
+     "btu-suitcase",
+     "① Tourist convenience",
+     [
+      "Check after shopping, before the airport",
+      "Weight and size measured together",
+      "Multilingual self-service",
+      "Less time repacking"
+     ]
+    ],
+    [
+     "btu-reception",
+     "② Hotel expansion",
+     [
+      "Fairmont Ambassador Seoul",
+      "Conrad Seoul",
+      "Concierge · rooms division · purchasing",
+      "Site visit and pilot proposal"
+     ]
+    ],
+    [
+     "btu-desk",
+     "③ Chain rollout",
+     [
+      "Lotte Hotel · L7 · Lotte City Hotel",
+      "Shilla Stay",
+      "Ambassador Hotel Group",
+      "Check foreign-guest share and inquiries"
+     ]
+    ],
+    [
+     "btu-river",
+     "④ Retail & tourism",
+     [
+      "Department and duty-free stores",
+      "Malls and tourist information centers",
+      "Baggage storage and delivery operators",
+      "New exploration targets"
+     ]
+    ]
+   ],
+   "kpi": [
+    [
+     "",
+     "Usage count",
+     "Confirm with the site operator"
+    ],
+    [
+     "",
+     "Installation space",
+     "Flow · power · network"
+    ],
+    [
+     "",
+     "Inquiries",
+     "Hotel baggage inquiry frequency"
+    ],
+    [
+     "",
+     "Maintenance",
+     "Inspection and calibration terms"
+    ]
+   ],
+   "note": "These are sales validation questions, not current results. For chain candidates we check foreign-guest share, baggage inquiries, space, power and maintenance terms."
+  },
+  {
+   "type": "cases",
+   "k": "Priority Accounts",
+   "title": "Walking-distance hotels first, <em>then chains.</em>",
+   "items": [
+    [
+     "btu-lobby",
+     "Nearby first",
+     "Fairmont Ambassador Seoul",
+     "Rooms division · concierge (hypothesis)",
+     "The Hyundai live demo → 30-min meeting · <a href=\"/signal/cases/smart-btu/fairmont-seoul.html?lang=en\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">10-slide proposal</a>"
+    ],
+    [
+     "btu-reception",
+     "Nearby first",
+     "Conrad Seoul",
+     "Front office · purchasing (hypothesis)",
+     "Check baggage inquiry frequency → measure the lobby · <a href=\"https://www.hilton.com/\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">hilton.com</a>"
+    ],
+    [
+     "btu-lounge",
+     "Chains",
+     "Lotte Hotel · L7 · Lotte City",
+     "HQ operations · purchasing (hypothesis)",
+     "Pick 2 branches with many foreign guests → chain proposal · <a href=\"https://www.lottehotel.com/\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">lottehotel.com</a>"
+    ],
+    [
+     "btu-room",
+     "Chains",
+     "Shilla Stay",
+     "HQ operations (hypothesis)",
+     "Shortlist branches near Myeongdong and the airport · <a href=\"https://www.shillastay.com/\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">shillastay.com</a>"
+    ],
+    [
+     "btu-desk",
+     "Chains",
+     "Ambassador Hotel Group",
+     "HQ operations · purchasing (hypothesis)",
+     "Confirm the operator and purchasing authority per hotel · <a href=\"https://www.ambatel.com/\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">ambatel.com</a>"
+    ]
+   ],
+   "gap": {
+    "b": "Note",
+    "t": "Candidates are not customers with confirmed purchase intent or contracts. Official websites are only a starting point for finding contacts; actual contact persons have not been confirmed."
+   }
+  },
+  {
+   "type": "scenario",
+   "k": "Tourist Journey",
+   "title": "From shopping to departure, <em>three check points.</em>",
+   "steps": [
+    {
+     "img": "f-hall",
+     "when": "D-1 · afternoon",
+     "h": "Shopping in Yeouido",
+     "p": "After shopping at The Hyundai Seoul, check weight and size at the Tourist Desk.",
+     "apps": [
+      [
+       "trip",
+       "Smart BTU"
+      ]
+     ]
+    },
+    {
+     "img": "btu-room",
+     "when": "D-1 · night",
+     "h": "Repack at the hotel",
+     "p": "Repack in the room if overweight. Re-check with the hotel lobby unit (proposed).",
+     "apps": [
+      [
+       "guide",
+       "Hotel Stand"
+      ]
+     ]
+    },
+    {
+     "img": "btu-lobby",
+     "when": "D-day · morning",
+     "h": "Check before checkout",
+     "p": "A 30-second check in the lobby, then go. Concierge helps only when needed.",
+     "apps": [
+      [
+       "guide",
+       "Hotel Stand"
+      ]
+     ]
+    },
+    {
+     "img": "btu-checkin",
+     "when": "D-day · airport",
+     "h": "Check-in",
+     "p": "Final check at the airport Smart BTU or counter. Through without repacking.",
+     "apps": [
+      [
+       "ent",
+       "Airport"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "rules",
+   "k": "First 30 Days",
+   "title": "Use the site to land <em>a first meeting in 30 days.</em>",
+   "items": [
+    [
+     "Photo publication rights",
+     "First confirm rights to publish the field photos and use them in proposals."
+    ],
+    [
+     "Demo availability",
+     "Confirm Tourist Desk hours and when on-site demos are possible."
+    ],
+    [
+     "Unverified results stated",
+     "Until usage and results are confirmed, every material is labeled ‘user report · unverified’."
+    ]
+   ],
+   "road": [
+    [
+     "D1–2",
+     "Sales prep",
+     "Quotes, certification, install terms, photo rights",
+     false
+    ],
+    [
+     "D3–5",
+     "Find contacts",
+     "Reach hotel operations and purchasing",
+     false
+    ],
+    [
+     "D6–10",
+     "Meetings · demos",
+     "15–30 min on-site demo",
+     false
+    ],
+    [
+     "D11–15",
+     "Site survey",
+     "Measure location and safe flow",
+     false
+    ],
+    [
+     "D16–20",
+     "Proposal · quote",
+     "Rental · CMS · maintenance options",
+     false
+    ],
+    [
+     "D21–30",
+     "Follow-up · conversion",
+     "Pilot agreement · decision date",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "story",
+   "k": "Links",
+   "title": "Related materials <em>and shortcuts.</em>",
+   "lead": "Go to the case detail, customer proposals, product and press sources.",
+   "beats": [
+    [
+     "Case",
+     "<a href=\"/signal/cases/smart-btu/#field\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">Smart BTU case · The Hyundai field section</a>"
+    ],
+    [
+     "Proposals",
+     "<a href=\"/signal/cases/smart-btu/fairmont-seoul.html?lang=en\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">Fairmont Seoul 10-slide proposal</a> · <a href=\"/signal/cases/smart-btu/narita-kansai.html\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">Narita · Kansai proposal</a>"
+    ],
+    [
+     "Product",
+     "<a href=\"https://smartbtu.ai/\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">Smart BTU official</a> · <a href=\"https://blustone.co.kr/\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">Bluestone DXT</a>"
+    ],
+    [
+     "Press",
+     "<a href=\"https://www.hankyung.com/article/202612074059O\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">Korea Economic Daily 12.08</a> · <a href=\"https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02027046645676552\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">Edaily 12.08</a>"
+    ],
+    [
+     "Site",
+     "<a href=\"https://www.thehyundai.com/\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">The Hyundai (Hyundai Department Store)</a> · field information is a user report"
+    ]
+   ],
+   "imgs": [
+    "f-measure",
+    "f-desk",
+    "f-btu",
+    "f-hall",
+    "btu-lobby",
+    "btu-checkin"
+   ]
+  },
+  {
+   "type": "close",
+   "img": "f-hall",
+   "src": "Field photos: user-provided, 2026-12-10 · Not independently verified",
+   "k": "Next Step",
+   "title": "The Hyundai site as <em>our first sales stage.</em>",
+   "ask": [
+    "Confirm field-photo rights and demo availability",
+    "30-min meetings with Fairmont and Conrad teams",
+    "Shortlist high-foreign-guest branches at 2 chains",
+    "Start the 30-day plan · decide the pilot on results"
+   ],
+   "close": "The first touchpoint outside the airport,<br><em>extended to hotels and retail.</em>",
+   "contact": "KeepSignal case · keep121.co.kr/signal/cases/smart-btu · user report · purchase intent and contracts not confirmed"
+  }
+ ],
+ "refs": [
+  "Smart BTU official product — smartbtu.ai",
+  "Bluestone DXT official — blustone.co.kr",
+  "Korea Economic Daily 2026-12-08 · Edaily 2026-12-08 — company announcements on Hong Kong, Riyadh, Vietnam and Hyderabad",
+  "ACI World 2026-12-09 — 10.3 billion airport passengers forecast for 2027",
+  "The Hyundai Seoul installation — user-provided field photos, 2026-12-10, not independently verified"
+ ]
+}

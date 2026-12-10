@@ -13,12 +13,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/wyd-slides.css?v=20261210-deck6">
+  <link rel="stylesheet" href="/assets/css/wyd-slides.css?v=20261210-deck8">
   <style>
     html:not(.m) .flow{grid-template-columns:repeat(4,1fr)}
     .im[style*="linear-gradient"]{flex:none!important;height:96px!important;min-height:0!important;position:relative}
     .im[style*="linear-gradient"]::after{content:"";position:absolute;right:18px;bottom:16px;width:56px;height:56px;border:3px solid rgba(242,165,65,.7);border-radius:14px;transform:rotate(-8deg)}
     .ph[style*="linear-gradient"]{display:none}
+    .dk-lang{display:flex;gap:2px;margin-left:6px;padding-left:8px;border-left:1px solid rgba(255,255,255,.2)}
+    .dk-lang a{padding:6px 10px;border-radius:9px;opacity:.75;font-weight:700}
+    .dk-lang a[aria-current]{background:#F2A541;color:#14213D!important;opacity:1}
+    .m .dk-top{gap:4px}.m .dk-top nav{flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}.m .dk-top nav a{padding:6px 6px;white-space:nowrap}
+    @media(max-width:899px){.dk-lang{margin-left:2px;padding-left:4px}.dk-lang a{font-size:0;padding:6px 7px}.dk-lang a::after{content:attr(data-l);font-size:12px;text-transform:uppercase}}
     html:not(.m) .g4 .im[style*="linear-gradient"],html:not(.m) .ben .im[style*="linear-gradient"]{flex:1!important;height:auto!important}
     .card:has(.im[style*="linear-gradient"]) .tx{flex:1}
     .card:has(.im[style*="linear-gradient"]) .tx h3{font-size:28px!important}
@@ -28,8 +33,8 @@
 </head>
 <body>
 <!-- 본문은 decks/thehyundai-seoul.json → /assets/js/wyd-slides.js 가 그린다. 원본 생성: scripts/build_cases_decks.py -->
-<div class="deck"><div class="stage" data-deck data-base="/" data-menu='{&quot;brand&quot;: [&quot;KeepSignal&quot;, &quot;/signal/&quot;], &quot;links&quot;: [[&quot;홈&quot;, &quot;/signal/&quot;], [&quot;사례&quot;, &quot;/signal/cases/&quot;], [&quot;맞춤 제안&quot;, &quot;/signal/cases/smart-btu/#proposal&quot;], [&quot;도입 문의&quot;, &quot;/signal/#pricing&quot;]]}' data-src="/signal/cases/smart-btu/decks/thehyundai-seoul.json?v=20261210-deck6"></div></div>
-<div class="ui"><button data-prev aria-label="이전">←</button><span class="cnt">1 / 1</span><button data-next aria-label="다음">→</button><div class="bar"><i></i></div><button data-print>PDF 저장</button><a href="/signal/cases/smart-btu/#proposal">사례로 돌아가기</a></div>
-<script src="/assets/js/wyd-slides.js?v=20261210-deck6"></script>
+<div class="deck"><div class="stage" data-deck data-base="/" data-langs='{&quot;ko&quot;: [&quot;한국어&quot;, &quot;/signal/cases/smart-btu/decks/thehyundai-seoul.json?v=20261210-deck8&quot;, {&quot;brand&quot;: [&quot;KeepSignal&quot;, &quot;/signal/&quot;], &quot;links&quot;: [[&quot;홈&quot;, &quot;/signal/&quot;], [&quot;사례&quot;, &quot;/signal/cases/&quot;], [&quot;맞춤 제안&quot;, &quot;/signal/cases/smart-btu/#proposal&quot;], [&quot;도입 문의&quot;, &quot;/signal/#pricing&quot;]]}], &quot;en&quot;: [&quot;English&quot;, &quot;/signal/cases/smart-btu/decks/thehyundai-seoul.en.json?v=20261210-deck8&quot;, {&quot;brand&quot;: [&quot;KeepSignal&quot;, &quot;/signal/&quot;], &quot;links&quot;: [[&quot;Home&quot;, &quot;/signal/&quot;], [&quot;Cases&quot;, &quot;/signal/cases/&quot;], [&quot;Proposals&quot;, &quot;/signal/cases/smart-btu/#proposal&quot;], [&quot;Contact&quot;, &quot;/signal/#pricing&quot;]]}]}' data-src="/signal/cases/smart-btu/decks/thehyundai-seoul.json?v=20261210-deck8"></div></div>
+<div class="ui"><button data-prev aria-label="이전">←</button><span class="cnt">1 / 1</span><button data-next aria-label="다음">→</button><div class="bar"><i></i></div><button data-print>PDF 저장</button><a data-back href="/signal/cases/smart-btu/#field">사례로 돌아가기</a></div>
+<script src="/assets/js/wyd-slides.js?v=20261210-deck8"></script>
 </body>
 </html>

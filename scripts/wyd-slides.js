@@ -103,10 +103,10 @@
       <div class="gap"><b>${E(s.gap.b)}</b><span>${H(s.gap.t)}</span></div></div>${foot(d, n)}</div>`,
 
     budget: (s, d, n) => { const tot = s.rows.reduce((a, r) => a + r[1], 0); return `<div class="slide"><div class="pad">${head(s)}
-      <div class="row"><div class="col" style="flex:1.25"><table class="bud"><thead><tr><th>항목</th><th>금액(만원)</th><th>산출 근거</th></tr></thead><tbody>
+      <div class="row"><div class="col" style="flex:1.25"><table class="bud"><thead><tr>${(s.heads || ['항목', '금액(만원)', '산출 근거']).map(h => `<th>${E(h)}</th>`).join('')}</tr></thead><tbody>
         ${s.rows.map(([a, v, why]) => `<tr><th>${E(a)}</th><td><b>${v.toLocaleString()}</b><i style="--w:${v / tot * 100}%"></i></td><td>${E(why)}</td></tr>`).join('')}
-        <tr class="tot"><th>합계 (1년 차 시범)</th><td><b>${tot.toLocaleString()}</b></td><td>${E(s.totNote)}</td></tr></tbody></table></div>
-      <div class="col"><h3 class="bh">재원 조합</h3>${s.funds.map(([a, b, t]) => `<div class="fund"><b>${E(a)}</b><em>${E(b)}</em><span>${E(t)}</span></div>`).join('')}
+        <tr class="tot"><th>${E(s.totLabel || '합계 (1년 차 시범)')}</th><td><b>${tot.toLocaleString()}</b></td><td>${E(s.totNote)}</td></tr></tbody></table></div>
+      <div class="col"><h3 class="bh">${E(s.fundsH || '재원 조합')}</h3>${s.funds.map(([a, b, t]) => `<div class="fund"><b>${E(a)}</b><em>${E(b)}</em><span>${E(t)}</span></div>`).join('')}
         <div class="unit">${s.unit.map(([v, l]) => `<div><b>${E(v)}</b><span>${E(l)}</span></div>`).join('')}</div></div></div>
       <p class="note">${E(s.note)}</p></div>${foot(d, n)}</div>`; },
 
@@ -126,14 +126,22 @@
   const top = document.createElement('header');
   top.className = 'dk-top';
   const B = stage.dataset.base || '';
+  const LANGS = stage.dataset.langs ? JSON.parse(stage.dataset.langs) : null;
+  const qLang = new URLSearchParams(location.search).get('lang');
+  const LANG = LANGS ? (LANGS[qLang] ? qLang : Object.keys(LANGS)[0]) : null;
+  if (LANG) document.documentElement.lang = LANG;
   top.innerHTML = `<a class="dk-brand" href="${B}index.html" aria-label="Keep121 홈"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#23306B"/><path d="M9 26V15a7 7 0 0 1 14 0v11" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><circle cx="16" cy="20.5" r="3" fill="#F2A541"/></svg><b>Keep121</b></a><nav aria-label="제안 메뉴"><a href="${B}index.html">홈</a><a href="${B}proposals.html">맞춤 제안</a><a href="${B}company.html#contact">문의</a></nav>`;
-  const menuHTML = m => `<a class="dk-brand" href="${E(m.brand[1])}" aria-label="${E(m.brand[0])} 홈"><svg aria-hidden="true"><use href="/assets/brand/keep-family.svg#Signal-mark"/></svg><b>${E(m.brand[0])}</b></a><nav aria-label="제안 메뉴">${m.links.map(([t, h]) => `<a href="${E(h)}">${E(t)}</a>`).join('')}</nav>`;
-  if (stage.dataset.menu) try { top.innerHTML = menuHTML(JSON.parse(stage.dataset.menu)); } catch (_) {}
+  const menuHTML = m => `<a class="dk-brand" href="${E(m.brand[1])}" aria-label="${E(m.brand[0])}"><svg aria-hidden="true"><use href="/assets/brand/keep-family.svg#Signal-mark"/></svg><b>${E(m.brand[0])}</b></a><nav aria-label="menu">${m.links.map(([t, h]) => `<a href="${E(h)}">${E(t)}</a>`).join('')}</nav>`;
+  const langHTML = () => LANGS ? `<span class="dk-lang" role="group" aria-label="Language">${Object.entries(LANGS).map(([k, v]) => `<a href="?lang=${k}" data-l="${k}"${k === LANG ? ' aria-current="true"' : ''}>${E(v[0])}</a>`).join('')}</span>` : '';
+  const setMenu = m => { top.innerHTML = menuHTML(m) + langHTML(); };
+  if (LANGS && LANGS[LANG][2]) setMenu(LANGS[LANG][2]); else if (stage.dataset.menu) try { setMenu(JSON.parse(stage.dataset.menu)); } catch (_) {}
+  top.addEventListener('click', e => { const a = e.target.closest('.dk-lang a'); if (a) { e.preventDefault(); location.href = '?lang=' + a.dataset.l + location.hash; } });
   document.body.prepend(top);
 
-  fetch(stage.dataset.src || 'data/wyd2027.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
+  fetch((LANGS && LANGS[LANG][1]) || stage.dataset.src || 'data/wyd2027.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
     I = d.img;
-    if (d.menu) top.innerHTML = menuHTML(d.menu);
+    if (d.menu) setMenu(d.menu);
+    if (d.ui) { const p = document.querySelector('[data-print]'), bk = document.querySelector('.ui [data-back]'); if (p) p.textContent = d.ui.print; if (bk) bk.textContent = d.ui.back; }
     // 1분 3D 버전이 있는 제안은 상단 메뉴에 링크
     if (d.link3d) top.querySelector('nav').insertAdjacentHTML('beforeend', `<a class="dk-3d" href="${E(d.link3d)}">▶ 3D 1분 제안서 보기</a>`);
     const N = d.slides.length;
