@@ -63,3 +63,7 @@
 - 실제 사례는 `cases.json`의 기회 ID로 지정하며(없으면 로고·뉴스가 있는 기회 자동 선택), 신호 → 판단 → 제안 → 첫 질문 흐름으로 보여줍니다. 고객 계약 사례가 아닌 공개 발표 기반 예시입니다.
 - GTM은 국가 단위 부가 모듈입니다(국가당 추가 요금). `gtm-modules.json`에 대상 국가·상태(done/next/plan)·우선순위·지도 검색어를 두고, Google 지도 공개 임베드로 선택 국가를 표시합니다. 완료 국가(중국)는 `gtm/` 브리프로 연결되고, 나머지는 우선순위와 피드 내 공개 신호 수만 보여줍니다. 요금제에 'GTM 국가 모듈' 카드를 추가했습니다.
 - 생성: `upgrade_signal_design.py` → `gtm/update_home.py` → `restructure_signal_home.py` (모두 재실행 안전).
+
+## Case Study (V0.9, 2D interactive)
+- `python3 scripts/build_cases.py` writes `signal/cases/cases.json`, `signal/cases/smart-btu/data.json` and both JS shells.
+- Rendering: `signal/cases/assets/cases.js` + `cases.css` (no WebGL). Sections: field reference rings, entry map, candidate filter, products, 7-market radial, tailored proposals per priority account, sales workspace (localStorage), lead-time Gantt, simulator.
