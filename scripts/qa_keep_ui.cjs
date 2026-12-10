@@ -268,6 +268,8 @@ async function run() {
         assert.equal(await index.locator('li a').count(),10);
         const last = index.locator('li a').last();
         const tenthTitle = await last.textContent();
+        const issueDay = p.issueDate || latest.date;
+        assert.equal(new URL(await last.getAttribute('href'), page.url()).searchParams.get('date'), issueDay, route + ' personal card issue date');
         await last.click();
         await page.waitForFunction(name => document.querySelector('.issue')?.textContent.includes(name),p.name);
         assert.equal(await page.locator('h1').textContent(),(p.language === 'en' ? 'Daily Brief for ' + p.name : p.name + '님을 위한 Daily Brief'));
@@ -275,6 +277,13 @@ async function run() {
         assert.equal(await page.locator('.trend-source a[href^="https://"]').count(),10);
         assert.equal(await page.locator('#trend-10 h4').textContent(),tenthTitle);
         assert(new URL(page.url()).hash === '#trend-10');
+        assert.equal(new URL(page.url()).searchParams.get('date'), issueDay, route + ' reader issue date');
+        if(latest.rolling && latest.updatedProfiles.includes(p.profileId)) {
+          const dates = await page.locator('.trend-updated').evaluateAll(nodes=>nodes.map(n=>n.dateTime));
+          assert.equal(dates.length,10,route + ' update labels');
+          assert.equal(dates[0],issueDay,route + ' newest update');
+          assert.deepEqual(dates,[...dates].sort().reverse(),route + ' update ordering');
+        }
         await page.waitForFunction(() => { const r=document.getElementById('trend-10').getBoundingClientRect(); return r.top >= 0 && r.top < innerHeight; });
         assert.equal(await page.locator('.match-note a').textContent(),p.anchor);
         assert.equal(await page.locator('#profileBack').getAttribute('href'),'./#daily-brief');
@@ -348,7 +357,7 @@ async function run() {
         await page.waitForFunction(h=>document.querySelector('#brief h2')?.textContent===h,harry.headline);
         assert.equal(await page.locator('html').getAttribute('lang'),'en');
         assert(new URL(page.url()).hash==='#trend-10');
-        assert.equal(new URL(page.url()).searchParams.get('date'),latest.date);
+        assert.equal(new URL(page.url()).searchParams.get('date'),harry.issueDate || latest.date);
         await page.locator('#profileBack').click();
         assert.equal(await page.locator('html').getAttribute('lang'),'en');
       }
