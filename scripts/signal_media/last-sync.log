@@ -142,21 +142,17 @@ x photo materials
   org 상하이 미술영화제작소 (上美影) https://www.ani-sh.com/ blocked wikidata
 # shenzhen-jlc-digital-headquarters-20261204
   org 자리창 (JLC, 嘉立创) https://www.jlc.com/ ok official
-  ! fetch fail https://news.10jqka.com.cn/20261008/c680494572.shtml ReadTimeout
 # starmason-hcmc-datacenter-20261203
   org Sembcorp https://www.sembcorp.com/ blocked monogram
 # cj-aam-20261203
-  ! fetch fail https://www.cjlogistics.com/ko/main ConnectTimeout
-  org CJ대한통운 https://www.cjlogistics.com/ko/main unreachable official
+  org CJ대한통운 https://www.cjlogistics.com/ko/main ok official
 # kakao-lottemart-grocery-20261202
   org 카카오 https://www.kakaocorp.com/ ok wikidata
   org 롯데마트 https://www.lottemart.com/ ok wikidata
 # miyoshi-johor-plant-20261201
   org 미요시유지 (Miyoshi Oil & Fat) https://www.miyoshi-yushi.co.jp/ ok official
 # bpa-smart-logistics-20261130
-  ! fetch fail https://www.busanpa.com/ ConnectTimeout
-  ! fetch fail https://www.busanpa.com/ ConnectTimeout
-  org 부산항만공사 https://www.busanpa.com/ unreachable monogram
+  org 부산항만공사 https://www.busanpa.com/ ok homepage
 # dhl-shenzhen-20260811
   ! fetch fail https://www.dhl.com/ ReadTimeout
   ! fetch fail https://www.dhl.com/ ReadTimeout
