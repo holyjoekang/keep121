@@ -131,6 +131,8 @@
 
   fetch(stage.dataset.src || 'data/wyd2027.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
     I = d.img;
+    // 데이터에 menu 가 있으면 상단 메뉴를 그 브랜드·링크로 바꾼다 (예: KeepSignal 사례 제안서)
+    if (d.menu) top.innerHTML = `<a class="dk-brand" href="${E(d.menu.brand[1])}" aria-label="${E(d.menu.brand[0])} 홈"><svg aria-hidden="true"><use href="/assets/brand/keep-family.svg#Signal-mark"/></svg><b>${E(d.menu.brand[0])}</b></a><nav aria-label="제안 메뉴">${d.menu.links.map(([t, h]) => `<a href="${E(h)}">${E(t)}</a>`).join('')}</nav>`;
     // 1분 3D 버전이 있는 제안은 상단 메뉴에 링크
     if (d.link3d) top.querySelector('nav').insertAdjacentHTML('beforeend', `<a class="dk-3d" href="${E(d.link3d)}">▶ 3D 1분 제안서 보기</a>`);
     const N = d.slides.length;

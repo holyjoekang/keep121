@@ -7,12 +7,56 @@
   "cam": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/btu_main_con07s-1.png",
   "cam@size": "contain",
   "cms": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/imac2.png",
-  "cms@size": "contain"
+  "cms@size": "contain",
+  "btu-lobby": "/signal/assets/photos/btu-lobby.webp",
+  "btu-reception": "/signal/assets/photos/btu-reception.webp",
+  "btu-lounge": "/signal/assets/photos/btu-lounge.webp",
+  "btu-desk": "/signal/assets/photos/btu-desk.webp",
+  "btu-suitcase": "/signal/assets/photos/btu-suitcase.webp",
+  "btu-packing": "/signal/assets/photos/btu-packing.webp",
+  "btu-room": "/signal/assets/photos/btu-room.webp",
+  "btu-luggage": "/signal/assets/photos/btu-luggage.webp",
+  "btu-river": "/signal/assets/photos/btu-river.webp",
+  "btu-checkin": "/signal/assets/photos/btu-checkin.webp",
+  "btu-queue": "/signal/assets/photos/btu-queue.webp",
+  "btu-terminal": "/signal/assets/photos/btu-terminal.webp",
+  "btu-jpterminal": "/signal/assets/photos/btu-jpterminal.webp",
+  "btu-jpsign": "/signal/assets/photos/btu-jpsign.webp",
+  "btu-jet": "/signal/assets/photos/btu-jet.webp",
+  "btu-conveyor": "/signal/assets/photos/btu-conveyor.webp",
+  "btu-board": "/signal/assets/photos/btu-board.webp",
+  "btu-walk": "/signal/assets/photos/btu-walk.webp",
+  "btu-sunset": "/signal/assets/photos/btu-sunset.webp"
+ },
+ "menu": {
+  "brand": [
+   "KeepSignal",
+   "/signal/"
+  ],
+  "links": [
+   [
+    "홈",
+    "/signal/"
+   ],
+   [
+    "사례",
+    "/signal/cases/"
+   ],
+   [
+    "맞춤 제안",
+    "/signal/cases/smart-btu/#proposal"
+   ],
+   [
+    "도입 문의",
+    "/signal/#pricing"
+   ]
+  ]
  },
  "slides": [
   {
    "type": "cover",
-   "img": null,
+   "img": "btu-jpterminal",
+   "src": "사진: Unsplash (Unsplash License) · 실제 고객 현장 사진 아님",
    "k": "Tailored Proposal · 2026.12 · 초안",
    "brands": [
     [
@@ -43,7 +87,8 @@
   },
   {
    "type": "glance",
-   "img": null,
+   "img": "btu-jet",
+   "src": "사진: Unsplash (Unsplash License) · 실제 고객 현장 사진 아님",
    "k": "Why Now",
    "title": "인천에서 검증하고<br><em>아시아·중동으로 넓어지는 장비.</em>",
    "lead": "Smart BTU는 인천공항에서 244대가 운영되고 있고, 최근 3년 출발여객 이용률은 약 20%로 발표되었습니다. 홍콩·리야드 설치와 하이데라바드 PoC가 이어지고 있습니다.",
@@ -95,22 +140,22 @@
    "title": "카운터 앞에서 <em>시간이 새는 지점.</em>",
    "items": [
     [
-     null,
+     "btu-checkin",
      "카운터 재포장",
      "초과 수하물을 카운터에서 알게 되면 <b>재포장·재계량</b>으로 줄이 멈춥니다."
     ],
     [
-     null,
+     "btu-queue",
      "대기시간 변동",
      "피크 시간대 한두 건의 재포장이 <b>전체 체크인 대기시간</b>을 늘립니다."
     ],
     [
-     null,
+     "btu-board",
      "다국어 안내 부담",
      "인바운드 여객의 규정 문의가 <b>지상직 직원</b>의 반복 설명으로 이어집니다."
     ],
     [
-     null,
+     "btu-conveyor",
      "규격 · 조달 절차",
      "공항 장비는 <b>인증·보안·현지 유지보수</b> 조건을 먼저 통과해야 합니다."
     ]
@@ -118,7 +163,8 @@
   },
   {
    "type": "demo",
-   "img": null,
+   "img": "btu-terminal",
+   "src": "사진: Unsplash (Unsplash License) · 실제 고객 현장 사진 아님",
    "k": "Passenger Flow",
    "title": "카운터 전에 한 번,<br><em>규정 초과를 미리.</em>",
    "points": [
@@ -204,7 +250,7 @@
     },
     {
      "c": "ent",
-     "img": null,
+     "img": "btu-walk",
      "who": "조달 · 시설",
      "h": "현지 검교정 · MRO",
      "p": "일본 내 검교정·유지보수 파트너와 SLA를 갖춰 공항 운영 기준을 맞춥니다.",
@@ -236,7 +282,7 @@
    "items": [
     {
      "c": "cn",
-     "img": null,
+     "img": "btu-jpsign",
      "tag": "Narita International Airport",
      "stats": [
       [
@@ -258,7 +304,7 @@
     },
     {
      "c": "edu",
-     "img": null,
+     "img": "btu-terminal",
      "tag": "Kansai Airports",
      "stats": [
       [
@@ -330,6 +376,12 @@
      "본사업 사양·대수·조달 일정 제안",
      true
     ]
+   ],
+   "imgs": [
+    "btu-checkin",
+    "btu-jpterminal",
+    "btu-conveyor",
+    "btu-jet"
    ]
   },
   {
@@ -390,7 +442,7 @@
    "title": "누구에게 <em>무엇이 좋아지나.</em>",
    "who": [
     [
-     null,
+     "btu-walk",
      "출국 여객",
      [
       "카운터 전에 초과 여부 확인",
@@ -400,7 +452,7 @@
      ]
     ],
     [
-     null,
+     "btu-checkin",
      "항공사 · 지상조업",
      [
       "카운터 재계량·재포장 감소",
@@ -410,7 +462,7 @@
      ]
     ],
     [
-     null,
+     "btu-board",
      "공항 운영",
      [
       "체크인 대기시간 관리 지표",
@@ -420,7 +472,7 @@
      ]
     ],
     [
-     null,
+     "cam",
      "조달 · 시설",
      [
       "인천공항 운영 레퍼런스",
@@ -456,7 +508,8 @@
   },
   {
    "type": "close",
-   "img": null,
+   "img": "btu-sunset",
+   "src": "사진: Unsplash (Unsplash License) · 실제 고객 현장 사진 아님",
    "k": "Next Step",
    "title": "나리타 · 간사이 공항께 <em>제안드립니다.</em>",
    "ask": [

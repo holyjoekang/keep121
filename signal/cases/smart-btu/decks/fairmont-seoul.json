@@ -7,12 +7,56 @@
   "cam": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/btu_main_con07s-1.png",
   "cam@size": "contain",
   "cms": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/imac2.png",
-  "cms@size": "contain"
+  "cms@size": "contain",
+  "btu-lobby": "/signal/assets/photos/btu-lobby.webp",
+  "btu-reception": "/signal/assets/photos/btu-reception.webp",
+  "btu-lounge": "/signal/assets/photos/btu-lounge.webp",
+  "btu-desk": "/signal/assets/photos/btu-desk.webp",
+  "btu-suitcase": "/signal/assets/photos/btu-suitcase.webp",
+  "btu-packing": "/signal/assets/photos/btu-packing.webp",
+  "btu-room": "/signal/assets/photos/btu-room.webp",
+  "btu-luggage": "/signal/assets/photos/btu-luggage.webp",
+  "btu-river": "/signal/assets/photos/btu-river.webp",
+  "btu-checkin": "/signal/assets/photos/btu-checkin.webp",
+  "btu-queue": "/signal/assets/photos/btu-queue.webp",
+  "btu-terminal": "/signal/assets/photos/btu-terminal.webp",
+  "btu-jpterminal": "/signal/assets/photos/btu-jpterminal.webp",
+  "btu-jpsign": "/signal/assets/photos/btu-jpsign.webp",
+  "btu-jet": "/signal/assets/photos/btu-jet.webp",
+  "btu-conveyor": "/signal/assets/photos/btu-conveyor.webp",
+  "btu-board": "/signal/assets/photos/btu-board.webp",
+  "btu-walk": "/signal/assets/photos/btu-walk.webp",
+  "btu-sunset": "/signal/assets/photos/btu-sunset.webp"
+ },
+ "menu": {
+  "brand": [
+   "KeepSignal",
+   "/signal/"
+  ],
+  "links": [
+   [
+    "홈",
+    "/signal/"
+   ],
+   [
+    "사례",
+    "/signal/cases/"
+   ],
+   [
+    "맞춤 제안",
+    "/signal/cases/smart-btu/#proposal"
+   ],
+   [
+    "도입 문의",
+    "/signal/#pricing"
+   ]
+  ]
  },
  "slides": [
   {
    "type": "cover",
-   "img": null,
+   "img": "btu-lobby",
+   "src": "사진: Unsplash (Unsplash License) · 실제 고객 현장 사진 아님",
    "k": "Tailored Proposal · 2026.12 · 초안",
    "brands": [
     [
@@ -43,7 +87,8 @@
   },
   {
    "type": "glance",
-   "img": null,
+   "img": "btu-river",
+   "src": "사진: Unsplash (Unsplash License) · 실제 고객 현장 사진 아님",
    "k": "Why Now",
    "title": "공항에서 검증된 장비가<br><em>도심으로 나오고 있습니다.</em>",
    "lead": "인천공항에서 운영 중인 Smart BTU가 2026년 12월 여의도 더현대 서울 Tourist Desk 앞에 설치되었다는 현장 정보가 확인되었습니다. 페어몬트 앰배서더 서울은 같은 여의도 상권에 있습니다.",
@@ -95,22 +140,22 @@
    "title": "출국 전날 밤, <em>투숙객이 묻는 질문.</em>",
    "items": [
     [
-     null,
+     "btu-suitcase",
      "“제 가방 몇 kg인가요?”",
      "체크아웃 직전 외국인 투숙객의 무게 문의가 <b>컨시어지·프런트</b>로 몰립니다."
     ],
     [
-     null,
+     "btu-reception",
      "저울 대여와 응대 시간",
      "휴대 저울 대여·회수, 반복 설명으로 <b>피크 타임 응대 시간</b>이 늘어납니다."
     ],
     [
-     null,
+     "btu-packing",
      "쇼핑 후 재포장",
      "더현대 등 인근 쇼핑 뒤 무게·크기 초과가 걱정돼 <b>객실에서 재포장</b>을 반복합니다."
     ],
     [
-     null,
+     "btu-luggage",
      "럭셔리 경험의 빈칸",
      "공항 카운터에서 초과 요금을 알게 되는 순간이 <b>호텔 경험의 마지막 기억</b>이 됩니다."
     ]
@@ -118,7 +163,8 @@
   },
   {
    "type": "demo",
-   "img": null,
+   "img": "btu-lounge",
+   "src": "사진: Unsplash (Unsplash License) · 실제 고객 현장 사진 아님",
    "k": "Guest Experience",
    "title": "로비에서 30초,<br><em>항공사 규정까지 확인.</em>",
    "points": [
@@ -203,7 +249,7 @@
     },
     {
      "c": "ent",
-     "img": null,
+     "img": "btu-desk",
      "who": "구매 · 시설",
      "h": "운영 · 유지보수",
      "p": "정기 점검과 검교정, 장애 대응 기준(SLA)을 계약에 명시합니다.",
@@ -234,7 +280,7 @@
    "title": "투숙객 여정에 <em>자연스럽게 들어갑니다.</em>",
    "steps": [
     {
-     "img": null,
+     "img": "btu-room",
      "when": "D-1 · 21:00",
      "h": "쇼핑 후 확인",
      "p": "인근 쇼핑 뒤 로비에서 무게·크기를 확인하고 객실에서 미리 재포장.",
@@ -246,7 +292,7 @@
      ]
     },
     {
-     "img": null,
+     "img": "hotel",
      "when": "D-day · 07:30",
      "h": "체크아웃 전 셀프 계측",
      "p": "컨시어지에 묻지 않고 30초 안에 항공사 규정까지 확인.",
@@ -258,7 +304,7 @@
      ]
     },
     {
-     "img": null,
+     "img": "btu-reception",
      "when": "D-day · 08:00",
      "h": "필요할 때만 응대",
      "p": "초과 안내를 받은 고객만 컨시어지가 포장·배송을 제안.",
@@ -270,7 +316,7 @@
      ]
     },
     {
-     "img": null,
+     "img": "cms",
      "when": "매주",
      "h": "운영 리포트",
      "p": "시간대별 이용 건수·가동률을 CMS에서 확인해 배치와 안내를 조정.",
@@ -332,6 +378,12 @@
      "구매 전환 · 확대 · 보류 판단",
      true
     ]
+   ],
+   "imgs": [
+    "btu-lobby",
+    "btu-lounge",
+    "btu-luggage",
+    "btu-desk"
    ]
   },
   {
@@ -392,7 +444,7 @@
    "title": "누구에게 <em>무엇이 좋아지나.</em>",
    "who": [
     [
-     null,
+     "btu-suitcase",
      "투숙객",
      [
       "출국 전 불안을 로비에서 해소",
@@ -402,7 +454,7 @@
      ]
     ],
     [
-     null,
+     "btu-reception",
      "컨시어지 · 프런트",
      [
       "반복 무게 문의 응대 감소",
@@ -412,7 +464,7 @@
      ]
     ],
     [
-     null,
+     "btu-lounge",
      "호텔 운영",
      [
       "‘출국까지 챙기는 호텔’ 경험 차별화",
@@ -422,7 +474,7 @@
      ]
     ],
     [
-     null,
+     "hotel",
      "구매 · 시설",
      [
       "렌털 실증으로 초기 부담 최소화",
@@ -458,7 +510,8 @@
   },
   {
    "type": "close",
-   "img": null,
+   "img": "btu-desk",
+   "src": "사진: Unsplash (Unsplash License) · 실제 고객 현장 사진 아님",
    "k": "Next Step",
    "title": "페어몬트 앰배서더 서울께 <em>제안드립니다.</em>",
    "ask": [
