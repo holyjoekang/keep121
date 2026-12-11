@@ -136,6 +136,25 @@ async function run() {
           await page.locator('#cards [data-view]').first().waitFor({state:'attached'});
           await page.waitForFunction(() => document.querySelector('#cards .card[data-sx]') && document.querySelector('#sxStats b') && document.querySelector('#sxCases .sx-case'));
           assert(!(await page.locator('#dashboard').isVisible()), 'Signal main hides full radar');
+          await page.waitForFunction(() => document.documentElement.dataset.sjReady === '1');
+          assert.equal(await page.locator('#how .journey-steps article').count(),4,'Signal customer questions');
+          assert.equal(await page.locator('#pricing .journey-options article').count(),4,'Signal service choices');
+          assert.equal(await page.locator('#pricing #export-voucher .voucher-grid article').count(),2,'Signal integrated Start/Growth');
+          assert.equal(await page.locator('#site-nav a').count(),8,'Signal compact menu');
+          for (const sel of ['#how','.journey-options','#export-voucher']) {
+            const dims=await page.locator(sel).evaluate(el=>[el.clientWidth,el.scrollWidth]);
+            assert(dims[1]<=dims[0]+2,'Signal journey overflow '+sel+' '+dims);
+          }
+          for (const photo of await page.locator('.journey-photo img').all()) {
+            const src=await photo.getAttribute('src');
+            assert(src.startsWith('assets/photos/'),'Signal locally hosted licensed photo');
+            const status=await page.request.get(new URL(src,page.url()).href);
+            assert(status.ok(),'Signal photo HTTP '+src);
+          }
+          for (const id of ['how','myprofile','pricing','cases','gtm-intro','export-voucher','subscriptions']) {
+            assert.equal(await page.locator('#'+id).count(),1,'Signal unique route '+id);
+          }
+
           assert((await page.locator('#cards .card:visible').count()) <= 5, 'Signal main radar shows Top 5');
           assert(await page.locator('a[href*="joyhouse/global-sales-book.html"]').count() >= 2, 'Signal book link');
           const menu = page.locator('.menu-toggle');
