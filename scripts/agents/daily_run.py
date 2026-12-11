@@ -9,7 +9,7 @@
   python3 scripts/agents/daily_run.py --offline  # 바우처 포털 조회 생략
   python3 scripts/agents/daily_run.py --check    # 산출물 구조 검증만
 """
-import argparse, datetime as dt, html, json, re, subprocess, sys, urllib.request
+import argparse, datetime as dt, hashlib, html, json, re, subprocess, sys, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -81,18 +81,23 @@ def parse_notices(page):
     rows = re.split(r'<tr[\s>]', page, flags=re.I)[1:] or re.split(r'<li[\s>]', page, flags=re.I)[1:] or [page]
     for row in rows:
         m = re.search(r"ntt_id\s*(?:=|['\"]?\s*[:,])\s*['\"]?(\d{2,})", row) or \
-            re.search(r"fn_?[a-zA-Z]*\(\s*['\"]?\d*['\"]?\s*,?\s*['\"](\d{3,})['\"]", row)
-        if not m or m.group(1) in seen:
-            continue
-        a = re.search(r'<a[^>]*>(.*?)</a>', row, re.S | re.I)
-        title = html.unescape(re.sub(r'<[^>]+>|\s+', ' ', a.group(1) if a else row)).strip()
+            re.search(r"(?:fn|go)_?[a-zA-Z]*\(\s*(?:['\"]?\d*['\"]?\s*,\s*)?['\"]?(\d{3,})['\"]?", row) or \
+            re.search(r"data-[a-z_-]*id=['\"](\d{3,})['\"]", row)
         d = re.search(r'(20\d{2})[.\-/](\d{1,2})[.\-/](\d{1,2})', row)
-        if not title or len(title) < 4:
+        a = re.search(r'<a[^>]*>(.*?)</a>', row, re.S | re.I) or re.search(r'class=["\'][^"\']*(?:tit|subject)[^"\']*["\'][^>]*>(.*?)</', row, re.S | re.I)
+        if not a or not d:
             continue
-        seen.add(m.group(1))
-        items.append({'id': m.group(1), 'title': title[:160],
-                      'date': f'{d.group(1)}-{int(d.group(2)):02d}-{int(d.group(3)):02d}' if d else None,
-                      'url': VOUCHER_VIEW.format(m.group(1))})
+        title = html.unescape(re.sub(r'<[^>]+>|\s+', ' ', a.group(1))).strip()
+        if len(title) < 6:
+            continue
+        # 링크에 글 번호가 없는 목록은 제목 해시로 식별하고 목록 주소로 연결한다
+        key = m.group(1) if m else 't' + hashlib.sha1(title.encode()).hexdigest()[:10]
+        if key in seen:
+            continue
+        seen.add(key)
+        items.append({'id': key, 'title': title[:160],
+                      'date': f'{d.group(1)}-{int(d.group(2)):02d}-{int(d.group(3)):02d}',
+                      'url': VOUCHER_VIEW.format(key) if m else VOUCHER_LISTS[0]})
     return items
 
 
