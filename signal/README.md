@@ -79,3 +79,9 @@
 - 메뉴 8개: 왜 KeepSignal · 서비스 · 무료 진단 · 분석 사례 · 요금제 · 수출바우처 · 전체 기회 · 도입 신청. AI 영업팀·AX·GTM·나의 영업관리는 서비스 카드와 바닥글에서 연결.
 - 요금(출시 제안가, VAT 별도): Free / Starter 월 9.9만 / Pro 월 29.9만 / Team 월 59.9만 (연 결제 2개월 할인), 4주 파일럿 19.9만(구독 전환 시 차감), 국가 GTM 국가당 150만, 전문가 BD 월 150만~, Start 300만~/Growth 1,000만~.
 - 콘텐츠: `signal/commercial.json` → `assets/signal-commercial.js`/`.css`. 구조: `python3 scripts/signal_commercial/build.py` (재실행 안전; agents·AX 빌드 뒤에 다시 실행하면 순서 복원).
+
+## V1.1 메뉴 구조화·회사 소개 (2026-12-11)
+- 첫 페이지는 히어로 → 한눈에 보기(6개 주제 카드) → 무료 진단만. 주제별 상세는 하위 화면(#why · #services · #cases · #pricing · #about · #start)으로 열리고, 상단 단계 표시와 하단 "이전 / 다음 주제" 연결이 붙습니다. 예전 앵커(#contact, #voucher, #ai-team 등)는 해당 화면으로 열립니다 (`commercial.json` views/legacy → `signal-media.js` VIEWS/LEGACY).
+- 상단 메뉴: 상위 8개(모바일 2열) + 데스크톱 드롭다운 (`commercial.json` nav).
+- 글자 크기: KeepTrend와 같은 5단계 패널(`/assets/js/reading-type.js`, 저장 키 공유). Signal은 본문 배율로 적용(`assets/signal-reading.css`, 빌드 생성).
+- 회사 소개(#about): 만든 계기 · 전문성 · 효과 · Keep Family 연계.

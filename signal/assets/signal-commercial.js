@@ -1,6 +1,8 @@
 /* KeepSignal 상용 홈 — commercial.json 을 읽어 [data-cm] 영역(히어로·질문·서비스·요금·바우처·도입·FAQ·신청)을 그린다.
    생성: scripts/signal_commercial/build.py */
 (function(){
+const fb=document.getElementById('fontBtn'),fp=document.getElementById('fontPanel');if(fb&&fp)fb.addEventListener('click',e=>{e.stopPropagation();const o=fp.hidden;fp.hidden=!o;fb.setAttribute('aria-expanded',String(o));if(o)(fp.querySelector('[aria-pressed="true"]')||fp.querySelector('button')).focus()});
+document.querySelectorAll('#site-nav a.cm-top').forEach(a=>{const dd=a.nextElementSibling;if(!dd||!dd.classList.contains('cm-dd'))return;const set=()=>dd.style.setProperty('--dd-x',Math.max(0,Math.min(a.offsetLeft-8,a.parentElement.clientWidth-230))+'px');a.addEventListener('mouseenter',set);a.addEventListener('focus',set)});
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const won=n=>'₩'+Number(n).toLocaleString('ko-KR');
 const box=k=>document.querySelector('[data-cm="'+k+'"]');
@@ -19,5 +21,20 @@ fetch('commercial.json',{cache:'no-cache'}).then(r=>r.json()).then(D=>{
   b.innerHTML='<div class="cm-contact"><div>'+head(c.kicker,c.title,c.lead)+'<p class="small">메일 앱을 열며 이용자가 직접 발송합니다. 회사 기밀·개인 연락처는 적지 마세요.</p></div><form id="cmForm"><label for="cmPlan">관심 상품</label><select id="cmPlan">'+opts.map(o=>'<option>'+esc(o)+'</option>').join('')+'</select>'+c.fields.map(f=>'<label for="cm_'+f[0]+'">'+esc(f[1])+'</label><input id="cm_'+f[0]+'" maxlength="80" placeholder="'+esc(f[2])+'">').join('')+'<button class="btn primary" type="submit">도입 신청 메일 만들기 →</button></form></div>';
   b.querySelector('#cmForm').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value.trim();const plan=v('cmPlan');const body=['관심 상품: '+plan,...c.fields.map(f=>f[1]+': '+v('cm_'+f[0])),'','현재 해외영업 방식과 궁금한 점:',''].join('\n');location.href='mailto:'+c.to+'?subject='+encodeURIComponent('[KeepSignal 도입 신청] '+plan+(v('cm_company')?' — '+v('cm_company'):''))+'&body='+encodeURIComponent(body)});
   document.addEventListener('click',e=>{const a=e.target.closest('[data-plan]');if(!a||!a.dataset.plan)return;const sel=document.getElementById('cmPlan');const o=[...sel.options].find(o=>o.text.startsWith(a.dataset.plan));if(o)sel.value=o.text})}
+
+ if(b=box('overview')){const o=D.overview;b.innerHTML=head(o.kicker,o.title,o.lead)+'<div class="cm-chapters">'+o.cards.map(c=>'<a class="cm-chapter" href="#'+esc(c.view)+'"><span class="cm-ch-no">'+esc(c.no)+'</span><h3>'+esc(c.title)+'</h3><p>'+esc(c.text)+'</p><ul>'+c.points.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul><em>자세히 보기 →</em></a>').join('')+'</div>'}
+ if(b=box('about')){const a=D.about,o=a.origin,x=a.expertise,im=a.impact,f=a.family;
+  fetch('signals.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{const el=document.querySelector('[data-cm-signals]');if(el)el.textContent=(j.signals||[]).length}).catch(()=>{});
+  b.innerHTML=head(a.kicker,a.title,a.lead)
+  +'<div class="cm-origin"><div><span class="cm-k">'+esc(o.k)+'</span><h3>'+esc(o.title)+'</h3>'+o.story.map(t=>'<p>'+esc(t)+'</p>').join('')+'<a class="btn" href="'+esc(o.book[1])+'" target="_blank" rel="noopener">'+esc(o.book[0])+'</a></div>'
+  +'<div class="cm-expert" id="about-expertise"><span class="cm-k">'+esc(x.k)+'</span><h3>'+esc(x.title)+'</h3><p class="cm-founder">'+esc(x.founder)+'</p><div class="cm-stats">'+x.stats.map(s=>'<div><b>'+esc(s[0])+'<small>'+esc(s[1])+'</small></b><span>'+esc(s[2])+'</span></div>').join('')+'</div><ul>'+x.areas.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul><p class="small">'+esc(x.advisor)+'</p></div></div>'
+  +'<div class="cm-impact" id="about-impact"><span class="cm-k">'+esc(im.k)+'</span><h3>'+esc(im.title)+'</h3><div class="cm-facts">'+im.facts.map(s=>'<div><b'+(s[0]==='signals'?' data-cm-signals':'')+'>'+(s[0]==='signals'?'—':esc(s[0]))+'</b><small>'+esc(s[1])+'</small><span>'+esc(s[2])+'</span></div>').join('')+'</div><div class="cm-expected">'+im.expected.map(e=>'<div><strong>'+esc(e[0])+'</strong><p>'+esc(e[1])+'</p></div>').join('')+'</div><p class="small">'+esc(im.note)+'</p></div>'
+  +'<div class="cm-family" id="family"><span class="cm-k">'+esc(f.k)+'</span><h3>'+esc(f.title)+'</h3><p class="section-lead">'+esc(f.lead)+'</p><div class="cm-fam-grid">'+f.items.map(i=>'<a href="'+esc(i[3])+'"'+(/^https?:/.test(i[3])?' target="_blank" rel="noopener"':'')+'><strong>'+esc(i[0])+'</strong><small>'+esc(i[1])+'</small><span>'+esc(i[2])+'</span></a>').join('')+'</div><a class="btn" href="'+esc(f.cta[1])+'">'+esc(f.cta[0])+'</a></div>'}
+ // 주제별 화면: 상단 단계 표시 + 하단 다음 주제 연결
+ const V=D.views;V.forEach((v,i)=>{const first=document.getElementById(v.sections[0]),last=document.getElementById(v.sections[v.sections.length-1]);if(!first||!last)return;
+  const steps='<nav class="cm-viewbar" aria-label="KeepSignal 주제"><a class="cm-home" href="#">← 메인</a><ol>'+V.map((w,k)=>'<li><a href="#'+esc(w.id)+'"'+(k===i?' aria-current="page"':'')+'><b>'+(k+1)+'</b>'+esc(w.label)+'</a></li>').join('')+'</ol></nav><p class="cm-view-intro"><b>'+esc(v.label)+'</b> · '+esc(v.intro)+'</p>';
+  first.querySelector('.wrap').insertAdjacentHTML('afterbegin',steps);
+  const prev=V[i-1],next=V[i+1];last.querySelector('.wrap').insertAdjacentHTML('beforeend','<nav class="cm-next" aria-label="다음 주제">'+(prev?'<a class="cm-prev" href="#'+esc(prev.id)+'"><small>이전</small>← '+esc(prev.label)+'</a>':'<a class="cm-prev" href="#"><small>처음으로</small>← 메인</a>')+(next?'<a class="cm-go" href="#'+esc(next.id)+'"><small>다음 주제</small>'+esc(next.label)+' →<span>'+esc(next.intro)+'</span></a>':'<a class="cm-go" href="#myprofile"><small>바로 시작</small>무료 진단 받기 →<span>가입 없이 우리 회사 Top 5 기회를 확인합니다</span></a>')+'</nav>')});
+document.documentElement.dataset.cmReady='1';
 }).catch(()=>{});
 })();

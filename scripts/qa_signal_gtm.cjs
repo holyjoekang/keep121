@@ -53,8 +53,8 @@ fs.mkdirSync(out,{recursive:true});
   }
   await page.goto(base+'/signal/gtm/');await page.screenshot({path:path.join(out,'overview-'+width+'.png'),fullPage:width===1440});
   await page.locator('#companyTabs a').nth(1).click();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));await page.screenshot({path:path.join(out,'company-'+width+'.png'),fullPage:width===1440});
-  await page.goto(base+'/signal/');await page.locator('#gtm-intro').waitFor();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
-  const menu=page.locator('.menu-toggle');if(await menu.isVisible()){await menu.click();await page.locator('#site-nav a[href="#gtm-intro"]').click();}else await page.locator('#site-nav a[href="#gtm-intro"]').click();
+  await page.goto(base+'/signal/');await page.locator('#gtm-intro').waitFor({state:'attached'});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  const menu=page.locator('.menu-toggle');if(await menu.isVisible())await menu.click();await page.locator('#site-nav a.cm-top[href="#services"]').click();await page.locator('#services a[href="#gtm-intro"]').click();
   await page.locator('#sxGtm [data-sx-gtm]').first().waitFor();assert(await page.locator('#sxGtm iframe[src*="google.com/maps"]').count()===1);assert(await page.locator('#sxGtm [data-sx-gtm]').count()>=4);
   await page.locator('#sxGtm [data-sx-gtm="CN"]').click();await page.locator('#gtm-intro a[href="gtm/"]').click();
   await page.locator('#focus').waitFor();layout.push({width,status:'passed'});
@@ -66,7 +66,7 @@ fs.mkdirSync(out,{recursive:true});
  await page.setViewportSize({width:320,height:480});
  for(const route of ['/signal/','/signal/gtm/']){
   await page.goto(base+route);await page.locator('.menu-toggle').click();
-  const m=await page.locator('#site-nav').evaluate(e=>({h:e.getBoundingClientRect().height,links:[...e.querySelectorAll('a')].map(a=>{const b=a.getBoundingClientRect();return [b.width,b.height]})}));
+  const m=await page.locator('#site-nav').evaluate(e=>({h:e.getBoundingClientRect().height,links:[...e.querySelectorAll(':scope > a')].map(a=>{const b=a.getBoundingClientRect();return [b.width,b.height]})}));
   assert(m.h<=216+2);assert(m.links.every(([w,h])=>w>=43&&h>=43));await page.keyboard.press('Escape');assert.equal(await page.locator('.menu-toggle').getAttribute('aria-expanded'),'false');
  }
  // Interactive layer: charts, industry/city filters, Google map, logos and official links.
