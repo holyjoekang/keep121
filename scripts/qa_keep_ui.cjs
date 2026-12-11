@@ -136,6 +136,7 @@ async function run() {
           await page.locator('#cards [data-view]').first().waitFor({state:'attached'});
           await page.waitForFunction(() => document.querySelector('#cards .card[data-sx]') && document.querySelector('#sxStats b') && document.querySelector('#sxCases .sx-case'));
           assert(!(await page.locator('#dashboard').isVisible()), 'Signal main hides full radar');
+          await page.waitForFunction(() => document.documentElement.dataset.sjReady === '1');
           assert.equal(await page.locator('#how .journey-steps article').count(),4,'Signal customer questions');
           assert.equal(await page.locator('#pricing .journey-options article').count(),4,'Signal service choices');
           assert.equal(await page.locator('#pricing #export-voucher .voucher-grid article').count(),2,'Signal integrated Start/Growth');
