@@ -142,15 +142,35 @@ async function run() {
           assert.equal(await page.locator('#services .cm-layers article').count(),3,'Signal service layers');
           assert.equal(await page.locator('#pricing .cm-plans article').count(),4,'Signal subscription plans');
           assert.equal(await page.locator('#voucher .cm-vouch article').count(),3,'Signal voucher examples');
-          assert.equal(await page.locator('#site-nav a').count(),8,'Signal compact menu');
+          assert.equal(await page.locator('#site-nav > a').count(),8,'Signal compact menu');
+          assert.equal(await page.locator('#overview .cm-chapter').count(),6,'Signal home chapters');
+          assert(await page.locator('#overview').isVisible() && !(await page.locator('#pricing').isVisible()) && !(await page.locator('#about').isVisible()),'Signal short home');
+          await page.evaluate(() => { location.hash = 'pricing'; });
+          await page.waitForFunction(() => document.documentElement.dataset.sxView === 'pricing');
+          assert(await page.locator('#pricing .cm-viewbar').isVisible() && await page.locator('#voucher .cm-next a.cm-go[href="#about"]').isVisible(),'Signal topic view links to next topic');
           await page.locator('#pricing [data-bill="y"]').click();
           assert((await page.locator('#pricing .cm-plans .cm-amt').nth(2).textContent()).includes('2,990,000'),'Signal annual billing');
           await page.locator('#pricing [data-bill="m"]').click();
+          await page.locator('#roiHours').fill('3');
+          await page.locator('#roiCost').fill('30000');
+          assert((await page.locator('#roiValue').textContent()).includes('360,000'));
+          await page.locator('#roiHours').fill('0');
+          assert.equal(await page.locator('#roiValue').textContent(),'0원');
+          await page.evaluate(() => { location.hash = 'about'; });
+          await page.waitForFunction(() => document.documentElement.dataset.sxView === 'about');
+          assert(await page.locator('#about-expertise').isVisible() && await page.locator('#family .cm-fam-grid a').count() >= 7,'Signal company intro and Keep Family');
+          await page.locator('#fontBtn').click();
+          await page.locator('#fontPanel [data-size="large"]').click();
+          assert.equal(await page.evaluate(() => document.documentElement.dataset.font),'large','Signal reading size');
+          await page.locator('#fontPanel [data-size="normal"]').click();
+          await page.keyboard.press('Escape');
+          await page.evaluate(() => { location.hash = 'myprofile'; });
+          await page.waitForFunction(() => !document.documentElement.dataset.sxView);
           for (const sel of ['#why .cm-qa','#why','#pricing .cm-plans','#voucher','#contact']) {
             const dims=await page.locator(sel).evaluate(el=>[el.clientWidth,el.scrollWidth]);
             assert(dims[1]<=dims[0]+2,'Signal commercial overflow '+sel+' '+dims);
           }
-          for (const id of ['why','services','how','myprofile','pricing','cases','gtm-intro','voucher','contact','export-voucher','subscriptions']) {
+          for (const id of ['overview','why','services','how','myprofile','pricing','cases','gtm-intro','voucher','about','about-expertise','family','contact','export-voucher','subscriptions']) {
             assert.equal(await page.locator('#'+id).count(),1,'Signal unique route '+id);
           }
 
@@ -163,7 +183,7 @@ async function run() {
             await page.keyboard.press('Escape');
             assert.equal(await menu.getAttribute('aria-expanded'),'false');
             await menu.click();
-            await page.locator('#site-nav a[href="#myprofile"]').click();
+            await page.locator('#site-nav a.cm-top[href="#myprofile"]').click();
             assert.equal(await menu.getAttribute('aria-expanded'),'false');
           }
           for (const [key,label] of Object.entries({export:'수출 중소기업',it:'B2B 솔루션 스타트업',partner:'중국·아시아 진출 기업',strategy:'사업개발 컨설팅',institution:'창업지원기관'})) {
@@ -180,11 +200,6 @@ async function run() {
             await preview.locator('#closeBrief').click();
             assert(!(await preview.isVisible()));
           }
-          await page.locator('#roiHours').fill('3');
-          await page.locator('#roiCost').fill('30000');
-          assert((await page.locator('#roiValue').textContent()).includes('360,000'));
-          await page.locator('#roiHours').fill('0');
-          assert.equal(await page.locator('#roiValue').textContent(),'0원');
           await page.locator('#customProfile').click();
           assert(await page.locator('#profileConfig').evaluate(el => el.open));
           await page.locator('#company').fill('QA 테스트 회사');
@@ -221,14 +236,16 @@ async function run() {
           assert(await last.evaluate(el => document.activeElement === el), 'restore brief trigger focus');
           await page.locator('#industries .sx-view-back').click();
           await page.waitForFunction(() => !document.documentElement.classList.contains('sx-radar-full'));
-          assert(await page.locator('#why').isVisible() && await page.locator('#cases').isVisible() && !(await page.locator('#dashboard').isVisible()), 'Signal main story view');
+          assert(await page.locator('#overview').isVisible() && await page.locator('#myprofile').isVisible() && !(await page.locator('#dashboard').isVisible()), 'Signal main story view');
           assert.equal(await page.locator('#sxCases .sx-case').count(), 3, 'Signal real cases');
+          await page.evaluate(() => { location.hash = 'cases'; });
+          await page.waitForFunction(() => document.documentElement.dataset.sxView === 'cases');
           await page.locator('#sxCases [data-sx-open]').first().click();
           assert(await dialog.isVisible(), 'Signal case opens brief');
           await dialog.locator('#closeBrief').click();
           await page.evaluate(() => { location.hash = 'my-workspace'; });
           await page.waitForFunction(() => document.documentElement.dataset.sxView === 'my-workspace');
-          assert(await page.locator('#workspace').isVisible() && !(await page.locator('#why').isVisible()), 'Signal workspace view');
+          assert(await page.locator('#workspace').isVisible() && !(await page.locator('#overview').isVisible()), 'Signal workspace view');
           await page.locator('[data-preset="strategy"]').evaluate(el => el.click());
           await page.evaluate(() => { location.hash = 'radar-all'; });
           await page.waitForFunction(() => document.documentElement.classList.contains('sx-radar-full'));
