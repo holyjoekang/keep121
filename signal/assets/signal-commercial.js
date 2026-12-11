@@ -19,5 +19,6 @@ fetch('commercial.json',{cache:'no-cache'}).then(r=>r.json()).then(D=>{
   b.innerHTML='<div class="cm-contact"><div>'+head(c.kicker,c.title,c.lead)+'<p class="small">메일 앱을 열며 이용자가 직접 발송합니다. 회사 기밀·개인 연락처는 적지 마세요.</p></div><form id="cmForm"><label for="cmPlan">관심 상품</label><select id="cmPlan">'+opts.map(o=>'<option>'+esc(o)+'</option>').join('')+'</select>'+c.fields.map(f=>'<label for="cm_'+f[0]+'">'+esc(f[1])+'</label><input id="cm_'+f[0]+'" maxlength="80" placeholder="'+esc(f[2])+'">').join('')+'<button class="btn primary" type="submit">도입 신청 메일 만들기 →</button></form></div>';
   b.querySelector('#cmForm').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value.trim();const plan=v('cmPlan');const body=['관심 상품: '+plan,...c.fields.map(f=>f[1]+': '+v('cm_'+f[0])),'','현재 해외영업 방식과 궁금한 점:',''].join('\n');location.href='mailto:'+c.to+'?subject='+encodeURIComponent('[KeepSignal 도입 신청] '+plan+(v('cm_company')?' — '+v('cm_company'):''))+'&body='+encodeURIComponent(body)});
   document.addEventListener('click',e=>{const a=e.target.closest('[data-plan]');if(!a||!a.dataset.plan)return;const sel=document.getElementById('cmPlan');const o=[...sel.options].find(o=>o.text.startsWith(a.dataset.plan));if(o)sel.value=o.text})}
+document.documentElement.dataset.cmReady='1';
 }).catch(()=>{});
 })();
