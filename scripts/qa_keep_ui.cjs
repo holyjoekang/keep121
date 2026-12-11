@@ -136,22 +136,21 @@ async function run() {
           await page.locator('#cards [data-view]').first().waitFor({state:'attached'});
           await page.waitForFunction(() => document.querySelector('#cards .card[data-sx]') && document.querySelector('#sxStats b') && document.querySelector('#sxCases .sx-case'));
           assert(!(await page.locator('#dashboard').isVisible()), 'Signal main hides full radar');
-          await page.waitForFunction(() => document.documentElement.dataset.sjReady === '1');
-          assert.equal(await page.locator('#how .journey-steps article').count(),4,'Signal customer questions');
-          assert.equal(await page.locator('#pricing .journey-options article').count(),4,'Signal service choices');
-          assert.equal(await page.locator('#pricing #export-voucher .voucher-grid article').count(),2,'Signal integrated Start/Growth');
+          await page.waitForFunction(() => document.querySelector('#pricing .cm-plans article') && document.querySelector('#contact #cmForm') && document.documentElement.dataset.cmReady === '1');
+          assert.equal(await page.locator('#why .cm-qa article').count(),5,'Signal buyer questions');
+          assert.equal(await page.locator('#why .cm-table tbody tr').count(),6,'Signal global comparison');
+          assert.equal(await page.locator('#services .cm-layers article').count(),3,'Signal service layers');
+          assert.equal(await page.locator('#pricing .cm-plans article').count(),4,'Signal subscription plans');
+          assert.equal(await page.locator('#voucher .cm-vouch article').count(),3,'Signal voucher examples');
           assert.equal(await page.locator('#site-nav a').count(),8,'Signal compact menu');
-          for (const sel of ['#how','.journey-options','#export-voucher']) {
+          await page.locator('#pricing [data-bill="y"]').click();
+          assert((await page.locator('#pricing .cm-plans .cm-amt').nth(2).textContent()).includes('2,990,000'),'Signal annual billing');
+          await page.locator('#pricing [data-bill="m"]').click();
+          for (const sel of ['#why .cm-qa','#why','#pricing .cm-plans','#voucher','#contact']) {
             const dims=await page.locator(sel).evaluate(el=>[el.clientWidth,el.scrollWidth]);
-            assert(dims[1]<=dims[0]+2,'Signal journey overflow '+sel+' '+dims);
+            assert(dims[1]<=dims[0]+2,'Signal commercial overflow '+sel+' '+dims);
           }
-          for (const photo of await page.locator('.journey-photo img').all()) {
-            const src=await photo.getAttribute('src');
-            assert(src.startsWith('assets/photos/'),'Signal locally hosted licensed photo');
-            const status=await page.request.get(new URL(src,page.url()).href);
-            assert(status.ok(),'Signal photo HTTP '+src);
-          }
-          for (const id of ['how','myprofile','pricing','cases','gtm-intro','export-voucher','subscriptions']) {
+          for (const id of ['why','services','how','myprofile','pricing','cases','gtm-intro','voucher','contact','export-voucher','subscriptions']) {
             assert.equal(await page.locator('#'+id).count(),1,'Signal unique route '+id);
           }
 
@@ -222,14 +221,14 @@ async function run() {
           assert(await last.evaluate(el => document.activeElement === el), 'restore brief trigger focus');
           await page.locator('#industries .sx-view-back').click();
           await page.waitForFunction(() => !document.documentElement.classList.contains('sx-radar-full'));
-          assert(await page.locator('#how').isVisible() && await page.locator('#cases').isVisible() && !(await page.locator('#dashboard').isVisible()), 'Signal main story view');
+          assert(await page.locator('#why').isVisible() && await page.locator('#cases').isVisible() && !(await page.locator('#dashboard').isVisible()), 'Signal main story view');
           assert.equal(await page.locator('#sxCases .sx-case').count(), 3, 'Signal real cases');
           await page.locator('#sxCases [data-sx-open]').first().click();
           assert(await dialog.isVisible(), 'Signal case opens brief');
           await dialog.locator('#closeBrief').click();
           await page.evaluate(() => { location.hash = 'my-workspace'; });
           await page.waitForFunction(() => document.documentElement.dataset.sxView === 'my-workspace');
-          assert(await page.locator('#workspace').isVisible() && !(await page.locator('#how').isVisible()), 'Signal workspace view');
+          assert(await page.locator('#workspace').isVisible() && !(await page.locator('#why').isVisible()), 'Signal workspace view');
           await page.locator('[data-preset="strategy"]').evaluate(el => el.click());
           await page.evaluate(() => { location.hash = 'radar-all'; });
           await page.waitForFunction(() => document.documentElement.classList.contains('sx-radar-full'));

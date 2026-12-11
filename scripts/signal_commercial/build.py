@@ -96,7 +96,8 @@ s = re.sub(r'<p class="cm-foot">.*?</p>', '', s, flags=re.S)
 s = s.replace('<footer><div class="wrap"><strong>KeepSignal · A Keep121 service</strong>', '<footer><div class="wrap"><strong>KeepSignal · A Keep121 service</strong>' + FOOT, 1)
 assert 'cm-foot' in s
 
-# --- 자산 ---
+# --- 자산 --- (고객 여정 렌더러는 commercial 렌더러로 대체)
+s = re.sub(r'<script src="assets/signal-journey.js\?v=[^"]*"[^>]*></script>', '', s)
 s = re.sub(r'<link rel="stylesheet" href="assets/signal-commercial.css\?v=[^"]*">', '', s)
 s = s.replace('</head>', f'<link rel="stylesheet" href="assets/signal-commercial.css?v={V}"></head>', 1)
 s = re.sub(r'<script src="assets/signal-commercial.js\?v=[^"]*" defer></script>', '', s)
