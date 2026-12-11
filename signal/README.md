@@ -67,3 +67,9 @@
 ## Case Study (V0.9, 2D interactive)
 - `python3 scripts/build_cases.py` writes `signal/cases/cases.json`, `signal/cases/smart-btu/data.json` and both JS shells.
 - Rendering: `signal/cases/assets/cases.js` + `cases.css` (no WebGL). Sections: field reference rings, entry map, candidate filter, products, 7-market radial, tailored proposals per priority account, sales workspace (localStorage), lead-time Gantt, simulator.
+
+## AX 전환교육 (2026-12-11)
+- `/signal/ax/`: 도입 4단계(초기 제안 → 업무 진단 → 실습 교육 → 4주 현업 적용) · 교육 과정 3종(금액은 출시 가설) · AI 프롬프트 실습실(7개 주제·23개 실습, 검색·필터·복사) · 현업 적용 원칙.
+- `/signal/ax/proposal.html`: 초기 제안 10장 슬라이드 (공용 엔진 `assets/js/wyd-slides.js`, 데이터 `signal/ax/decks/proposal.json`).
+- 홈: 메뉴 'AX 전환교육'(8개 유지 위해 '이용 가이드'는 히어로 버튼으로만 연결) + AI 영업팀 다음 소개 블록(`<!-- AX_HOME -->`).
+- 원본: `scripts/signal_ax/lessons.json`, `program.json` → `python3 scripts/signal_ax/build.py` (재실행 안전).
