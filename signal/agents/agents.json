@@ -1,0 +1,33 @@
+{
+  "updatedAt": "2026-12-11",
+  "title": "KeepSignal AI 글로벌 영업팀",
+  "tagline": "Your AI-powered Global Sales Team",
+  "lead": "중소기업의 해외영업을 7개 Agent가 나눠 맡습니다. 공개 신호 수집 → 제품·수요 매칭 → GTM 전략 → 바이어 발굴 → 영업 실행 → 수출바우처 증빙까지, 매일 아침 자동으로 점검하고 결과를 이 페이지에 공개합니다.",
+  "principles": [
+    "공개 원문의 사실과 수요 가설을 분리합니다.",
+    "점수는 공유 랭킹 함수로 계산하며 Agent가 숫자를 임의로 바꾸지 않습니다.",
+    "자동 이메일·전화 등 외부 연락은 하지 않습니다. 접촉은 사람이 공식 경로로 진행합니다.",
+    "바우처 수행기관 등록·정산 가능성은 확정 전까지 추진·검토 단계로 표시합니다."
+  ],
+  "pipeline": ["신호 수집", "제품·수요 매칭", "GTM 전략", "바이어 발굴", "영업 실행", "성과·증빙 관리"],
+  "agents": [
+    {"id": "diagnosis", "no": 1, "name": "수출진단 Agent", "en": "Export Readiness", "role": "고객사 제품·업종 프로필로 지금 공개 기회가 많은 유망 지역 3곳과 우선 검토 건수를 진단합니다.", "daily": "7개 기본 고객 유형별 유망 지역 3곳·우선 검토(60점 이상) 건수", "output": "수출역량 진단서 · 유망국 3개", "product": "Start", "status": "live"},
+    {"id": "signal", "no": 2, "name": "글로벌 신호 Agent", "en": "Global Signals", "role": "한국·중국·일본·동남아의 투자·증설·입찰·모집 공개 신호를 하루 2회 조사·검증한 피드를 점검합니다.", "daily": "최신 회차 신규·갱신·종료 건수, 지역 분포, 7일 경과 재확인 대상", "output": "검증된 기회 피드", "product": "Start · Growth", "status": "live"},
+    {"id": "matching", "no": 3, "name": "매칭 Agent", "en": "AI Matching", "role": "고객 유형별 적합성·수요·시점·접근·가치·근거 100점 기준으로 기회를 매칭하고 순위 변화를 추적합니다.", "daily": "고객 유형별 Top 3와 전일 대비 순위 변화", "output": "Top 10 브리프", "product": "Start · Growth", "status": "live"},
+    {"id": "gtm", "no": 4, "name": "GTM Agent", "en": "GTM Strategy", "role": "국가별 기회 밀도와 공식 모집 비중으로 진출 우선순위를 정리하고 국가별 GTM 모듈과 연결합니다.", "daily": "국가·지역별 활성 기회와 공식 모집 수, 다음 GTM 모듈", "output": "GTM 전략서 · 90일 로드맵", "product": "Start · Growth", "status": "live"},
+    {"id": "buyer", "no": 5, "name": "바이어 Agent", "en": "Buyer Discovery", "role": "상위 후보의 공식 접촉 경로가 확인됐는지 점검하고, 미확인 건을 사람이 확인할 목록으로 넘깁니다.", "daily": "접점 확인 상태 분포와 상위 후보 중 접점 확인 필요 목록", "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)", "product": "Start · Growth", "status": "live"},
+    {"id": "sales", "no": 6, "name": "영업 Agent", "en": "Sales Workspace", "role": "마감이 다가오는 공식 모집을 D-day 순으로 올리고 첫 질문과 다음 행동을 준비합니다.", "daily": "21일 이내 마감 공식 모집, 첫 질문·다음 행동", "output": "제안서·메일 초안 · 파이프라인", "product": "Growth", "status": "live"},
+    {"id": "voucher", "no": 7, "name": "바우처 Agent", "en": "Export Voucher", "role": "수출바우처 공고와 수행기관 모집을 매일 확인하고, 수행 기록·산출물·증빙 체크리스트를 관리합니다.", "daily": "수출바우처 포털 공지 신규 여부, 정책 확인 경로, 증빙 체크리스트", "output": "공고 알림 · 수행 기록 · 증빙 패키지", "product": "Start · Growth", "status": "live"}
+  ],
+  "products": [
+    {"name": "Start", "period": "3개월", "price": "300~500만원 제안", "for": "내수 제조기업 · 수출 초보기업 · 기술 스타트업", "includes": ["수출역량 진단", "유망국 3개", "시장·경쟁 조사", "잠재 고객·파트너 30개사 목표", "Top 10 브리프", "제안서·메일 초안", "90일 로드맵"], "voucher": "수출기반바우처 연계 검토"},
+    {"name": "Growth", "period": "6~12개월", "price": "1,000~3,000만원 제안", "for": "기존 수출기업 · B2B 솔루션 기업", "includes": ["GTM 전략", "상시 모니터링", "맞춤형 영업 Agent", "타깃 100개사 이상 발굴 목표", "바이어 접촉·상담 지원", "파이프라인 관리", "월간 전문가 회의", "성장 로드맵"], "voucher": "수출성장패키지 연계 검토"}
+  ],
+  "voucherEvidence": ["시장조사 보고서", "바이어 검증 목록", "GTM 전략서", "교신·상담 증빙", "수행 결과와 후속 계획"],
+  "voucherSources": [
+    {"label": "수출바우처 공식 포털", "url": "https://www.exportvoucher.com/"},
+    {"label": "수출바우처 수행기관 공고", "url": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=8410"},
+    {"label": "정책브리핑 · 2027 수출지원 보도자료", "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793157"}
+  ],
+  "note": "가격은 제안 가격이며 승인 가격이나 바우처 지원을 보장하지 않습니다. 바우처 수행기관 등록·정산 가능 여부는 추진·검토 단계입니다. 점수는 구매·수주 확률이 아닙니다."
+}

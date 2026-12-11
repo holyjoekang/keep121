@@ -1,0 +1,3 @@
+/* /signal/ 홈의 AI 글로벌 영업팀 소개 블록 — agents/daily.json 의 오늘 브리핑 표시 */
+(function(){const box=document.getElementById('agHomeToday');if(!box)return;const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('agents/daily.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{if(!d)return;const t=new Date(d.generatedAt).toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit'});box.innerHTML=`<h3>오늘의 브리핑</h3><p class="small">${esc(t)} 실행 · 매일 06:10 KST</p><ul>${d.headline.slice(0,3).map(h=>`<li>${esc(h)}</li>`).join('')}</ul><a class="btn primary" href="agents/">7개 Agent 결과 보기 →</a>`;}).catch(()=>{});})();

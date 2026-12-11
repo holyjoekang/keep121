@@ -1,0 +1,878 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T09:30:24+09:00",
+ "timezone": "Asia/Seoul",
+ "schedule": "매일 06:10 KST",
+ "scoringVersion": "2026-12-09.1",
+ "feedRunId": "2026-12-11-0000-kst",
+ "headline": [
+  "검증 피드 119건 점검 · 최신 회차 2026-12-11-0000-kst (신규 4 · 갱신 55)",
+  "21일 이내 마감 공식 모집 34건 (7일 이내 17건)",
+  "상위 후보 41건 중 공식 접점 확인 필요 14건",
+  "수출바우처 포털: 오프라인 실행: 포털 조회 생략"
+ ],
+ "status": {
+  "diagnosis": "ok",
+  "signal": "ok",
+  "matching": "ok",
+  "gtm": "ok",
+  "buyer": "ok",
+  "sales": "ok",
+  "voucher": "warn"
+ },
+ "agents": {
+  "diagnosis": [
+   {
+    "profile": "logistics",
+    "name": "물류 영업",
+    "priority": 37,
+    "topScore": 75,
+    "regions": [
+     "동남아",
+     "일본",
+     "중국"
+    ]
+   },
+   {
+    "profile": "it",
+    "name": "B2B 솔루션 스타트업",
+    "priority": 22,
+    "topScore": 68,
+    "regions": [
+     "동남아",
+     "중국",
+     "일본"
+    ]
+   },
+   {
+    "profile": "partner",
+    "name": "중국·아시아 진출 기업",
+    "priority": 30,
+    "topScore": 71,
+    "regions": [
+     "동남아",
+     "일본",
+     "아시아"
+    ]
+   },
+   {
+    "profile": "buy",
+    "name": "구매·SCM",
+    "priority": 15,
+    "topScore": 70,
+    "regions": [
+     "동남아",
+     "일본",
+     "중국"
+    ]
+   },
+   {
+    "profile": "strategy",
+    "name": "사업개발 컨설팅",
+    "priority": 53,
+    "topScore": 77,
+    "regions": [
+     "동남아",
+     "중국",
+     "일본"
+    ]
+   },
+   {
+    "profile": "export",
+    "name": "수출 중소기업",
+    "priority": 28,
+    "topScore": 77,
+    "regions": [
+     "동남아",
+     "중국",
+     "일본"
+    ]
+   },
+   {
+    "profile": "institution",
+    "name": "창업지원기관",
+    "priority": 44,
+    "topScore": 77,
+    "regions": [
+     "동남아",
+     "중국",
+     "일본"
+    ]
+   }
+  ],
+  "signal": {
+   "runId": "2026-12-11-0000-kst",
+   "generatedAt": "2026-12-11T05:24:12.912768+09:00",
+   "changes": {
+    "new": 4,
+    "updated": 55,
+    "held": 0,
+    "closed": 0
+   },
+   "active": 119,
+   "regions": {
+    "중국": 39,
+    "한국": 37,
+    "동남아": 28,
+    "일본": 13,
+    "아시아": 1,
+    "기타": 1
+   },
+   "stale": 0,
+   "feedAgeHours": 4.1,
+   "newest": [
+    {
+     "id": "incheon-kitech-semiconductor-rnd-2027",
+     "company": "인천광역시·한국생산기술연구원",
+     "title": "2027년 반도체 후공정 R&D 협력지원 참여기업 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128311",
+     "deadline": "2026-12-24",
+     "contact": "official-channel",
+     "firstQuestion": "우리 소재지·분야가 대상이며 과제별 기업부담과 마감 시각은 무엇인가요?"
+    },
+    {
+     "id": "cag-smart-manhole-trial-2026-00814",
+     "company": "Changi Airport Group",
+     "title": "창이공항 T2 스마트 맨홀 감시 시스템 시험 적용 RFQ",
+     "region": "동남아",
+     "kind": "open-call",
+     "url": "https://sesami.online/bizopps/businessOpportunities.jsp",
+     "deadline": "2026-12-28T17:00:00+09:00",
+     "contact": "official-channel",
+     "firstQuestion": "필수 측정 항목·설치 환경·통신 및 경보 연동 조건과 현지 업체 등록·현장방문 요건은 무엇인가?"
+    },
+    {
+     "id": "sats-travel-rails-busbars-ct2612w104",
+     "company": "SATS",
+     "title": "항공화물 ETV·TTTV 주행 레일·버스바 교체 입찰",
+     "region": "동남아",
+     "kind": "open-call",
+     "url": "https://www.sats.com.sg/tenders/2026/12/ct2612w104-supply-and-replacement-of-travel-rails-and-busbars",
+     "deadline": "2027-01-15T13:00:00+09:00",
+     "contact": "official-channel",
+     "firstQuestion": "목록·상세 중 최종 마감은 어느 것이며, 현장방문 등록과 bizSAFE 동등 자격·해외 제조사 협력 조건은 무엇인가?"
+    },
+    {
+     "id": "cag-smoke-control-2026-00808",
+     "company": "Changi Airport Group",
+     "title": "창이공항 T1·T2·T3 연기 제어 시스템 교체 입찰",
+     "region": "동남아",
+     "kind": "open-call",
+     "url": "https://sesami.online/bizopps/businessOpportunities.jsp",
+     "deadline": "2027-01-05T17:00:00+09:00",
+     "contact": "official-channel",
+     "firstQuestion": "필수 등록 등급·현지 시공 자격과 기존 제어기 호환성, 사전 설명회 요건은 무엇인가?"
+    },
+    {
+     "id": "cag-ups-2026-00803",
+     "company": "Changi Airport Group",
+     "title": "창이공항 UPS 2대·배터리·감시 시스템 공급 및 시운전 RFQ",
+     "region": "동남아",
+     "kind": "open-call",
+     "url": "https://sesami.online/bizopps/businessOpportunities.jsp",
+     "deadline": "2026-12-23T19:00:00+09:00",
+     "contact": "official-channel",
+     "firstQuestion": "필수 UPS 용량·배터리 사양·기존 감시 연동 조건과 해외 제조사·현지 시공사 자격은 무엇인가?"
+    }
+   ]
+  },
+  "matching": [
+   {
+    "profile": "logistics",
+    "name": "물류 영업",
+    "top": [
+     {
+      "id": "toshiba-wingarc-delivery-slip-poc-20261204",
+      "company": "도시바 · WingArc1st",
+      "title": "물류 납품전표 디지털화 실증 참여기업 모집",
+      "region": "일본",
+      "kind": "open-call",
+      "url": "https://www.global.toshiba/jp/news/digitalsolution/2026/12/news-20261204-01.html",
+      "deadline": "2027-02-28",
+      "contact": "official-channel",
+      "score": 75,
+      "rank": 1,
+      "firstQuestion": "한국계 법인 및 거래처가 함께 참여할 수 있으며 어떤 데이터가 필요한가?",
+      "change": "stable",
+      "previousRank": 1
+     },
+     {
+      "id": "sats-pallet-dollies-ct2612x103",
+      "company": "SATS",
+      "title": "항공화물용 10피트 팔레트 돌리 420대 공급 입찰",
+      "region": "동남아",
+      "kind": "open-call",
+      "url": "https://www.sats.com.sg/tenders/2026/12/ct2612x103-supply--delivery-and-commissioning-of-420-units-of-10",
+      "deadline": "2026-12-28T15:00:00+09:00",
+      "contact": "official-channel",
+      "score": 73,
+      "rank": 2,
+      "firstQuestion": "목록·상세 마감 중 어느 것이 유효하며 신규 Ariba 등록과 납품 일정은 무엇인가?",
+      "change": "stable",
+      "previousRank": 2
+     },
+     {
+      "id": "sats-travel-rails-busbars-ct2612w104",
+      "company": "SATS",
+      "title": "항공화물 ETV·TTTV 주행 레일·버스바 교체 입찰",
+      "region": "동남아",
+      "kind": "open-call",
+      "url": "https://www.sats.com.sg/tenders/2026/12/ct2612w104-supply-and-replacement-of-travel-rails-and-busbars",
+      "deadline": "2027-01-15T13:00:00+09:00",
+      "contact": "official-channel",
+      "score": 71,
+      "rank": 3,
+      "firstQuestion": "목록·상세 중 최종 마감은 어느 것이며, 현장방문 등록과 bizSAFE 동등 자격·해외 제조사 협력 조건은 무엇인가?",
+      "change": "stable",
+      "previousRank": 3
+     }
+    ]
+   },
+   {
+    "profile": "it",
+    "name": "B2B 솔루션 스타트업",
+    "top": [
+     {
+      "id": "yanmu-songjiang-atomic-optics-20261209",
+      "company": "상하이 옌무광전 (上海延目光电技术)",
+      "title": "쑹장 초정밀 광학부품·광전자 통합 본사 착공",
+      "region": "중국",
+      "kind": "announced-project",
+      "url": "https://www.songjiang.gov.cn/zjsj/002004/002004001/20261209/3c4ee508-7ded-4184-a838-a03bec0d744e.html",
+      "deadline": null,
+      "contact": "official-source-only",
+      "score": 64,
+      "rank": 1,
+      "firstQuestion": "이미 선정된 가공·검사 장비 외에 외부 기술 또는 생산지원 업체를 검토하는 범위가 있습니까?",
+      "change": "stable",
+      "previousRank": 1
+     },
+     {
+      "id": "boe-shenyang-terminal-base-20261206",
+      "company": "BOE (京东方)",
+      "title": "선양 톄시 교육용 스마트 단말 생산기지 투자 협약",
+      "region": "중국",
+      "kind": "announced-project",
+      "url": "https://www.shenyang.gov.cn/zwgk/zwdt/qxdt/202612/t20261206_5128718.html",
+      "deadline": null,
+      "contact": "official-source-only",
+      "score": 63,
+      "rank": 2,
+      "firstQuestion": "선양 생산기지의 설계·설비 선정 단계와 신규 공급사 심사 일정은 무엇입니까?",
+      "change": "stable",
+      "previousRank": 2
+     },
+     {
+      "id": "zhuhai-yiyuan-semiconductor-phase2-20261205",
+      "company": "珠海奕源科技 (주하이 이위안과기)",
+      "title": "반도체 소재 산업기지 2단계 착공, 약 50억 위안 투자",
+      "region": "중국",
+      "kind": "announced-project",
+      "url": "https://www.zhuhai.gov.cn/xw/xwzx/zhyw/content/post_3964769.html",
+      "deadline": null,
+      "contact": "official-source-only",
+      "score": 63,
+      "rank": 3,
+      "firstQuestion": "2단계 라인의 미선정 장비·검사·물류 패키지와 수입 장비 검토 범위가 있습니까?",
+      "change": "stable",
+      "previousRank": 3
+     }
+    ]
+   },
+   {
+    "profile": "partner",
+    "name": "중국·아시아 진출 기업",
+    "top": [
+     {
+      "id": "vsip-vietnam-network-expansion-20261204",
+      "company": "VSIP",
+      "title": "베트남 산업단지 전국 확대 및 고도화 방향 발표",
+      "region": "동남아",
+      "kind": "announced-project",
+      "url": "https://www.logistics.gov.vn/viet-nam-singapore-thong-nhat-dua-cac-khu-cong-nghiep-vsip-hien-dien-tai-toan-bo-34-tinh-thanh-pho/",
+      "deadline": null,
+      "contact": "official-channel",
+      "score": 68,
+      "rank": 1,
+      "firstQuestion": "실제 추진 중인 대상 산단과 외부 기술 파트너 검토 경로는 무엇인가?",
+      "change": "stable",
+      "previousRank": 1
+     },
+     {
+      "id": "bmm-spill-control-0658-na",
+      "company": "Base Maintenance Malaysia",
+      "title": "플라스틱 유출방지 용품 공급",
+      "region": "동남아",
+      "kind": "open-call",
+      "url": "https://sesami.online/bizopps/businessOpportunities.jsp",
+      "deadline": "2026-12-14T13:00:00+09:00",
+      "contact": "official-channel",
+      "score": 62,
+      "rank": 2,
+      "firstQuestion": "요구 형태·내화학성·수량과 해외 업체 등록 및 인도 조건은 무엇인가?",
+      "change": "stable",
+      "previousRank": 2
+     },
+     {
+      "id": "schneider-tuas-20260917",
+      "company": "Schneider Electric Singapore",
+      "title": "투아스 물류센터 2027년 추가 자동화 단계",
+      "region": "동남아",
+      "kind": "announced-project",
+      "url": "https://www.se.com/sg/en/about-us/newsroom/news/press-releases/Schneider-Electric-upgrades-Tuas-distribution-hub-with-smart-automation-to-strengthen-global-operations-6aaa5089d4baeee81908e0ae/",
+      "deadline": null,
+      "contact": "official-channel",
+      "score": 61,
+      "rank": 3,
+      "firstQuestion": "2027년 후속 단계에서 미선정 과제와 공급사 제안 절차는 무엇인가?",
+      "change": "stable",
+      "previousRank": 3
+     }
+    ]
+   },
+   {
+    "profile": "buy",
+    "name": "구매·SCM",
+    "top": [
+     {
+      "id": "zhuhai-yiyuan-semiconductor-phase2-20261205",
+      "company": "珠海奕源科技 (주하이 이위안과기)",
+      "title": "반도체 소재 산업기지 2단계 착공, 약 50억 위안 투자",
+      "region": "중국",
+      "kind": "announced-project",
+      "url": "https://www.zhuhai.gov.cn/xw/xwzx/zhyw/content/post_3964769.html",
+      "deadline": null,
+      "contact": "official-source-only",
+      "score": 62,
+      "rank": 1,
+      "firstQuestion": "2단계 라인의 미선정 장비·검사·물류 패키지와 수입 장비 검토 범위가 있습니까?",
+      "change": "stable",
+      "previousRank": 1
+     },
+     {
+      "id": "yanmu-songjiang-atomic-optics-20261209",
+      "company": "상하이 옌무광전 (上海延目光电技术)",
+      "title": "쑹장 초정밀 광학부품·광전자 통합 본사 착공",
+      "region": "중국",
+      "kind": "announced-project",
+      "url": "https://www.songjiang.gov.cn/zjsj/002004/002004001/20261209/3c4ee508-7ded-4184-a838-a03bec0d744e.html",
+      "deadline": null,
+      "contact": "official-source-only",
+      "score": 59,
+      "rank": 2,
+      "firstQuestion": "이미 선정된 가공·검사 장비 외에 외부 기술 또는 생산지원 업체를 검토하는 범위가 있습니까?",
+      "change": "stable",
+      "previousRank": 2
+     },
+     {
+      "id": "hengrong-fuzhou-biodegradable-materials-20261203",
+      "company": "恒榕科技 (헝룽과기)",
+      "title": "푸저우 생분해성 신소재 생산 프로젝트 투자 협약",
+      "region": "중국",
+      "kind": "announced-project",
+      "url": "https://fdi.swt.fujian.gov.cn/show-32460.html",
+      "deadline": null,
+      "contact": "official-source-only",
+      "score": 57,
+      "rank": 3,
+      "firstQuestion": "발표된 생산 디지털 관리·배기가스·폐수 처리의 설계와 공급사 선정 일정은 무엇입니까?",
+      "change": "stable",
+      "previousRank": 3
+     }
+    ]
+   },
+   {
+    "profile": "strategy",
+    "name": "사업개발 컨설팅",
+    "top": [
+     {
+      "id": "kdi-policy-idea-similarity-poc-20261210",
+      "company": "한국개발연구원(KDI)",
+      "title": "정책아이디어 유사성 검토 POC·플랫폼 구축 입찰",
+      "region": "한국",
+      "kind": "open-call",
+      "url": "https://www.kdi.re.kr/share/noticeView?bd_no=53815",
+      "deadline": "2026-12-21T10:00:00+09:00",
+      "contact": "official-channel",
+      "score": 77,
+      "rank": 1,
+      "firstQuestion": "세부 RFP의 성능·데이터 조건과 참가자격을 충족하나요?",
+      "change": "stable",
+      "previousRank": 1
+     },
+     {
+      "id": "sats-pallet-dollies-ct2612x103",
+      "company": "SATS",
+      "title": "항공화물용 10피트 팔레트 돌리 420대 공급 입찰",
+      "region": "동남아",
+      "kind": "open-call",
+      "url": "https://www.sats.com.sg/tenders/2026/12/ct2612x103-supply--delivery-and-commissioning-of-420-units-of-10",
+      "deadline": "2026-12-28T15:00:00+09:00",
+      "contact": "official-channel",
+      "score": 76,
+      "rank": 2,
+      "firstQuestion": "목록·상세 마감 중 어느 것이 유효하며 신규 Ariba 등록과 납품 일정은 무엇인가?",
+      "change": "stable",
+      "previousRank": 2
+     },
+     {
+      "id": "hitachi-builmirai-open-innovation-20261208",
+      "company": "Hitachi · Hitachi Building Systems · eiicon",
+      "title": "일본 거점 법인 대상 BuilMirai 공동 실증 파트너 모집",
+      "region": "일본",
+      "kind": "open-call",
+      "url": "https://prtimes.jp/main/html/rd/p/000001046.000037194.html",
+      "deadline": "2027-01-25",
+      "contact": "official-channel",
+      "score": 75,
+      "rank": 3,
+      "firstQuestion": "일본 거점 형태가 필수 자격을 충족하는지, 실증 비용·데이터 권리·기술연동 범위는 어떻게 협의하는가?",
+      "change": "stable",
+      "previousRank": 3
+     }
+    ]
+   },
+   {
+    "profile": "export",
+    "name": "수출 중소기업",
+    "top": [
+     {
+      "id": "psa-operator-seats-4019555",
+      "company": "PSA Singapore",
+      "title": "항만 견인차·야드크레인 운전석 공급 계약",
+      "region": "동남아",
+      "kind": "open-call",
+      "url": "https://www.singaporepsa.com/tender_uri/term-contract-for-supply-and-delivery-of-prime-mover-and-yard-crane-operator-seats-until-27-aug-2029/",
+      "deadline": "2026-12-18T13:00:00+09:00",
+      "contact": "official-channel",
+      "score": 75,
+      "rank": 1,
+      "firstQuestion": "요구 시트 규격·수량·검증 조건과 해외 제조사의 참가 방식은 무엇인가?",
+      "change": "stable",
+      "previousRank": 1
+     },
+     {
+      "id": "sats-travel-rails-busbars-ct2612w104",
+      "company": "SATS",
+      "title": "항공화물 ETV·TTTV 주행 레일·버스바 교체 입찰",
+      "region": "동남아",
+      "kind": "open-call",
+      "url": "https://www.sats.com.sg/tenders/2026/12/ct2612w104-supply-and-replacement-of-travel-rails-and-busbars",
+      "deadline": "2027-01-15T13:00:00+09:00",
+      "contact": "official-channel",
+      "score": 71,
+      "rank": 2,
+      "firstQuestion": "목록·상세 중 최종 마감은 어느 것이며, 현장방문 등록과 bizSAFE 동등 자격·해외 제조사 협력 조건은 무엇인가?",
+      "change": "stable",
+      "previousRank": 2
+     },
+     {
+      "id": "cag-smoke-control-2026-00808",
+      "company": "Changi Airport Group",
+      "title": "창이공항 T1·T2·T3 연기 제어 시스템 교체 입찰",
+      "region": "동남아",
+      "kind": "open-call",
+      "url": "https://sesami.online/bizopps/businessOpportunities.jsp",
+      "deadline": "2027-01-05T17:00:00+09:00",
+      "contact": "official-channel",
+      "score": 66,
+      "rank": 3,
+      "firstQuestion": "필수 등록 등급·현지 시공 자격과 기존 제어기 호환성, 사전 설명회 요건은 무엇인가?",
+      "change": "stable",
+      "previousRank": 3
+     }
+    ]
+   },
+   {
+    "profile": "institution",
+    "name": "창업지원기관",
+    "top": [
+     {
+      "id": "toshiba-wingarc-delivery-slip-poc-20261204",
+      "company": "도시바 · WingArc1st",
+      "title": "물류 납품전표 디지털화 실증 참여기업 모집",
+      "region": "일본",
+      "kind": "open-call",
+      "url": "https://www.global.toshiba/jp/news/digitalsolution/2026/12/news-20261204-01.html",
+      "deadline": "2027-02-28",
+      "contact": "official-channel",
+      "score": 77,
+      "rank": 1,
+      "firstQuestion": "한국계 법인 및 거래처가 함께 참여할 수 있으며 어떤 데이터가 필요한가?",
+      "change": "stable",
+      "previousRank": 1
+     },
+     {
+      "id": "kdi-policy-idea-similarity-poc-20261210",
+      "company": "한국개발연구원(KDI)",
+      "title": "정책아이디어 유사성 검토 POC·플랫폼 구축 입찰",
+      "region": "한국",
+      "kind": "open-call",
+      "url": "https://www.kdi.re.kr/share/noticeView?bd_no=53815",
+      "deadline": "2026-12-21T10:00:00+09:00",
+      "contact": "official-channel",
+      "score": 77,
+      "rank": 2,
+      "firstQuestion": "세부 RFP의 성능·데이터 조건과 참가자격을 충족하나요?",
+      "change": "stable",
+      "previousRank": 2
+     },
+     {
+      "id": "vsip-vietnam-network-expansion-20261204",
+      "company": "VSIP",
+      "title": "베트남 산업단지 전국 확대 및 고도화 방향 발표",
+      "region": "동남아",
+      "kind": "announced-project",
+      "url": "https://www.logistics.gov.vn/viet-nam-singapore-thong-nhat-dua-cac-khu-cong-nghiep-vsip-hien-dien-tai-toan-bo-34-tinh-thanh-pho/",
+      "deadline": null,
+      "contact": "official-channel",
+      "score": 76,
+      "rank": 3,
+      "firstQuestion": "실제 추진 중인 대상 산단과 외부 기술 파트너 검토 경로는 무엇인가?",
+      "change": "stable",
+      "previousRank": 3
+     }
+    ]
+   }
+  ],
+  "gtm": {
+   "regions": [
+    {
+     "region": "중국",
+     "active": 39,
+     "openCalls": 0
+    },
+    {
+     "region": "한국",
+     "active": 37,
+     "openCalls": 16
+    },
+    {
+     "region": "동남아",
+     "active": 28,
+     "openCalls": 21
+    },
+    {
+     "region": "일본",
+     "active": 13,
+     "openCalls": 6
+    },
+    {
+     "region": "아시아",
+     "active": 1,
+     "openCalls": 0
+    },
+    {
+     "region": "기타",
+     "active": 1,
+     "openCalls": 0
+    }
+   ],
+   "modules": [
+    {
+     "name": "중국",
+     "status": "done",
+     "link": "gtm/"
+    },
+    {
+     "name": "베트남",
+     "status": "done",
+     "link": "gtm/vietnam/"
+    },
+    {
+     "name": "일본",
+     "status": "next",
+     "link": null
+    },
+    {
+     "name": "싱가포르·말레이시아",
+     "status": "plan",
+     "link": null
+    },
+    {
+     "name": "인도",
+     "status": "plan",
+     "link": null
+    },
+    {
+     "name": "인도네시아",
+     "status": "plan",
+     "link": null
+    }
+   ],
+   "next": "일본"
+  },
+  "buyer": {
+   "contact": {
+    "official-source-only": 41,
+    "official-channel": 78
+   },
+   "topCandidates": 41,
+   "needCheck": [
+    {
+     "id": "zhuhai-yiyuan-semiconductor-phase2-20261205",
+     "company": "珠海奕源科技 (주하이 이위안과기)",
+     "title": "반도체 소재 산업기지 2단계 착공, 약 50억 위안 투자",
+     "region": "중국",
+     "kind": "announced-project",
+     "url": "https://www.zhuhai.gov.cn/xw/xwzx/zhyw/content/post_3964769.html",
+     "deadline": null,
+     "contact": "official-source-only",
+     "firstQuestion": "2단계 라인의 미선정 장비·검사·물류 패키지와 수입 장비 검토 범위가 있습니까?",
+     "score": 65
+    },
+    {
+     "id": "yanmu-songjiang-atomic-optics-20261209",
+     "company": "상하이 옌무광전 (上海延目光电技术)",
+     "title": "쑹장 초정밀 광학부품·광전자 통합 본사 착공",
+     "region": "중국",
+     "kind": "announced-project",
+     "url": "https://www.songjiang.gov.cn/zjsj/002004/002004001/20261209/3c4ee508-7ded-4184-a838-a03bec0d744e.html",
+     "deadline": null,
+     "contact": "official-source-only",
+     "firstQuestion": "이미 선정된 가공·검사 장비 외에 외부 기술 또는 생산지원 업체를 검토하는 범위가 있습니까?",
+     "score": 64
+    },
+    {
+     "id": "boe-shenyang-terminal-base-20261206",
+     "company": "BOE (京东方)",
+     "title": "선양 톄시 교육용 스마트 단말 생산기지 투자 협약",
+     "region": "중국",
+     "kind": "announced-project",
+     "url": "https://www.shenyang.gov.cn/zwgk/zwdt/qxdt/202612/t20261206_5128718.html",
+     "deadline": null,
+     "contact": "official-source-only",
+     "firstQuestion": "선양 생산기지의 설계·설비 선정 단계와 신규 공급사 심사 일정은 무엇입니까?",
+     "score": 63
+    },
+    {
+     "id": "hema-changde-fulfillment-20261206",
+     "company": "허마셴셩 (盒马鲜生) · 常德城发商管",
+     "title": "창더시 도심형 신선식품 물류거점 입점 협약",
+     "region": "중국",
+     "kind": "announced-project",
+     "url": "https://www.changde.gov.cn/cdzx/qxdt/content_78230486",
+     "deadline": null,
+     "contact": "official-source-only",
+     "firstQuestion": "12월 말 개점 준비에서 기존 허마 시스템 외에 외부 업체가 참여할 수 있는 운영 범위가 있습니까?",
+     "score": 62
+    },
+    {
+     "id": "shandong-port-rd-pilot-plan-20261210",
+     "company": "산둥항만 (山东港口)",
+     "title": "산둥항만 연 2억 위안 연구과제·80종 실증 시나리오 개방 계획",
+     "region": "중국",
+     "kind": "announced-project",
+     "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261210_4229586.html",
+     "deadline": null,
+     "contact": "official-source-only",
+     "firstQuestion": "10대 기술과제 목록·80종 실증 목록의 공식 공고와 해외기업 또는 현지 합작사의 참여 요건이 공개되어 있습니까?",
+     "score": 61
+    },
+    {
+     "id": "sew-suzhou-drive-smart-factory-20261201",
+     "company": "SEW-EURODRIVE",
+     "title": "쑤저우 고급 구동장치 스마트 제조기지 투자협약",
+     "region": "중국",
+     "kind": "announced-project",
+     "url": "https://www.sipac.gov.cn/szgyyq/mtjj/202612/2340e89f7bc54e38a77391af5a906dcf.shtml",
+     "deadline": null,
+     "contact": "official-source-only",
+     "firstQuestion": "쑤저우 투자 프로젝트에서 신규 공급사가 참여할 수 있는 생산·물류 범위가 있습니까?",
+     "score": 60
+    },
+    {
+     "id": "hengrong-fuzhou-biodegradable-materials-20261203",
+     "company": "恒榕科技 (헝룽과기)",
+     "title": "푸저우 생분해성 신소재 생산 프로젝트 투자 협약",
+     "region": "중국",
+     "kind": "announced-project",
+     "url": "https://fdi.swt.fujian.gov.cn/show-32460.html",
+     "deadline": null,
+     "contact": "official-source-only",
+     "firstQuestion": "발표된 생산 디지털 관리·배기가스·폐수 처리의 설계와 공급사 선정 일정은 무엇입니까?",
+     "score": 60
+    },
+    {
+     "id": "judeding-changzhou-special-cable-phase1-20261209",
+     "company": "장쑤 쥐더딩전기 (江苏钜德鼎电气)",
+     "title": "창저우 특수케이블·자동차 부품 생산시설 1기 착공",
+     "region": "중국",
+     "kind": "announced-project",
+     "url": "https://www.changzhou.gov.cn/ns_news/65179678074953",
+     "deadline": null,
+     "contact": "official-source-only",
+     "firstQuestion": "1기에서 아직 선정되지 않은 품질검사·공정데이터·자재이송 범위와 공급사 자격은 무엇입니까?",
+     "score": 60
+    }
+   ]
+  },
+  "sales": {
+   "due": [
+    {
+     "id": "bmm-spill-control-0658-na",
+     "company": "Base Maintenance Malaysia",
+     "title": "플라스틱 유출방지 용품 공급",
+     "region": "동남아",
+     "kind": "open-call",
+     "url": "https://sesami.online/bizopps/businessOpportunities.jsp",
+     "deadline": "2026-12-14T13:00:00+09:00",
+     "contact": "official-channel",
+     "firstQuestion": "요구 형태·내화학성·수량과 해외 업체 등록 및 인도 조건은 무엇인가?",
+     "dday": 3,
+     "nextAction": "원문 규격·제출 자격·선행 조건 확인"
+    },
+    {
+     "id": "hecto-open-innovation-meetup-2026",
+     "company": "헥토파이낸셜·씨엔티테크",
+     "title": "헥토파이낸셜 오픈이노베이션 밋업 참여기업 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancSn=179911&schM=view",
+     "deadline": "2026-12-14T18:00:00+09:00",
+     "contact": "official-channel",
+     "firstQuestion": "초기창업패키지 참여 이력과 제안 기술이 이번 밋업 대상에 해당하나요?",
+     "dday": 3,
+     "nextAction": "2023~2026년 사업 선정·졸업 증빙을 확인한다"
+    },
+    {
+     "id": "samsung-welstory-interior-suppliers-2027",
+     "company": "삼성웰스토리",
+     "title": "2027년 인테리어 협력사 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://www.kosca.or.kr/bbs/view.do?bbsId=BBS000435&menuId=MENU002500&nttNo=37",
+     "deadline": "2026-12-15",
+     "contact": "official-channel",
+     "firstQuestion": "해당 모집에서 설계와 시공 중 어떤 분야를 모집하며 필수 실적 기준은 무엇인가요?",
+     "dday": 4,
+     "nextAction": "식음 시설 포트폴리오를 준비한다"
+    },
+    {
+     "id": "actris-testing-rfp-26-096",
+     "company": "ACTRIS",
+     "title": "무균·마이코플라스마·엔도톡신 등 시험",
+     "region": "동남아",
+     "kind": "open-call",
+     "url": "https://sesami.online/bizopps/businessOpportunities.jsp",
+     "deadline": "2026-12-16T16:00:00+09:00",
+     "contact": "official-channel",
+     "firstQuestion": "요구 시험법·인정 범위·현지 실험실 조건과 참가 등록 기한은 무엇인가?",
+     "dday": 5,
+     "nextAction": "공식 문서에서 시험법·납기 확인"
+    },
+    {
+     "id": "moht-power-platform-rfp-2026-4066",
+     "company": "MOHT",
+     "title": "FY27 Power Platform 개발",
+     "region": "동남아",
+     "kind": "open-call",
+     "url": "https://sesami.online/psk/MOHTBusinessOpportunities.jsp",
+     "deadline": "2026-12-16T18:00:00+09:00",
+     "contact": "official-channel",
+     "firstQuestion": "CRIB MSA의 업무 범위와 공급사 등록·보안 요건은 무엇인가?",
+     "dday": 5,
+     "nextAction": "공식 조달 원문과 MOHT 보안 요구사항 확인"
+    },
+    {
+     "id": "hldni-suppliers-2027",
+     "company": "HL D&I 한라",
+     "title": "2027년 외주·구매 신규 협력회사 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://m2.widuspool.com/m/sc/sc020a.do",
+     "deadline": "2026-12-18",
+     "contact": "official-channel",
+     "firstQuestion": "공식 포털에 제시된 모집 품목과 자격을 우리 회사가 충족하나요?",
+     "dday": 7,
+     "nextAction": "공식 포털에서 첨부 모집 요건을 확인한다"
+    },
+    {
+     "id": "bkr-facility-suppliers-2027",
+     "company": "비케이알(BKR)",
+     "title": "2027년 시설공사 협력업체 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://www.kosca.or.kr/bbs/view.do?bbsId=BBS000435&menuId=MENU002500&nttNo=38",
+     "deadline": "2026-12-18",
+     "contact": "official-channel",
+     "firstQuestion": "수행 가능 지역과 공종이 모집 범위에 맞고 필수 제출서류가 무엇인가요?",
+     "dday": 7,
+     "nextAction": "전국·지역 시공 가능 범위를 정리한다"
+    },
+    {
+     "id": "camtic-prototype-bm-open-lab-20261204",
+     "company": "캠틱종합기술원",
+     "title": "전북 시제품 제작·국내외 BM 고도화 참여기업 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128261",
+     "deadline": "2026-12-18",
+     "contact": "official-channel",
+     "firstQuestion": "전북 소재 요건과 2대 중점기술 분야에 해당하며 사업기간 안에 시제품을 완성할 수 있나요?",
+     "dday": 7,
+     "nextAction": "공고 첨부에서 중점기술 분야·소재지·기업규모 요건을 대조한다"
+    },
+    {
+     "id": "hanwha-ocean-inhouse-design-partners-20261209",
+     "company": "한화오션",
+     "title": "사내 설계 협력사 신규 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://m2.widuspool.com/m/sc/sc020a.do",
+     "deadline": "2026-12-18",
+     "contact": "official-source-only",
+     "firstQuestion": "모집 중인 세부 설계 분야와 업체 자격·상주 조건·정식 접수처는 무엇인가요?",
+     "dday": 7,
+     "nextAction": "공식 공고 이미지에서 모집 분야·자격·접수처를 먼저 확인한다"
+    },
+    {
+     "id": "tp-stm-bisulphite-104000115",
+     "company": "TP-STM Water Services",
+     "title": "40% 중아황산나트륨 공급",
+     "region": "동남아",
+     "kind": "open-call",
+     "url": "https://sesami.online/bizopps/businessOpportunities.jsp",
+     "deadline": "2026-12-18T11:00:00+09:00",
+     "contact": "official-channel",
+     "firstQuestion": "요구 순도·물량·하역 방식과 해외 공급사 자격은 무엇인가?",
+     "dday": 7,
+     "nextAction": "원문 규격과 입찰 등록·인도 조건 확인"
+    }
+   ],
+   "dueCount": 34,
+   "within7": 17
+  },
+  "voucher": {
+   "status": "skipped",
+   "message": "오프라인 실행: 포털 조회 생략",
+   "items": [],
+   "new": [],
+   "sources": [
+    {
+     "label": "수출바우처 공식 포털",
+     "url": "https://www.exportvoucher.com/"
+    },
+    {
+     "label": "수출바우처 수행기관 공고",
+     "url": "https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=8410"
+    },
+    {
+     "label": "정책브리핑 · 2027 수출지원 보도자료",
+     "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793157"
+    }
+   ],
+   "evidence": [
+    "시장조사 보고서",
+    "바이어 검증 목록",
+    "GTM 전략서",
+    "교신·상담 증빙",
+    "수행 결과와 후속 계획"
+   ],
+   "registration": "수행기관 등록·제휴 추진·검토 단계 (확정 아님)"
+  }
+ }
+}
