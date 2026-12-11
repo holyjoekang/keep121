@@ -1,310 +1,294 @@
 {
-  "edition": "2026-12-11",
-  "updatedAt": "2026-12-11T06:00:18.521+09:00",
-  "windowStart": "2026-12-10T06:00:00+09:00",
-  "windowEnd": "2026-12-11T06:00:00+09:00",
-  "note": "정규판 (06시 직전 수집 마감) · 일반 뉴스 18건, GoodNews 3건. 편집 시각 2026-12-11T06:00:18.521+09:00. 수집은 06시 직전에 종료되어 마지막 수분의 신규 보도가 빠질 수 있습니다. Guardian, 연합뉴스, 미국 노동통계국 원문 발행·송고 시각을 확인하고 Reuters 및 Al Jazeera 관련 보도를 연결했습니다. 호주 사이버 보도는 실질적인 후속 갱신 시각을 사용했습니다. BBC·Nikkei Asia·Positive News 접근 제한, AP·FT 등 일부 기사 정확한 시각 또는 원문 확인 부족으로 제외했습니다. 공개 조회 순위는 확인하지 못해 null이며 중요도·독립 교차보도·최신성에 따라 편집했습니다. GoodNews는 발행 시각과 실제 기탁·전달이 확인된 기사만 포함해 목표 수와 지역 다양성에 미달합니다.",
+  "edition": "2026-12-12",
+  "updatedAt": "2026-12-12T06:00:36.943+09:00",
+  "windowStart": "2026-12-11T06:00:00+09:00",
+  "windowEnd": "2026-12-12T06:00:00+09:00",
+  "note": "정규판 · 일반 뉴스 18건, GoodNews 3건. Reuters·AP·Guardian·연합뉴스와 공식 발표를 조사했고, Reuters는 정확한 발행시각이 표시된 전재 매체를 대표 출처로 사용했다. 호주 해킹 기사는 신규 피해가 포함된 갱신시각, CBS는 표시된 갱신시각을 사용했다. Guardian 및 Reuters 전재의 GMT/EST/AEDT 시각은 KST 환산. BBC·Nikkei·네이버 접근 제한, FT·Al Jazeera 등의 정확한 기사 시각 미확인으로 제외. GoodNews 전문매체에서 날짜만 확인된 기사는 제외하여 목표에 미달하고 국내에 편중되었다. 공개 조회 순위는 해당 기사와 일치하는 순위를 확인하지 못해 모두 null; 중요도·확인된 교차보도·최신성을 기준으로 편집했으며 독립 교차보도 부족과 분야별 건수 불균형이 있다.",
   "articles": [
     {
-      "id": "20261211-1",
+      "id": "20261212-1",
       "category": "world",
-      "title": "이스라엘 새 총리 에이젠코트 취임",
-      "summary": "가디 에이젠코트가 10일 이스라엘 의회의 신임투표를 통과해 총리로 취임하면서 베냐민 네타냐후 정부가 물러났다. 신임 표결은 찬성 58표, 반대 50표로 통과됐으며 새 정부는 우파부터 중도좌파까지 서로 다른 정치 세력으로 구성됐다. 신임 총리는 사회적 갈등 완화와 외교관계 회복을 약속했지만 소수 연정의 안정성은 과제로 남았다.",
-      "why": "중동 안보 정책과 대외 관계의 변화 가능성이 커졌다. 연정의 지속성과 실제 정책 집행을 지켜봐야 한다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
-      "publishedAt": "2026-12-11T05:28:00+09:00",
+      "title": "트럼프·푸틴, 연말과 정교회 성탄절 휴전 논의",
+      "summary": "트럼프 미국 대통령은 11일 푸틴 러시아 대통령과 통화해 우크라이나 전쟁의 일시적 휴전 방안을 논의했다고 발표했다. 제안된 기간은 12월 31일부터 1월 2일까지와 1월 6일부터 8일까지이며, 러시아 측도 제안을 확인했다. 양측은 포로 교환도 추진하고 있으나 우크라이나의 휴전 동의는 아직 확인되지 않았다.",
+      "why": "전투 중단 제안과 실제 휴전 이행을 구분해야 한다. 당사국 합의와 현장 이행 여부가 핵심이다.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/?intcid=CNI-00-10aaa3a",
+      "publishedAt": "2026-12-12T03:24:00+09:00",
       "popularity": null,
       "related": [
         {
           "name": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/israeli-parliament-vote-new-government-pushing-netanyahu-office-2026-12-10/"
-        }
-      ]
-    },
-    {
-      "id": "20261211-2",
-      "category": "korea",
-      "title": "조희대 대법원장 탄핵소추안 국회 가결",
-      "summary": "국회가 10일 조희대 대법원장에 대한 탄핵소추안을 통과시켰다. 재적 의원 299명 중 180명이 표결에 참여해 찬성 169표를 기록했으며 국민의힘은 표결에 불참했다. 의결서가 송달되면 직무가 정지되고 천대엽 대법관이 권한대행을 맡는 가운데, 파면 여부는 국회의 의결과 별개로 헌법재판소가 판단하게 된다.",
-      "why": "헌정사상 첫 대법원장 탄핵심판이다. 사법 독립과 헌법적 책임에 대한 법적 판단을 구분해 살펴볼 필요가 있다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210177200001",
-      "publishedAt": "2026-12-10T18:50:00+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "헌재 심판 개시",
-          "url": "https://www.yna.co.kr/amp/view/AKR20261210147051004"
-        }
-      ]
-    },
-    {
-      "id": "20261211-3",
-      "category": "economy",
-      "title": "미국 11월 소비자물가 전년 대비 3.7% 상승",
-      "summary": "미국 노동통계국은 10일 11월 소비자물가지수가 전년 동월보다 3.7% 높았다고 발표했다. 계절조정 전월 대비로는 0.1% 하락했는데, 휘발유 가격이 8.6% 떨어진 영향이 컸으며 식품 가격은 0.5% 상승했다. 식품과 에너지를 제외한 근원지수는 전년 동월 대비 2.9% 올라 물가 흐름은 품목별로 차이를 보였다.",
-      "why": "에너지 가격의 단기 변동과 기조적 물가 압력을 구별해야 미국 통화정책과 기업의 비용 전망을 제대로 평가할 수 있다.",
-      "source": "미국 노동통계국",
-      "url": "https://www.bls.gov/news.release/cpi.htm",
-      "publishedAt": "2026-12-10T22:30:00+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/business/lower-gasoline-prices-likely-provided-some-relief-us-inflation-november-2026-12-10/"
-        }
-      ]
-    },
-    {
-      "id": "20261211-4",
-      "category": "economy",
-      "title": "중국 내년 경제정책, 내수와 고용에 무게",
-      "summary": "중국 지도부는 중앙경제공작회의를 통해 2027년 경제 운용에서 국내 수요 확대와 고용 안정을 우선하겠다는 방향을 제시했다. 재정정책의 적극성과 효과를 높이고 적정 수준의 재정적자를 유지하며 인공지능이 노동시장에 미치는 영향도 살피기로 했다. 구체적인 성장률 목표나 재정 지출 규모가 이번 발표로 확정된 것은 아니다.",
-      "why": "중국 내수 확대 정책은 한국 기업의 중국 시장 판매와 투자 계획에 영향을 미칠 수 있다. 후속 예산과 시행책이 중요하다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210197151089",
-      "publishedAt": "2026-12-10T22:09:00+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/chinese-leaders-pledge-maintain-proper-levels-fiscal-deficit-spending-agenda-2026-12-10/"
-        }
-      ]
-    },
-    {
-      "id": "20261211-5",
-      "category": "world",
-      "title": "푸틴, 연례 기자회견서 우크라이나 전쟁 기존 입장 유지",
-      "summary": "블라디미르 푸틴 러시아 대통령은 10일 연례 기자회견에서 우크라이나 전쟁을 계속 수행하겠다는 입장을 밝혔다. 그는 러시아군이 전장에서 주도권을 갖고 있다고 주장하면서 영토에 대한 기존 요구를 굽히지 않았고 종전 시점은 제시하지 않았다. 미국 주도의 협상 노력이 이어지는 상황이지만 이번 발언에서 러시아의 뚜렷한 양보는 확인되지 않았다.",
-      "why": "전쟁 종식 협상의 불확실성이 지속되면 유럽 안보와 에너지 및 국제 운송시장에도 부담이 이어질 수 있다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
-      "publishedAt": "2026-12-10T23:29:00+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end-2026-12-10/"
+          "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
         },
         {
-          "name": "Al Jazeera 협상 동향",
-          "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+          "name": "AP",
+          "url": "https://apnews.com/article/a9045cb613a418bbf6c25db995bc9abc"
         }
       ]
     },
     {
-      "id": "20261211-6",
+      "id": "20261212-2",
       "category": "economy",
-      "title": "AMRO, 2027년 한국 경제 성장률 4.0% 전망",
-      "summary": "아세안+3 거시경제조사기구인 AMRO는 10일 한국의 내년 경제성장률 전망을 4.0%로 높였다. 올해 성장률도 반도체 수출 확대에 힘입어 3.9%로 예상했으나, 고용과 가계소득의 회복은 수출에 비해 더디다고 평가했다. 이번 수치는 해당 기관의 전망으로 확정 실적이 아니며 반도체 경기와 내수 흐름이 향후 변수다.",
-      "why": "수출 호조가 가계소득과 일자리로 이어지는지 살피는 것이 성장률 자체만큼 중요하다.",
+      "title": "한국 12월 초순 수출 377억달러…반도체 비중 48%",
+      "summary": "관세청은 11일 발표한 잠정 집계에서 12월 1~10일 통관 수출액이 377억달러로 전년 동기보다 83.4% 늘었다고 밝혔다. 반도체 수출이 244% 증가하며 전체 수출의 48.1%를 차지했고, 무역수지는 111억달러 흑자를 기록했다. 이번 수치는 월간 확정 실적이 아닌 초순 기준 잠정 통계다.",
+      "why": "수출 호조와 특정 품목 의존도가 동시에 확대되고 있다. 업종별 수요와 물동량의 차이를 구분할 필요가 있다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/amp/view/AKR20261210126351002",
-      "publishedAt": "2026-12-10T16:33:00+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261211047051002?section=economy%2Fall",
+      "publishedAt": "2026-12-11T10:03:00+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261211-7",
-      "category": "industry",
-      "title": "네이버, 2030년까지 대형 물류센터 10여 곳 구축 계획",
-      "summary": "네이버는 10일 물류 전략 간담회에서 2030년까지 대형 물류 거점을 10여 곳 마련하겠다는 계획을 공개했다. 첫 초대형 풀필먼트센터는 내년 말 개장을 목표로 하며 서울 전역으로 당일 및 새벽배송 서비스를 확대할 방침이다. 회사는 서울·수도권 배송시간 단축을 기대하지만 신규 시설의 개장과 운영 성과는 앞으로 확인해야 한다.",
-      "why": "전자상거래 경쟁이 검색·판매를 넘어 재고 배치와 배송 서비스 수준으로 확대된다. 물류 파트너에게도 새로운 사업 기회가 될 수 있다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210050300017",
-      "publishedAt": "2026-12-10T10:00:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261211-8",
-      "category": "korea",
-      "title": "중기부, 내년 수출바우처 지원 체계 개편",
-      "summary": "중소벤처기업부는 10일 2027년 수출바우처 사업을 두 갈래로 운영하고 지원 예산을 두 배 이상 늘리는 계획을 공개했다. 수출성장패키지에서는 기업당 최대 1억2천만원을 지원하고 성과 요건을 충족하면 최장 5년간 지원받을 수 있는 구조를 제시했다. 실제 지원액과 신청 자격은 사업별 공고 및 선정 결과에 따라 달라진다.",
-      "why": "중소기업의 해외시장 개척과 현지 마케팅 비용 부담을 줄일 수 있는 제도 변화다. 세부 공고와 집행 요건 확인이 필요하다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/amp/view/AKR20261210089100030",
-      "publishedAt": "2026-12-10T12:00:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261211-9",
-      "category": "tech",
-      "title": "호주 유통업계 등 연쇄 사이버 침해 피해 확대",
-      "summary": "호주에서는 10일 대형 유통업체 버닝스 등이 사이버 침해 피해를 보고하며 기업과 기관의 보안 사고가 이어졌다. 울워스의 온라인 쇼핑 장애와 개인정보 관련 집단소송 가능성도 제기됐으며, 피해 사례를 보고한 기업은 최소 15곳으로 집계됐다. 개별 사고의 원인과 피해 범위는 조사 중이어서 모든 사고를 하나의 공격으로 단정할 수 없다.",
-      "why": "디지털 서비스의 가용성과 개인정보 보호를 함께 관리해야 한다. 협력업체를 포함한 보안 대응과 업무 연속성 점검이 중요하다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "publishedAt": "2026-12-10T18:28:00+09:00",
+      "id": "20261212-3",
+      "category": "economy",
+      "title": "IEA, 내년 원유 공급 초과 전망 하향",
+      "summary": "국제에너지기구는 11일 월간 보고서에서 2027년 세계 원유 공급이 수요를 하루 250만배럴 웃돌 것으로 예상했다. 앞서 제시한 하루 380만배럴보다 공급 초과 규모가 줄어든 전망으로, 중동과 러시아 주변의 공급 차질 위험 및 수요 증가가 반영됐다. 공급이 여전히 수요를 웃돈다는 기본 전망은 유지됐다.",
+      "why": "원유와 해상운송 비용은 공급망 위험에 함께 반응할 수 있다. 공급 초과 전망만으로 가격 하락을 단정하기 어렵다.",
+      "source": "Reuters (MarketScreener)",
+      "url": "https://uk.marketscreener.com/news/world-oil-market-to-see-smaller-surplus-in-2027-iea-says-ce7850d8df8cf225",
+      "publishedAt": "2026-12-11T18:02:00+09:00",
       "popularity": null,
       "related": [
         {
-          "name": "공격 관련 해설",
-          "url": "https://www.theguardian.com/technology/2026/dec/10/australia-cyber-attack-woolworths-auspost-explained"
+          "name": "Reuters 원문",
+          "url": "https://www.reuters.com/business/energy/world-oil-market-see-smaller-surplus-2027-iea-says-2026-12-11/"
         }
       ]
     },
     {
-      "id": "20261211-10",
-      "category": "industry",
-      "title": "영국 Nscale, 미국 AI 데이터센터 공사 일시 중단",
-      "summary": "영국의 데이터센터 기업 Nscale이 앤트로픽과 관련된 미국 웨스트버지니아 시설의 건설 작업을 일시 중단했다고 10일 가디언이 보도했다. 엔비디아의 지원을 받은 이 회사는 대규모 인프라 건설에 필요한 자금 확보 부담에 직면한 것으로 전해졌다. 공사 재개 시점은 확정되지 않았으며 일시 중단이 전체 사업 취소를 뜻하지는 않는다.",
-      "why": "AI 설비 투자에서 전력과 반도체뿐 아니라 프로젝트 금융과 고객 계약의 안정성이 핵심 위험 요소로 떠오르고 있다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
-      "publishedAt": "2026-12-11T00:14:00+09:00",
+      "id": "20261212-4",
+      "category": "korea",
+      "title": "법정 정년 65세 상향, 갤럽 조사서 70% 찬성",
+      "summary": "한국갤럽은 11일 법정 정년을 현재 60세에서 65세로 높이는 방안에 대해 응답자의 70%가 찬성했다고 발표했다. 8~10일 전국 성인 1,003명을 대상으로 전화 면접을 실시한 결과 반대는 23%, 의견 유보는 7%였고 20대에서도 찬성률이 67%였다. 조사 결과는 여론을 보여주는 것으로 법 개정이 확정된 것은 아니다.",
+      "why": "고령층 계속고용과 청년 채용, 임금체계 개편을 함께 논의해야 할 정책 과제다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211066200001?section=politics%2Fall",
+      "publishedAt": "2026-12-11T10:59:00+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261211-11",
-      "category": "tech",
-      "title": "타임, 앤트로픽 CEO 다리오 아모데이를 올해의 인물로 선정",
-      "summary": "미국 시사주간지 타임은 10일 앤트로픽의 공동창업자이자 최고경영자인 다리오 아모데이를 2026년 올해의 인물로 선정했다. 타임은 인공지능 개발 경쟁 속에서 그가 기술의 가능성과 위험에 관한 중요한 의사결정을 해 왔다는 점을 선정 이유로 제시했다. 이는 해당 매체의 편집상 선정이며 특정 AI 제품의 성능 순위를 의미하지 않는다.",
-      "why": "AI 기업 지도자의 사회적 책임과 기술 안전성에 대한 논의가 산업계를 넘어 대중적 의제로 자리 잡고 있음을 보여준다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
-      "publishedAt": "2026-12-11T02:32:00+09:00",
+      "id": "20261212-5",
+      "category": "industry",
+      "title": "닛산, 미국 3개 생산시설에 14억달러 투자",
+      "summary": "닛산은 11일 미국 테네시와 미시시피의 세 생산시설에 총 14억달러를 투입할 계획을 공개했다. 테네시 시설에는 하이브리드 자동차와 동력계 생산을 위해 약 7억달러를, 미시시피 캔턴 공장에는 SUV와 트럭 생산 기반을 마련하기 위해 비슷한 규모를 투자한다. 회사는 2030년까지 현지 일자리 약 1,500개 창출을 예상했다.",
+      "why": "미국 현지 생산 확대는 자동차 부품사와 물류사의 공급망 재편 및 신규 거래 가능성을 높인다.",
+      "source": "Reuters (MarketScreener)",
+      "url": "https://uk.marketscreener.com/news/nissan-to-invest-1-4-billion-in-three-us-plants-ce7850d8df81f320",
+      "publishedAt": "2026-12-11T18:44:00+09:00",
       "popularity": null,
       "related": [
+        {
+          "name": "닛산 공식 발표",
+          "url": "https://global.nissannews.com/en/releases/nissan-invests-one-point-four-billion-in-us-manufacturing-to-power-next-generation-suvs-trucks-and-hybrids?origin=channel-NNG243"
+        },
         {
           "name": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/"
+          "url": "https://www.reuters.com/business/autos-transportation/nissan-invest-14-billion-three-us-plants-2026-12-11/"
         }
       ]
     },
     {
-      "id": "20261211-12",
-      "category": "health",
-      "title": "피부 세포 지도 연구, 습진·건선 재발 원인에 단서",
-      "summary": "연구진이 건강한 피부와 질환이 있는 피부의 수많은 세포를 분석해 고해상도 분자 지도를 구축했다고 10일 가디언이 보도했다. 분석에서는 피부의 분비샘 주변에 특정 면역세포가 남아 있는 현상이 확인돼 치료를 멈춘 뒤 같은 부위에서 염증이 다시 나타나는 이유를 설명할 가능성이 제시됐다. 다만 새로운 치료법의 효능이 임상적으로 입증된 단계는 아니다.",
-      "why": "만성 피부질환의 재발을 줄이는 연구에 도움이 될 수 있지만, 실제 치료법 도입까지는 추가 검증이 필요하다.",
+      "id": "20261212-6",
+      "category": "tech",
+      "title": "영국 NHS 데이터 플랫폼 계약 비용 5억7천만파운드로 확대",
+      "summary": "영국 감사원 보고를 인용한 가디언은 NHS 잉글랜드의 팔란티어 데이터 플랫폼 비용 추정치가 5억7천만파운드로 늘어났다고 전했다. 2023년에는 5년간 1억6천300만파운드로 예상됐던 사업으로, 정부는 계약 연장을 승인한 상태다. 비용 확대와 플랫폼 도입 효과를 놓고 예산의 적정성을 검토해야 한다는 지적이 나온다.",
+      "why": "공공 AI 사업은 도입 비용뿐 아니라 운영기간의 총비용과 실제 성과를 독립적으로 검증해야 한다.",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/science/2026/dec/10/human-skin-map-eczema-psoriasis-treatment-glands-rogue-immune-cells",
-      "publishedAt": "2026-12-10T19:00:00+09:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+      "publishedAt": "2026-12-11T09:01:00+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261211-13",
-      "category": "science",
-      "title": "유엔 식량농업기구, 식품 오염물질 검출 증가 지적",
-      "summary": "유엔 식량농업기구의 보고서를 인용한 10일 보도는 식품에서 미세플라스틱과 분해되기 어려운 화학물질 등의 검출이 늘고 있다고 전했다. 토양과 물에 존재하는 오염물질이 농작물이나 수산물 등을 통해 식품 공급망으로 유입될 수 있다는 설명이다. 다만 식품에서 발견된 미세플라스틱의 농도가 사람의 건강에 미치는 위험은 아직 충분히 규명되지 않았다.",
-      "why": "식품 안전 관리를 생산 단계에서부터 강화하고 오염물질 검출과 실제 건강 위험을 구별하는 연구가 필요하다.",
+      "id": "20261212-7",
+      "category": "tech",
+      "title": "호주 연쇄 해킹, 백화점 데이비드존스도 피해 공개",
+      "summary": "호주 백화점 데이비드존스는 11일 고객 정보 시스템이 침해됐다고 공개했다. 앞서 피해가 알려진 대형 유통사들에 더해 연방 법무부도 정보 침해를 확인하면서 민간과 공공 부문으로 피해가 이어지고 있다. 호주 정부는 범죄조직의 AI 활용 가능성을 지적했지만 개별 공격의 원인과 유출 규모는 아직 모두 확인되지 않았다.",
+      "why": "고객 데이터 보호와 업무 복구 계획을 유통망 전반에서 점검해야 할 사안이다.",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
-      "publishedAt": "2026-12-10T17:00:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261211-14",
-      "category": "science",
-      "title": "영국, 폭염과 가뭄으로 기록적인 작황 부진",
-      "summary": "영국의 에너지·기후 분석기관 ECIU는 정부 자료를 분석한 결과 올해 영국의 수확량이 기록상 최저 수준이었다고 밝혔다. 가디언의 10일 보도에 따르면 여름철 폭염과 가뭄으로 농작물 피해가 발생했고 분석기관은 관련 손실 규모를 최대 3억2천200만 파운드로 추산했다. 이 금액은 분석에 따른 추정치로 확정된 전체 피해액과는 구별된다.",
-      "why": "기후변화가 곡물 생산과 식품 조달 비용의 장기 변동성을 높일 수 있어 농업 적응과 공급망 다변화가 중요하다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
-      "publishedAt": "2026-12-10T22:53:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261211-15",
-      "category": "health",
-      "title": "한국인 장기 건강 추적 조사 25주년, 맞춤 예방 연구 논의",
-      "summary": "질병관리청 국립보건연구원은 10일 한국인유전체역학조사사업의 25주년을 맞아 연구 성과와 향후 과제를 논의하는 심포지엄을 개최한다고 밝혔다. 2001년부터 시작된 사업에는 약 24만5천명이 참여했고 올해 10월 말 기준 관련 논문이 2천100여 편 발표됐다. 앞으로 의료이용 자료와 연계해 질병 발생 및 장기 예후를 연구하는 방안도 검토된다.",
-      "why": "한국인의 생활습관과 유전적 특성을 반영한 만성질환 예방 연구 기반을 확대할 수 있다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/amp/view/AKR20261210049000530",
-      "publishedAt": "2026-12-10T09:30:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261211-16",
-      "category": "culture",
-      "title": "우즈베키스탄 신다로프, 세계 체스 챔피언 등극",
-      "summary": "우즈베키스탄의 자보키르 신다로프가 10일 세계 체스 선수권에서 인도의 구케시 도마라주를 꺾고 새 챔피언이 됐다. 13번째 경기에서 무승부를 거두면서 합계 7.5 대 5.5점으로 남은 한 경기와 관계없이 우승이 확정됐다. 21세 신다로프는 가디언 보도 기준으로 역대 두 번째로 젊은 통합 세계 챔피언이라는 기록도 세웠다.",
-      "why": "젊은 선수들의 정상 진입과 중앙아시아 체스의 성장이 국제 체스계의 경쟁 구도를 바꾸고 있다.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw",
-      "publishedAt": "2026-12-11T04:32:00+09:00",
-      "popularity": null,
-      "related": []
-    },
-    {
-      "id": "20261211-17",
-      "category": "korea",
-      "title": "경제단체 23곳, 서비스산업 기본법 제정 촉구",
-      "summary": "국내 경제단체 23곳은 10일 서비스산업발전기본법을 신속히 제정해 달라고 요청했다. 이들은 서비스산업이 국내 고용과 부가가치에서 큰 비중을 차지한다는 점을 들어 법적 기반의 필요성을 강조했으며 정부도 국회 논의를 지원하겠다는 입장이다. 2011년 첫 발의 이후 의료 영리화 우려 등 쟁점이 이어져 아직 입법이 완료되지 않았다.",
-      "why": "서비스산업의 생산성 향상과 공공서비스의 접근성 보장 사이에서 구체적인 제도 설계와 사회적 합의가 필요하다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210106900002",
-      "publishedAt": "2026-12-10T13:11:00+09:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "publishedAt": "2026-12-11T22:08:00+09:00",
       "popularity": null,
       "related": [
         {
-          "name": "경제계 입장",
-          "url": "https://www.yna.co.kr/view/AKR20261210079600003"
+          "name": "피해 현황 정리",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis"
         }
       ]
     },
     {
-      "id": "20261211-18",
+      "id": "20261212-8",
+      "category": "industry",
+      "title": "인천공항 국제선 여객 역대 최대…세계 2위 전망",
+      "summary": "인천국제공항공사는 11일 올해 국제선 이용객이 전날까지 7,371만명으로 집계돼 지난해 연간 기록을 넘어섰다고 밝혔다. 공사는 연말까지 약 7,800만명이 이용해 세계 국제선 여객 순위 2위에 오를 것으로 예상했다. 항공화물 처리량도 312만t으로 전망했으며, 2028년 시작할 제1터미널 개선 공사에 대비하고 있다.",
+      "why": "공항 여객과 화물 수요 증가에 맞춰 터미널 처리능력과 지상조업, 연계물류의 대응 역량이 중요해진다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261210167200065",
+      "publishedAt": "2026-12-11T07:17:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261212-9",
+      "category": "health",
+      "title": "독감 의심환자 7주 연속 증가, 표본 입원 1,738명",
+      "summary": "질병관리청은 11일 올해 49주차인 11월 29일~12월 5일 독감 의심환자가 외래환자 1,000명당 54.1명으로 늘었다고 밝혔다. 병원급 표본감시기관 223곳의 입원환자는 1,738명으로 2020년 1월 이후 가장 많았으며 65세 이상 비중은 68.4%였다. 질병청은 고위험군에 예방접종을 당부했다.",
+      "why": "입원 부담이 커지는 시기인 만큼 고령층과 어린이의 예방 및 의료기관 대응이 중요하다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211083400530?section=society%2Fall",
+      "publishedAt": "2026-12-11T11:51:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261212-10",
       "category": "society",
-      "title": "서울교육청, 학생별 스포츠 활동 확대 논의",
-      "summary": "서울시교육청은 11일 학교체육 포럼을 열어 초등학생의 신체활동 확대와 중·고등학생의 개인별 스포츠 참여를 논의한다고 10일 밝혔다. 정근식 교육감도 참석해 학교 현장에서 체육 활동을 활성화하는 방안에 관한 토론을 진행할 예정이다. 이번 발표는 포럼 개최와 정책 논의에 관한 것으로 모든 학교에 해당 사업이 도입됐다는 뜻은 아니다.",
-      "why": "학생의 신체활동 기회 확대는 건강뿐 아니라 학교생활과 사회성 발달에도 관련된다. 실제 접근성과 실행 여건을 살펴야 한다.",
+      "title": "2025년 일자리 24만개 증가…20대는 3년째 감소",
+      "summary": "국가데이터처가 11일 공개한 2025년 일자리행정통계에서 전체 일자리는 2,695만개로 전년보다 0.9% 늘었다. 건설업에서 11만개가 줄고 20대 일자리도 13만개 감소한 반면, 보건·사회복지 분야의 일자리는 증가했다. 이 통계는 취업자 수와 달리 한 사람이 복수 일자리를 가진 경우 각각 계산한다.",
+      "why": "산업 및 연령대별 고용 격차를 고려한 전직 지원과 청년 경력 진입 대책이 필요하다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261209156000530",
-      "publishedAt": "2026-12-10T06:00:00+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261211073200002?section=economy%2Feconomic-policy",
+      "publishedAt": "2026-12-11T12:00:00+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261211-good-01",
-      "category": "goodnews",
-      "title": "전북 청소년의 스포츠용품, 짐바브웨 친구들에게 전달",
-      "summary": "전북특별자치도는 전북체육중·고등학교 학생들과 모은 스포츠용품 400여 점을 짐바브웨 청소년들에게 전달했다고 10일 밝혔다. 학생들이 사용하던 축구화와 운동복, 태권도복 등을 모아 보냈으며 케냐와 나미비아에도 200여 점을 기증했다. 지난해 짐바브웨 관계자들의 학교 방문 때 한 약속이 실제 물품 전달로 이어진 사례다.",
-      "why": "학생들이 아껴 쓰던 물건이 다른 나라 청소년의 체육 활동 기회로 이어졌다. 스포츠를 매개로 한 국제 교류의 의미도 있다.",
+      "id": "20261212-11",
+      "category": "korea",
+      "title": "중기부, 규제 43건 개선으로 연 680억원 절감 추산",
+      "summary": "중소벤처기업부는 11일 올해 1~11월 각 부처의 신설·강화 예정 규제 918건을 검토한 결과 개선 의견 59건을 제출했다고 밝혔다. 이 가운데 43건이 반영됐고 14건은 심사가 진행 중이다. 중소벤처기업연구원은 반영된 조치에 따른 중소기업과 소상공인의 연간 규제비용 절감 효과를 약 680억원으로 추산했다.",
+      "why": "기업의 행정 부담을 줄이는 정책은 시행 현장에서 실제 비용이 얼마나 줄었는지 확인하는 것이 중요하다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210080600055",
-      "publishedAt": "2026-12-10T10:31:00+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261211055600030",
+      "publishedAt": "2026-12-11T12:00:00+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261211-good-02",
-      "category": "goodnews",
-      "title": "주택금융공사, 부산 아동 스포츠 체험에 3천만원 기부",
-      "summary": "한국주택금융공사는 9일 부산 사직실내체육관에서 지역 아동들의 스포츠 문화 체험을 지원하기 위해 3천만원을 전달했다고 10일 밝혔다. 기부금은 부산지역 아동들의 여자프로농구 경기 단체 관람과 초록우산이 추천한 농구 인재 아동의 장학금 등에 쓰일 예정이다. 지역 스포츠 구단과 복지기관이 함께 참여한 지원 사업이다.",
-      "why": "경제적 여건과 관계없이 아이들이 스포츠를 즐기고 재능을 키울 기회를 넓히는 데 의미가 있다.",
+      "id": "20261212-12",
+      "category": "science",
+      "title": "한국 12월 강수량, 열흘 만에 역대 월간 기록 경신",
+      "summary": "기상 관측 결과 12월 1~10일 전국 누적 강수량이 104.7㎜에 이르러 1973년 이후 12월 최고 기록이었던 2023년의 102.9㎜를 이미 넘어섰다. 11일 겨울비가 잦아들었지만 찬 공기가 유입되면서 주말 아침 기온이 떨어질 것으로 예보됐다. 추가 강수와 도로 결빙 가능성도 제기돼 기상 변화에 주의가 필요하다.",
+      "why": "겨울철 강수 패턴 변화에 맞춰 도로 안전, 농업 및 시설관리의 계절별 대응 계획을 점검할 필요가 있다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/amp/view/AKR20261210056500002",
-      "publishedAt": "2026-12-10T09:37:00+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261211029100530",
+      "publishedAt": "2026-12-11T08:49:00+09:00",
       "popularity": null,
       "related": []
     },
     {
-      "id": "20261211-good-03",
-      "category": "goodnews",
-      "title": "동서·동서식품, 겨울철 취약계층 지원 성금 기탁",
-      "summary": "동서와 동서식품은 사회복지공동모금회 등 공익단체 7곳에 연말 이웃돕기 성금 8억4천300만원을 전달했다고 10일 밝혔다. 동서가 1억원, 동서식품이 7억4천300만원을 각각 기부했으며 성금은 취약계층의 생활비와 방한용품, 보건·의료 지원 등에 쓰일 예정이다. 기탁은 이뤄졌지만 구체적인 수혜 실적은 향후 집행을 통해 확인된다.",
-      "why": "여러 복지기관을 통해 겨울철 생활과 의료에 필요한 자원을 지원할 수 있다는 점에 의미가 있다.",
+      "id": "20261212-13",
+      "category": "world",
+      "title": "영국 총리, 10년 경제·생활 개선 계획 강조",
+      "summary": "앤디 버넘 영국 총리는 11일 공개된 가디언 인터뷰에서 생활 여건 개선을 위한 장기 계획이 차기 총선 전에 시민들이 체감할 변화를 가져올 것이라고 밝혔다. 경제적 어려움을 겪는 가계에 실질적인 혜택이 돌아가도록 정책을 추진하겠다는 입장이다. 이는 총리의 정책 목표를 제시한 것으로 구체적인 성과가 이미 실현됐다는 의미는 아니다.",
+      "why": "영국 정부의 장기 정책은 가계의 체감 개선과 재정 집행 사이에서 평가받게 된다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
+      "publishedAt": "2026-12-12T03:34:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261212-14",
+      "category": "science",
+      "title": "인도양 열대저기압, 적도 가까운 곳에서 이례적 발달",
+      "summary": "가디언은 11일 인도양의 열대저기압 베르트랑이 적도에서 남쪽으로 약 500㎞ 떨어진 부근에서 강한 열대저기압으로 발달했다고 보도했다. 적도에 가까울수록 지구 자전에 따른 회전 효과가 약해 이러한 발달은 드문 현상으로 알려져 있다. 같은 기간 동아시아 일부 지역에서는 이례적인 12월 고온도 관측됐다.",
+      "why": "이례적인 기상 현상은 관측과 예측의 중요성을 보여준다. 개별 사건의 원인은 별도의 과학적 분석이 필요하다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+      "publishedAt": "2026-12-11T18:37:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261212-15",
+      "category": "health",
+      "title": "질병청, 인도 방문객에 니파바이러스 예방 당부",
+      "summary": "질병관리청은 11일 인도에서 니파바이러스 감염 사례가 보고됨에 따라 현지 여행객의 예방수칙 준수를 당부했다. 현지에서 확인된 감염자 6명 중 5명이 사망한 것으로 전해졌으며 오염된 야자수액을 섭취하는 행위가 감염 위험으로 지목됐다. 방역당국은 국내 유입 사례가 없고 국내 위험도도 높지 않다고 평가했다.",
+      "why": "현지 감염 상황과 국내 위험을 구분하고 여행 중 음식 위생 및 보건당국 안내를 따르는 것이 중요하다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210038400030",
-      "publishedAt": "2026-12-10T09:01:00+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261211064600530?section=society%2Fall",
+      "publishedAt": "2026-12-11T10:43:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261212-16",
+      "category": "culture",
+      "title": "영국 언론상, 탐사보도 기자 애나 아이작 선정",
+      "summary": "가디언의 금융 탐사보도 편집자인 애나 아이작이 영국 언론상 시상식에서 올해의 기자로 선정됐다고 11일 가디언이 밝혔다. 심사에서는 영국 정당 리폼 UK의 재정 관련 취재 활동이 평가됐으며 가디언은 이번 시상식에서 공동 최다 수상 매체가 됐다. 이번 수상은 해당 언론사의 발표를 통해 확인된 결과다.",
+      "why": "공공의 이해관계가 걸린 자금 흐름을 추적하는 탐사보도의 역할을 보여주는 사례다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/media/2026/dec/11/guardian-anna-isaac-named-british-journalist-of-the-year",
+      "publishedAt": "2026-12-11T20:13:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261212-17",
+      "category": "society",
+      "title": "영국 대학 19곳, 화석연료 기업 채용 연계 제한",
+      "summary": "학생단체 피플앤플래닛이 조사한 영국 대학 147곳 중 19곳이 화석연료 기업의 채용 행사 참여나 채용공고 게시를 제한한 것으로 가디언이 11일 전했다. 조사에서는 93곳이 주요 석유 관련 투자에서 철수하겠다는 방침을 밝힌 것으로 집계됐다. 대학별 조치는 서로 다르며 학생들의 취업 선택 자체를 금지하는 제도는 아니다.",
+      "why": "대학의 기업 협력과 지속가능성 기준이 어떻게 조화를 이룰지 논의할 계기가 된다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
+      "publishedAt": "2026-12-11T14:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261212-18",
+      "category": "economy",
+      "title": "OECD 가입 30년, 한국 혁신 역량과 생산성 격차 과제",
+      "summary": "연합뉴스는 11일 한국의 경제협력개발기구 가입 30주년을 앞두고 경제 구조의 변화를 분석했다. 경제·혁신 역량은 회원국 가운데 7위 수준으로 높아졌지만 총요소생산성은 30위로 조사됐으며, 반도체 산업 호조가 성장 전망을 개선하는 가운데 인구 감소는 부담으로 남아 있다고 보도했다. 부문별 생산성 격차를 줄이는 것이 과제로 제시됐다.",
+      "why": "수출 경쟁력을 다른 산업과 기업 규모로 확산시키는 것이 장기 성장의 핵심 과제다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261210196900002",
+      "publishedAt": "2026-12-11T06:13:00+09:00",
       "popularity": null,
       "related": [
         {
-          "name": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261210000095"
+          "name": "30년 경제 변화",
+          "url": "https://www.yna.co.kr/view/AKR20261210176300003?section=economy%2Fall"
         }
       ]
+    },
+    {
+      "id": "20261212-good-01",
+      "category": "goodnews",
+      "title": "여주대 신입생 1,080명에게 장학금 지원",
+      "summary": "SM그룹은 11일 우오현 회장이 삼라희망재단을 통해 여주대학교의 2026학년도 신입생 전원에게 장학금을 지급했다고 밝혔다. 학생 1,080명에게 각각 100만원씩 지원해 총액은 약 11억원에 달한다. 이번 지원은 이미 지급한 장학금에 관한 발표로, 대학 진학 초기 학생들의 경제적 부담을 덜어주는 데 목적이 있다.",
+      "why": "학생들이 학비와 생활비 부담을 줄이고 학업에 집중할 수 있도록 돕는 실질적인 교육 지원이다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211036600003",
+      "publishedAt": "2026-12-11T09:07:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261212-good-02",
+      "category": "goodnews",
+      "title": "김수현, DMZ 부상 장병에게 3억원 후원",
+      "summary": "배우 김수현의 소속사는 11일 그가 사랑의열매 사회복지공동모금회를 통해 지뢰 사고로 부상한 장병들에게 총 3억원을 기부했다고 밝혔다. 지난 9월 사고로 크게 다친 수색대대장에게 2억5천만원, 다른 부상 장병 두 명에게 각각 2천500만원이 전달됐다. 김수현은 육군 수색대 출신으로 개인적으로 지원에 나선 것으로 전해졌다.",
+      "why": "부상 이후 치료와 일상 복귀를 준비하는 장병들을 위한 연대와 지원이라는 점에서 의미가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211108100005",
+      "publishedAt": "2026-12-11T14:46:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261212-good-03",
+      "category": "goodnews",
+      "title": "사랑의열매 연말 모금, 목표의 40.3% 도달",
+      "summary": "사회복지공동모금회는 11일 김상환 헌법재판소장이 전날 연말 이웃돕기 캠페인에 참여해 성금을 전달했다고 밝혔다. 12월 1일 시작된 희망2027나눔캠페인의 전국 모금 목표는 4,650억원이며 11일 기준 사랑의온도탑은 40.3도를 기록했다. 한 사람의 참여와 함께 전국적으로 진행 중인 모금의 중간 성과가 공개됐다.",
+      "why": "지역사회 복지 지원에 필요한 재원을 여러 시민과 기관이 함께 마련하고 있다는 점이 따뜻한 소식이다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211040500371",
+      "publishedAt": "2026-12-11T09:17:00+09:00",
+      "popularity": null,
+      "related": []
     }
   ]
 }
