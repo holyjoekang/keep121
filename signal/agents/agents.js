@@ -1,0 +1,35 @@
+/* KeepSignal AI 글로벌 영업팀 — agents.json(정의) + daily.json(매일 06:10 KST 실행 결과) 렌더링 */
+(function(){
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KIND={'open-call':'공식 모집','announced-project':'사업 발표 · 수요 가설','ongoing-program':'상시 등록·제휴'};
+const CONTACT={'official-channel':'공식 접점 확인','official-source-only':'발표 원문만 확인','unverified':'미확인'};
+const fmt=iso=>{try{return new Date(iso).toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit'})}catch(e){return iso}};
+const link=x=>x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.company)} · ${esc(x.title)}</a>`:`${esc(x.company)} · ${esc(x.title)}`;
+const dd=n=>`<span class="ag-dd${n<=7?' hot':''}">${n<=0?'D-day':'D-'+n}</span>`;
+let profile='export';
+function body(id,d,meta){const a=d.agents;
+ if(id==='diagnosis'){const x=a.diagnosis.find(p=>p.profile===profile)||a.diagnosis[0];return tabs(a.diagnosis)+`<div class="ag-kv"><div><b>${x.priority}</b><span>우선 검토(60점↑)</span></div><div><b>${x.topScore}</b><span>최고 점수</span></div><div><b>${x.regions.length}</b><span>유망 지역</span></div></div><p class="small">${esc(x.name)} 기준 유망 지역: <strong>${x.regions.map(esc).join(' · ')||'해당 없음'}</strong></p>`;}
+ if(id==='signal'){const s=a.signal;return `<div class="ag-kv"><div><b>${s.active}</b><span>활성 기회</span></div><div><b>${s.changes.new??0}</b><span>최신 회차 신규</span></div><div><b>${s.stale}</b><span>7일 경과 재확인</span></div></div><p class="small">최신 회차 ${esc(s.runId)} · ${Object.entries(s.regions).map(([k,v])=>esc(k)+' '+v).join(' · ')}</p><ul class="ag-list">${s.newest.slice(0,3).map(x=>`<li>${link(x)}<span class="meta">${esc(x.region)} · ${esc(KIND[x.kind]||x.kind)}</span></li>`).join('')}</ul>`;}
+ if(id==='matching'){const x=a.matching.find(p=>p.profile===profile)||a.matching[0];return tabs(a.matching)+`<ul class="ag-list">${x.top.map(t=>`<li><b>${t.rank}위 · ${t.score}점</b>${t.change==='up'?'<span class="ag-ch">▲ 상승</span>':t.change==='down'?'<span class="ag-ch down">▼ 하락</span>':t.change==='new'?'<span class="ag-ch">신규</span>':''}<br>${link(t)}${t.firstQuestion?`<span class="q">첫 질문: ${esc(t.firstQuestion)}</span>`:''}</li>`).join('')}</ul>`;}
+ if(id==='gtm'){const g=a.gtm;return `<ul class="ag-list">${g.regions.map(r=>`<li><b>${esc(r.region)}</b> 활성 ${r.active}건 · 공식 모집 ${r.openCalls}건</li>`).join('')}</ul><p class="small">국가별 GTM 모듈: ${g.modules.map(m=>m.link?`<a href="../${esc(m.link)}">${esc(m.name)}</a>`:esc(m.name)+(m.status==='next'?'(다음)':'(예정)')).join(' · ')}</p>`;}
+ if(id==='buyer'){const b=a.buyer;return `<div class="ag-kv">${Object.entries(b.contact).map(([k,v])=>`<div><b>${v}</b><span>${esc(CONTACT[k]||k)}</span></div>`).join('')}<div><b>${b.needCheck.length}</b><span>상위 후보 접점 확인 필요</span></div></div><ul class="ag-list">${b.needCheck.slice(0,4).map(x=>`<li>${link(x)}<span class="meta">최고 ${x.score}점 · ${esc(CONTACT[x.contact]||x.contact)}</span></li>`).join('')}</ul>`;}
+ if(id==='sales'){const s=a.sales;return `<div class="ag-kv"><div><b>${s.dueCount}</b><span>21일 내 마감</span></div><div><b>${s.within7}</b><span>7일 내 마감</span></div><div><b>0</b><span>자동 외부 연락</span></div></div><ul class="ag-list">${s.due.slice(0,5).map(x=>`<li>${dd(x.dday)}${link(x)}${x.nextAction?`<span class="q">다음 행동: ${esc(x.nextAction)}</span>`:''}</li>`).join('')}</ul>`;}
+ if(id==='voucher'){const v=a.voucher;return `<p class="small"><span class="ag-state${v.status==='ok'?'':' warn'}">${v.status==='ok'?'포털 확인 완료':'직접 확인 필요'}</span> ${esc(v.message)}</p>${v.new.length?`<p><b>신규 공지 ${v.new.length}건</b></p>`:''}<ul class="ag-list">${(v.new.length?v.new:v.items).slice(0,4).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><span class="meta">${esc(x.date||'')}</span></li>`).join('')}${v.sources.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)} ↗</a></li>`).join('')}</ul><p class="small">증빙 체크리스트: ${v.evidence.map(esc).join(' · ')}<br>${esc(v.registration)}</p>`;}
+ return '';}
+function tabs(list){return `<div class="ag-tabs" role="group" aria-label="고객 유형">${list.map(p=>`<button type="button" data-p="${p.profile}" aria-pressed="${p.profile===profile}">${esc(p.name)}</button>`).join('')}</div>`;}
+function render(meta,d,hist){
+ $('agTitle').innerHTML=esc(meta.title);$('agLead').textContent=meta.lead;
+ $('agPipe').innerHTML=meta.pipeline.map(s=>`<span>${esc(s)}</span>`).join('');
+ $('agToday').innerHTML=d?`<h3>오늘의 AI 영업팀 브리핑</h3><p class="small">${fmt(d.generatedAt)} 실행 · ${esc(d.schedule)} · 기회 피드 ${esc(d.feedRunId)}</p><ul>${d.headline.map(h=>`<li>${esc(h)}</li>`).join('')}</ul>`:'<h3>오늘의 브리핑 준비 중</h3>';
+ $('agPrinciples').innerHTML=meta.principles.map(p=>`<li>${esc(p)}</li>`).join('');
+ $('agAgents').innerHTML=meta.agents.map(a=>{const st=d?.status?.[a.id]||'ok';return `<article class="ag-card${st==='warn'?' warn':''}" id="agent-${a.id}"><header><div><span class="en">${a.no}. ${esc(a.en)}</span><h3>${esc(a.name)}</h3></div><span class="ag-state${st==='warn'?' warn':''}">${st==='warn'?'확인 필요':'오늘 실행 완료'}</span></header><p class="role">${esc(a.role)}</p><div data-body="${a.id}">${d?body(a.id,d,meta):''}</div><p class="out"><b>매일:</b> ${esc(a.daily)}<br><b>상품 산출물:</b> ${esc(a.output)} · ${esc(a.product)}</p></article>`}).join('');
+ $('agProducts').innerHTML=meta.products.map(p=>`<article><span class="kicker">${esc(p.period)}</span><h3>${esc(p.name)}</h3><p class="price">${esc(p.price)}</p><p class="small">${esc(p.for)}</p><ul>${p.includes.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><span class="chip warn">${esc(p.voucher)}</span></article>`).join('');
+ $('agNote').textContent=meta.note;
+ $('agHistory').innerHTML=(hist?.days||[]).slice(0,14).map(x=>`<span>${esc(x)} 실행</span>`).join('')||'<span>첫 실행 기록 준비 중</span>';
+ document.addEventListener('click',e=>{const b=e.target.closest('.ag-tabs button');if(!b)return;const card=b.closest('.ag-card').id;profile=b.dataset.p;['diagnosis','matching'].forEach(id=>{const el=document.querySelector(`[data-body="${id}"]`);if(el)el.innerHTML=body(id,d,meta);});const again=document.querySelector(`#${card} .ag-tabs button[data-p="${profile}"]`);if(again)again.focus();});
+}
+const nav=$('site-nav'),tg=document.querySelector('.menu-toggle');
+if(tg){const close=f=>{nav.classList.remove('open');tg.setAttribute('aria-expanded','false');if(f)tg.focus();};tg.onclick=()=>{const o=tg.getAttribute('aria-expanded')!=='true';tg.setAttribute('aria-expanded',String(o));nav.classList.toggle('open',o);};nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>close()));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open'))close(true);});}
+const get=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+Promise.all([get('agents.json'),get('daily.json'),get('history/index.json')]).then(([m,d,h])=>{if(!m){$('agLoading').textContent='Agent 정보를 불러오지 못했습니다.';return;}$('agLoading').hidden=true;render(m,d,h);});
+})();
