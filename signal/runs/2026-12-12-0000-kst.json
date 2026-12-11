@@ -11,7 +11,21 @@
   },
   "count": 126,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "status": "verified",
+    "verifiedAt": "2026-12-12T08:08:34.144+09:00",
+    "commit": "e6f0f8b5eee7ad1e29f90108ae8e13df240371a1",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/114",
+    "workflow": "https://github.com/holyjoekang/keep121/actions/runs/48895073723",
+    "url": "https://keep121.co.kr/signal/",
+    "feedRunId": "2026-12-12-0000-kst",
+    "count": 126,
+    "desktop": true,
+    "mobile": true,
+    "brief": true,
+    "newSearch": true,
+    "errors": []
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
@@ -7980,7 +7994,9 @@
       "china": 13,
       "asia": 35
     },
-    "notes": "공식 원문과 접수 자격·기한을 재확인하고 신규·상위 항목을 독립 반대검토했다. 접근 실패 및 미채택 후보는 지역별 감사 기록에 남겼으며 실패 자료의 확인일은 갱신하지 않았다."
+    "notes": "공식 원문과 접수 자격·기한을 재확인하고 신규·상위 항목을 독립 반대검토했다. 접근 실패 및 미채택 후보는 지역별 감사 기록에 남겼으며 실패 자료의 확인일은 갱신하지 않았다.",
+    "unresolvedCandidateHolds": 2,
+    "contactScoreCorrections": 5
   },
   "checks": {
     "data": "passed",
@@ -7994,6 +8010,10 @@
       ],
       "result": "passed"
     },
-    "ci": "pending"
+    "ci": {
+      "data": "passed",
+      "familyUI": "passed",
+      "head": "83e5c1c776fd37290fe9634789108db5e111703b"
+    }
   }
 }
