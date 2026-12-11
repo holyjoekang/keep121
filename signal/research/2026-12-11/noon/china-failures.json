@@ -1,0 +1,13 @@
+[
+  {
+    "candidate": "Shudao 칭바이장 물류단지",
+    "urls": [
+      "https://wap.sasac.gov.cn/n2588025/n2588129/c36321813/content.html",
+      "https://www.sasac.gov.cn/n2588025/n2588129/c36321813/content.html"
+    ],
+    "attemptedAt": "2026-12-11T14:48:54+09:00",
+    "attempts": 2,
+    "status": "candidate-excluded",
+    "reason": "두 공식 상세 경로 open Internal Error. 검색 본문으로 검증을 대체하지 않고 제외했다."
+  }
+]

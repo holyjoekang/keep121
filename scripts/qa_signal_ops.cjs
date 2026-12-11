@@ -19,7 +19,7 @@ const out=path.resolve(process.env.QA_OUTPUT||'qa-signal');fs.mkdirSync(out,{rec
   assert.equal(await page.locator('#cards .card:visible').count(),0,'main keeps full radar in its dedicated view');
   assert.equal(await page.locator('#simResults .sim-item:visible').count(),5,'main shows customer top five');
   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);assert(!overflow,width+' horizontal overflow');
-  const toggle=page.locator('header button[aria-controls]').first();
+  const toggle=page.locator('header button:is(.menu-toggle,.menu,.menu-button)[aria-controls],header button[aria-controls="menuPanel"]').first();
   if(await toggle.isVisible()){
    assert.equal(await toggle.getAttribute('aria-expanded'),'false');await toggle.click();
    assert.equal(await toggle.getAttribute('aria-expanded'),'true');
