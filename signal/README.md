@@ -73,3 +73,9 @@
 - `/signal/ax/proposal.html`: 초기 제안 10장 슬라이드 (공용 엔진 `assets/js/wyd-slides.js`, 데이터 `signal/ax/decks/proposal.json`).
 - 홈: 메뉴 'AX 전환교육'(8개 유지 위해 '이용 가이드'는 히어로 버튼으로만 연결) + AI 영업팀 다음 소개 블록(`<!-- AX_HOME -->`).
 - 원본: `scripts/signal_ax/lessons.json`, `program.json` → `python3 scripts/signal_ax/build.py` (재실행 안전).
+
+## V1.0 상용화 재설계 (2026-12-11)
+- 구매자(중소기업 대표·수출 책임자) 관점으로 홈 재구성: 히어로 → 01 왜 KeepSignal(구매자 질문 5개·글로벌 유료 서비스 비교) → 02 서비스(구독·AI 영업팀·전문가 BD + 부가) → 03 무료 진단 → 04 사례 → GTM·AI 영업팀·AX → 05 요금제(월/연, 파일럿·전문가 서비스, 시간가치 계산) → 06 수출바우처 자부담 예시 → 07 도입·운영원칙·FAQ → 08 도입 신청 폼(메일 초안).
+- 메뉴 8개: 왜 KeepSignal · 서비스 · 무료 진단 · 분석 사례 · 요금제 · 수출바우처 · 전체 기회 · 도입 신청. AI 영업팀·AX·GTM·나의 영업관리는 서비스 카드와 바닥글에서 연결.
+- 요금(출시 제안가, VAT 별도): Free / Starter 월 9.9만 / Pro 월 29.9만 / Team 월 59.9만 (연 결제 2개월 할인), 4주 파일럿 19.9만(구독 전환 시 차감), 국가 GTM 국가당 150만, 전문가 BD 월 150만~, Start 300만~/Growth 1,000만~.
+- 콘텐츠: `signal/commercial.json` → `assets/signal-commercial.js`/`.css`. 구조: `python3 scripts/signal_commercial/build.py` (재실행 안전; agents·AX 빌드 뒤에 다시 실행하면 순서 복원).
