@@ -68,7 +68,7 @@
   },
   {
    "name": "글로벌 B2B 영업",
-   "count": 8,
+   "count": 9,
    "code": "B2B",
    "color": "#23306b",
    "summary": "기술력 있는 제품을 해외 기업·기관 구매자에게 직접 영업해 공급 계약을 만든 유형입니다.",
@@ -200,7 +200,7 @@
   },
   {
    "name": "제품 현지화",
-   "count": 8,
+   "count": 9,
    "code": "LOCAL",
    "color": "#c25a1c",
    "summary": "현지 기후·문화·규격·소비 습관에 맞게 제품을 바꿔 시장을 연 유형입니다.",
@@ -244,7 +244,7 @@
   },
   {
    "name": "기술·인증 기반",
-   "count": 8,
+   "count": 9,
    "code": "CERT",
    "color": "#0f7c9c",
    "summary": "기술 차별성과 해외 인증(FDA·CE·KC 등)을 무기로 규제 시장에 진입한 유형입니다.",
@@ -288,7 +288,7 @@
   },
   {
    "name": "전시회·상담회",
-   "count": 8,
+   "count": 9,
    "code": "FAIR",
    "color": "#d1871b",
    "summary": "해외 전시회·수출상담회에서 바이어를 만나 현장 계약·MOU로 연결한 유형입니다.",
@@ -376,7 +376,7 @@
   },
   {
    "name": "정부지원 활용",
-   "count": 8,
+   "count": 9,
    "code": "GOV",
    "color": "#2c8a3e",
    "summary": "KOTRA·중진공·지자체 수출지원사업을 활용해 비용을 줄이고 기회를 만든 유형입니다.",
@@ -1667,7 +1667,7 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 KOTRA 원문 재확인(20만 달러 계약, 매출 미확인); 기업 홈페이지 접속 재확인 필요",
+   "reviewStatus": "2026-12-12 KOTRA 2026-01-20 원문 재확인: 2025년 베트남 바이어와 20만 달러 계약, 매출 미확인. 기존 기업 홈페이지 확인 상태는 이번 회차 재검증하지 않음.",
    "steps": [
     "2023년 경제사절단으로 바이어와 재연결",
     "2025년 APEC 행사와 국내 공장 방문으로 품질 신뢰를 확보"
@@ -2740,7 +2740,7 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 KOTRA 원문 재확인: 베트남 실제 수출, 금액 미공개; 자체 홈페이지 미확인",
+   "reviewStatus": "2026-12-12 KOTRA 2025-01-31 원문 재확인: 베트남 실제 수출 성과, 금액 및 자체 홈페이지 미확인; 폴란드 성과 별도 미확인.",
    "steps": [
     "KOTRA 지원으로 경제사절단 참가",
     "기존 거래처 신뢰 강화",
@@ -8295,6 +8295,476 @@
     "도금·유해물질 규격·MOQ·가격·납기 승인",
     "판매 조건·가격 정책 결정",
     "대금 회수 방식 승인"
+   ]
+  },
+  {
+   "company": "프라임",
+   "industry": "기계·장비",
+   "country": "싱가포르·베트남",
+   "type": "정부지원 활용",
+   "product": "업소용 식기세척기·종합 주방 설비",
+   "profile": "인천 소재 업소용 주방기기 제조·설치·유지보수 기업; KOTRA 사례에서 중소기업으로 소개",
+   "goal": "기존 수출국 확대 및 신규 바이어 확보",
+   "process": "개별 전시에서 성과 부족 경험; 2023년 베트남 경제사절단 및 KOTRA 사후 지원 활용; 2025년 하노이 엑스포 기존 바이어 재접촉 및 싱가포르 전시 신규 바이어 미팅",
+   "fact": "2026-01-19 KOTRA 사례: 싱가포르 A사와 30만 달러 단일 계약 체결 및 수출 진행, 후속 계약·수출 실적 10여 건 이상. 베트남 수출은 2025년 하반기 증가세로 전환. 실현 매출·수금액 별도 미공개.",
+   "website": "https://praimkitchen.co.kr/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=390",
+   "date": "2026-01-19",
+   "agent": "현지 호텔·급식·주방설비 시공사 수요와 설치 서비스 역량 비교",
+   "human": "설비 규격·설치 인력·부품 공급 및 보증·거래 조건 승인",
+   "output": "동남아 주방설비 파트너 후보 및 설치·A/S 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "계약 및 수출 진행",
+   "successFactors": "전시회 사전 매칭, 장기 후속 영업 및 설치·사후관리 결합(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사; 온라인 2020-09-02, 권호 2022). 해당 기업의 성과 직접 근거가 아님."
+   },
+   "sourceLinks": [],
+   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 법정 기업 규모 증빙 별도 미확인.",
+   "steps": [
+    "개별 전시에서 성과 부족 경험",
+    "2023년 베트남 경제사절단 및 KOTRA 사후 지원 활용",
+    "2025년 하노이 엑스포 기존 바이어 재접촉 및 싱가포르 전시 신규 바이어 미팅"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "업소용 식기세척기·종합 주방 설비 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "싱가포르·베트남 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "현지 호텔·급식·주방설비 시공사 수요와 설치 서비스 역량 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "지원사업으로 실행할 국가·활동(조사·출장·홍보) 우선순위 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "경제사절단·상담회 연계 바이어와 기존 거래처 동향 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "지원사업 신청서·실행 계획 초안, 상담 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출바우처·지자체 공고 매일 확인, 수행 기록·산출물·증빙 패키지 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "설비 규격·설치 인력·부품 공급 및 보증·거래 조건 승인",
+    "신청 사업 선택·자부담 승인",
+    "출장·상담 참여와 계약 판단"
+   ]
+  },
+  {
+   "company": "힐세리온",
+   "industry": "바이오·의료",
+   "country": "미국·푸에르토리코",
+   "type": "글로벌 B2B 영업",
+   "product": "무선 휴대용 초음파 진단기기",
+   "profile": "서울 소재 모바일 초음파 전문기업; 2014년 SONON 300C 출시(공식 홈페이지)",
+   "goal": "북미 의료기기 공급망 확대",
+   "process": "휴대용 초음파 제품 개발; 2025년 3월 메디컬코리아 수출상담회 참여; 미국 A2A Integrated Logistics와 공급계약 체결",
+   "fact": "보건산업진흥원 2025-03-26 발표: 북미·푸에르토리코 대상 2년간 150만 달러 공급계약. 실제 납품·매출·수금 미확인.",
+   "website": "https://www.healcerion.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.khidi.or.kr/board/view?linkId=48926825&menuId=MENU00100",
+   "date": "2025-03-26",
+   "agent": "북미 의료기기 유통사·병원 구매 수요·초음파 규격 비교",
+   "human": "현지 허가·임상자료·보증·유통권·가격·계약 승인",
+   "output": "북미 유통사 평가표 및 기술 제안서",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "공급계약(실현 매출 미확인)",
+   "successFactors": "휴대형 제품 차별화와 현지 공급 파트너 연계(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사; 온라인 2020-09-02, 권호 2022). 해당 기업의 성과 직접 근거가 아님."
+   },
+   "sourceLinks": [],
+   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 법정 기업 규모 증빙 별도 미확인.",
+   "steps": [
+    "휴대용 초음파 제품 개발",
+    "2025년 3월 메디컬코리아 수출상담회 참여",
+    "미국 A2A Integrated Logistics와 공급계약 체결"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "무선 휴대용 초음파 진단기기 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국·푸에르토리코 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "북미 의료기기 유통사·병원 구매 수요·초음파 규격 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "미국·푸에르토리코 고객군별 우선순위와 가치 제안(ROI·규격·레퍼런스) 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "미국·푸에르토리코 수요 기업의 구매·기술 담당 조직과 공식 접점 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "산업별 제안서·기술자료 초안, 단계별 파이프라인과 다음 행동 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출성장패키지 연계 가능성, 시장조사·전시·인증 비용 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지 허가·임상자료·보증·유통권·가격·계약 승인",
+    "실증 범위·보증 조건 승인",
+    "가격·납기·계약 협상"
+   ]
+  },
+  {
+   "company": "오톰",
+   "industry": "바이오·의료",
+   "country": "루마니아",
+   "type": "전시회·상담회",
+   "product": "휴대용 X선 장비 및 AI 솔루션",
+   "profile": "광주 소재 휴대용 X선 장비 전문기업; 공식 제품 사이트에 MINE 시리즈 소개",
+   "goal": "유럽 의료기기 유통망 진입",
+   "process": "휴대형 장비 개발; 메디컬코리아 2025 수출상담회 참가; 루마니아 Tehnoplus Medical과 공급계약",
+   "fact": "보건산업진흥원 2025-03-26 발표: Generator·Detector·AI 솔루션 포함 약 79만 2천 달러 공급계약. 실제 선적·매출·수금 미확인.",
+   "website": "https://nooka-otom.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.khidi.or.kr/board/view?linkId=48926825&menuId=MENU00100",
+   "date": "2025-03-26",
+   "agent": "유럽 의료기기 유통사 및 전시 상담 후보·장비 요구 조건 비교",
+   "human": "EU 인허가·방사선 안전·설치 및 A/S·공급계약 승인",
+   "output": "유럽 의료기기 전시 상담·규제 확인표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "공급계약(실현 매출 미확인)",
+   "successFactors": "전문 수출상담회에서 현지 유통 파트너 연결(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사; 온라인 2020-09-02, 권호 2022). 해당 기업의 성과 직접 근거가 아님."
+   },
+   "sourceLinks": [],
+   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 법정 기업 규모 증빙 별도 미확인.",
+   "steps": [
+    "휴대형 장비 개발",
+    "메디컬코리아 2025 수출상담회 참가",
+    "루마니아 Tehnoplus Medical과 공급계약"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "휴대용 X선 장비 및 AI 솔루션 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "루마니아 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "유럽 의료기기 유통사 및 전시 상담 후보·장비 요구 조건 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "루마니아 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "EU 인허가·방사선 안전·설치 및 A/S·공급계약 승인",
+    "참가 예산 승인",
+    "현장 가격·물량 결정, 계약 이행"
+   ]
+  },
+  {
+   "company": "아이메디신",
+   "industry": "바이오·의료",
+   "country": "인도·베트남",
+   "type": "제품 현지화",
+   "product": "건식 뇌파 측정기 및 광자극 장비",
+   "profile": "디지털 멘탈 헬스케어 기업; 공식 사이트에 iSyncWave·iSyncMe 등 소개",
+   "goal": "인도 전용 제품과 동남아 판로 확보",
+   "process": "메디컬코리아 2025 수출상담회 참가; 인도 Valuetime Online Services와 인도 전용 모델 생산 및 독점공급 조건 계약; 베트남 Tam Duc TDG와 별도 공급계약",
+   "fact": "보건산업진흥원 2025-03-26 발표: 인도 37만 5천 달러 및 베트남 15만 달러 공급계약(합계 52만 5천 달러). 인도 전용 모델 생산은 계약 조건이며 양산 완료 및 매출 미확인.",
+   "website": "https://imedisync.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.khidi.or.kr/board/view?linkId=48926825&menuId=MENU00100",
+   "date": "2025-03-26",
+   "agent": "인도 의료기기 규제·사용환경·유통사 요구 및 전용 모델 사양 비교",
+   "human": "현지 모델 개발비·인허가·독점권·최소 구매 조건 승인",
+   "output": "인도 전용 사양 및 파트너 계약 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "공급계약(현지화 조건 포함; 실현 매출 미확인)",
+   "successFactors": "현지 전용 제품과 파트너 공급계약 결합(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사; 온라인 2020-09-02, 권호 2022). 해당 기업의 성과 직접 근거가 아님."
+   },
+   "sourceLinks": [],
+   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 법정 기업 규모 증빙 별도 미확인.",
+   "steps": [
+    "메디컬코리아 2025 수출상담회 참가",
+    "인도 Valuetime Online Services와 인도 전용 모델 생산 및 독점공급 조건 계약",
+    "베트남 Tam Duc TDG와 별도 공급계약"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "건식 뇌파 측정기 및 광자극 장비 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "인도·베트남 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "인도 의료기기 규제·사용환경·유통사 요구 및 전용 모델 사양 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "인도·베트남 사용 환경·규격·소비자 선호를 반영한 제품 포지셔닝",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "인도·베트남에서 사양 테스트에 참여할 구매사·유통사 후보 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "현지화 사양서·샘플 제안서 초안, 테스트 피드백 기록",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "현지 인증·디자인 개선·시험 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지 모델 개발비·인허가·독점권·최소 구매 조건 승인",
+    "개선 투자 규모 승인",
+    "샘플 시험·양산 결정"
+   ]
+  },
+  {
+   "company": "하이즈항공",
+   "industry": "소재·부품",
+   "country": "중국",
+   "type": "기술·인증 기반",
+   "product": "항공기 구조물 부품",
+   "profile": "항공기 부품 조립·제조 기업; 2025-03-18 사업보고서 중소기업 해당 명시",
+   "goal": "중국 항공기 부품 공급망 진입",
+   "process": "2009년 미국 FAA 검사 통과 및 보잉 1차 벤더 등록; 중국 고객과 반복 미팅 및 요구 반영 생산시설 구축; 2015년 COMAC 초도납품; 경제사절단 1:1 상담에서 BTC 공급계약",
+   "fact": "KOTRA 2015-09-16 게시: BTC와 16년간 2,200만 달러 부품 공급계약 체결, COMAC과 15년간 8,000만 달러 계약 추진 합의 및 별도 초도납품. 추진 합의는 확정 계약·실현 매출이 아님. 계약 이행액 별도 미확인.",
+   "website": "https://hizeaero.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=114",
+   "date": "2015-09-16",
+   "agent": "항공 OEM 공급망·품질 인증·고객사 구매 사양 및 투자 신호 조사",
+   "human": "품질 인증·설비 투자·장기 가격·납기·수출통제 적용 여부 검토 및 계약 승인",
+   "output": "항공 부품 공급사 자격 및 장기 계약 검토표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "공급계약·초도납품·별도 추진 합의",
+   "successFactors": "품질 인증·기존 글로벌 레퍼런스·고객 요구 기반 생산 투자(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사; 온라인 2020-09-02, 권호 2022). 해당 기업의 성과 직접 근거가 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "2025년 사업보고서(중소기업 해당 여부)",
+     "url": "https://kind.krx.co.kr/external/2025/03/18/001570/20250318007280/11011.htm"
+    },
+    {
+     "label": "공식 기업 소개",
+     "url": "https://www.hizeaero.com/eng/about/greet.php"
+    }
+   ],
+   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 2025-03-18 공시상 중소기업 해당 확인.",
+   "steps": [
+    "2009년 미국 FAA 검사 통과 및 보잉 1차 벤더 등록",
+    "중국 고객과 반복 미팅 및 요구 반영 생산시설 구축",
+    "2015년 COMAC 초도납품",
+    "경제사절단 1:1 상담에서 BTC 공급계약"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "항공기 구조물 부품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "중국 소재·부품 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "항공 OEM 공급망·품질 인증·고객사 구매 사양 및 투자 신호 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "중국 인증 경로·소요 기간·비용과 인증 후 판로 전략 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "중국 인증 제품을 다루는 유통사·병원·기관 구매 담당 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "기술 비교자료·임상/성능 근거 요약, 기관 제안서 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 인증 취득 비용의 바우처 활용 가능성과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "품질 인증·설비 투자·장기 가격·납기·수출통제 적용 여부 검토 및 계약 승인",
+    "인증 투자·일정 승인",
+    "판로 파트너 선정·계약"
    ]
   }
  ]
