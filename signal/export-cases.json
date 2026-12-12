@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "target": 100,
  "head": {
   "kicker": "EXPORT SUCCESS LIBRARY",
@@ -24,7 +24,7 @@
  "types": [
   {
    "name": "첫 수출 성공",
-   "count": 9,
+   "count": 10,
    "code": "FIRST",
    "color": "#2f6fdb",
    "summary": "내수 중심 기업이 첫 해외 거래처를 만들어 수출 기업으로 전환한 유형입니다.",
@@ -112,7 +112,7 @@
   },
   {
    "name": "현지 파트너 발굴",
-   "count": 8,
+   "count": 9,
    "code": "PARTNER",
    "color": "#087d69",
    "summary": "현지 수입·유통·대리점 파트너를 찾아 시장 접근을 맡긴 유형입니다.",
@@ -156,7 +156,7 @@
   },
   {
    "name": "글로벌 전자상거래",
-   "count": 9,
+   "count": 10,
    "code": "ECOM",
    "color": "#7a4fd1",
    "summary": "B2B·B2C 플랫폼과 온라인 채널로 해외 문의와 주문을 만든 유형입니다.",
@@ -288,7 +288,7 @@
   },
   {
    "name": "전시회·상담회",
-   "count": 9,
+   "count": 10,
    "code": "FAIR",
    "color": "#d1871b",
    "summary": "해외 전시회·수출상담회에서 바이어를 만나 현장 계약·MOU로 연결한 유형입니다.",
@@ -332,7 +332,7 @@
   },
   {
    "name": "해외 거점 구축",
-   "count": 8,
+   "count": 10,
    "code": "BASE",
    "color": "#4a5a7a",
    "summary": "현지 법인·사무소·물류 거점을 세워 지속적인 판매와 서비스 체계를 만든 유형입니다.",
@@ -420,7 +420,7 @@
   },
   {
    "name": "디지털·서비스 수출",
-   "count": 9,
+   "count": 10,
    "code": "DIGI",
    "color": "#b03a74",
    "summary": "소프트웨어·AI·콘텐츠·교육 서비스를 해외 고객에게 판매한 유형입니다.",
@@ -8765,6 +8765,657 @@
     "품질 인증·설비 투자·장기 가격·납기·수출통제 적용 여부 검토 및 계약 승인",
     "인증 투자·일정 승인",
     "판로 파트너 선정·계약"
+   ]
+  },
+  {
+   "company": "그라스메디",
+   "industry": "뷰티·소비재",
+   "country": "미국",
+   "type": "글로벌 전자상거래",
+   "product": "반려동물 헬스케어 제품",
+   "profile": "반려동물 케어 브랜드 자유펫 운영 기업; 구강·피부 케어 제품군 보유, 수출 SKU 미공개",
+   "goal": "미국 온라인 판로 확대",
+   "process": "아마존 입점 후 약 7개월 동안 마케팅 심화교육·일대일 컨설팅 및 마케팅 지원 활용",
+   "fact": "연간 수출 65만 5천 달러, 전년 대비 797% 증가(중기부 발표 기준). 미국 단일시장 매출액은 미공개.",
+   "website": "https://www.grassmedi.com/",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1058045&cbIdx=86",
+   "date": "2025-04-11",
+   "agent": "반려동물 케어 제품의 미국 플랫폼 경쟁·검색어·리뷰 조사",
+   "human": "판매가격·광고비·재고 및 제품 표시 승인",
+   "output": "아마존 상품·광고 검토표",
+   "outcomeKind": "실현 수출액",
+   "successFactors": "플랫폼 입점 이후 마케팅 역량 보완(분석)",
+   "sourceLinks": [],
+   "reviewStatus": "법정 기업규모 증빙 별도 미확인. 해외 구매자 독립 발표 별도 미확인.",
+   "websiteStatus": "공식 사이트 확인",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
+   },
+   "steps": [
+    "아마존 입점 후 약 7개월 동안 마케팅 심화교육·일대일 컨설팅 및 마케팅 지원 활용"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "반려동물 헬스케어 제품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "반려동물 케어 제품의 미국 플랫폼 경쟁·검색어·리뷰 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "판매가격·광고비·재고 및 제품 표시 승인",
+    "판매 조건·가격 정책 결정",
+    "대금 회수 방식 승인"
+   ]
+  },
+  {
+   "company": "테라시온바이오메디칼",
+   "industry": "바이오·의료",
+   "country": "중국·홍콩",
+   "type": "첫 수출 성공",
+   "product": "동물용 바이오메디칼 제품",
+   "profile": "생체재료·지혈제 개발 기업; 역사적 사례는 동물용 제품이며 정확한 모델 미공개",
+   "goal": "중국권 최초 해외 판로 확보",
+   "process": "GBC 광저우 지원을 통한 구매자 의견 수집·시장조사·인허가 및 중국어 자료 준비 → 2019년 5월 중국 상하이·홍콩 유통사 계약",
+   "fact": "중국 상하이 289만 달러 및 홍콩 37만 달러 수출계약. 실제 선적·매출 미확인.",
+   "website": "https://www.theracion.com/",
+   "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=S017&number=42316",
+   "date": "2019-11-06",
+   "agent": "중국 동물용 제품의 현지 유통·인허가·구매자 요구사항 검토",
+   "human": "등록·가격·초도 공급·독점권 계약 승인",
+   "output": "첫 시장 진입·인허가·계약 체크리스트",
+   "outcomeKind": "수출계약(실현 매출 미확인)",
+   "successFactors": "현지 구매자 의견을 제품과 영업자료에 반영(분석)",
+   "sourceLinks": [],
+   "reviewStatus": "경기도 중소기업 지원 사례; 법정 규모 별도 증빙 미확인. 해외 구매자 독립 발표 별도 미확인.",
+   "websiteStatus": "공식 사이트 확인",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
+   },
+   "steps": [
+    "GBC 광저우 지원을 통한 구매자 의견 수집·시장조사·인허가 및 중국어 자료 준비",
+    "2019년 5월 중국 상하이·홍콩 유통사 계약"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "동물용 바이오메디칼 제품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "중국·홍콩 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "중국 동물용 제품의 현지 유통·인허가·구매자 요구사항 검토",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "중국·홍콩 1곳 진입 GTM: 가격대·유통 구조·경쟁제품 비교 후 첫 주문 시나리오 설계",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "중국·홍콩 수입·유통사 후보 30곳의 공식 접촉 경로와 거래 이력 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "회사·제품 소개서와 첫 연락 메일 초안, 샘플 제안 조건표 작성",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출기반바우처 공고 확인, 해외시장조사·번역·홍보물 제작 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "등록·가격·초도 공급·독점권 계약 승인",
+    "진출국 1곳 최종 선택",
+    "샘플·첫 주문 가격과 결제조건 승인"
+   ]
+  },
+  {
+   "company": "동방비앤에이치",
+   "industry": "뷰티·소비재",
+   "country": "러시아",
+   "type": "현지 파트너 발굴",
+   "product": "친환경 세제",
+   "profile": "세제 등 생활용품 제조 기업",
+   "goal": "러시아 유통 파트너를 통한 시장 진입",
+   "process": "GBC 모스크바 구매자 매칭·제품 홍보·계약 검토 및 번역 지원 → 2019년 3월 독점 공급계약",
+   "fact": "200만 달러 규모 독점 공급계약 체결. 계약 이행·실제 매출 미확인.",
+   "website": "https://dongbangbnh.com/kor/index.php",
+   "url": "https://english.gg.go.kr/blog/daily-news/gyeonggi-business-center-moscow-contributes-to-signing-of-usd-2-million-export-contract-between-provincial-sme-and-russian-company/",
+   "date": "2019-09-23",
+   "agent": "생활용품 유통 파트너의 판매망·신용 및 결제조건 확인; 현재 제재 적용 여부 별도 검토",
+   "human": "독점 범위·최소 발주·결제 및 현행 규제 적합성 승인",
+   "output": "유통 파트너 실사·독점 계약 검토표",
+   "outcomeKind": "독점 공급계약(실현 매출 미확인)",
+   "successFactors": "현지 지원기관을 활용한 파트너 발굴 및 협상(분석)",
+   "sourceLinks": [],
+   "reviewStatus": "경기도 중소기업 지원 사례; 법정 규모 별도 증빙 미확인. 역사적 사례로 현재 러시아 거래를 권유하지 않음. 해외 구매자 독립 발표 별도 미확인.",
+   "websiteStatus": "공식 사이트 확인",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
+   },
+   "steps": [
+    "GBC 모스크바 구매자 매칭·제품 홍보·계약 검토 및 번역 지원",
+    "2019년 3월 독점 공급계약"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "친환경 세제 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "러시아 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "생활용품 유통 파트너의 판매망·신용 및 결제조건 확인; 현재 제재 적용 여부 별도 검토",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "러시아 유통 채널 구조와 마진 구조 분석, 채널별 진입 전략",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "러시아 수입·유통·대리점 후보의 취급 품목·거래처·신용 정보 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "파트너 제안서·조건표 초안, 협상 질문 목록과 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "현지 파트너 발굴·신용조사·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "독점 범위·최소 발주·결제 및 현행 규제 적합성 승인",
+    "파트너 선정·독점 범위 결정",
+    "가격·마진·목표 물량 협상"
+   ]
+  },
+  {
+   "company": "빅솔론",
+   "industry": "기계·장비",
+   "country": "멕시코",
+   "type": "해외 거점 구축",
+   "product": "POS·라벨·모바일 프린터",
+   "profile": "산업용·상업용 프린터 제조 기업; 2026년 4월부터 중견기업으로 공시",
+   "goal": "멕시코 판매법인을 통한 현지 영업 확대",
+   "process": "2024년 2월 23일 이사회 결정에 따라 멕시코 판매법인 설립 → 현지 법인 매출 확대",
+   "fact": "멕시코 법인 매출 2024년 992,047,245원 → 2025년 6,466,540,867원. 2025년 모회사 관련자 매출 5,079,550,570원은 별도 거래이며 합산 금지. 통관 수출액 미확인.",
+   "website": "https://kr.bixolon.com/",
+   "url": "https://kind.krx.co.kr/external/2026/02/23/000858/20260223002281/00591.htm",
+   "date": "2026-02-23",
+   "agent": "멕시코 POS·물류 라벨 수요 및 현지 판매법인 비용·유통망 비교",
+   "human": "판매법인 투자·재고·서비스 수준 및 내부거래 가격 검토",
+   "output": "현지 거점 손익·유통 채널 검토표",
+   "outcomeKind": "해외 판매법인 실현 매출(통관 수출액과 구분)",
+   "successFactors": "현지 법인 통한 판매 운영 확대(분석; 인과관계 단정 불가)",
+   "sourceLinks": [
+    {
+     "label": "중견기업 전환 공시",
+     "url": "https://kind.krx.co.kr/external/2026/05/14/000113/20260514000175/11013.htm"
+    }
+   ],
+   "reviewStatus": "법정 중견기업 해당 여부 2026년 공시 확인. 해외 구매자 독립 발표 별도 미확인.",
+   "websiteStatus": "공식 사이트 확인",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
+   },
+   "steps": [
+    "2024년 2월 23일 이사회 결정에 따라 멕시코 판매법인 설립",
+    "현지 법인 매출 확대"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "POS·라벨·모바일 프린터 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "멕시코 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "멕시코 POS·물류 라벨 수요 및 현지 판매법인 비용·유통망 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "멕시코 거점 후보 도시·운영 모델(법인·지사·물류 위탁) 비교",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "멕시코 거점 주변 핵심 고객·협력사 목록화",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "거점 운영 계획서·현지 영업 프로세스 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 거점·지사화 지원사업 공고 확인과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "판매법인 투자·재고·서비스 수준 및 내부거래 가격 검토",
+    "거점 투자 승인",
+    "현지 책임자 선임"
+   ]
+  },
+  {
+   "company": "미러로이드",
+   "industry": "IT·AI",
+   "country": "일본",
+   "type": "디지털·서비스 수출",
+   "product": "AI 스마트미러 솔루션",
+   "profile": "AI 스마트미러 및 미용 분야 디지털 솔루션 기업; 해당 계약 제품 세부 모델 미공개",
+   "goal": "일본 디지털 서비스 판로 확대",
+   "process": "2026년 10월 28~29일 도쿄 비즈니스 매칭 행사 참가 → 수출계약",
+   "fact": "NIPA 2026년 10월 29일 발표에서 기업의 수출계약 확인. 계약금액·구매자·실현 매출 미공개. 행사 전체 상담액은 개별 성과로 계산하지 않음.",
+   "website": "https://mirart.co.kr/intro",
+   "url": "https://nipa.kr/home/4-4-1/16981",
+   "date": "2026-10-29",
+   "agent": "일본 미용 서비스 DX 수요 및 설치·운영 환경 비교",
+   "human": "현지 계약·데이터 처리·유지보수 범위 승인",
+   "output": "일본 솔루션 제안 및 운영 조건표",
+   "outcomeKind": "수출계약(금액·실현 매출 미확인)",
+   "successFactors": "현지 비즈니스 매칭과 디지털 솔루션 제안(분석)",
+   "sourceLinks": [],
+   "reviewStatus": "법정 기업규모 증빙 별도 미확인. 해외 구매자 독립 발표 별도 미확인.",
+   "websiteStatus": "공식 사이트 확인",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
+   },
+   "steps": [
+    "2026년 10월 28~29일 도쿄 비즈니스 매칭 행사 참가",
+    "수출계약"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "AI 스마트미러 솔루션 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "일본 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "일본 미용 서비스 DX 수요 및 설치·운영 환경 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "일본 산업별 도입 수요·규제·경쟁 솔루션 비교와 PoC 대상 선정",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "일본 도입 후보 기관·기업의 IT·현업 담당 조직 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "PoC 제안서·사례 자료·데모 시나리오 초안, 단계별 파이프라인 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "SW·서비스 수출 지원사업과 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지 계약·데이터 처리·유지보수 범위 승인",
+    "PoC 범위·비용 승인",
+    "현지 파트너 계약 결정"
+   ]
+  },
+  {
+   "company": "인바디",
+   "industry": "바이오·의료",
+   "country": "미국·일본 등",
+   "type": "해외 거점 구축",
+   "product": "체성분 분석기",
+   "profile": "1996년 설립 체성분 분석기 전문기업; 2025년 반기보고서상 중견기업",
+   "goal": "해외 판매법인·대리점 네트워크 확대",
+   "process": "국가별 판매법인 및 대리점 운영 → 해외 직접판매 및 대리점 판매 병행",
+   "fact": "2025년 상반기 연결매출 111,753,957천 원, 공시 기준 수출 비중 82.26%(해외법인 직접 73.14%, 대리점 9.12%). 미국 법인에 대한 모회사 매출 12,788백만원은 최종 고객 매출이나 통관 수출액과 동일하지 않음.",
+   "website": "https://inbody.com/kr/ko/company/global-network?category=overseas",
+   "url": "https://kind.krx.co.kr/external/2025/08/14/003196/20250814009989/11012.htm",
+   "date": "2025-08-14",
+   "agent": "국가별 의료·피트니스 채널과 현지 판매법인·대리점 비교",
+   "human": "법인 투자·서비스 체계·규제 및 채널 정책 승인",
+   "output": "국가별 채널·거점 손익 비교표",
+   "outcomeKind": "실현 연결매출 및 공시 수출 비중",
+   "successFactors": "직접판매와 대리점 병행 운영(분석)",
+   "sourceLinks": [],
+   "reviewStatus": "2025년 반기보고서상 법정 중견기업 확인. 해외 구매자 독립 발표 별도 미확인.",
+   "websiteStatus": "공식 사이트 확인",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
+   },
+   "steps": [
+    "국가별 판매법인 및 대리점 운영",
+    "해외 직접판매 및 대리점 판매 병행"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "체성분 분석기 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국·일본 등 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "국가별 의료·피트니스 채널과 현지 판매법인·대리점 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "미국·일본 등 거점 후보 도시·운영 모델(법인·지사·물류 위탁) 비교",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "미국·일본 등 거점 주변 핵심 고객·협력사 목록화",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "거점 운영 계획서·현지 영업 프로세스 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 거점·지사화 지원사업 공고 확인과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "법인 투자·서비스 체계·규제 및 채널 정책 승인",
+    "거점 투자 승인",
+    "현지 책임자 선임"
+   ]
+  },
+  {
+   "company": "피에스아이플러스",
+   "industry": "바이오·의료",
+   "country": "콜롬비아·아르헨티나 등 남미",
+   "type": "전시회·상담회",
+   "product": "피부 영상 분석기",
+   "profile": "2017년 설립 피부 진단·영상 분석 R&D 기업; Mark-Vu 등 제품 보유",
+   "goal": "미주 신규 바이어와 유통망 확보",
+   "process": "2025년 6월 11~13일 WHX Miami 한국관 참가 → 남미 구매자 상담 → 샘플 구매계약 및 총판 협의",
+   "fact": "현장 3,000달러 샘플 구매계약 체결. 총판계약은 협의 단계, 선적·실현 매출과 구매자 국적은 미확인.",
+   "website": "https://www.psiplus.co.kr/home/sub01_05.php",
+   "url": "https://www.khidi.or.kr/board/view?linkId=48931191&menuId=MENU01503",
+   "date": "2025-06-17",
+   "agent": "피부 분석기 구매자·전시회 타깃·현지 등록 요건 비교",
+   "human": "샘플 가격·총판 조건·현지 인증 및 사후서비스 승인",
+   "output": "전시회 후속 상담·샘플 계약 체크리스트",
+   "outcomeKind": "샘플 구매계약(총판·실현 매출 미확인)",
+   "successFactors": "전시회 현장 시연과 후속 유통 협상(분석)",
+   "sourceLinks": [
+    {
+     "label": "기업 프로필(GobizKorea)",
+     "url": "https://psiplus.gobizkorea.com/mini/site/companyProfile.do"
+    },
+    {
+     "label": "기업 공식 인증 자료",
+     "url": "https://www.psiplus.co.kr/home/bbs/board.php?bo_table=certifi&sca=Certification"
+    }
+   ],
+   "reviewStatus": "경과원 중소기업 지원 사례; 법정 규모 증빙 별도 미확인. 경과원 원문은 KHIDI 공식 전재본으로 확인. 해외 구매자 독립 발표 별도 미확인.",
+   "websiteStatus": "공식 사이트 확인",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
+   },
+   "steps": [
+    "2025년 6월 11~13일 WHX Miami 한국관 참가",
+    "남미 구매자 상담",
+    "샘플 구매계약 및 총판 협의"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "피부 영상 분석기 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "콜롬비아·아르헨티나 등 남미 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "피부 분석기 구매자·전시회 타깃·현지 등록 요건 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "콜롬비아·아르헨티나 등 남미 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "샘플 가격·총판 조건·현지 인증 및 사후서비스 승인",
+    "참가 예산 승인",
+    "현장 가격·물량 결정, 계약 이행"
    ]
   }
  ]
