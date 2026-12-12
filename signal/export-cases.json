@@ -156,7 +156,7 @@
   },
   {
    "name": "글로벌 전자상거래",
-   "count": 7,
+   "count": 8,
    "code": "ECOM",
    "color": "#7a4fd1",
    "summary": "B2B·B2C 플랫폼과 온라인 채널로 해외 문의와 주문을 만든 유형입니다.",
@@ -200,7 +200,7 @@
   },
   {
    "name": "제품 현지화",
-   "count": 5,
+   "count": 7,
    "code": "LOCAL",
    "color": "#c25a1c",
    "summary": "현지 기후·문화·규격·소비 습관에 맞게 제품을 바꿔 시장을 연 유형입니다.",
@@ -244,7 +244,7 @@
   },
   {
    "name": "기술·인증 기반",
-   "count": 5,
+   "count": 8,
    "code": "CERT",
    "color": "#0f7c9c",
    "summary": "기술 차별성과 해외 인증(FDA·CE·KC 등)을 무기로 규제 시장에 진입한 유형입니다.",
@@ -332,7 +332,7 @@
   },
   {
    "name": "해외 거점 구축",
-   "count": 5,
+   "count": 7,
    "code": "BASE",
    "color": "#4a5a7a",
    "summary": "현지 법인·사무소·물류 거점을 세워 지속적인 판매와 서비스 체계를 만든 유형입니다.",
@@ -420,7 +420,7 @@
   },
   {
    "name": "디지털·서비스 수출",
-   "count": 8,
+   "count": 9,
    "code": "DIGI",
    "color": "#b03a74",
    "summary": "소프트웨어·AI·콘텐츠·교육 서비스를 해외 고객에게 판매한 유형입니다.",
@@ -1988,9 +1988,9 @@
    "profile": "어린이 영어 교재 분야 기업",
    "goal": "교육 콘텐츠 해외 입지 강화",
    "process": "경제사절단 참가 후 현지 도서 유통사와 MOU 체결, 후속 거래 진행",
-   "fact": "실제 수출로 연결; 금액 미공개",
-   "website": null,
-   "websiteStatus": "미확인",
+   "fact": "KOTRA 2025-02-12 사례: 베트남 유통사와 100만 달러 MOU 후 약 15만 달러 실제 수출 및 호치민 초등학교 영어 교과서 채택. MOU 금액은 실현 매출 아님.",
+   "website": "https://www.e-future.co.kr/intro.do",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=380",
    "date": "2025-02-12",
    "agent": "교육 유통사 및 커리큘럼 조사, 콘텐츠 소개 초안",
@@ -1998,6 +1998,8 @@
    "output": "교육 콘텐츠 파트너 후보표",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출 및 MOU",
+   "successFactors": "비영어권 학습자 맞춤 커리큘럼과 현지 유통사 신뢰 확보(분석)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -2005,7 +2007,7 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
+   "reviewStatus": "이번 회차 KOTRA 원문과 회사 공식 사이트 재확인; 해외 고객 직접 확인 미실시",
    "steps": [
     "경제사절단 참가 후 현지 도서 유통사와 MOU 체결",
     "후속 거래 진행"
@@ -2076,7 +2078,7 @@
    "profile": "전기차 충전기 분야 기업",
    "goal": "베트남을 동남아 진출 거점으로 활용",
    "process": "파트너십 박람회에서 현지 기업과 협력하고 맞춤형 충전 솔루션 제공",
-   "fact": "현지 협력사와 첫 전기차 충전소 설립; 계약 금액 미공개",
+   "fact": "KOTRA 사례: 2024-10-30 베트남 PVP 전기차 충전소 개소, 파일럿 운영 확인. 수출 계약액·실현 매출은 공개되지 않음.",
    "website": null,
    "websiteStatus": "미확인",
    "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=370",
@@ -2086,6 +2088,8 @@
    "output": "현지 실증 체크리스트",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "현지 충전소 구축 및 파일럿(매출 미공개)",
+   "successFactors": "현지 파트너와 실제 운영 실증(분석)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -2093,7 +2097,7 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
+   "reviewStatus": "이번 회차 KOTRA 원문 재확인; 자체 홈페이지와 구매자 독립 검증 미실시",
    "steps": [
     "파트너십 박람회에서 현지 기업과 협력하고 맞춤형 충전 솔루션 제공"
    ],
@@ -2338,7 +2342,7 @@
    "profile": "2019년 설립된 제조 품질검사용 소프트웨어 개발사",
    "goal": "창업 초기부터 해외 시장 개척",
    "process": "2020년 아시아 7개국, 2022년 유럽 7개국 진출; 2025년 글로벌 기술 파트너 협업 확대",
-   "fact": "공식 회사소개 기준 해외 40여 개국 사업 전개. 2024년 누적 프로젝트 1000건은 국내외 합산.",
+   "fact": "공식 연혁 기준 2020년 아시아 시장 진출, 2022년 유럽 7개국 진출 및 2024년 국내외 누적 프로젝트 1,000건. 40여 개국 수치와 해외 매출은 이번 회차 별도 확인되지 않음.",
    "website": "https://www.neuro-cle.com/",
    "websiteStatus": "공식 사이트 확인",
    "url": "https://www.neuro-cle.com/company/about",
@@ -2348,6 +2352,8 @@
    "output": "국가별 SI 후보와 PoC 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "해외시장 진출(매출 미공개)",
+   "successFactors": "제조 AI 기술과 해외 기술 파트너 확대(분석)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -2355,7 +2361,7 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
+   "reviewStatus": "이번 회차 회사 연혁 재검토; 국가별 매출과 40여개국 수치 미확인",
    "steps": [
     "2020년 아시아 7개국",
     "2022년 유럽 7개국 진출",
@@ -2437,6 +2443,8 @@
    "output": "인허가 및 병원 PoC 체크리스트",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "해외 의료기관 도입(금액 미공개)",
+   "successFactors": "기존 MRI 장비 연동과 현지 도입 레퍼런스(분석)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -2444,7 +2452,7 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
+   "reviewStatus": "이번 회차 공식 일본 제품 페이지 및 구루메대학병원 표기 재확인; 인증서 원본 및 계약 금액 미확인",
    "steps": [
     "2021년 미국 FDA 허가",
     "2023년 일본 의료기기 인증 취득 및 전시회 참여",
@@ -2516,7 +2524,7 @@
    "profile": "유기농 펫사료 제조사",
    "goal": "동남아 유통망 확대",
    "process": "현지 Pet Prince와 협력하고 2026년 1월 현지 대리점 관계자 대상 생산·품질관리 설명",
-   "fact": "회사 발표 기준 베트남 파트너의 대리점 30곳 대상 교류 및 실질 유통 확대; 판매액 미공개.",
+   "fact": "2026-01-22 기업 발표: 베트남 파트너의 기존 대리점 30곳 대상 본사 방문 프로그램 운영 및 현지 유통 확장 언급. 30곳은 신규 계약 수가 아니며 수출액 미공개.",
    "website": "https://www.osppetfood.com/",
    "websiteStatus": "공식 사이트 확인",
    "url": "https://www.osppetfood.com/kor/news/news_detail.html?f_div=news&f_uid=185",
@@ -2526,6 +2534,8 @@
    "output": "유통망 평가 및 공동 마케팅 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "해외 유통망 운영(판매액 미공개)",
+   "successFactors": "유통 파트너와 제조·품질관리 정보 공유(분석)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -2533,7 +2543,7 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
+   "reviewStatus": "이번 회차 기업 공식 뉴스 재확인; 파트너 직접 검증 및 수출액 확인 미실시",
    "steps": [
     "현지 Pet Prince와 협력하고 2026년 1월 현지 대리점 관계자 대상 생산·품질관리 설명"
    ],
@@ -6340,6 +6350,881 @@
     "수입 허가·현지 표시·품질·거래조건 및 책임 있는 유통 준수 확인",
     "개선 투자 규모 승인",
     "샘플 시험·양산 결정"
+   ]
+  },
+  {
+   "company": "엑스바디",
+   "industry": "바이오·의료",
+   "country": "UAE",
+   "type": "기술·인증 기반",
+   "product": "근골격 검진·체형분석 장비",
+   "profile": "중기부 GBC 중소기업 사례에 소개된 의료제품 제조사",
+   "goal": "UAE 인증 및 의료 유통망 확보",
+   "process": "두바이 GBC 입주; 제품개선·인증 프로그램 참여; 현지 계약대행사와 판로 개척",
+   "fact": "2024-03-26 중기부 발표 기준 UAE 인증 취득 및 100만 달러 이상 수출계약 체결. 납품·실현 매출 미공개.",
+   "website": "https://exbody.kr/corporation/exbody-c9100",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1049178&cbIdx=86",
+   "date": "2024-03-26",
+   "agent": "UAE 의료기기 등록 경로·유통사·병원 검진센터 비교",
+   "human": "인허가 유효성·임상 근거·보증·수입계약 승인",
+   "output": "인증 및 유통사 검토표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "수출계약",
+   "successFactors": "인증 요건을 먼저 해결하고 현지 판매 파트너와 연계(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [],
+   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "steps": [
+    "두바이 GBC 입주",
+    "제품개선·인증 프로그램 참여",
+    "현지 계약대행사와 판로 개척"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "근골격 검진·체형분석 장비 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "UAE 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "UAE 의료기기 등록 경로·유통사·병원 검진센터 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "UAE 인증 경로·소요 기간·비용과 인증 후 판로 전략 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "UAE 인증 제품을 다루는 유통사·병원·기관 구매 담당 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "기술 비교자료·임상/성능 근거 요약, 기관 제안서 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 인증 취득 비용의 바우처 활용 가능성과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "인허가 유효성·임상 근거·보증·수입계약 승인",
+    "인증 투자·일정 승인",
+    "판로 파트너 선정·계약"
+   ]
+  },
+  {
+   "company": "한국알파시스템",
+   "industry": "IT·AI",
+   "country": "태국",
+   "type": "제품 현지화",
+   "product": "AI 스마트 주차관제",
+   "profile": "대구 영상보안·차량 인식 솔루션 기업; 중진공 지원 사례",
+   "goal": "태국 문자 및 교통 환경에 맞는 주차 시스템 공급",
+   "process": "태국 번호판 인식 기술 개발; 방콕 GBC 현지 사무소 운영; 현지 주차시설 납품 및 설치",
+   "fact": "중진공 2023년 사례집 43~44쪽 기준 2021년 수출액 8.1만 달러, 2022년 4.5만 달러(기업 수출액); 100만 달러 MOA는 별도. 2023년 80만 달러는 전망치로 제외.",
+   "website": "https://alphasystem.koweb1.gethompy.com/contents/01_company/sub01.html",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.smes.go.kr/exportcenter/expansion-guide/pdf/%28%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80%29%20%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EB%B6%80_%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C%20%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80_%EC%95%84%EC%8B%9C%EC%95%84.pdf#page=23",
+   "date": "2023년 사례(발행일 미공개)",
+   "agent": "태국 주차 운영사·번호판 규격·설치 요건 비교",
+   "human": "현장 실증·개인정보 규정·시스템 보안·유지보수 계약 승인",
+   "output": "현지화 실증 및 설치 계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출·설치 및 MOA",
+   "successFactors": "현지 번호판과 설치 환경 대응, 현지 기술 지원(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "태국 현지 공식 사이트",
+     "url": "https://kasthai.com/"
+    },
+    {
+     "label": "한국AI·SW산업협회 기업 정보",
+     "url": "https://www.sw.or.kr/site/sw/intro/memberView.do?bsnsNum=5048139777"
+    },
+    {
+     "label": "초도 수출 보도",
+     "url": "https://www.etnews.com/20210504000093"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "steps": [
+    "태국 번호판 인식 기술 개발",
+    "방콕 GBC 현지 사무소 운영",
+    "현지 주차시설 납품 및 설치"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "AI 스마트 주차관제 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "태국 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "태국 주차 운영사·번호판 규격·설치 요건 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "태국 사용 환경·규격·소비자 선호를 반영한 제품 포지셔닝",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "태국에서 사양 테스트에 참여할 구매사·유통사 후보 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "현지화 사양서·샘플 제안서 초안, 테스트 피드백 기록",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "현지 인증·디자인 개선·시험 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현장 실증·개인정보 규정·시스템 보안·유지보수 계약 승인",
+    "개선 투자 규모 승인",
+    "샘플 시험·양산 결정"
+   ]
+  },
+  {
+   "company": "뉴로스",
+   "industry": "기계·장비",
+   "country": "인도",
+   "type": "해외 거점 구축",
+   "product": "산업용 터보 블로워·컴프레서",
+   "profile": "2000년 설립; 중진공 GBC 지원 사례에 소개된 터보기기 기업",
+   "goal": "특정 국가 의존도를 줄이고 인도 수처리 설비 시장 확대",
+   "process": "인도 아마다바드 생산거점 구축; 2022년 뉴델리 GBC 입주; 현지 영업 확대",
+   "fact": "중진공 2024년 사례 87~88쪽: 인도 수출 10억원 수준에서 2023년 60억원으로 증가. 200억원 수주잔고는 실현 매출 아님.",
+   "website": "https://www.neuros.com/",
+   "websiteStatus": "기관 자료에 기재; 현재 접속 실패",
+   "url": "https://www.smes.go.kr/exportcenter/expansion-guide/pdf/%28%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80%29%20%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EB%B6%80_%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C%20%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80_%EC%95%84%EC%8B%9C%EC%95%84.pdf#page=45",
+   "date": "2024년 사례(발행일 미공개)",
+   "agent": "인도 하폐수 처리시설 발주·EPC·송풍기 교체 수요 조사",
+   "human": "설비 효율 실증·현지 생산 투자·특허·서비스 조건 승인",
+   "output": "인도 수처리 프로젝트 및 거점 운영 계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출·거점 운영",
+   "successFactors": "생산·영업 거점을 분리하고 현지 수요에 대응(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "인도 합작법인 공식 기업소개",
+     "url": "https://ushaneuros.com/about-us/company-profile/"
+    },
+    {
+     "label": "2020년 반기 공시의 인도 사업",
+     "url": "https://kind.krx.co.kr/external/2020/08/14/001324/20200814003826/11012.htm"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "steps": [
+    "인도 아마다바드 생산거점 구축",
+    "2022년 뉴델리 GBC 입주",
+    "현지 영업 확대"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "산업용 터보 블로워·컴프레서 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "인도 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "인도 하폐수 처리시설 발주·EPC·송풍기 교체 수요 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "인도 거점 후보 도시·운영 모델(법인·지사·물류 위탁) 비교",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "인도 거점 주변 핵심 고객·협력사 목록화",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "거점 운영 계획서·현지 영업 프로세스 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 거점·지사화 지원사업 공고 확인과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "설비 효율 실증·현지 생산 투자·특허·서비스 조건 승인",
+    "거점 투자 승인",
+    "현지 책임자 선임"
+   ]
+  },
+  {
+   "company": "블리몽키즈",
+   "industry": "뷰티·소비재",
+   "country": "인도",
+   "type": "글로벌 전자상거래",
+   "product": "마카롱 K-뷰티 유통 플랫폼",
+   "profile": "2019년 설립; 인도 K-뷰티 플랫폼 운영 스타트업",
+   "goal": "한국 화장품의 인도 판매 및 인허가 지원",
+   "process": "2019년 플랫폼 시작; 앱·직구 채널 확장; 현지 인허가 자동화 및 브랜드 입점",
+   "fact": "2025-01-22 회사 발표 기준 2024년 연결 매출 330억원, 신규 브랜드 계약 58개, 누적 84개 브랜드 정식 진출. 연결 매출은 수출 신고액과 다름.",
+   "website": "https://www.velymonkeys.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.velymonkeys.com/news/%EC%9D%B8%EB%8F%84-k%EB%B7%B0%ED%8B%B0-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EC%9A%B4%EC%98%81%EC%82%AC-%E2%80%98%EB%B8%94%EB%A6%AC%EB%AA%BD%ED%82%A4%EC%A6%88%E2%80%99%2C-%EC%A7%80%EB%82%9C%ED%95%B4-%EB%A7%A4%EC%B6%9C-330%EC%96%B5%EC%9B%90%E2%8B%AF%EC%97%AD%EB%8C%80-%EC%B5%9C%EB%8C%80",
+   "date": "2025-01-22",
+   "agent": "인도 화장품 등록·브랜드별 판매채널·가격대 조사",
+   "human": "위생허가 전문 검토·재고·통관·현지 유통 마진 승인",
+   "output": "인도 온라인 유통 진입 로드맵",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "해외 플랫폼 판매·연결 매출",
+   "successFactors": "현지 규제와 온라인 유통의 통합(분석)",
+   "research": {
+    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
+    "authors": "Fabio Cassia, Francesca Magno",
+    "year": 2022,
+    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
+    "scope": "일반 전략 연구(이탈리아 식음료 수출기업); 개별 기업의 성과를 입증하지 않음"
+   },
+   "sourceLinks": [
+    {
+     "label": "투자사 포트폴리오 기업 정보",
+     "url": "https://www.mashupventures.cc/portfolio/velymonkeys/"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "steps": [
+    "2019년 플랫폼 시작",
+    "앱·직구 채널 확장",
+    "현지 인허가 자동화 및 브랜드 입점"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "마카롱 K-뷰티 유통 플랫폼 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "인도 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "인도 화장품 등록·브랜드별 판매채널·가격대 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "위생허가 전문 검토·재고·통관·현지 유통 마진 승인",
+    "판매 조건·가격 정책 결정",
+    "대금 회수 방식 승인"
+   ]
+  },
+  {
+   "company": "웨이센",
+   "industry": "바이오·의료",
+   "country": "베트남",
+   "type": "기술·인증 기반",
+   "product": "AI 내시경 WAYMED Endo",
+   "profile": "서울 소재 의료 AI 전문기업; KOTRA 해외진출 사례",
+   "goal": "베트남 병원 도입 후 동남아 판로 확대",
+   "process": "2023년 경제사절단 참가 및 현지 병원 MOU; 하노이·호치민 병원 시범 설치; 현지 판매 확대",
+   "fact": "2025-02-12 KOTRA 사례에서 7개국 수출 및 베트남 시범 운영 확인. 2026-04-24 기업 뉴스에서 베트남 매출 발생 명시(금액 미공개).",
+   "website": "https://www.waycen.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=379",
+   "date": "2025-02-12",
+   "agent": "병원 내시경 도입·인허가·현지 의료 SI 후보 조사",
+   "human": "임상·규제 검증·환자 정보 보호·병원 도입 계약 승인",
+   "output": "병원 도입 타당성 및 실증 계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 해외 판매 및 시범 운영",
+   "successFactors": "임상 레퍼런스와 현지 의료기관 협력(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 2026-04-24 뉴스(베트남 매출)",
+     "url": "https://new-waycen.imweb.me/News/?page=1&q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6NTt9"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "steps": [
+    "2023년 경제사절단 참가 및 현지 병원 MOU",
+    "하노이·호치민 병원 시범 설치",
+    "현지 판매 확대"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "AI 내시경 WAYMED Endo 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "베트남 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "병원 내시경 도입·인허가·현지 의료 SI 후보 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "베트남 인증 경로·소요 기간·비용과 인증 후 판로 전략 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "베트남 인증 제품을 다루는 유통사·병원·기관 구매 담당 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "기술 비교자료·임상/성능 근거 요약, 기관 제안서 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 인증 취득 비용의 바우처 활용 가능성과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "임상·규제 검증·환자 정보 보호·병원 도입 계약 승인",
+    "인증 투자·일정 승인",
+    "판로 파트너 선정·계약"
+   ]
+  },
+  {
+   "company": "광원무역",
+   "industry": "뷰티·소비재",
+   "country": "베트남",
+   "type": "제품 현지화",
+   "product": "친환경 플라스틱 안경테",
+   "profile": "대구 안경테 제조·수출 기업; KOTRA 성과 사례",
+   "goal": "미국 의존도를 줄이고 아시아 거래 확대",
+   "process": "친환경 소재 안경테 개발; 베트남 경제사절단 상담; 현지 가격·디자인 제안 및 후속 거래",
+   "fact": "2025-02-12 KOTRA 발표 기준 4개 바이어와 총 35만 달러 규모 수출계약, 첫 주문 6만 달러 포함. 선적·회수 금액 별도 미공개.",
+   "website": null,
+   "websiteStatus": "자체 공식 홈페이지 미확인",
+   "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=376",
+   "date": "2025-02-12",
+   "agent": "현지 안경 수입사·소재 규격·디자인·가격 조사",
+   "human": "샘플 품질·소재 표시·결제 조건 및 생산 승인",
+   "output": "안경 유통사별 상품 제안표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "수출계약 및 주문",
+   "successFactors": "제품 소재 차별화와 시장별 가격·디자인 대응(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [],
+   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "steps": [
+    "친환경 소재 안경테 개발",
+    "베트남 경제사절단 상담",
+    "현지 가격·디자인 제안 및 후속 거래"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "친환경 플라스틱 안경테 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "베트남 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "현지 안경 수입사·소재 규격·디자인·가격 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "베트남 사용 환경·규격·소비자 선호를 반영한 제품 포지셔닝",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "베트남에서 사양 테스트에 참여할 구매사·유통사 후보 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "현지화 사양서·샘플 제안서 초안, 테스트 피드백 기록",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "현지 인증·디자인 개선·시험 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "샘플 품질·소재 표시·결제 조건 및 생산 승인",
+    "개선 투자 규모 승인",
+    "샘플 시험·양산 결정"
+   ]
+  },
+  {
+   "company": "라라스테이션",
+   "industry": "IT·AI",
+   "country": "태국",
+   "type": "디지털·서비스 수출",
+   "product": "AI 라이브커머스 SaaS",
+   "profile": "라이브 콘텐츠 제작·송출 기술 스타트업; 중진공 지원 사례",
+   "goal": "태국 유통그룹 플랫폼 공급",
+   "process": "2023년 방콕 GBC 입주; 사하그룹 연결; 2024년 4월 프로그램 공급계약; 6월 공동 사업 협약 및 플랫폼 베타 공개",
+   "fact": "중진공 2024-10-31 공개데이터상 4월 공급계약 및 6월 공동 투자 협약. 실제 매출과 투자 집행은 미확인.",
+   "website": "https://lalastation.com/",
+   "websiteStatus": "제휴사 자료에 도메인 확인; 본문 접속 실패",
+   "url": "https://www.data.go.kr/data/15139238/fileData.do",
+   "date": "2024-11-11",
+   "agent": "태국 유통그룹·커머스 플랫폼 기술 환경·현지 언어 요구 조사",
+   "human": "데이터 이전·라이선스·투자·서비스 운영 계약 승인",
+   "output": "태국 SaaS 공급 및 실증 계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "공급계약 및 공동투자 협약",
+   "successFactors": "현지 대형 유통망과 기술 플랫폼의 결합(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "기업명을 확인한 2024-07-09 보도",
+     "url": "https://www.ajunews.com/view/20240709133513714"
+    },
+    {
+     "label": "국내 제휴사 제품 소개",
+     "url": "https://www.godo.co.kr/echost/power/add/livecommerce/lalastation-intro.gd?bn=add-new2"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "steps": [
+    "2023년 방콕 GBC 입주",
+    "사하그룹 연결",
+    "2024년 4월 프로그램 공급계약",
+    "6월 공동 사업 협약 및 플랫폼 베타 공개"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "AI 라이브커머스 SaaS 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "태국 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "태국 유통그룹·커머스 플랫폼 기술 환경·현지 언어 요구 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "태국 산업별 도입 수요·규제·경쟁 솔루션 비교와 PoC 대상 선정",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "태국 도입 후보 기관·기업의 IT·현업 담당 조직 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "PoC 제안서·사례 자료·데모 시나리오 초안, 단계별 파이프라인 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "SW·서비스 수출 지원사업과 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "데이터 이전·라이선스·투자·서비스 운영 계약 승인",
+    "PoC 범위·비용 승인",
+    "현지 파트너 계약 결정"
+   ]
+  },
+  {
+   "company": "뉴트리패밀리",
+   "industry": "식품·농업",
+   "country": "중국",
+   "type": "해외 거점 구축",
+   "product": "건강기능식품",
+   "profile": "2018년 설립; 국내 OEM 생산과 중국 판매를 결합한 기업(중진공 사례)",
+   "goal": "중국 내 직접 판매 및 운영 기반 확보",
+   "process": "2019년 중국법인 설립; 온라인 마케팅 및 현지 대리상 운영; 2021년 베이징 GBC 입주",
+   "fact": "중진공 2023년 사례 5~6쪽: 2021년 47.6만 달러 수출 실적. 국별 별도 재무자료 미확인.",
+   "website": null,
+   "websiteStatus": "자체 공식 홈페이지 미확인",
+   "url": "https://www.smes.go.kr/exportcenter/expansion-guide/pdf/%28%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80%29%20%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EB%B6%80_%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C%20%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80_%EC%95%84%EC%8B%9C%EC%95%84.pdf#page=4",
+   "date": "2023년 사례(발행일 미공개)",
+   "agent": "중국 식품 표시·수입 규정·현지 유통 및 거점 운영비 비교",
+   "human": "현지 법인 운영·식품 규제·유통 계약과 투자 승인",
+   "output": "현지 영업거점 및 규제 검토표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출 및 해외법인 운영",
+   "successFactors": "국내 생산과 현지 판매조직 결합(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [],
+   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "steps": [
+    "2019년 중국법인 설립",
+    "온라인 마케팅 및 현지 대리상 운영",
+    "2021년 베이징 GBC 입주"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "건강기능식품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "중국 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "중국 식품 표시·수입 규정·현지 유통 및 거점 운영비 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "중국 거점 후보 도시·운영 모델(법인·지사·물류 위탁) 비교",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "중국 거점 주변 핵심 고객·협력사 목록화",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "거점 운영 계획서·현지 영업 프로세스 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 거점·지사화 지원사업 공고 확인과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지 법인 운영·식품 규제·유통 계약과 투자 승인",
+    "거점 투자 승인",
+    "현지 책임자 선임"
+   ]
+  },
+  {
+   "company": "코렌텍",
+   "industry": "바이오·의료",
+   "country": "다국가",
+   "type": "기술·인증 기반",
+   "product": "인공관절·척추 고정기기",
+   "profile": "2000년 설립; 2024 사업보고서에서 중소·벤처기업 해당 명시",
+   "goal": "국제 품질 기준을 바탕으로 해외 의료기기 판매 확대",
+   "process": "국제 품질관리·제품 설계 기술 구축; 해외 딜러 판매망 운영; 학술 전시·제품 교육 및 고객 요구 대응",
+   "fact": "2025년 별도 기준 수출매출 308.72억원(2024년 247.37억원). 공시 수치이며 국가별 인증의 인과 효과는 미확인.",
+   "website": "https://www.corentec.com/about/company.php",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://kind.krx.co.kr/external/2026/03/19/001703/20260319006954/11011.htm",
+   "date": "2026-03-19",
+   "agent": "국가별 의료기기 규제·딜러·병원 구매경로 비교",
+   "human": "품질·안전·인허가·유통계약 및 제품 교육 승인",
+   "output": "인증·딜러·교육 로드맵",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출매출(별도 재무제표)",
+   "successFactors": "국제 품질관리와 해외 딜러·의료진 교육 결합(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "2024년 사업보고서(중소기업 여부)",
+     "url": "https://kind.krx.co.kr/external/2025/03/20/001800/20250320007217/11011.htm"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "steps": [
+    "국제 품질관리·제품 설계 기술 구축",
+    "해외 딜러 판매망 운영",
+    "학술 전시·제품 교육 및 고객 요구 대응"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "인공관절·척추 고정기기 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "목표국 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "국가별 의료기기 규제·딜러·병원 구매경로 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "목표국 인증 경로·소요 기간·비용과 인증 후 판로 전략 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "목표국 인증 제품을 다루는 유통사·병원·기관 구매 담당 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "기술 비교자료·임상/성능 근거 요약, 기관 제안서 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 인증 취득 비용의 바우처 활용 가능성과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "품질·안전·인허가·유통계약 및 제품 교육 승인",
+    "인증 투자·일정 승인",
+    "판로 파트너 선정·계약"
    ]
   }
  ]

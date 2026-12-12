@@ -9,7 +9,7 @@
 """
 import json, re, pathlib
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261212-export5'
+V = '20261212-export6'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
 D = json.loads(CP.read_text())
@@ -59,9 +59,11 @@ sec = ('<section id="export-success" class="section es-sec"><div class="wrap">'
        '<div data-es="app" aria-live="polite"><p class="es-loading">수출 성공사례를 불러오는 중…</p></div>'
        '</div></section>')
 h = h[:i] + sec + h[e:]
-h = re.sub(r'<link rel="stylesheet" href="assets/signal-export.css\?v=[^"]*">', '', h)
-h = h.replace('</head>', f'<link rel="stylesheet" href="assets/signal-export.css?v={V}"></head>', 1)
-h = re.sub(r'<script src="assets/signal-export.js\?v=[^"]*" defer></script>', '', h)
-h = h.replace('</body>', f'<script src="assets/signal-export.js?v={V}" defer></script></body>', 1)
+css = f'<link rel="stylesheet" href="assets/signal-export.css?v={V}">'
+js = f'<script src="assets/signal-export.js?v={V}" defer></script>'
+css_re = r'<link rel="stylesheet" href="assets/signal-export\.css\?v=[^"]*">'
+js_re = r'<script src="assets/signal-export\.js\?v=[^"]*" defer></script>'
+h = re.sub(css_re, css, h) if re.search(css_re, h) else h.replace('</head>', css + '</head>', 1)
+h = re.sub(js_re, js, h) if re.search(js_re, h) else h.replace('</body>', js + '</body>', 1)
 ip.write_text(h)
 print('cases', len(cases), 'types', len(types))
