@@ -90,3 +90,7 @@
 - 데이터: `scripts/signal_export/playbooks.json`(10개 유형 플레이북·7개 Agent 템플릿·사례 보강) + `signal/export-cases.json`(사례 원본).
 - 빌드: `python3 scripts/signal_export/build.py` → `signal/export-cases.json`(유형·Agent 적용안 포함)과 `#export-success` 섹션 컨테이너 갱신.
 - 렌더: `signal/assets/signal-export.js` / `.css` (유형 플레이북, 검색·필터·닮은 순 정렬, 사례 상세 팝업: 원문 사실 A / KeepSignal 적용안 B).
+
+## V1.3 글로벌 B2B 벤치마킹 홈 전환 레이어 (2026-12-12)
+- 홈: 히어로 → 신뢰 지표·추적 기업 로고 → 결과물 미리보기(4탭) → 한눈에 보기 → 역할별 활용 → 무료 진단 → 4주 파일럿·요금 요약 → 마지막 CTA. 30분 데모 예약 대화상자(메일 초안), 모바일 고정 CTA. 도입 신청 폼에 해외영업 인원·희망 일정 추가.
+- 원본: `scripts/signal_home/{home.json,signal-home.js,signal-home.css}` → `python3 scripts/signal_home/build.py` (재실행 안전, signal_commercial 빌드 뒤에 실행). 벤치마킹·매출 모델: `docs/signal-benchmark-2026-12.md`.
