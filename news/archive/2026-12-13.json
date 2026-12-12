@@ -1,0 +1,287 @@
+{
+  "edition": "2026-12-13",
+  "updatedAt": "2026-12-13T05:59:41.022+09:00",
+  "windowStart": "2026-12-12T06:00:00+09:00",
+  "windowEnd": "2026-12-13T06:00:00+09:00",
+  "note": "오전 6시 이전 사전판 · 일반 뉴스 18건, GoodNews 2건. Reuters·AP·Guardian·연합뉴스·Al Jazeera 등 주요 헤드라인 조사; Reuters 일부 기사에는 정확한 시각을 표시하는 전재 매체를 대표 출처로 사용했다. 미국 예산안은 서명 사실이 추가된 갱신시각을 적용했다. 싱가포르 현지시간·EST·MST·UTC는 KST로 환산했다. BBC·Nikkei·네이버 접근 제한, FT와 일부 AP·Al Jazeera 원문의 정확한 시각 확인 부족으로 제외. GoodNews 전문 매체는 날짜만 확인된 사례가 많아 목표 미달. 인기도는 해당 기사별 순위를 확인하지 못해 모두 null이며 중요도·교차보도·최신성 기준으로 편집. 수집 종료 예정시각은 06:00이며 실제 편집시각까지 확인한 기사만 포함, 마지막 수분 보도는 미포함.",
+  "articles": [
+    {
+      "id": "20261213-1",
+      "category": "world",
+      "title": "미국, G20 정상회의서 베트남과 무역협정 서명 예고",
+      "summary": "미국 정부 관계자들은 12일 마이애미에서 열릴 주요 20개국 정상회의 기간에 트럼프 대통령과 베트남의 또 럼 국가주석이 무역협정에 서명할 예정이라고 밝혔다. 인도와의 협상도 진전됐다고 설명했으며 중국과는 기존 관세 휴전의 연장 가능성을 논의할 전망이다. 이번 발표는 협정 체결 완료가 아니라 향후 서명 및 협상 계획에 관한 것이다.",
+      "why": "베트남·인도에 생산거점을 둔 기업은 협정의 구체적인 관세율과 원산지 기준이 발표되는지 확인할 필요가 있다.",
+      "source": "The Straits Times (Reuters)",
+      "url": "https://www.straitstimes.com/asia/se-asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
+      "publishedAt": "2026-12-13T03:13:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/"
+        }
+      ]
+    },
+    {
+      "id": "20261213-2",
+      "category": "world",
+      "title": "미국 임시예산안 서명…연방정부 셧다운 피했다",
+      "summary": "미국 상원이 11일 연방정부의 예산 공백을 막기 위한 임시 지출법안을 가결했고 트럼프 대통령은 12일 법안에 서명했다고 데저렛뉴스가 보도했다. 대부분의 연방기관에 대한 현행 예산 수준을 내년 3월 19일까지 유지하는 내용으로, 일부 분야에는 연간 예산도 포함됐다. 당초 논의했던 보건과 국방 분야의 추가 합의는 이번 법안에 포함되지 않았다.",
+      "why": "정부 서비스의 중단 위험은 당장 줄었지만 내년 의회의 예산 협상이라는 불확실성은 남는다.",
+      "source": "Deseret News",
+      "url": "https://www.deseret.com/politics/2026/12/11/congress-votes-to-avoid-shutdown/",
+      "publishedAt": "2026-12-13T04:35:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "AP 전재 Federal News Network",
+          "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
+        }
+      ]
+    },
+    {
+      "id": "20261213-3",
+      "category": "industry",
+      "title": "세르비아 산업시설 폭발로 대규모 인명·주거 피해",
+      "summary": "세르비아 베오그라드 인근 바리치에서 12일 산업시설 폭발로 대규모 인명 피해가 발생하고 주변 주택이 파손됐다. AFP가 전한 당시 당국 집계에서는 사망자가 11명이고 부상자가 1,600명을 넘었으며, 의료기관과 구조대가 피해자 대응을 이어갔다. 수치는 잠정 집계로 이후 달라질 수 있고 사고 원인은 조사 대상이다.",
+      "why": "산업시설 안전관리는 공장 내부뿐 아니라 주변 주거지역의 재난 대응과 의료 수용 역량을 함께 고려해야 한다.",
+      "source": "The Straits Times (AFP)",
+      "url": "https://www.straitstimes.com/world/europe/everything-was-gone-blasts-devastate-serbian-town",
+      "publishedAt": "2026-12-13T01:44:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+        }
+      ]
+    },
+    {
+      "id": "20261213-4",
+      "category": "korea",
+      "title": "헌재, 대법원장 탄핵심판 신속·공정 심리 방침",
+      "summary": "헌법재판소가 조희대 대법원장 탄핵 사건을 신속하고 공정하게 심리하겠다는 방침을 밝힌 가운데 연합뉴스는 12일 심판 일정과 재판관 의견 조율 문제를 분석했다. 대법원장 임기 중 결론을 내릴 수 있는지와 재판부가 얼마나 일치된 판단을 내릴지가 주요 관심사로 제시됐다. 아직 심판의 결론이나 구체적인 선고일이 확정된 것은 아니다.",
+      "why": "사법부의 안정성과 절차적 정당성이 함께 요구되는 사안으로, 전망과 실제 재판소 결정을 구분할 필요가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261212036300004",
+      "publishedAt": "2026-12-12T16:46:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "연합뉴스 여야 반응",
+          "url": "https://www.yna.co.kr/view/AKR20261212025500001"
+        }
+      ]
+    },
+    {
+      "id": "20261213-5",
+      "category": "world",
+      "title": "미국, 사우디 원전 협력 최종화에 이스라엘 수교 조건 재확인",
+      "summary": "미국 정부 관계자는 사우디아라비아와의 민간 원자력 기술 협력이 최종 단계에 이르려면 사우디가 이스라엘과 관계를 정상화해야 한다는 기존 입장을 재확인했다. 미국 상원은 앞서 협정을 막기 위한 결의안을 부결했으나 사우디는 팔레스타인 국가 수립을 위한 확실한 경로를 수교의 전제로 요구하고 있다. 따라서 협정에 대한 의회 절차 진전이 곧 최종 체결을 뜻하지는 않는다.",
+      "why": "중동 원전 사업의 기회와 일정은 기술·상업 조건 외에도 외교 협상에 크게 좌우된다.",
+      "source": "The Straits Times (Reuters)",
+      "url": "https://www.straitstimes.com/world/middle-east/no-final-saudi-nuclear-power-deal-until-riyadh-recognizes-israel-us-says",
+      "publishedAt": "2026-12-13T01:49:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/no-final-saudi-nuclear-power-deal-until-riyadh-recognizes-israel-us-says-2026-12-12/"
+        }
+      ]
+    },
+    {
+      "id": "20261213-6",
+      "category": "economy",
+      "title": "미 USTR, 멕시코 제조업 관행 문제 삼아…추가 조치는 미정",
+      "summary": "미국 무역대표부는 11일 멕시코의 제조업 생산 관행이 미국 상거래를 제한한다고 판단했다고 로이터가 보도했다. 미국 통상법 301조에 따른 조사에서 구조적인 과잉 생산능력을 문제로 지목했으며 향후 대응 조치를 제안하겠다고 설명했다. 이번 판단 자체가 새로운 관세율의 확정이나 즉각적인 관세 부과를 의미하는 것은 아니다.",
+      "why": "북미 공급망을 운영하는 기업은 후속 조치의 적용 범위와 기존 무역협정에 미칠 영향을 점검해야 한다.",
+      "source": "Yahoo Finance (Reuters)",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-calls-mexicos-manufacturing-practices-053321408.html",
+      "publishedAt": "2026-12-12T14:33:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/us-calls-mexicos-manufacturing-practices-unreasonable-actionable-under-trade-2026-12-12/"
+        }
+      ]
+    },
+    {
+      "id": "20261213-7",
+      "category": "economy",
+      "title": "아일랜드, 빅테크 법인세 흑자에도 주택·인프라 부족",
+      "summary": "아일랜드가 글로벌 기술기업에서 거둔 법인세 수입에 힘입어 5년 연속 재정 흑자를 기록했지만 주택과 기반시설 부족으로 어려움을 겪고 있다고 연합뉴스가 12일 전했다. 국민소득 지표의 상승에도 생활 여건 개선을 체감하기 어렵다는 문제 제기가 이어지고 있다. 국가 재정의 개선과 가계의 주거·생활 문제 해결 사이에는 간극이 존재한다.",
+      "why": "외국기업 유치 정책의 효과를 평가할 때 세수뿐 아니라 주택 공급과 생활 인프라의 확충 속도도 고려할 필요가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261212047400085",
+      "publishedAt": "2026-12-12T21:36:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-8",
+      "category": "economy",
+      "title": "다음 주 국내 고용동향과 소비자물가지수 개편 공개",
+      "summary": "국내 주요 경제지표와 정책 발표가 16일부터 이어진다고 연합뉴스가 12일 보도했다. 16일에는 11월 고용동향이, 18일에는 소비자물가지수 개편 결과가 공개될 예정이며 한국은행의 물가 진단과 금융위원회의 내년도 정책금융 공급계획도 예정돼 있다. 이번 기사는 발표 일정을 정리한 것으로 실제 지표의 결과는 아직 나오지 않았다.",
+      "why": "고용과 물가 지표는 내수 경기 판단에, 정책금융 계획은 기업의 내년도 자금조달 전략에 참고할 수 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261212017300002",
+      "publishedAt": "2026-12-12T08:27:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-9",
+      "category": "tech",
+      "title": "앤트로픽 등 나스닥100 지수 신규 편입 예정",
+      "summary": "나스닥은 미국 인공지능 기업 앤트로픽을 비롯해 제너럴모터스, 힐튼, 킴벌리클라크, 메드라인을 나스닥100 지수에 편입한다고 11일 발표했다. 변경은 21일 시장 개장 전에 적용될 예정이며 코어위브와 올드도미니언 프레이트라인 등은 지수에서 빠진다. 지수 편입은 기업의 장기 수익성이나 주가 상승을 보장하는 조치는 아니다.",
+      "why": "AI 기업의 자본시장 내 비중 확대와 지수 추종 펀드의 종목 구성 변경이라는 두 측면에서 주목할 만하다.",
+      "source": "The Straits Times (Reuters)",
+      "url": "https://www.straitstimes.com/business/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-dec-21",
+      "publishedAt": "2026-12-12T13:45:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-10",
+      "category": "tech",
+      "title": "오픈AI 소비자용 기기 공개, 2027년으로 연기 보도",
+      "summary": "오픈AI가 올해 공개할 예정이던 첫 소비자용 하드웨어의 발표를 2027년으로 미뤘다고 포천이 11일 보도했고 로이터가 이를 전했다. 오픈AI는 전 애플 디자이너 조니 아이브와 함께 생성형 AI에 맞춘 기기를 개발해 왔다. 구체적인 공개일이나 제품 형태는 확정적으로 발표되지 않았으며 로이터의 논평 요청에 회사는 즉시 응답하지 않았다.",
+      "why": "AI 서비스의 기기 시장 진출은 주목할 흐름이지만 실제 제품 출시와 사용 경험이 확인되기까지는 불확실성이 크다.",
+      "source": "The Straits Times (Reuters)",
+      "url": "https://www.straitstimes.com/world/united-states/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports",
+      "publishedAt": "2026-12-12T12:05:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-11",
+      "category": "industry",
+      "title": "중국 AI 반도체 스타트업 경쟁 격화 전망",
+      "summary": "중국 반도체 업계 원로 셰즈펑은 향후 5년 동안 중국 AI 반도체 스타트업 가운데 소수만 살아남을 가능성이 있다고 평가했다. 연합뉴스의 12일 보도에 따르면 그는 적자기업의 상장 허용에 따른 창업 열기를 지적하고 대만 TSMC와의 기술 격차가 5~6년에 이른다는 견해도 제시했다. 이러한 전망과 격차 수치는 그의 평가이지 확정된 시장 결과가 아니다.",
+      "why": "AI 반도체 공급업체를 평가할 때 자금조달 가능성뿐 아니라 고객 확보와 양산 역량을 확인할 필요가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261212026000083",
+      "publishedAt": "2026-12-12T10:38:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-12",
+      "category": "industry",
+      "title": "로이터, AI 칩 수출 조사 관련 기업 지배관계 추가 보도",
+      "summary": "로이터는 12일 메가스피드의 전 경영자인 앨리스 황이 공식 퇴임 이후에도 중국 관련 기업의 운영에 관여했다고 보도했다. 취재 결과는 엔비디아 반도체의 대중국 이동을 둘러싼 미국의 조사와 관련된 기업 간 관계를 조명한다. 다만 보도된 지배관계와 수출 규정 위반에 대한 법적 책임은 별개이며 위반 여부가 확정됐다는 의미는 아니다.",
+      "why": "국경을 넘는 첨단 반도체 거래에서는 최종 사용처와 실질적인 거래 상대방을 확인하는 수출통제 관리가 중요하다.",
+      "source": "The Straits Times (Reuters)",
+      "url": "https://www.straitstimes.com/world/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-for-months-after-her-official-departure",
+      "publishedAt": "2026-12-12T19:47:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-13",
+      "category": "science",
+      "title": "영국 환경단체, 꿀벌 위해 농약 승인 투명성 요구",
+      "summary": "영국의 야생동물 보호단체들은 수분 매개 곤충에 피해를 줄 수 있는 농약의 사용 승인 과정에 대한 정보 공개가 부족하다고 지적했다. 가디언의 12일 보도에 따르면 정부의 네오니코티노이드계 농약 제한 방침에도 불구하고 올해 일부 예외적 사용이 승인됐다. 단체들은 기존 제한의 적용 범위와 예외 승인 과정의 투명성을 문제 삼고 있다.",
+      "why": "농업 생산과 생물다양성 보호 사이에서 예외 승인 기준과 과학적 근거를 명확히 하는 것이 중요하다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+      "publishedAt": "2026-12-12T16:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-14",
+      "category": "society",
+      "title": "여성 기후활동가들, 성차별적 위협과 괴롭힘 증가 호소",
+      "summary": "여성 기후활동가들이 활동 과정에서 성차별적 폭력과 위협을 겪고 있다고 가디언이 12일 보도했다. 스웨덴의 기후활동가 그레타 툰베리가 공개 영상에서 여성에 대한 적대적 태도를 비판한 데 이어 다른 활동가들도 관련 경험을 밝혔다. 보도는 당사자들의 증언을 중심으로 한 것으로 전체 활동가 집단에서의 발생 빈도를 산출한 조사는 아니다.",
+      "why": "기후정책에 관한 의견 차이와 별개로 시민 참여자의 안전과 폭력 없는 공론장을 보장할 필요가 있다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+      "publishedAt": "2026-12-12T18:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-15",
+      "category": "society",
+      "title": "116세 미국 여성, 현존 최고령자로 확인 보도",
+      "summary": "영국의 에설 케이터햄이 사망하면서 미국의 나오미 화이트헤드가 현존 최고령자가 됐다고 가디언이 12일 보도했다. 116세인 화이트헤드는 미국 여성 참정권이 확대된 시기를 어린 시절에 경험한 세대로 여러 세대에 걸친 가족을 두고 있다. 이 기록은 확인된 생년월일을 기반으로 한 최고령자 기록이며 개인의 장수 원인을 설명하는 자료는 아니다.",
+      "why": "초고령 인구의 삶을 조명하는 한편 장수 사례를 특정 건강법의 효과로 일반화하지 않도록 주의해야 한다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/naomi-whitehead-oldest-person",
+      "publishedAt": "2026-12-12T21:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-16",
+      "category": "health",
+      "title": "양치 후 헹굼 지침, 한국·영국·일본 차이 조명",
+      "summary": "연합뉴스가 12일 국내외 보건기관의 불소치약 사용 지침을 비교했다. 한국은 양치 후 충분히 헹구도록 안내하는 반면 영국은 남은 치약을 뱉고 바로 물로 헹구지 않도록 권고하며 일본은 필요하면 소량의 물로 한 번 헹구는 방식을 제시한다. 불소의 충치 예방 효과와 치약을 삼키지 않는 안전한 사용법을 함께 고려해야 한다는 내용이다.",
+      "why": "국내 구강관리 지침의 근거를 이해하고 연령 및 개인 상황에 적합한 치약 사용법을 치과 전문가와 확인할 계기다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211101000530",
+      "publishedAt": "2026-12-12T07:01:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-17",
+      "category": "culture",
+      "title": "한국 영화 ‘가능한 사랑’, BBC 올해의 영화 목록 선정",
+      "summary": "한국 영화 ‘가능한 사랑’이 BBC가 고른 올해 최고의 영화 26편에 포함됐다고 연합뉴스가 12일 보도했다. BBC는 작품이 계층 간 격차와 불평등이라는 사회적 주제를 다루는 방식에 주목했으며 따뜻한 이야기의 형식을 통해 깊은 울림을 전한다는 평가를 내렸다. 이번 선정은 해당 매체의 연말 영화 추천 목록에 포함된 결과다.",
+      "why": "한국 영화의 해외 평가와 사회적 소재를 다루는 작품의 국제적 수용을 살펴볼 수 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261212032100009",
+      "publishedAt": "2026-12-12T13:13:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-18",
+      "category": "culture",
+      "title": "국립해양박물관 전시, 해양 교류의 역사와 생태를 조명",
+      "summary": "연합뉴스는 12일 국립해양박물관의 전시를 통해 과거의 해양 교역과 오늘날 바다를 함께 살펴보는 기획을 소개했다. 전시는 대항해시대 이후 동아시아와 유럽 사이의 교류와 이를 통해 이동한 물건 및 지식이 사회에 미친 영향을 다룬다. 역사 기록과 해양 생태를 한 공간에서 접하며 바다의 문화적 역할을 이해하는 데 초점을 맞춘다.",
+      "why": "해양을 운송 경로뿐 아니라 사람과 문화, 지식이 이동한 공간으로 이해하는 교육적 소재다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211097700051",
+      "publishedAt": "2026-12-12T07:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-good-01",
+      "category": "goodnews",
+      "title": "아마존 주민 자원소방대, 숲을 지키는 공동 대응 확대",
+      "summary": "브라질 아마존 지역에서 원주민과 강변 공동체 주민들의 자원소방 활동이 확산하고 있다고 가디언이 12일 소개했다. 알테르 지역의 소방대는 핵심 자원봉사자 21명이 정부 소방대와 관리 인력에 협력해 약 120만 헥타르에 이르는 지역의 화재 대응을 돕고 있다. 가뭄과 산불 위험이 높아지는 가운데 지역 주민이 직접 산림 보호에 참여하는 사례다.",
+      "why": "지역 공동체의 지식과 공공 재난대응 역량을 연결하는 실질적인 환경보호 활동이다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
+      "publishedAt": "2026-12-12T16:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261213-good-02",
+      "category": "goodnews",
+      "title": "미국 동물구조단체, 버려진 임신 비글과 동료견 보호",
+      "summary": "미국 미주리주 잭슨의 비영리 동물구조단체 맥스 미션이 추운 날씨 속 버려진 비글 두 마리를 구조하고 동물병원 진료를 받도록 했다고 퍼레이드가 12일 전했다. 두 마리 중 한 마리는 출산을 앞둔 상태로 구조단체는 어미와 새끼의 건강 관리 및 향후 입양을 지원할 계획이다. 진료는 진행됐지만 출산과 입양까지 완료된 것은 아니다.",
+      "why": "지역의 동물 구조 활동이 방치된 동물에게 적시에 치료와 안전한 보호 환경을 제공한 사례다.",
+      "source": "AOL (Parade)",
+      "url": "https://www.aol.com/articles/pregnant-beagle-abandoned-cardboard-box-165216000.html",
+      "publishedAt": "2026-12-13T01:52:00+09:00",
+      "popularity": null,
+      "related": []
+    }
+  ]
+}
