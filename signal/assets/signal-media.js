@@ -172,8 +172,8 @@
   }
 
   /* hash sub-pages: main story vs tool views */
-  const VIEWS = {"radar-all": ["industries", "dashboard", "news"], "my-workspace": ["workspace"], "why": ["why"], "services": ["services", "ai-team", "gtm-intro", "ax"], "cases": ["cases"], "pricing": ["pricing", "voucher"], "about": ["about"], "start": ["adopt", "contact"]};
-  const LEGACY = {"dashboard": "radar-all", "news": "radar-all", "industries": "radar-all", "workspace": "my-workspace", "how": "why", "method": "start", "ai-team": "services", "gtm-intro": "services", "ax": "services", "voucher": "pricing", "export-voucher": "pricing", "subscriptions": "pricing", "pilotCta": "pricing", "about-expertise": "about", "about-impact": "about", "family": "about", "adopt": "start", "contact": "start"};
+  const VIEWS = {"radar-all":["industries","dashboard","news"],"my-workspace":["workspace"],"why":["why"],"services":["services","ai-team","gtm-intro","ax"],"cases":["cases","export-success"],"pricing":["pricing","voucher"],"about":["about"],"start":["adopt","contact"]};
+  const LEGACY = {"dashboard":"radar-all","news":"radar-all","industries":"radar-all","workspace":"my-workspace","how":"why","method":"start","ai-team":"services","gtm-intro":"services","ax":"services","voucher":"pricing","export-voucher":"pricing","subscriptions":"pricing","pilotCta":"pricing","about-expertise":"about","about-impact":"about","family":"about","adopt":"start","contact":"start","export-success":"cases"};
   const hashId = () => decodeURIComponent(location.hash.slice(1));
   const viewOf = () => VIEWS[hashId()] ? hashId() : (LEGACY[hashId()] || '');
   const isFull = () => viewOf() === FULL;

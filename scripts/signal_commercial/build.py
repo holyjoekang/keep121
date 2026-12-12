@@ -82,7 +82,7 @@ for k, (a, b) in ren.items():
     blocks[k] = blocks[k].replace(a, b, 1)
 blocks['myprofile'] = blocks['myprofile'].replace('<h2>우리 회사에 맞는 기회를 지금 확인하세요</h2>', '<h2>무료 진단: 우리 회사에 맞는 기회를 지금 확인하세요</h2>', 1)
 
-home = ['overview', 'myprofile', 'why', 'cases', 'services', 'gtm-intro', 'ai-team', 'ax', 'pricing', 'voucher', 'about', 'adopt', 'contact']
+home = ['overview', 'myprofile', 'why', 'cases', 'export-success', 'services', 'gtm-intro', 'ai-team', 'ax', 'pricing', 'voucher', 'about', 'adopt', 'contact']
 subs = [k for k in order_old if k not in home + ['how']]
 body = ''.join(new.get(k) or blocks[k] for k in home if (k in new or k in blocks)) + ''.join(blocks[k] for k in subs)
 s = s[:main_open + 6] + hero + body + s[main_close:]
