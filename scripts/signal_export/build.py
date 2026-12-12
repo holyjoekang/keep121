@@ -9,7 +9,7 @@
 """
 import json, re, pathlib
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261212-export7'
+V = '20261212-export8'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
 D = json.loads(CP.read_text())
