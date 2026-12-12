@@ -951,7 +951,7 @@
    "human": "전문기관 인증 검토, 품질·공급 책임 및 계약",
    "output": "시장 진입 요건 체크리스트",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
+   "checkedAt": "2026-12-13",
    "outcomeKind": "수출국 수",
    "successFactors": "기술 차별화·공정 품질 관리(전략 해석)",
    "research": {
@@ -961,7 +961,17 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 공개 근거 확인",
+   "sourceLinks": [
+    {
+     "label": "기업 공식 연혁(2012·2018 수출탑)",
+     "url": "https://dentis.co.kr/main/contents.do?idx=5865"
+    },
+    {
+     "label": "기업 공식 임플란트 사업소개(수출국 수)",
+     "url": "https://dentis.co.kr/main/contents.do?idx=5869"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 근거 확인 / 2026-12-13: 기업 공식 연혁에 2012년 1천만불·2018년 2천만불 수출탑, 2009년 미국법인·2016년 중국법인 설립, 2014년 MAIN-BIZ 확인 기록. 2014년 확인은 현재 법정 규모의 증명이 아님.",
    "steps": [
     "제품 차별화 경쟁력 확보",
     "국가별 의료기기 인허가·유통망 구축",
@@ -1237,7 +1247,7 @@
    "human": "생산 여력·운송비·가격 승인",
    "output": "시장 비교표",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
+   "checkedAt": "2026-12-13",
    "outcomeKind": "수출 성공(첫 수출 여부·금액 미확인)",
    "successFactors": "공개 요약 사례를 기반으로 한 첫 수출 성공 전략의 시사점(분석); 상세 인과관계 미확인",
    "research": {
@@ -1255,9 +1265,13 @@
     {
      "label": "NeoCon 공식 참가사 소개(기업 제공 정보)",
      "url": "https://neocon.com/exhibitors/dawon-chairs-co-ltd"
+    },
+    {
+     "label": "한국표준협회 KS 인증 정보(2013-12-11 최초 인증)",
+     "url": "https://www.ksnara.or.kr/web_basic/certified_vendor/products/view.asp?CertId=CID116624&SearchAgencyId=0&SearchCertiDateEnd=&SearchCertiDateStart=&SearchCertiNum=&SearchCompanyName=&SearchCompanyNumber=&SearchStandardName=&SearchStandardNum=&iPage=1482&ipage_size=10&pagen=283&paging=1482"
     }
    ],
-   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인 / 2026-12-13: KITA 2017-01-04 공개 요약과 경기도 일자리재단 기업 연혁 재확인: 2020년 1천만불 수출탑(포상 기준, 특정 시장 매출 아님). NeoCon 공식 참가사 소개에서 도메인 확인; 대표 사이트 본문 접속 실패.",
+   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인 / 2026-12-13: KITA 2017-01-04 공개 요약과 경기도 일자리재단 기업 연혁 재확인: 2020년 1천만불 수출탑(포상 기준, 특정 시장 매출 아님). NeoCon 공식 참가사 소개에서 도메인 확인; 대표 사이트 본문 접속 실패. / 2026-12-13: KS G 4215 사무용 의자 인증 유효 상태 확인. 국내 인증은 수출 이행 증거가 아니며 공식 기업 사이트 대체 주소도 접속 실패.",
    "steps": [
     "내수 정체 인식",
     "해외진출을 필수 전략으로 전환",
@@ -1519,7 +1533,7 @@
    "human": "독점권·최소구매량·보증조건 협상",
    "output": "총판 평가표",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
+   "checkedAt": "2026-12-13",
    "outcomeKind": "실현 선적 및 구매 약정",
    "successFactors": "화상 상담 이후 신속한 메신저 대응과 총판 계약",
    "research": {
@@ -1529,7 +1543,13 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 KITA 보도자료 원문 재확인; 공식 사이트 현재 접속 미확인",
+   "sourceLinks": [
+    {
+     "label": "연합뉴스(2020-12-09, KITA 사례집 인용)",
+     "url": "https://www.yna.co.kr/view/AKR20201209074100003"
+    }
+   ],
+   "reviewStatus": "이번 회차 KITA 보도자료 원문 재확인; 공식 사이트 현재 접속 미확인 / 2026-12-13: 연합뉴스의 KITA 사례집 인용에서 8월 100대 초도 출고, 9월부터 월 300대 주문, 연말 30만 달러 예상 확인. 예상액 및 3년 약정은 실현 매출 아님. 공식 사이트 재접속 실패.",
    "steps": [
     "2020년 5월 브랜드K 화상상담에서 4개국 바이어 상담",
     "7월 6일 말레이시아 업체와 총판 계약",
@@ -1601,7 +1621,7 @@
    "profile": "서울 송파구 소재 식품 콘솔 수출 전문기업",
    "goal": "소량 다품목 주문을 해외 판로로 연결",
    "process": "2020년 신북방 화상상담회 참가, 우크라이나 바이어의 여러 식품 주문을 혼적 방식으로 구성",
-   "fact": "우크라이나 바이어와 소량 다품목 혼적 수출계약 2건 합계 2만7000달러 체결; 선적·실현 매출은 확인되지 않음",
+   "fact": "우크라이나 바이어와 소량 다품목 혼적 수출 주문 2건(1000만원·2000만원, 약 2만7000달러). KITA 2021-01-18 개별 사례는 이를 수출 성사로 보고했으나 실제 선적서류·회계 매출은 미확인. 별도로 2017년 전체 수출 2500만 달러 달성 보도.",
    "website": "http://www.bosungfc.co.kr/",
    "websiteStatus": "기관 자료에 기재; 현재 접속 재확인 필요",
    "url": "https://www.kita.net/board/pressData/pressDataDetail.do?no=9593",
@@ -1610,8 +1630,8 @@
    "human": "식품 통관·유통기한·운임·대금조건 검토",
    "output": "바이어별 혼적 견적 체크리스트",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
-   "outcomeKind": "수출계약",
+   "checkedAt": "2026-12-13",
+   "outcomeKind": "수출 주문·기관 보고 수출 성사(선적·회계 매출 별도 미확인)",
    "successFactors": "여러 식품의 혼적 공급과 화상 상담을 통한 소량 주문 대응",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
@@ -1620,7 +1640,13 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 KITA 보도자료 원문 재확인; 선적 미확인으로 성과 분류 수정",
+   "sourceLinks": [
+    {
+     "label": "KITA 개별 성공사례(2021-01-18)",
+     "url": "https://www.kita.net/board/exportSuccess/exportSuccessDetail.do?ContentsID=KI_cmmrcCase_01_1806200&postIndex=1806200&query=%ED%95%B4%EC%99%B8+%EC%B0%A8"
+    }
+   ],
+   "reviewStatus": "이번 회차 KITA 보도자료 원문 재확인; 선적 미확인으로 성과 분류 수정 / 2026-12-13: KITA 개별 취재 원문은 우크라이나 1·2차 주문 합계 3000만원을 수출 성사로 표현하고, 2017년 전체 수출 2500만 달러도 별도 기재. 주문과 수출 성사 표현을 함께 보존하되 선적서류·회계 매출은 미확인.",
    "steps": [
     "2020년 신북방 화상상담회 참가",
     "우크라이나 바이어의 여러 식품 주문을 혼적 방식으로 구성"
@@ -1969,7 +1995,7 @@
    "profile": "치과 재료 분야 기업",
    "goal": "치과 소재 해외 판로 확대",
    "process": "1997년 설립 이후 장기간 해외시장 개척; 구체적 국가별 계약 과정은 해당 발표에서 미공개",
-   "fact": "2025년 회사 발표 기준 미국·일본·프랑스 등 80여 개국 수출",
+   "fact": "2025년 회사 발표 기준 미국·일본·프랑스 등 80여 개국 수출. 기업 연혁상 2019년 1천만불·2023년 2천만불 수출탑 수상(포상 기준).",
    "website": "https://www.spident.co.kr/",
    "websiteStatus": "공식 사이트 확인",
    "url": "https://www.spident.co.kr/kr/sub/news/news.php?bid=1&idx=387&mode=view",
@@ -1978,8 +2004,8 @@
    "human": "품질·임상·인증 및 유통 계약 검토",
    "output": "국가별 진입 체크리스트",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
-   "outcomeKind": "수출국 수(기업 발표, 수출액 미공개)",
+   "checkedAt": "2026-12-13",
+   "outcomeKind": "수출국 수 및 수출탑(기업 발표, 국가별 매출 미공개)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -1987,7 +2013,13 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 2025-04-22 기업 공식 뉴스 원문 재확인; 국가별 수출액·인증 역할 미공개",
+   "sourceLinks": [
+    {
+     "label": "기업 공식 연혁(수출탑·인증)",
+     "url": "https://www.spident.co.kr/kr/sub/company/history.php"
+    }
+   ],
+   "reviewStatus": "이번 회차 2025-04-22 기업 공식 뉴스 원문 재확인; 국가별 수출액·인증 역할 미공개 / 2026-12-13: 기업 연혁에 2019년 1천만불·2023년 2천만불 수출탑 및 2010년 CE·ISO 13485·FDA 인증 기록 확인. 수출탑은 포상 기준이며 인증의 계약별 인과관계와 현재 유효 여부 미확인.",
    "steps": [
     "1997년 설립 이후 장기간 해외시장 개척",
     "구체적 국가별 계약 과정은 해당 발표에서 미공개"
@@ -2531,7 +2563,7 @@
    "profile": "MRI 영상 재구성 의료 소프트웨어 기업",
    "goal": "기존 MRI의 생산성 개선 솔루션을 일본에 공급",
    "process": "2021년 미국 FDA 허가, 2023년 일본 의료기기 인증 취득 및 전시회 참여; 일본 현지 의료기관 도입",
-   "fact": "공식 일본 제품 페이지에 구루메대학병원 및 노조미 정형외과 도입 사례 공개; 계약금액 미공개.",
+   "fact": "공식 일본 제품 페이지에 구루메대학병원 및 노조미 정형외과 도입 사례 공개. 공급사 2025-10-27 발표에 따르면 구루메대학병원 MRI 3대에서 2025년 9월 말 임상운용 개시. 계약금액 미공개.",
    "website": "https://airsmed.com/",
    "websiteStatus": "공식 사이트 확인",
    "url": "https://airsmed.com/jp/swiftmr/",
@@ -2540,7 +2572,7 @@
    "human": "현지 규제 전문검토·임상 검증·정보보호·계약 승인",
    "output": "인허가 및 병원 PoC 체크리스트",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
+   "checkedAt": "2026-12-13",
    "outcomeKind": "해외 의료기관 도입(금액 미공개)",
    "successFactors": "기존 MRI 장비 연동과 현지 도입 레퍼런스(분석)",
    "research": {
@@ -2550,7 +2582,17 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 공식 일본 제품 페이지 및 구루메대학병원 표기 재확인; 인증서 원본 및 계약 금액 미확인",
+   "sourceLinks": [
+    {
+     "label": "기업 일본 보도자료(2025-10-27, PR TIMES 배포)",
+     "url": "https://prtimes.jp/main/html/rd/p/000000005.000140621.html"
+    },
+    {
+     "label": "공급사 일본 임상 도입 사례(기업 자체 자료)",
+     "url": "https://airsmed.com/jp/case-studies/"
+    }
+   ],
+   "reviewStatus": "이번 회차 공식 일본 제품 페이지 및 구루메대학병원 표기 재확인; 인증서 원본 및 계약 금액 미확인 / 2026-12-13: 공급사 보도자료에서 2025년 9월 말 구루메대학병원 MRI 3대 임상운용 개시 확인. 병원 자체 공지·계약금액은 미확인.",
    "steps": [
     "2021년 미국 FDA 허가",
     "2023년 일본 의료기기 인증 취득 및 전시회 참여",
@@ -5837,9 +5879,17 @@
     {
      "label": "호주 거래 상대방 공식 기업소개(계약 증빙 아님)",
      "url": "https://www.ksglobaltrading.com.au/about-me"
+    },
+    {
+     "label": "농림축산식품부 6차산업인 선정(2018-01-10)",
+     "url": "https://www.mafra.go.kr/bbs/mafra/68/315137/artclView"
+    },
+    {
+     "label": "우체국쇼핑 판매자·제품 확인(자체 홈페이지 아님)",
+     "url": "https://mall.epost.kr/fo/partner/partnerShop.do?suppCompId=98239601"
     }
    ],
-   "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 호주 계약 상대방 KS Global Trading의 공식 홈페이지에서 한국 식품 도매·호주 유통 활동 확인. 해당 계약의 직접 발표 및 실제 납품은 미확인; 디자인농부 자체 사이트 재접속 실패.",
+   "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 호주 계약 상대방 KS Global Trading의 공식 홈페이지에서 한국 식품 도매·호주 유통 활동 확인. 해당 계약의 직접 발표 및 실제 납품은 미확인; 디자인농부 자체 사이트 재접속 실패. / 2026-12-13: 농식품부 2018년 발표에서 지역 농가 협력·소포장 제품 개발·중국 등 5개국 수출 이력 확인. 약 10억원은 국내외 전체 연매출로 2024년 호주 공급계약의 실현 매출이 아님. 우체국 판매자 페이지는 자체 홈페이지가 아님.",
    "steps": [
     "국내산 곡물 가공 상품을 개발·판매",
     "전북도·재외동포청 사전 상담 지원",
@@ -6697,7 +6747,7 @@
    "human": "설비 효율 실증·현지 생산 투자·특허·서비스 조건 승인",
    "output": "인도 수처리 프로젝트 및 거점 운영 계획",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
+   "checkedAt": "2026-12-13",
    "outcomeKind": "실현 수출·거점 운영",
    "successFactors": "생산·영업 거점을 분리하고 현지 수요에 대응(분석)",
    "research": {
@@ -6715,9 +6765,13 @@
     {
      "label": "2020년 반기 공시의 인도 사업",
      "url": "https://kind.krx.co.kr/external/2020/08/14/001324/20200814003826/11012.htm"
+    },
+    {
+     "label": "KRX 2019-11-27 공시(당시 중소기업 여부)",
+     "url": "https://kind.krx.co.kr/external/2019/11/27/000044/20191127000087/10601.htm"
     }
    ],
-   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인. / 2026-12-13: 2019-11-27 공시에서 당시 중소기업 해당 및 터보블로워·터보압축기 제조 판매 확인. 2023년 사례 시점과 현재 법정 규모는 별도 미확인; 대표 홈페이지 재접속 실패.",
    "steps": [
     "인도 아마다바드 생산거점 구축",
     "2022년 뉴델리 GBC 입주",
@@ -9377,8 +9431,13 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
    },
-   "sourceLinks": [],
-   "reviewStatus": "2025년 반기보고서상 법정 중견기업 확인. 해외 구매자 독립 발표 별도 미확인.",
+   "sourceLinks": [
+    {
+     "label": "일본 현지 법인 공식 회사소개(설립 2000-06)",
+     "url": "https://www.inbody.co.jp/company-profile/"
+    }
+   ],
+   "reviewStatus": "2025년 반기보고서상 법정 중견기업 확인. 해외 구매자 독립 발표 별도 미확인. / 2026-12-13: 일본 법인 공식 페이지에서 2000년 6월 설립과 2026-04-01 직원 92명, 한국·중국 생산 거점 확인. 현지 법인 정보는 해외 구매자 독립 증빙이나 수출액 증거가 아님.",
    "steps": [
     "국가별 판매법인 및 대리점 운영",
     "해외 직접판매 및 대리점 판매 병행"
