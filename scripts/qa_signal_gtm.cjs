@@ -56,7 +56,10 @@ fs.mkdirSync(out,{recursive:true});
   await page.goto(base+'/signal/');await page.locator('#gtm-intro').waitFor({state:'attached'});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   // Export case library regression: dynamic cards, matching, source/research popup, responsive layout.
   const exports=require('../signal/export-cases.json'), selected=exports.cases.find(c=>c.company==='광성계측기')||exports.cases[0];
-  await page.locator('#esResults .es-card').first().waitFor();
+  // Commercial navigation hides this section on the default home view. Open its public deep link before asserting visibility.
+  await page.goto(base+'/signal/#export-success');
+  await page.locator('#export-success').waitFor({state:'visible'});
+  await page.locator('#esResults .es-card').first().waitFor({state:'visible'});
   assert.equal(await page.locator('#esResults .es-card').count(),exports.cases.length);
   await page.fill('#esQuery',selected.company);
   assert.equal(await page.locator('#esResults .es-card').count(),1);
