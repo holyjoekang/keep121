@@ -1,10 +1,10 @@
 name: KeepSignal data QA
 on:
   pull_request:
-    paths: ['signal/**', 'scripts/signal_ops.py', 'scripts/rank_signal.cjs', 'scripts/test_signal_ops.cjs', 'scripts/qa_signal_ops.cjs', 'scripts/gtm/**', 'scripts/qa_signal_gtm.cjs', 'scripts/agents/**']
+    paths: ['signal/**', 'scripts/signal_ops.py', 'scripts/rank_signal.cjs', 'scripts/test_signal_ops.cjs', 'scripts/qa_signal_ops.cjs', 'scripts/gtm/**', 'scripts/qa_signal_gtm.cjs', 'scripts/agents/**', 'scripts/signal_export/**', '.github/workflows/keep-signal-data.yml']
   push:
     branches: [main]
-    paths: ['signal/**', 'scripts/signal_ops.py', 'scripts/rank_signal.cjs', 'scripts/test_signal_ops.cjs', 'scripts/gtm/**', 'scripts/qa_signal_gtm.cjs']
+    paths: ['signal/**', 'scripts/signal_ops.py', 'scripts/rank_signal.cjs', 'scripts/test_signal_ops.cjs', 'scripts/gtm/**', 'scripts/qa_signal_gtm.cjs', 'scripts/signal_export/**', '.github/workflows/keep-signal-data.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -27,3 +27,6 @@ jobs:
       - run: python3 scripts/gtm/build.py && git diff --exit-code -- signal/gtm/data.json signal/gtm/china-top10-brief.html
       - run: node --check signal/gtm/vietnam/vn.js
       - run: python3 scripts/gtm/build_vietnam.py && git diff --exit-code -- signal/gtm/vietnam/data.json signal/gtm-modules.json
+      - name: Validate export case generator reproducibility
+        run: python3 scripts/signal_export/build.py && git diff --exit-code -- signal/export-cases.json signal/index.html
+      - run: node --check signal/assets/signal-export.js

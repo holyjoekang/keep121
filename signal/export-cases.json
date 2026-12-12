@@ -654,7 +654,8 @@
    "goal": "동남아 식품 바이어 대상 음료 수출 확대",
    "process": "충북도 공동관으로 2026 태국 국제식품박람회(방콕) 참가 → 도에서 공동 통역·행정 지원 → 현장 수출 상담 → 계약 체결",
    "fact": "2026 태국 국제식품박람회에서 60만 달러(약 9억 원) 수출계약 체결(연합뉴스·KITA 게재). 충북 11개사 전체 계약 492만 달러.",
-   "websiteStatus": "미확인",
+   "website": "https://twcafe.co.kr/",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://www.kita.net/board/totalTradeNews/totalTradeNewsDetail.do?no=102160&siteId=1",
    "date": "2026-06-09",
    "agent": "전시회·바이어 조사, 상담자료와 후속 메일 초안",
@@ -671,7 +672,17 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 공개 근거 확인",
+   "sourceLinks": [
+    {
+     "label": "기업 직영 쇼핑몰(제품·법인 확인)",
+     "url": "https://twcafe.co.kr/"
+    },
+    {
+     "label": "KITA 2017-01-04 기존 수출 전환 사례 요약",
+     "url": "https://www.kita.net/researchTrade/report/tradeFocus/tradeFocusDetail.do?no=1606"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 근거 확인 / 2026-12-13: 기업 직영 쇼핑몰의 음성 주소·상호·복숭아 아이스티 확인; 대표 홈페이지 별도 접속 불가. KITA 게재 2026-06-09 연합뉴스(충북도 인용)에서 60만 달러 계약 확인, 실제 매출 미공개.",
    "steps": [
     "충북도 공동관으로 2026 태국 국제식품박람회(방콕) 참가",
     "도에서 공동 통역·행정 지원",
@@ -745,7 +756,8 @@
    "goal": "큰 비용 없이 해외 바이어 확보",
    "process": "글로벌 B2B 사이트에 제품 등록 → 해외 문의 응대·검증 → 거래 전환",
    "fact": "한국무역협회 보고서(2017): ‘해외진출은 많은 비용이 든다’는 고정관념을 깬 사례, 수출액의 80%가 B2B 사이트를 활용한 결과.",
-   "websiteStatus": "미확인",
+   "website": "https://kyk.com/",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://www.kita.net/researchTrade/report/tradeFocus/tradeFocusDetail.do?no=1606",
    "date": "2017-01-04",
    "agent": "플랫폼·경쟁제품 조사, 다국어 상품 설명 초안",
@@ -762,7 +774,13 @@
     "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
     "scope": "일반 전략 연구(이탈리아 식음료 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인",
+   "sourceLinks": [
+    {
+     "label": "기업 공식 제품 및 법인 안내",
+     "url": "https://kyk.com/"
+    }
+   ],
+   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인 / 2026-12-13: 공식 사이트의 법인·제품·해외영업 안내와 KITA 2017-01-04 요약의 B2B 사이트 활용 수출 비중 80% 확인; 금액·기간별 실적 별도 미확인.",
    "steps": [
     "글로벌 B2B 사이트에 제품 등록",
     "해외 문의 응대·검증",
@@ -1016,7 +1034,8 @@
    "goal": "동남아 식품 바이어 대상 김 수출 확대",
    "process": "충북도 공동관으로 2026 태국 국제식품박람회(방콕) 참가 → 공동 통역·행정 지원 → 현장 상담 → 계약·MOU 체결",
    "fact": "수출계약 130만 달러(약 19.5억 원) + MOU 30만 달러(약 4.5억 원)(연합뉴스·KITA 게재).",
-   "websiteStatus": "미확인",
+   "website": "https://www.haesarang.com/",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://www.kita.net/board/totalTradeNews/totalTradeNewsDetail.do?no=102160&siteId=1",
    "date": "2026-06-09",
    "agent": "사전 바이어 후보, 상담자료, 후속 활동 정리",
@@ -1033,7 +1052,13 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 공개 근거 확인",
+   "sourceLinks": [
+    {
+     "label": "수산물 국가통합브랜드 KFISH 기업 등록",
+     "url": "https://kfish.k-seafoodtrade.kr/seller/seller_store_main.php?mem_data=aWR4PTk0MCZzdGFydFBhZ2U9MCZsaXN0Tm89JnRhYmxlPWNzX2dvb2RzJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2Noaz0mb3JkZXJfbGlzdD0%3D%7C%7C"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 근거 확인 / 2026-12-13: 기업 공식 사이트와 KFISH 등록 정보의 상호·청주 주소 일치. KITA 게재 2026-06-09 기사에서 130만 달러 수출계약 및 별도 30만 달러 MOU 확인; 실현 매출 미확인.",
    "steps": [
     "충북도 공동관으로 2026 태국 국제식품박람회(방콕) 참가",
     "공동 통역·행정 지원",
@@ -1198,7 +1223,8 @@
    "goal": "국내 시장 한계를 수출로 극복",
    "process": "내수 정체 인식 → 해외진출을 필수 전략으로 전환 → 수출을 통한 글로벌화",
    "fact": "한국무역협회 보고서(2017): ‘해외진출은 선택이다’라는 고정관념을 깨고 수출을 통한 글로벌화로 내수시장 한계 극복.",
-   "websiteStatus": "미확인",
+   "website": "https://dawonchair.com/",
+   "websiteStatus": "전시회·기관 기재 공식 주소; 본문 접속 실패",
    "url": "https://www.kita.net/researchTrade/report/tradeFocus/tradeFocusDetail.do?no=1606",
    "date": "2017-01-04",
    "agent": "국가별 수요와 유통사 탐색",
@@ -1215,7 +1241,17 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인",
+   "sourceLinks": [
+    {
+     "label": "경기도 일자리재단 기업 연혁(수출탑)",
+     "url": "https://job.gg.go.kr/empmn/desEntDtl.do?bizrno=1328137481"
+    },
+    {
+     "label": "NeoCon 공식 참가사 소개(기업 제공 정보)",
+     "url": "https://neocon.com/exhibitors/dawon-chairs-co-ltd"
+    }
+   ],
+   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인 / 2026-12-13: KITA 2017-01-04 공개 요약과 경기도 일자리재단 기업 연혁 재확인: 2020년 1천만불 수출탑(포상 기준, 특정 시장 매출 아님). NeoCon 공식 참가사 소개에서 도메인 확인; 대표 사이트 본문 접속 실패.",
    "steps": [
     "내수 정체 인식",
     "해외진출을 필수 전략으로 전환",
@@ -1829,8 +1865,8 @@
    "goal": "신규 해외시장 확보",
    "process": "UAE 상담과 베트남 파트너십 박람회를 통해 현지 업체와 연결",
    "fact": "KOTRA 사례: 베트남에서 2천 달러 샘플 계약 및 현지 실증으로 약 6만 달러 수출. 경제사절단 행사 참여 이후 영상개선기 전체 수출 약 10만 달러, 전체 수출국 12개국. 10만 달러를 베트남 단독 실적으로 해석하지 않음.",
-   "website": null,
-   "websiteStatus": "미확인",
+   "website": "https://www.g-greentel.com/",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=368",
    "date": "2025-01-09",
    "agent": "합법적 민간 영상 솔루션 시장 조사, 규제 확인 항목 정리",
@@ -1847,7 +1883,17 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 공개 원문 재확인; 구매자 독립 증빙 및 법정 기업 규모 별도 미확인",
+   "sourceLinks": [
+    {
+     "label": "기업 공식 회사소개",
+     "url": "https://www.g-greentel.com/about"
+    },
+    {
+     "label": "기업 공식 연혁(기존 해외 공급)",
+     "url": "https://www.g-greentel.com/blank-1"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 원문 재확인; 구매자 독립 증빙 및 법정 기업 규모 별도 미확인 / 2026-12-13: 기업 소개에서 2011년 설립·영상개선기 확인. KOTRA 원문에서 2천 달러 샘플 계약, 6만 달러 실증 수출, 행사 후 전체 약 10만 달러 수출을 별도 확인(합산 금지).",
    "steps": [
     "UAE 상담과 베트남 파트너십 박람회를 통해 현지 업체와 연결"
    ],
@@ -2097,8 +2143,8 @@
    "goal": "베트남을 동남아 진출 거점으로 활용",
    "process": "파트너십 박람회에서 현지 기업과 협력하고 맞춤형 충전 솔루션 제공",
    "fact": "KOTRA 사례: 2024-10-30 베트남 PVP 전기차 충전소 개소, 파일럿 운영 확인. 수출 계약액·실현 매출은 공개되지 않음.",
-   "website": null,
-   "websiteStatus": "미확인",
+   "website": "https://www.entek.kr/",
+   "websiteStatus": "기관 자료 기재 공식 주소; 본문 접속 실패",
    "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=370",
    "date": "2025-01-23",
    "agent": "충전 인프라 사업자·규격·설치 환경 비교",
@@ -2115,7 +2161,17 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 KOTRA 원문 재확인; 자체 홈페이지와 구매자 독립 검증 미실시",
+   "sourceLinks": [
+    {
+     "label": "경기도 일자리재단 기업 소개",
+     "url": "https://job.gg.go.kr/empmn/desEntDtl.do?bizrno=1238194421"
+    },
+    {
+     "label": "제품안전정보센터 국내 인증(2023-04-10)",
+     "url": "https://www.safetykorea.kr/search/searchPop?certNum=YH07097-23001"
+    }
+   ],
+   "reviewStatus": "이번 회차 KOTRA 원문 재확인; 자체 홈페이지와 구매자 독립 검증 미실시 / 2026-12-13: 경기도 일자리재단에 공식 도메인 기재; 직접 접근 실패. 국가 제품안전정보센터의 ENC-50T 국내 인증과 KOTRA의 2024-10-30 베트남 충전소 개소·시범운영 확인; MOU·파일럿이며 실현 수출매출 미확인.",
    "steps": [
     "파트너십 박람회에서 현지 기업과 협력하고 맞춤형 충전 솔루션 제공"
    ],
@@ -2186,8 +2242,8 @@
    "goal": "신규 시장 및 기존 거래 확대",
    "process": "KOTRA 사절단과 APEC 비즈니스 행사 참여, 사전 바이어 정보와 공장 방문으로 신뢰 형성",
    "fact": "3건 실제 수출계약 및 우즈베키스탄 기존 고객 수출 품목·규모 확대",
-   "website": null,
-   "websiteStatus": "미확인",
+   "website": "https://www.dermalkorea.com/",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=397",
    "date": "2026-01-21",
    "agent": "정부 상담회·수입사·신제품 적합성 조사",
@@ -2203,7 +2259,13 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 KOTRA 원문 재확인: 실제 계약 3건, 수금 미공개; 공식 홈페이지 재확인 필요",
+   "sourceLinks": [
+    {
+     "label": "기업 공식 OEM·ODM 소개",
+     "url": "https://www.dermalkorea.com/?redirect=no"
+    }
+   ],
+   "reviewStatus": "이번 회차 KOTRA 원문 재확인: 실제 계약 3건, 수금 미공개; 공식 홈페이지 재확인 필요 / 2026-12-13: 기업 공식 사이트와 KOTRA 원문의 음성 소재지·화장품 제조 일치. KOTRA 원문 신규 수출계약 3건과 기존 우즈베키스탄 거래 확대 확인; 실현 매출 금액 미공개.",
    "steps": [
     "KOTRA 사절단과 APEC 비즈니스 행사 참여",
     "사전 바이어 정보와 공장 방문으로 신뢰 형성"
@@ -2275,8 +2337,8 @@
    "goal": "중동 시장 확대",
    "process": "UL·CE 인증을 갖춘 제품으로 경제사절단과 APEC 비즈니스 행사 활용",
    "fact": "쿠웨이트 바이어와 계약 체결; 금액 미공개",
-   "website": null,
-   "websiteStatus": "미확인",
+   "website": "https://taesancorp.kr/",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=396",
    "date": "2026-01-21",
    "agent": "산업안전 규격·수입사·조달채널 조사",
@@ -2292,7 +2354,17 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "이번 회차 KOTRA 원문 재확인; 공식 홈페이지 별도 미확인",
+   "sourceLinks": [
+    {
+     "label": "한국안전보호구협회 회원 명부",
+     "url": "https://www.bohogoo.or.kr/home/info/2153"
+    },
+    {
+     "label": "기업 공식 사이트",
+     "url": "https://taesancorp.kr/"
+    }
+   ],
+   "reviewStatus": "이번 회차 KOTRA 원문 재확인; 공식 홈페이지 별도 미확인 / 2026-12-13: 공식 사이트의 INFINITAE 방염 작업복·제품군과 KOTRA 원문 기업 및 품목 일치; 안전보호구협회 회원 명부로 도메인 교차확인. 계약 이행 매출은 별도 미확인.",
    "steps": [
     "UL·CE 인증을 갖춘 제품으로 경제사절단과 APEC 비즈니스 행사 활용"
    ],
@@ -3788,7 +3860,7 @@
    "process": "도쿄 GBC 활용; 현지 컨설팅사와 ERP 현지화 및 파트너 계약; 일본 법인 에버재팬 중심 고객 교육·기술지원",
    "fact": "중진공 2023년 사례 기준 파트너 25개사 및 고객 계약 10개사. 일본 계약액·실현 매출은 해당 사례에서 미공개.",
    "website": "https://www.ksystem.co.kr/",
-   "websiteStatus": "공식 도메인 확인(공식 블로그 본문 확인)",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://www.smes.go.kr/exportcenter/expansion-guide/pdf/%28%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80%29%20%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EB%B6%80_%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C%20%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80_%EC%95%84%EC%8B%9C%EC%95%84.pdf#page=25",
    "date": "2023년 사례(정확한 발행일 미확인)",
    "agent": "일본 ERP 교체 수요·업종별 파트너·현지 기능 차이 조사",
@@ -3813,9 +3885,13 @@
     {
      "label": "한국SW산업협회 보도",
      "url": "https://www.sw.or.kr/site/sw/ex/board/View.do?bcIdx=41878&cbIdx=293"
+    },
+    {
+     "label": "일본 현지 법인 공식 사이트",
+     "url": "https://www.everjapan.co.jp/"
     }
    ],
-   "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시",
+   "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시 / 2026-12-13: 대표 홈페이지 본문 및 일본 법인 Ever Japan의 SystemEver 제품 안내 확인; 일본 법인 자체 사이트는 고객 독립 증빙이 아니며 개별 계약금액 확인 범위 아님.",
    "steps": [
     "도쿄 GBC 활용",
     "현지 컨설팅사와 ERP 현지화 및 파트너 계약",
