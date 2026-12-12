@@ -85,3 +85,8 @@
 - 상단 메뉴: 상위 8개(모바일 2열) + 데스크톱 드롭다운 (`commercial.json` nav).
 - 글자 크기: KeepTrend와 같은 5단계 패널(`/assets/js/reading-type.js`, 저장 키 공유). Signal은 본문 배율로 적용(`assets/signal-reading.css`, 빌드 생성).
 - 회사 소개(#about): 만든 계기 · 전문성 · 효과 · Keep Family 연계.
+
+## 수출 성공사례 라이브러리 (#export-success, V1.2)
+- 데이터: `scripts/signal_export/playbooks.json`(10개 유형 플레이북·7개 Agent 템플릿·사례 보강) + `signal/export-cases.json`(사례 원본).
+- 빌드: `python3 scripts/signal_export/build.py` → `signal/export-cases.json`(유형·Agent 적용안 포함)과 `#export-success` 섹션 컨테이너 갱신.
+- 렌더: `signal/assets/signal-export.js` / `.css` (유형 플레이북, 검색·필터·닮은 순 정렬, 사례 상세 팝업: 원문 사실 A / KeepSignal 적용안 B).
