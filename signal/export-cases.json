@@ -68,7 +68,7 @@
   },
   {
    "name": "글로벌 B2B 영업",
-   "count": 9,
+   "count": 10,
    "code": "B2B",
    "color": "#23306b",
    "summary": "기술력 있는 제품을 해외 기업·기관 구매자에게 직접 영업해 공급 계약을 만든 유형입니다.",
@@ -112,7 +112,7 @@
   },
   {
    "name": "현지 파트너 발굴",
-   "count": 9,
+   "count": 10,
    "code": "PARTNER",
    "color": "#087d69",
    "summary": "현지 수입·유통·대리점 파트너를 찾아 시장 접근을 맡긴 유형입니다.",
@@ -200,7 +200,7 @@
   },
   {
    "name": "제품 현지화",
-   "count": 9,
+   "count": 10,
    "code": "LOCAL",
    "color": "#c25a1c",
    "summary": "현지 기후·문화·규격·소비 습관에 맞게 제품을 바꿔 시장을 연 유형입니다.",
@@ -244,7 +244,7 @@
   },
   {
    "name": "기술·인증 기반",
-   "count": 9,
+   "count": 10,
    "code": "CERT",
    "color": "#0f7c9c",
    "summary": "기술 차별성과 해외 인증(FDA·CE·KC 등)을 무기로 규제 시장에 진입한 유형입니다.",
@@ -376,7 +376,7 @@
   },
   {
    "name": "정부지원 활용",
-   "count": 9,
+   "count": 10,
    "code": "GOV",
    "color": "#2c8a3e",
    "summary": "KOTRA·중진공·지자체 수출지원사업을 활용해 비용을 줄이고 기회를 만든 유형입니다.",
@@ -8778,18 +8778,16 @@
    "process": "아마존 입점 후 약 7개월 동안 마케팅 심화교육·일대일 컨설팅 및 마케팅 지원 활용",
    "fact": "연간 수출 65만 5천 달러, 전년 대비 797% 증가(중기부 발표 기준). 미국 단일시장 매출액은 미공개.",
    "website": "https://www.grassmedi.com/",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1058045&cbIdx=86",
    "date": "2025-04-11",
    "agent": "반려동물 케어 제품의 미국 플랫폼 경쟁·검색어·리뷰 조사",
    "human": "판매가격·광고비·재고 및 제품 표시 승인",
    "output": "아마존 상품·광고 검토표",
-   "outcomeKind": "실현 수출액",
-   "successFactors": "플랫폼 입점 이후 마케팅 역량 보완(분석)",
-   "sourceLinks": [],
-   "reviewStatus": "법정 기업규모 증빙 별도 미확인. 해외 구매자 독립 발표 별도 미확인.",
-   "websiteStatus": "공식 사이트 확인",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-13",
+   "outcomeKind": "실현 수출액",
+   "successFactors": "플랫폼 입점 이후 마케팅 역량 보완(분석)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
@@ -8797,6 +8795,8 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
    },
+   "sourceLinks": [],
+   "reviewStatus": "법정 기업규모 증빙 별도 미확인. 해외 구매자 독립 발표 별도 미확인.",
    "steps": [
     "아마존 입점 후 약 7개월 동안 마케팅 심화교육·일대일 컨설팅 및 마케팅 지원 활용"
    ],
@@ -8868,18 +8868,16 @@
    "process": "GBC 광저우 지원을 통한 구매자 의견 수집·시장조사·인허가 및 중국어 자료 준비 → 2019년 5월 중국 상하이·홍콩 유통사 계약",
    "fact": "중국 상하이 289만 달러 및 홍콩 37만 달러 수출계약. 실제 선적·매출 미확인.",
    "website": "https://www.theracion.com/",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=S017&number=42316",
    "date": "2019-11-06",
    "agent": "중국 동물용 제품의 현지 유통·인허가·구매자 요구사항 검토",
    "human": "등록·가격·초도 공급·독점권 계약 승인",
    "output": "첫 시장 진입·인허가·계약 체크리스트",
-   "outcomeKind": "수출계약(실현 매출 미확인)",
-   "successFactors": "현지 구매자 의견을 제품과 영업자료에 반영(분석)",
-   "sourceLinks": [],
-   "reviewStatus": "경기도 중소기업 지원 사례; 법정 규모 별도 증빙 미확인. 해외 구매자 독립 발표 별도 미확인.",
-   "websiteStatus": "공식 사이트 확인",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-13",
+   "outcomeKind": "수출계약(실현 매출 미확인)",
+   "successFactors": "현지 구매자 의견을 제품과 영업자료에 반영(분석)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
@@ -8887,6 +8885,8 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
    },
+   "sourceLinks": [],
+   "reviewStatus": "경기도 중소기업 지원 사례; 법정 규모 별도 증빙 미확인. 해외 구매자 독립 발표 별도 미확인.",
    "steps": [
     "GBC 광저우 지원을 통한 구매자 의견 수집·시장조사·인허가 및 중국어 자료 준비",
     "2019년 5월 중국 상하이·홍콩 유통사 계약"
@@ -8959,18 +8959,16 @@
    "process": "GBC 모스크바 구매자 매칭·제품 홍보·계약 검토 및 번역 지원 → 2019년 3월 독점 공급계약",
    "fact": "200만 달러 규모 독점 공급계약 체결. 계약 이행·실제 매출 미확인.",
    "website": "https://dongbangbnh.com/kor/index.php",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://english.gg.go.kr/blog/daily-news/gyeonggi-business-center-moscow-contributes-to-signing-of-usd-2-million-export-contract-between-provincial-sme-and-russian-company/",
    "date": "2019-09-23",
    "agent": "생활용품 유통 파트너의 판매망·신용 및 결제조건 확인; 현재 제재 적용 여부 별도 검토",
    "human": "독점 범위·최소 발주·결제 및 현행 규제 적합성 승인",
    "output": "유통 파트너 실사·독점 계약 검토표",
-   "outcomeKind": "독점 공급계약(실현 매출 미확인)",
-   "successFactors": "현지 지원기관을 활용한 파트너 발굴 및 협상(분석)",
-   "sourceLinks": [],
-   "reviewStatus": "경기도 중소기업 지원 사례; 법정 규모 별도 증빙 미확인. 역사적 사례로 현재 러시아 거래를 권유하지 않음. 해외 구매자 독립 발표 별도 미확인.",
-   "websiteStatus": "공식 사이트 확인",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-13",
+   "outcomeKind": "독점 공급계약(실현 매출 미확인)",
+   "successFactors": "현지 지원기관을 활용한 파트너 발굴 및 협상(분석)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
@@ -8978,6 +8976,8 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
    },
+   "sourceLinks": [],
+   "reviewStatus": "경기도 중소기업 지원 사례; 법정 규모 별도 증빙 미확인. 역사적 사례로 현재 러시아 거래를 권유하지 않음. 해외 구매자 독립 발표 별도 미확인.",
    "steps": [
     "GBC 모스크바 구매자 매칭·제품 홍보·계약 검토 및 번역 지원",
     "2019년 3월 독점 공급계약"
@@ -9050,23 +9050,16 @@
    "process": "2024년 2월 23일 이사회 결정에 따라 멕시코 판매법인 설립 → 현지 법인 매출 확대",
    "fact": "멕시코 법인 매출 2024년 992,047,245원 → 2025년 6,466,540,867원. 2025년 모회사 관련자 매출 5,079,550,570원은 별도 거래이며 합산 금지. 통관 수출액 미확인.",
    "website": "https://kr.bixolon.com/",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://kind.krx.co.kr/external/2026/02/23/000858/20260223002281/00591.htm",
    "date": "2026-02-23",
    "agent": "멕시코 POS·물류 라벨 수요 및 현지 판매법인 비용·유통망 비교",
    "human": "판매법인 투자·재고·서비스 수준 및 내부거래 가격 검토",
    "output": "현지 거점 손익·유통 채널 검토표",
-   "outcomeKind": "해외 판매법인 실현 매출(통관 수출액과 구분)",
-   "successFactors": "현지 법인 통한 판매 운영 확대(분석; 인과관계 단정 불가)",
-   "sourceLinks": [
-    {
-     "label": "중견기업 전환 공시",
-     "url": "https://kind.krx.co.kr/external/2026/05/14/000113/20260514000175/11013.htm"
-    }
-   ],
-   "reviewStatus": "법정 중견기업 해당 여부 2026년 공시 확인. 해외 구매자 독립 발표 별도 미확인.",
-   "websiteStatus": "공식 사이트 확인",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-13",
+   "outcomeKind": "해외 판매법인 실현 매출(통관 수출액과 구분)",
+   "successFactors": "현지 법인 통한 판매 운영 확대(분석; 인과관계 단정 불가)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
@@ -9074,6 +9067,13 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
    },
+   "sourceLinks": [
+    {
+     "label": "중견기업 전환 공시",
+     "url": "https://kind.krx.co.kr/external/2026/05/14/000113/20260514000175/11013.htm"
+    }
+   ],
+   "reviewStatus": "법정 중견기업 해당 여부 2026년 공시 확인. 해외 구매자 독립 발표 별도 미확인.",
    "steps": [
     "2024년 2월 23일 이사회 결정에 따라 멕시코 판매법인 설립",
     "현지 법인 매출 확대"
@@ -9146,18 +9146,16 @@
    "process": "2026년 10월 28~29일 도쿄 비즈니스 매칭 행사 참가 → 수출계약",
    "fact": "NIPA 2026년 10월 29일 발표에서 기업의 수출계약 확인. 계약금액·구매자·실현 매출 미공개. 행사 전체 상담액은 개별 성과로 계산하지 않음.",
    "website": "https://mirart.co.kr/intro",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://nipa.kr/home/4-4-1/16981",
    "date": "2026-10-29",
    "agent": "일본 미용 서비스 DX 수요 및 설치·운영 환경 비교",
    "human": "현지 계약·데이터 처리·유지보수 범위 승인",
    "output": "일본 솔루션 제안 및 운영 조건표",
-   "outcomeKind": "수출계약(금액·실현 매출 미확인)",
-   "successFactors": "현지 비즈니스 매칭과 디지털 솔루션 제안(분석)",
-   "sourceLinks": [],
-   "reviewStatus": "법정 기업규모 증빙 별도 미확인. 해외 구매자 독립 발표 별도 미확인.",
-   "websiteStatus": "공식 사이트 확인",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-13",
+   "outcomeKind": "수출계약(금액·실현 매출 미확인)",
+   "successFactors": "현지 비즈니스 매칭과 디지털 솔루션 제안(분석)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
@@ -9165,6 +9163,8 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
    },
+   "sourceLinks": [],
+   "reviewStatus": "법정 기업규모 증빙 별도 미확인. 해외 구매자 독립 발표 별도 미확인.",
    "steps": [
     "2026년 10월 28~29일 도쿄 비즈니스 매칭 행사 참가",
     "수출계약"
@@ -9237,18 +9237,16 @@
    "process": "국가별 판매법인 및 대리점 운영 → 해외 직접판매 및 대리점 판매 병행",
    "fact": "2025년 상반기 연결매출 111,753,957천 원, 공시 기준 수출 비중 82.26%(해외법인 직접 73.14%, 대리점 9.12%). 미국 법인에 대한 모회사 매출 12,788백만원은 최종 고객 매출이나 통관 수출액과 동일하지 않음.",
    "website": "https://inbody.com/kr/ko/company/global-network?category=overseas",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://kind.krx.co.kr/external/2025/08/14/003196/20250814009989/11012.htm",
    "date": "2025-08-14",
    "agent": "국가별 의료·피트니스 채널과 현지 판매법인·대리점 비교",
    "human": "법인 투자·서비스 체계·규제 및 채널 정책 승인",
    "output": "국가별 채널·거점 손익 비교표",
-   "outcomeKind": "실현 연결매출 및 공시 수출 비중",
-   "successFactors": "직접판매와 대리점 병행 운영(분석)",
-   "sourceLinks": [],
-   "reviewStatus": "2025년 반기보고서상 법정 중견기업 확인. 해외 구매자 독립 발표 별도 미확인.",
-   "websiteStatus": "공식 사이트 확인",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-13",
+   "outcomeKind": "실현 연결매출 및 공시 수출 비중",
+   "successFactors": "직접판매와 대리점 병행 운영(분석)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
@@ -9256,6 +9254,8 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
    },
+   "sourceLinks": [],
+   "reviewStatus": "2025년 반기보고서상 법정 중견기업 확인. 해외 구매자 독립 발표 별도 미확인.",
    "steps": [
     "국가별 판매법인 및 대리점 운영",
     "해외 직접판매 및 대리점 판매 병행"
@@ -9328,13 +9328,23 @@
    "process": "2025년 6월 11~13일 WHX Miami 한국관 참가 → 남미 구매자 상담 → 샘플 구매계약 및 총판 협의",
    "fact": "현장 3,000달러 샘플 구매계약 체결. 총판계약은 협의 단계, 선적·실현 매출과 구매자 국적은 미확인.",
    "website": "https://www.psiplus.co.kr/home/sub01_05.php",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://www.khidi.or.kr/board/view?linkId=48931191&menuId=MENU01503",
    "date": "2025-06-17",
    "agent": "피부 분석기 구매자·전시회 타깃·현지 등록 요건 비교",
    "human": "샘플 가격·총판 조건·현지 인증 및 사후서비스 승인",
    "output": "전시회 후속 상담·샘플 계약 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
    "outcomeKind": "샘플 구매계약(총판·실현 매출 미확인)",
    "successFactors": "전시회 현장 시연과 후속 유통 협상(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
+   },
    "sourceLinks": [
     {
      "label": "기업 프로필(GobizKorea)",
@@ -9346,16 +9356,6 @@
     }
    ],
    "reviewStatus": "경과원 중소기업 지원 사례; 법정 규모 증빙 별도 미확인. 경과원 원문은 KHIDI 공식 전재본으로 확인. 해외 구매자 독립 발표 별도 미확인.",
-   "websiteStatus": "공식 사이트 확인",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "research": {
-    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
-    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
-    "year": 2022,
-    "url": "https://doi.org/10.1080/10696679.2020.1809461",
-    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업의 성과에 대한 직접 근거가 아님."
-   },
    "steps": [
     "2025년 6월 11~13일 WHX Miami 한국관 참가",
     "남미 구매자 상담",
@@ -9416,6 +9416,509 @@
     "샘플 가격·총판 조건·현지 인증 및 사후서비스 승인",
     "참가 예산 승인",
     "현장 가격·물량 결정, 계약 이행"
+   ]
+  },
+  {
+   "company": "한주라이트메탈(구 한주금속)",
+   "industry": "소재·부품",
+   "country": "미국 등 글로벌",
+   "type": "글로벌 B2B 영업",
+   "product": "알루미늄 자동차 엔진 부품",
+   "profile": "1987년 설립 울산 알루미늄 주조 기업; 2022년 한주금속에서 상호 변경, 2026년 사업보고서상 중견기업.",
+   "goal": "글로벌 완성차 공급망 진입 및 고객 다변화",
+   "process": "친환경·경량화 독자기술 개발 → 글로벌 완성차 부품 공급 → 2014년 포드 수주 → 2015년 수출탑 수상",
+   "fact": "2014년 포드 부품 수주, 2015년 7천만불 수출탑 수상(전사 기준). 포드 계약액·개별 실현 매출 미공개.",
+   "website": "https://www.hanjoolightmetal.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.korea.kr/news/issueQAView.do?newsId=148809920",
+   "date": "2016-03-03",
+   "agent": "완성차 구매조직 및 경량화 부품 요구조건·기술 적합성 비교",
+   "human": "적용 부품·품질 승인·설비 투자·가격·납기 조건 결정",
+   "output": "OEM 공급망 타깃 브리프·품질 요구조건표·견적 계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
+   "outcomeKind": "수주 및 전사 수출탑(개별 매출 미확인)",
+   "successFactors": "독자 주조 기술과 완성차 고객 다변화(분석); 정부 발표상 포드 구매 접점 확보.",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업 성과에 대한 직접 증거가 아님. 출판사 및 Penn State 연구정보 확인."
+   },
+   "sourceLinks": [
+    {
+     "label": "2025 사업보고서(상호·중견기업 확인)",
+     "url": "https://kind.krx.co.kr/external/2026/03/17/000456/20260317001757/11011.htm"
+    }
+   ],
+   "reviewStatus": "정부 공식 사례 및 기업 홈페이지 확인. 2026년 공시 중견기업. 포드 독립 발표 및 개별 거래 매출 미확인.",
+   "steps": [
+    "친환경·경량화 독자기술 개발",
+    "글로벌 완성차 부품 공급",
+    "2014년 포드 수주",
+    "2015년 수출탑 수상"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "알루미늄 자동차 엔진 부품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국 등 글로벌 소재·부품 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "완성차 구매조직 및 경량화 부품 요구조건·기술 적합성 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "미국 등 글로벌 고객군별 우선순위와 가치 제안(ROI·규격·레퍼런스) 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "미국 등 글로벌 수요 기업의 구매·기술 담당 조직과 공식 접점 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "산업별 제안서·기술자료 초안, 단계별 파이프라인과 다음 행동 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출성장패키지 연계 가능성, 시장조사·전시·인증 비용 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "적용 부품·품질 승인·설비 투자·가격·납기 조건 결정",
+    "실증 범위·보증 조건 승인",
+    "가격·납기·계약 협상"
+   ]
+  },
+  {
+   "company": "우양",
+   "industry": "식품·농업",
+   "country": "독일·유럽",
+   "type": "현지 파트너 발굴",
+   "product": "OEM 가공식품",
+   "profile": "1992년 설립 충남 서천 냉동식품·HMR 제조기업; 2026년 사업보고서상 중견기업.",
+   "goal": "유럽 바이어를 통한 OEM 수출 판로 개척",
+   "process": "충남 독일 해외사무소 초청 바이어 상담회 참여 → 유럽 유통 바이어의 OEM 생산 요청 → 초기 수출",
+   "fact": "충남경제진흥원 발표 초기 수출액 57,000달러. 개별 구매자 이름·품목 및 후속 수출액은 해당 원문에 미공개.",
+   "website": "https://www.wym.co.kr/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://sbiz.cepa.or.kr/notice/cepapressdetail.do?seq=656",
+   "date": "2025-05-07",
+   "agent": "유럽 식품 수입사·OEM 유통 파트너의 수요와 생산역량 비교",
+   "human": "OEM 사양·최소주문량·원가·유통권·품질책임 협상",
+   "output": "파트너 평가표·OEM 조건표·초도 납품 계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
+   "outcomeKind": "초기 수출액(후속 실적 미확인)",
+   "successFactors": "공공기관의 바이어 연계 및 주문자 요구 기반 생산(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업 성과에 대한 직접 증거가 아님. 출판사 및 Penn State 연구정보 확인."
+   },
+   "sourceLinks": [
+    {
+     "label": "2025 사업보고서(중견기업·사업 확인)",
+     "url": "https://kind.krx.co.kr/external/2026/03/23/002043/20260323008545/11011.htm"
+    },
+    {
+     "label": "공시 기재 본사 홈페이지(보안 절차로 본문 미확인)",
+     "url": "https://www.foodkorea.com/"
+    }
+   ],
+   "reviewStatus": "충남경제진흥원 공식 보도와 KRX 공시 확인. 기업 운영 비즈몰 확인; 공시 기재 본사 사이트는 보안 절차로 본문 미확인. 해외 바이어 독립 발표 미확인.",
+   "steps": [
+    "충남 독일 해외사무소 초청 바이어 상담회 참여",
+    "유럽 유통 바이어의 OEM 생산 요청",
+    "초기 수출"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "OEM 가공식품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "독일·유럽 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "유럽 식품 수입사·OEM 유통 파트너의 수요와 생산역량 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "독일·유럽 유통 채널 구조와 마진 구조 분석, 채널별 진입 전략",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "독일·유럽 수입·유통·대리점 후보의 취급 품목·거래처·신용 정보 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "파트너 제안서·조건표 초안, 협상 질문 목록과 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "현지 파트너 발굴·신용조사·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "OEM 사양·최소주문량·원가·유통권·품질책임 협상",
+    "파트너 선정·독점 범위 결정",
+    "가격·마진·목표 물량 협상"
+   ]
+  },
+  {
+   "company": "산들푸드",
+   "industry": "식품·농업",
+   "country": "독일·유럽",
+   "type": "제품 현지화",
+   "product": "비건 육수·소스",
+   "profile": "충남 홍성 농업회사법인, 소스·OEM/ODM·레시피 개발 기업. 대표 양민석.",
+   "goal": "동물성 원료 수입 제약을 해결하고 유럽 판로 확보",
+   "process": "2024년 6월 독일 Pan Asia 상담 → 동물 유래 성분 제약 확인 → 비건 레시피 개발 → 하반기 재상담·소스 샘플 테스트와 가격 협의 → 다소미 브랜드용 초도 수출",
+   "fact": "2025년 5월 7일 발표 초도 수출 14,000달러. 1~2개월 내 추가 수출은 예정으로 실적 제외.",
+   "website": "https://www.sandeulfood.com/overview",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://sbiz.cepa.or.kr/notice/cepapressdetail.do?seq=656",
+   "date": "2025-05-07",
+   "agent": "EU 식품 수입요건·비건 레시피·현지 OEM 수요 매칭",
+   "human": "원료 변경·품질 테스트·원가·샘플·브랜드 공급 조건 승인",
+   "output": "현지 규제 비교표·제품 변경 명세·샘플 검증 및 견적서",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
+   "outcomeKind": "초도 수출액(추가 예정 제외)",
+   "successFactors": "바이어가 제시한 수입 제약을 제품 개발에 반영한 빠른 현지화(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업 성과에 대한 직접 증거가 아님. 출판사 및 Penn State 연구정보 확인."
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 연혁 및 EU 진출",
+     "url": "https://sandeulfood.com/sdfood"
+    }
+   ],
+   "reviewStatus": "충남경제진흥원 원문과 기업 공식 연혁 확인. 법정 규모 증빙 및 Pan Asia 독립 발표 별도 미확인.",
+   "steps": [
+    "2024년 6월 독일 Pan Asia 상담",
+    "동물 유래 성분 제약 확인",
+    "비건 레시피 개발",
+    "하반기 재상담·소스 샘플 테스트와 가격 협의",
+    "다소미 브랜드용 초도 수출"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "비건 육수·소스 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "독일·유럽 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "EU 식품 수입요건·비건 레시피·현지 OEM 수요 매칭",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "독일·유럽 사용 환경·규격·소비자 선호를 반영한 제품 포지셔닝",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "독일·유럽에서 사양 테스트에 참여할 구매사·유통사 후보 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "현지화 사양서·샘플 제안서 초안, 테스트 피드백 기록",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "현지 인증·디자인 개선·시험 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "원료 변경·품질 테스트·원가·샘플·브랜드 공급 조건 승인",
+    "개선 투자 규모 승인",
+    "샘플 시험·양산 결정"
+   ]
+  },
+  {
+   "company": "HLB생명과학",
+   "industry": "바이오·의료",
+   "country": "미국",
+   "type": "기술·인증 기반",
+   "product": "Sofjec 일회용 주사기·주사침",
+   "profile": "1998년 설립 코스닥 상장사; 의료기기 등 사업 운영. 2026년 1분기 공시상 중소기업.",
+   "goal": "미국 의료기기 시판 요건 충족 및 판매 확대",
+   "process": "2023년 미국 판매허가 확보(공시) → 2024년 12월 FDA 510(k) K241856 → 2025년 초 미국 수주 및 인체용·동물용 주사기 선적 → 2026년 추가 FDA 510(k) K253112",
+   "fact": "2026년 1분기 공시상 2025년 초부터 미국 수주 및 실제 수출선적 진행. 미국향 개별 수출액·구매자 미공개. FDA 허가 자체는 매출 아님.",
+   "website": "https://www.hlb-lsmc.com/ko",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://kind.krx.co.kr/external/2026/05/15/001556/20260515003417/11013.htm",
+   "date": "2026-05-15",
+   "agent": "미국 주사기 유통 수요와 FDA 허가 제품 범위·인증 상태 매칭",
+   "human": "인허가 대상 모델·시험 예산·품질 책임 및 생산설비 투자 승인",
+   "output": "FDA 허가 범위 검증표·유통사 후보·수주 및 선적 증빙표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
+   "outcomeKind": "실제 수출선적(금액 미공개); 인허가 별도",
+   "successFactors": "제품별 인허가 확보와 현지 요구 규격에 맞춘 제품군 확장(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업 성과에 대한 직접 증거가 아님. 출판사 및 Penn State 연구정보 확인."
+   },
+   "sourceLinks": [
+    {
+     "label": "미국 FDA K241856 (2024-12-23)",
+     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241856"
+    },
+    {
+     "label": "미국 FDA K253112 (2026-05-21)",
+     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253112"
+    }
+   ],
+   "reviewStatus": "KRX 공시 및 미국 FDA 독립 규제자료 확인. 공식 메디케어 홈페이지 본문 확인, 공시 기재 대표 홈페이지는 접근 제한. 해외 구매자 발표 미확인.",
+   "steps": [
+    "2023년 미국 판매허가 확보(공시)",
+    "2024년 12월 FDA 510(k) K241856",
+    "2025년 초 미국 수주 및 인체용·동물용 주사기 선적",
+    "2026년 추가 FDA 510(k) K253112"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "Sofjec 일회용 주사기·주사침 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "미국 주사기 유통 수요와 FDA 허가 제품 범위·인증 상태 매칭",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "미국 인증 경로·소요 기간·비용과 인증 후 판로 전략 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "미국 인증 제품을 다루는 유통사·병원·기관 구매 담당 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "기술 비교자료·임상/성능 근거 요약, 기관 제안서 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 인증 취득 비용의 바우처 활용 가능성과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "인허가 대상 모델·시험 예산·품질 책임 및 생산설비 투자 승인",
+    "인증 투자·일정 승인",
+    "판로 파트너 선정·계약"
+   ]
+  },
+  {
+   "company": "섬진강의 봄",
+   "industry": "식품·농업",
+   "country": "독일·홍콩",
+   "type": "정부지원 활용",
+   "product": "매실 스파클링 와인 섬진강의 별",
+   "profile": "광양 소재 4명 규모 농업회사법인, 매실 기반 주류 개발·생산.",
+   "goal": "내수 중심 판매에서 독일 등 해외 판로 개척",
+   "process": "2026년 3월 제품 출시 → 세관 해외진출 컨설팅 → 8월 베를린 유통사 소주할래 계약 → 9월 독일 첫 수출 → 10월 홍콩 판촉용 수출 및 독일 2차 선적",
+   "fact": "관세청 2026년 12월 3일 발표 독일 첫 수출 확인; 광양시 10월 26일 발표 독일 2차 선적 및 홍콩 첫 물량 확인. 수출금액·미국 예정 물량 실적 미확인.",
+   "website": "https://seomjinspring.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792155&pWise=mSub&pWiseSub=C5",
+   "date": "2026-12-03",
+   "agent": "세관 컨설팅·주류 수입요건·유통 파트너 후보와 제품 적합성 비교",
+   "human": "수출국·유통 계약·주류 관련 규정 검토·운송 조건 승인",
+   "output": "통관 요건 체크리스트·지원기관 연계표·선적 증빙 패키지",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-13",
+   "outcomeKind": "실제 수출·선적(금액 미공개)",
+   "successFactors": "세관 컨설팅 활용, 지역 특산물 차별화와 현지 유통 계약(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업 성과에 대한 직접 증거가 아님. 출판사 및 Penn State 연구정보 확인."
+   },
+   "sourceLinks": [
+    {
+     "label": "광양시 2026-10-26 수출 발표",
+     "url": "https://gwangyang.go.kr/kor/board.es?act=view&bid=0057&list_no=310305&mid=a11007000000"
+    },
+    {
+     "label": "기업 수출 기념식 발표",
+     "url": "https://seomjinspring.com/?bmode=view&idx=175292125&q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&t=board"
+    }
+   ],
+   "reviewStatus": "관세청·광양시·기업 공식 사이트 확인. 관세청 발표 소상공인 4명 규모; 법정 증명서 및 해외 구매자 독립 발표 별도 미확인.",
+   "steps": [
+    "2026년 3월 제품 출시",
+    "세관 해외진출 컨설팅",
+    "8월 베를린 유통사 소주할래 계약",
+    "9월 독일 첫 수출",
+    "10월 홍콩 판촉용 수출 및 독일 2차 선적"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "매실 스파클링 와인 섬진강의 별 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "독일·홍콩 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "세관 컨설팅·주류 수입요건·유통 파트너 후보와 제품 적합성 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "지원사업으로 실행할 국가·활동(조사·출장·홍보) 우선순위 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "경제사절단·상담회 연계 바이어와 기존 거래처 동향 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "지원사업 신청서·실행 계획 초안, 상담 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출바우처·지자체 공고 매일 확인, 수행 기록·산출물·증빙 패키지 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "수출국·유통 계약·주류 관련 규정 검토·운송 조건 승인",
+    "신청 사업 선택·자부담 승인",
+    "출장·상담 참여와 계약 판단"
    ]
   }
  ]
