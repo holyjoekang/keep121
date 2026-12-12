@@ -4,7 +4,7 @@
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const uniq=a=>[...new Set(a)].filter(Boolean);
   let D,T={},st={type:'',q:'',ind:'전체',cty:'전체',fit:false};
-  fetch('export-cases.json?v=20261212-export3').then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
+  fetch('export-cases.json?v=20261212-export5',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
 
   function render(){
     const h=D.head,cs=D.cases,countries=uniq(cs.map(c=>c.country)),verified=cs.filter(c=>c.sourceStatus).length;
