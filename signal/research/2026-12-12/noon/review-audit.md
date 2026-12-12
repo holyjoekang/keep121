@@ -1,0 +1,21 @@
+# 2026-12-12 noon independent review
+
+Run: 2026-12-12-1200-kst. Scheduled 12:00 KST, triggered 12:02:11.516. Execution resumed at 18:09:15 after a runtime gap of unknown cause. Earlier regional agents were no longer present and had not saved outputs, so regional verification was restarted. Research/publication times reflect actual checks, not the scheduled time.
+
+## New candidates independently checked
+
+- KOTRA 2027 overseas shared logistics: root read the official application page and all seven pages of the attached official PDF earlier in this run; Korea researcher independently reread the PDF after resumption. Application 12/8–12/20. A maximum KRW13m is total service allocation including applicant contribution (SME30%, midcap50%), not a KRW13m grant. Warehouse use and destination caps apply. This is support for exporting companies, not procurement of warehouse vendors. Source: https://kotra.or.kr/subList/20000020753/subhome/bizAply/selectBizMntInfoDetail.do?cpbizYn=N&dtlBizMntNo=26TF03K ; https://kotra.or.kr/kmodule/file/fileDown.do?fileSn=24&storFileId=BM202612070000117581 .
+- CAUC aircraft maintainability and continued airworthiness research: root read full official notice after resumption. CNY193,000 including tax, advance registration 12/16 17:00 China time and physical receipt 12/17 17:00. Corporate qualification, sealed documents and foreign eligibility remain constraints. The notice contains an unresolved placeholder alongside an institutional email; do not invent a second address or republish a personal mobile number. https://www.cauc.edu.cn/zbcgzx/info/1181/8498.htm .
+- SIT TO2026034: root read full relevant body at 18:12 KST. Software development/enhancement and maintenance for two years with a two-year option; tender ends 2027/1/8 16:00 Singapore time; inquiries close 12/17 18:00. The past 12/11 briefing was explicitly optional, so absence does not itself invalidate a candidate. Public notice does not establish budget, technology stack, foreign participation or local staffing conditions. https://www.singaporetech.edu.sg/procurement-opportunities/to2026034 .
+
+## Existing top candidates and counterchecks
+
+- Earlier in this noon run root reread official BOE, Yiyuan, Hengrong, Yanmu, Haier, ams OSRAM and CAUC image-recognition notices. Investment announcements remain demand hypotheses, not supplier selections or open procurement. CAUC software still requires preregistration and actual receipt by the separate dates recorded in the feed; its email ambiguity remains unresolved.
+- Root independently read KDI full notice and KAIST official tender PDF earlier in the run: contract budget/basis differ for KAIST; qualification and registration prerequisites remain. KDI joint participation limits and no subcontracting must remain distinct.
+- After resumption root reread SATS X103 and W104 HTML, all pages of both PDFs and the live tender index (successful by 18:12:09 KST). Index dates remain one day earlier than detailed notices. Preserve discrepancy and conservative planning. W104 requires 12/21 noon registration and 12/22 mandatory site visit; X103 has no briefing in its PDF despite generic HTML wording. https://www.sats.com.sg/tenders .
+- Root read SESAMi public opportunities, CAG buyer list and Mandai buyer list. CAG 00787/00808/00803 still carry CHANGED flags; public dates are unchanged and the underlying amendments have not been obtained. Shared listings establish public notices, not unseen tender requirements. https://sesami.online/bizopps/businessOpportunities.jsp ; https://sesami.online/cag/rfqTenderListing.jsp?hubID=CAG ; https://sesami.online/mandai/businessOpportunities.jsp .
+- Additional Asia top-eight independent checks are in peer-review.md. Regional audit files distinguish successful reads, failed reads and rejected candidates. Search snippets alone are not evidence of eligibility or current status.
+
+## Publication controls
+
+The active 00:00/12:00 KST automation was rechecked in its local configuration; no duplicate was created. Latest main had separate export-library work, which was read into the local QA snapshot and preserved as the publication base. This run changes opportunity data, derived Vietnam data and audit history. No applications, sales messages or purchases were made.
