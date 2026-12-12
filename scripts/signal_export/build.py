@@ -9,13 +9,13 @@
 """
 import json, re, pathlib
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261212-export2'
+V = '20261212-export3'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
 D = json.loads(CP.read_text())
 AG = {a['id']: a for a in json.loads((R / 'signal/agents/agents.json').read_text())['agents']}
 BASE = ('company industry country type product profile goal process fact website websiteStatus '
-        'url date agent human output sourceStatus checkedAt').split()
+        'url date agent human output sourceStatus checkedAt outcomeKind successFactors research sourceLinks reviewStatus agentRoles').split()
 
 cases = []
 for c in D['cases']:

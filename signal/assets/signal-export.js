@@ -4,7 +4,7 @@
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const uniq=a=>[...new Set(a)].filter(Boolean);
   let D,T={},st={type:'',q:'',ind:'전체',cty:'전체',fit:false};
-  fetch('export-cases.json?v=20261212-export2').then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
+  fetch('export-cases.json?v=20261212-export3').then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
 
   function render(){
     const h=D.head,cs=D.cases,countries=uniq(cs.map(c=>c.country)),verified=cs.filter(c=>c.sourceStatus).length;
@@ -46,7 +46,7 @@
       <b>경영자가 결정할 것</b><ul>${t.human.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`;
   }
 
-  function score(c){return (st.ind!=='전체'&&c.industry===st.ind)+(st.cty!=='전체'&&c.country===st.cty)+(st.type&&c.type===st.type)}
+  function score(c){return Number(st.ind!=='전체'&&c.industry===st.ind)+Number(st.cty!=='전체'&&c.country===st.cty)+Number(!!st.type&&c.type===st.type)}
   function list(){
     const q=st.q.trim().toLowerCase();
     let rows=D.cases.map((c,i)=>({c,i,s:score(c)})).filter(({c})=>!q||[c.company,c.product,c.country,c.industry,c.type,c.profile,c.fact].join(' ').toLowerCase().includes(q));
@@ -66,10 +66,10 @@
     dlg.innerHTML=`<div class="es-dh"><div><span class="es-chip">${esc(c.type)}</span> <span class="es-cty">${esc(c.country)}</span><h3 id="esDlgT">${esc(c.company)} <small>${esc(c.product)}</small></h3></div><button type="button" class="es-x" data-close aria-label="닫기">×</button></div>
       <div class="es-db">
       <section class="es-fact"><h4><span>A</span>원문으로 확인한 사실</h4>
-        <dl class="es-prof"><div><dt>기업 프로필</dt><dd>${esc(c.profile||c.industry+' 기업')}</dd></div><div><dt>업종 · 제품</dt><dd>${esc(c.industry)} · ${esc(c.product)}</dd></div><div><dt>진출 목표</dt><dd>${esc(c.goal||'원문에 별도 기재 없음')}</dd></div><div><dt>공식 홈페이지</dt><dd>${c.website?`<a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.website.replace(/^https?:\/\//,''))} ↗</a>`:esc(c.websiteStatus||'미확인')}</dd></div></dl>
+        <dl class="es-prof"><div><dt>기업 프로필</dt><dd>${esc(c.profile||c.industry+' 기업')}</dd></div><div><dt>업종 · 제품</dt><dd>${esc(c.industry)} · ${esc(c.product)}</dd></div><div><dt>진출 목표</dt><dd>${esc(c.goal||'원문에 별도 기재 없음')}</dd></div><div><dt>공식 홈페이지</dt><dd>${c.website?`<a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.website.replace(/^https?:\/\//,''))} ↗</a> · ${esc(c.websiteStatus||'확인 상태 미기재')}`:esc(c.websiteStatus||'미확인')}</dd></div></dl>
         ${c.steps.length?`<b class="es-lbl">실제 진출 과정</b><ol class="es-tl">${c.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}
-        <div class="es-out"><b>공개 성과</b>${esc(c.fact)}</div>
-        <p class="es-cite">출처: <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">원문 보기 (${esc(c.date)}) ↗</a>${c.checkedAt?` · 확인일 ${esc(c.checkedAt)}`:''} · ${esc(c.sourceStatus||'원문 확인 중')}</p></section>
+        <div class="es-out"><b>공개 성과${c.outcomeKind?` · ${esc(c.outcomeKind)}`:""}</b>${esc(c.fact)}</div>${c.successFactors?`<p><b>성공 요인(분석)</b> ${esc(c.successFactors)}</p>`:""}
+        <p class="es-cite">출처: <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">원문 보기 (${esc(c.date)}) ↗</a>${c.checkedAt?` · 확인일 ${esc(c.checkedAt)}`:''} · ${esc(c.sourceStatus||'원문 확인 중')}</p>${c.reviewStatus?`<p class="es-cite">검증 상태: ${esc(c.reviewStatus)}</p>`:''}${(c.sourceLinks||[]).map(s=>`<p class="es-cite"><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a></p>`).join('')}${c.research?`<p class="es-cite"><b>관련 연구 (성과 직접 근거 아님)</b><br><a href="${esc(c.research.url)}" target="_blank" rel="noopener noreferrer">${esc(c.research.title)} (${esc(c.research.year)}) ↗</a><br>${esc(c.research.authors)} · ${esc(c.research.scope)}</p>`:''}</section>
       <section class="es-apply"><h4><span>B</span>지금 같은 길을 간다면: KeepSignal 적용안</h4><p class="es-note">사례 기업이 KeepSignal을 쓴 것이 아니라, 같은 목표를 지금 추진할 때의 작업 분담 제안입니다.</p>
         <ol class="es-agents">${c.plan.map(a=>`<li><a href="agents/#agent-${a.id}"><i>${a.no}</i><b>${esc(a.name)}</b></a><span>${esc(a.task)}</span><small>산출물: ${esc(a.output)}</small></li>`).join('')}</ol>
         <div class="es-cols2"><div class="es-dec"><b>대표·수출책임자 결정</b><ul>${c.decide.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="es-deliv"><b>받게 되는 산출물</b><ul><li>${esc(c.output)}</li><li>GTM 전략서 · 90일 로드맵</li><li>검증된 잠재 고객·파트너 목록</li><li>수행 기록 · 증빙 패키지</li></ul></div></div>
