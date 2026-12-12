@@ -24,7 +24,7 @@
  "types": [
   {
    "name": "첫 수출 성공",
-   "count": 7,
+   "count": 8,
    "code": "FIRST",
    "color": "#2f6fdb",
    "summary": "내수 중심 기업이 첫 해외 거래처를 만들어 수출 기업으로 전환한 유형입니다.",
@@ -200,7 +200,7 @@
   },
   {
    "name": "제품 현지화",
-   "count": 7,
+   "count": 8,
    "code": "LOCAL",
    "color": "#c25a1c",
    "summary": "현지 기후·문화·규격·소비 습관에 맞게 제품을 바꿔 시장을 연 유형입니다.",
@@ -288,7 +288,7 @@
   },
   {
    "name": "전시회·상담회",
-   "count": 6,
+   "count": 7,
    "code": "FAIR",
    "color": "#d1871b",
    "summary": "해외 전시회·수출상담회에서 바이어를 만나 현장 계약·MOU로 연결한 유형입니다.",
@@ -376,7 +376,7 @@
   },
   {
    "name": "정부지원 활용",
-   "count": 6,
+   "count": 8,
    "code": "GOV",
    "color": "#2c8a3e",
    "summary": "KOTRA·중진공·지자체 수출지원사업을 활용해 비용을 줄이고 기회를 만든 유형입니다.",
@@ -476,12 +476,14 @@
    "fact": "한국무역협회 보고서(2017)에서 ‘이미 시장이 포화상태다’라는 고정관념을 깬 사례로 소개: 고온다습한 베트남 시장에 맞춤형 인조피혁으로 수출 성공.",
    "websiteStatus": "미확인",
    "url": "https://www.kita.net/researchTrade/report/tradeFocus/tradeFocusDetail.do?no=1606",
-   "date": "2017",
+   "date": "2017-01-04",
    "agent": "현지 요구 사양·잠재 구매사 조사, 샘플 제안 초안",
    "human": "제품 개선비와 생산 가능성 검토, 샘플 시험 승인",
    "output": "현지 구매사 후보 및 시험 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "수출 성공(금액 미공개)",
+   "successFactors": "공개 요약 사례를 기반으로 한 제품 현지화 전략의 시사점(분석); 상세 인과관계 미확인",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -489,7 +491,7 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
+   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인",
    "steps": [
     "베트남의 고온다습한 기후를 시장 조건으로 파악",
     "현지 환경에 맞춘 맞춤형 인조피혁 개발",
@@ -564,12 +566,14 @@
    "fact": "한국무역협회 보고서(2017): 틈새시장 개척으로 일본 소주시장 진출에 성공.",
    "websiteStatus": "미확인",
    "url": "https://www.kita.net/researchTrade/report/tradeFocus/tradeFocusDetail.do?no=1606",
-   "date": "2017",
+   "date": "2017-01-04",
    "agent": "수입사·유통채널 후보 및 가격 비교",
    "human": "유통사 신용 확인, 가격·마진 결정, 협상",
    "output": "유통 후보 및 상담 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "일본 시장 진출(금액 미공개)",
+   "successFactors": "공개 요약 사례를 기반으로 한 현지 파트너 발굴 전략의 시사점(분석); 상세 인과관계 미확인",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -577,7 +581,7 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
+   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인",
    "steps": [
     "일본 소주 시장의 빈틈(틈새 수요) 발굴",
     "틈새에 맞춘 상품·유통 전략",
@@ -743,12 +747,14 @@
    "fact": "한국무역협회 보고서(2017): ‘해외진출은 많은 비용이 든다’는 고정관념을 깬 사례, 수출액의 80%가 B2B 사이트를 활용한 결과.",
    "websiteStatus": "미확인",
    "url": "https://www.kita.net/researchTrade/report/tradeFocus/tradeFocusDetail.do?no=1606",
-   "date": "2017",
+   "date": "2017-01-04",
    "agent": "플랫폼·경쟁제품 조사, 다국어 상품 설명 초안",
    "human": "판매조건 결정, 문의 기업 검증 및 대금 회수",
    "output": "온라인 B2B 채널 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "B2B 사이트 활용 수출 비중(보고서 당시, 총액 미공개)",
+   "successFactors": "공개 요약 사례를 기반으로 한 글로벌 전자상거래 전략의 시사점(분석); 상세 인과관계 미확인",
    "research": {
     "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
     "authors": "Cassia & Magno",
@@ -756,7 +762,7 @@
     "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
     "scope": "일반 전략 연구(이탈리아 식음료 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
+   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인",
    "steps": [
     "글로벌 B2B 사이트에 제품 등록",
     "해외 문의 응대·검증",
@@ -831,12 +837,14 @@
    "fact": "한국무역협회 보고서(2017): 왕홍 마케팅으로 저렴하게 중국 시장 진출.",
    "websiteStatus": "미확인",
    "url": "https://www.kita.net/researchTrade/report/tradeFocus/tradeFocusDetail.do?no=1606",
-   "date": "2017",
+   "date": "2017-01-04",
    "agent": "채널·협력사 후보와 콘텐츠 초안 비교",
    "human": "광고 규제 확인, 협력사 실사 및 예산 승인",
    "output": "중국 마케팅 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "중국 시장 진출(금액 미공개)",
+   "successFactors": "공개 요약 사례를 기반으로 한 제품 현지화 전략의 시사점(분석); 상세 인과관계 미확인",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -844,7 +852,7 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
+   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인",
    "steps": [
     "중국 소셜 인플루언서(왕홍) 마케팅 활용",
     "저비용 인지도 확보",
@@ -1192,12 +1200,14 @@
    "fact": "한국무역협회 보고서(2017): ‘해외진출은 선택이다’라는 고정관념을 깨고 수출을 통한 글로벌화로 내수시장 한계 극복.",
    "websiteStatus": "미확인",
    "url": "https://www.kita.net/researchTrade/report/tradeFocus/tradeFocusDetail.do?no=1606",
-   "date": "2017",
+   "date": "2017-01-04",
    "agent": "국가별 수요와 유통사 탐색",
    "human": "생산 여력·운송비·가격 승인",
    "output": "시장 비교표",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "수출 성공(첫 수출 여부·금액 미확인)",
+   "successFactors": "공개 요약 사례를 기반으로 한 첫 수출 성공 전략의 시사점(분석); 상세 인과관계 미확인",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -1205,7 +1215,7 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
+   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인",
    "steps": [
     "내수 정체 인식",
     "해외진출을 필수 전략으로 전환",
@@ -1280,12 +1290,14 @@
    "fact": "한국무역협회 보고서(2017): ‘작은 기업이라 어렵다’는 고정관념을 깬 사례, 종업원 11명이 제조에서 수출까지 성공.",
    "websiteStatus": "미확인",
    "url": "https://www.kita.net/researchTrade/report/tradeFocus/tradeFocusDetail.do?no=1606",
-   "date": "2017",
+   "date": "2017-01-04",
    "agent": "시장 진입요건·수입사 조사",
    "human": "품질·인증 및 납품 역량 검토",
    "output": "수출 준비 체크리스트",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "수출 성공(첫 수출 여부·금액 미확인)",
+   "successFactors": "공개 요약 사례를 기반으로 한 첫 수출 성공 전략의 시사점(분석); 상세 인과관계 미확인",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -1293,7 +1305,7 @@
     "url": "https://doi.org/10.1080/10696679.2020.1809461",
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
-   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
+   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인",
    "steps": [
     "소수 인력으로 제조 역량 집중",
     "해외 바이어 확보",
@@ -1645,6 +1657,7 @@
    "output": "휴면 고객 재활성화 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "수출계약(이행 매출 미확인)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -1910,6 +1923,7 @@
    "output": "국가별 진입 체크리스트",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "수출국 수(기업 발표, 수출액 미공개)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -2177,6 +2191,7 @@
    "output": "수출상담 및 후속계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "수출계약 및 기존 거래 확대(수금 미공개)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -2265,6 +2280,7 @@
    "output": "규격 및 바이어 비교표",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "수출계약(금액 미공개)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -2710,6 +2726,7 @@
    "output": "거래처 재활성화 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출(금액 미공개)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -2799,6 +2816,7 @@
    "output": "발전소별 실증 및 ROI 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "해외 수출(금액 미공개)",
    "research": {
     "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
     "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
@@ -7225,6 +7243,490 @@
     "품질·안전·인허가·유통계약 및 제품 교육 승인",
     "인증 투자·일정 승인",
     "판로 파트너 선정·계약"
+   ]
+  },
+  {
+   "company": "이노백",
+   "industry": "바이오·의료",
+   "country": "베트남",
+   "type": "첫 수출 성공",
+   "product": "돼지 백신",
+   "profile": "춘천 소재 동물백신 연구개발·제조기업; 중기부 중소기업 동반성장 사례",
+   "goal": "베트남 첫 수출 및 동물백신 판로 개척",
+   "process": "포스코인터내셔널과 해외 공동 마케팅; 베트남 판매용 백신 개발·생산 및 현지 품목허가; 나베코와 초도계약",
+   "fact": "2023년 7월 베트남 초도계약 및 48,500달러 매출(중기부 2024-03-29 게시 자료).",
+   "website": "https://www.innovac.kr/ko/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1049268&cbIdx=86&parentSeq=1049268",
+   "date": "2024-03-29",
+   "agent": "동물백신 수입규정·현지 허가 절차·유통사 비교",
+   "human": "수의약품 허가·품질관리·냉장 운송·책임과 공급계약 승인",
+   "output": "허가·유통 파트너·초도 주문 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 매출 및 첫 수출계약",
+   "successFactors": "현지 허가와 대기업 무역법인의 시장 접근 결합(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업의 수출성과 직접 근거가 아님"
+   },
+   "sourceLinks": [],
+   "reviewStatus": "2026-12-12 정부 발표 및 기업 공식 홈페이지 본문 검토; 해외 구매자 독립 확인·법정 기업규모 증빙은 별도 미확인",
+   "steps": [
+    "포스코인터내셔널과 해외 공동 마케팅",
+    "베트남 판매용 백신 개발·생산 및 현지 품목허가",
+    "나베코와 초도계약"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "돼지 백신 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "베트남 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "동물백신 수입규정·현지 허가 절차·유통사 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "베트남 1곳 진입 GTM: 가격대·유통 구조·경쟁제품 비교 후 첫 주문 시나리오 설계",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "베트남 수입·유통사 후보 30곳의 공식 접촉 경로와 거래 이력 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "회사·제품 소개서와 첫 연락 메일 초안, 샘플 제안 조건표 작성",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출기반바우처 공고 확인, 해외시장조사·번역·홍보물 제작 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "수의약품 허가·품질관리·냉장 운송·책임과 공급계약 승인",
+    "진출국 1곳 최종 선택",
+    "샘플·첫 주문 가격과 결제조건 승인"
+   ]
+  },
+  {
+   "company": "복을만드는사람들",
+   "industry": "식품·농업",
+   "country": "미국",
+   "type": "제품 현지화",
+   "product": "비건 냉동김밥",
+   "profile": "2015년 출범한 경남 하동 농업회사법인; 농촌융복합산업 인증기업",
+   "goal": "국산 농산물 기반 냉동 간편식으로 미국 판로 확보",
+   "process": "aT와 시험분석·포장 개발 및 해외 소비자 테스트; 비건 냉동김밥 상품화; 미국 주요 매장 입점",
+   "fact": "중기부 기준 수출액 2022년 50만 달러에서 2023년 100만 달러로 증가. 농식품부는 2024년 4월 기준 미국 등 19개국 수출을 확인. 수출액의 국가별 배분 미공개.",
+   "website": "https://bokmansa.kr/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1049268&cbIdx=86&parentSeq=1049268",
+   "date": "2024-03-29",
+   "agent": "미국 냉동식품 채널·식품 표시·경쟁 상품과 수입업체 비교",
+   "human": "맛·포장·식품 안전·냉동 물류·공급능력 및 계약 승인",
+   "output": "현지화 제품 사양 및 냉동 유통 검토표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출액 및 유통채널 진입",
+   "successFactors": "국산 원료 차별화·급속동결 및 비건 수요 대응(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업의 수출성과 직접 근거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "농식품부 농촌융복합 스타기업 사례(2024-04-08)",
+     "url": "https://www.mafra.go.kr/bbs/home/792/569997/artclView.do"
+    },
+    {
+     "label": "기업 공식 공장·품질관리 소개",
+     "url": "https://bokmansa.kr/factory"
+    }
+   ],
+   "reviewStatus": "2026-12-12 정부 발표 및 기업 공식 홈페이지 본문 검토; 해외 구매자 독립 확인·법정 기업규모 증빙은 별도 미확인",
+   "steps": [
+    "aT와 시험분석·포장 개발 및 해외 소비자 테스트",
+    "비건 냉동김밥 상품화",
+    "미국 주요 매장 입점"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "비건 냉동김밥 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "미국 냉동식품 채널·식품 표시·경쟁 상품과 수입업체 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "미국 사용 환경·규격·소비자 선호를 반영한 제품 포지셔닝",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "미국에서 사양 테스트에 참여할 구매사·유통사 후보 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "현지화 사양서·샘플 제안서 초안, 테스트 피드백 기록",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "현지 인증·디자인 개선·시험 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "맛·포장·식품 안전·냉동 물류·공급능력 및 계약 승인",
+    "개선 투자 규모 승인",
+    "샘플 시험·양산 결정"
+   ]
+  },
+  {
+   "company": "위니스트",
+   "industry": "뷰티·소비재",
+   "country": "호주·뉴질랜드",
+   "type": "전시회·상담회",
+   "product": "핫팩·보온용품",
+   "profile": "2000년 창업, 2011년 법인 설립한 인천 보온용품 제조기업; 중기부 중소기업 협력 사례",
+   "goal": "한국 비수기에 남반구 신규 판매채널 확보",
+   "process": "롯데홈쇼핑과 호주 현지 시장성 검토 및 구매자 모집; 상품 포장·수출 가격 조정; 브랜드 엑스포 참가",
+   "fact": "중기부 2024-03-29 사례 기준 오세아니아 권역에 23만 달러 규모 샘플 수출. 정규 반복주문 및 수금 여부 미공개.",
+   "website": "https://winistwarmer.com/company/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1049268&cbIdx=86&parentSeq=1049268",
+   "date": "2024-03-29",
+   "agent": "호주·뉴질랜드 계절별 수요·소매 채널·제품 안전요건 조사",
+   "human": "발열 안전성·포장 표시·수출 가격·샘플 후속 계약 승인",
+   "output": "전시회 바이어 우선순위 및 후속 샘플 관리표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 샘플 수출(반복 주문 미확인)",
+   "successFactors": "남반구 계절 역전 수요 및 전시회 사전 매칭(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업의 수출성과 직접 근거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 제품 및 제조 소개",
+     "url": "https://winistlsp.com/"
+    }
+   ],
+   "reviewStatus": "2026-12-12 정부 발표 및 기업 공식 홈페이지 본문 검토; 해외 구매자 독립 확인·법정 기업규모 증빙은 별도 미확인",
+   "steps": [
+    "롯데홈쇼핑과 호주 현지 시장성 검토 및 구매자 모집",
+    "상품 포장·수출 가격 조정",
+    "브랜드 엑스포 참가"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "핫팩·보온용품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "호주·뉴질랜드 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "호주·뉴질랜드 계절별 수요·소매 채널·제품 안전요건 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "호주·뉴질랜드 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "발열 안전성·포장 표시·수출 가격·샘플 후속 계약 승인",
+    "참가 예산 승인",
+    "현장 가격·물량 결정, 계약 이행"
+   ]
+  },
+  {
+   "company": "라이프위드코퍼레이션",
+   "industry": "뷰티·소비재",
+   "country": "다국가",
+   "type": "정부지원 활용",
+   "product": "피캄 탄산 마스크팩",
+   "profile": "피캄(P.CALM) 스킨케어 운영사; 중기부 K-수출전략품목 선정 기업",
+   "goal": "해외 화장품 수출 및 유통망 확대",
+   "process": "2024년 K-수출전략품목 선정; 올리브영 인플루언서 마케팅과 신세계디에프 기획전; 수출바우처 인증·지재권 지원 활용",
+   "fact": "중기부 2026-10-28 발표: 2023년 약 39만 달러에서 2025년 약 311만 달러 수출. 약 690% 증가라는 정부 발표 기준. 국가별 매출 미공개.",
+   "website": "https://m.pcalm.co.kr/contact/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072072&cbIdx=86",
+   "date": "2026-10-28",
+   "agent": "시장별 스킨케어 판매채널·인증·상표 현황 및 지원사업 조사",
+   "human": "제품 광고표현·인증·상표·마케팅 예산 및 거래조건 승인",
+   "output": "지원사업 연계 수출 마케팅 로드맵",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출액",
+   "successFactors": "유통 대기업 협력과 인증·지식재산 지원 병행(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업의 수출성과 직접 근거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "도쿄 K-EXPO 기업·제품 소개",
+     "url": "https://jp.japan.k-expo.org/brand-exhibition-2026/?bmode=view&idx=170609059"
+    }
+   ],
+   "reviewStatus": "2026-12-12 정부 발표 및 기업 공식 홈페이지 본문 검토; 해외 구매자 독립 확인·법정 기업규모 증빙은 별도 미확인",
+   "steps": [
+    "2024년 K-수출전략품목 선정",
+    "올리브영 인플루언서 마케팅과 신세계디에프 기획전",
+    "수출바우처 인증·지재권 지원 활용"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "피캄 탄산 마스크팩 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "목표국 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "시장별 스킨케어 판매채널·인증·상표 현황 및 지원사업 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "지원사업으로 실행할 국가·활동(조사·출장·홍보) 우선순위 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "경제사절단·상담회 연계 바이어와 기존 거래처 동향 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "지원사업 신청서·실행 계획 초안, 상담 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출바우처·지자체 공고 매일 확인, 수행 기록·산출물·증빙 패키지 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "제품 광고표현·인증·상표·마케팅 예산 및 거래조건 승인",
+    "신청 사업 선택·자부담 승인",
+    "출장·상담 참여와 계약 판단"
+   ]
+  },
+  {
+   "company": "포이닉스",
+   "industry": "뷰티·소비재",
+   "country": "일본",
+   "type": "정부지원 활용",
+   "product": "제너럴아이디어 여성의류",
+   "profile": "2003년 설립 디자이너 패션기업; K-수출전략품목 선정 기업",
+   "goal": "일본 패션 유통시장 확대",
+   "process": "2025년 K-수출전략품목 선정; 무신사 Japan 기획전 및 인플루언서 마케팅; 대·중소기업 동반진출 지원을 통한 도쿄·오사카 팝업 참여",
+   "fact": "중기부 2026-10-28 발표: 2024년 2.4만 달러에서 2025년 약 24만 달러 수출로 증가. 전체 수출액의 일본 비중 미공개.",
+   "website": "https://m.generalidea.co.kr/myshop/index.html",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072072&cbIdx=86",
+   "date": "2026-10-28",
+   "agent": "일본 패션 플랫폼·가격대·팝업 후보·지원사업 비교",
+   "human": "상품 구성·재고·반품·현지 파트너 및 마케팅 투자 승인",
+   "output": "일본 채널 및 팝업 실행계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출액",
+   "successFactors": "현지 플랫폼·팝업 체험 및 정부지원 결합(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업의 수출성과 직접 근거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 브랜드 소개",
+     "url": "https://www.generalidea.co.kr/article/faq/3/88001/page/1/"
+    }
+   ],
+   "reviewStatus": "2026-12-12 정부 발표 및 기업 공식 홈페이지 본문 검토; 해외 구매자 독립 확인·법정 기업규모 증빙은 별도 미확인",
+   "steps": [
+    "2025년 K-수출전략품목 선정",
+    "무신사 Japan 기획전 및 인플루언서 마케팅",
+    "대·중소기업 동반진출 지원을 통한 도쿄·오사카 팝업 참여"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "제너럴아이디어 여성의류 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "일본 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "일본 패션 플랫폼·가격대·팝업 후보·지원사업 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "지원사업으로 실행할 국가·활동(조사·출장·홍보) 우선순위 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "경제사절단·상담회 연계 바이어와 기존 거래처 동향 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "지원사업 신청서·실행 계획 초안, 상담 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출바우처·지자체 공고 매일 확인, 수행 기록·산출물·증빙 패키지 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "상품 구성·재고·반품·현지 파트너 및 마케팅 투자 승인",
+    "신청 사업 선택·자부담 승인",
+    "출장·상담 참여와 계약 판단"
    ]
   }
  ]
