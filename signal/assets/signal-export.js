@@ -46,7 +46,7 @@
       <b>경영자가 결정할 것</b><ul>${t.human.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`;
   }
 
-  function score(c){return (st.ind!=='전체'&&c.industry===st.ind)+(st.cty!=='전체'&&c.country===st.cty)+(st.type&&c.type===st.type)}
+  function score(c){return Number(st.ind!=='전체'&&c.industry===st.ind)+Number(st.cty!=='전체'&&c.country===st.cty)+Number(!!st.type&&c.type===st.type)}
   function list(){
     const q=st.q.trim().toLowerCase();
     let rows=D.cases.map((c,i)=>({c,i,s:score(c)})).filter(({c})=>!q||[c.company,c.product,c.country,c.industry,c.type,c.profile,c.fact].join(' ').toLowerCase().includes(q));
