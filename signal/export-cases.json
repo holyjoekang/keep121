@@ -24,7 +24,7 @@
  "types": [
   {
    "name": "첫 수출 성공",
-   "count": 4,
+   "count": 6,
    "code": "FIRST",
    "color": "#2f6fdb",
    "summary": "내수 중심 기업이 첫 해외 거래처를 만들어 수출 기업으로 전환한 유형입니다.",
@@ -156,7 +156,7 @@
   },
   {
    "name": "글로벌 전자상거래",
-   "count": 2,
+   "count": 5,
    "code": "ECOM",
    "color": "#7a4fd1",
    "summary": "B2B·B2C 플랫폼과 온라인 채널로 해외 문의와 주문을 만든 유형입니다.",
@@ -332,7 +332,7 @@
   },
   {
    "name": "해외 거점 구축",
-   "count": 0,
+   "count": 4,
    "code": "BASE",
    "color": "#4a5a7a",
    "summary": "현지 법인·사무소·물류 거점을 세워 지속적인 판매와 서비스 체계를 만든 유형입니다.",
@@ -376,7 +376,7 @@
   },
   {
    "name": "정부지원 활용",
-   "count": 2,
+   "count": 4,
    "code": "GOV",
    "color": "#2c8a3e",
    "summary": "KOTRA·중진공·지자체 수출지원사업을 활용해 비용을 줄이고 기회를 만든 유형입니다.",
@@ -420,7 +420,7 @@
   },
   {
    "name": "디지털·서비스 수출",
-   "count": 2,
+   "count": 3,
    "code": "DIGI",
    "color": "#b03a74",
    "summary": "소프트웨어·AI·콘텐츠·교육 서비스를 해외 고객에게 판매한 유형입니다.",
@@ -482,6 +482,14 @@
    "output": "현지 구매사 후보 및 시험 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "베트남의 고온다습한 기후를 시장 조건으로 파악",
     "현지 환경에 맞춘 맞춤형 인조피혁 개발",
@@ -562,6 +570,14 @@
    "output": "유통 후보 및 상담 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "일본 소주 시장의 빈틈(틈새 수요) 발굴",
     "틈새에 맞춘 상품·유통 전략",
@@ -642,6 +658,16 @@
    "output": "전시회 영업 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "수출계약; 이행·매출 미확인",
+   "successFactors": "현지 전시회 상담과 공동 지원 활용(전략 해석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "이번 회차 공개 근거 확인",
    "steps": [
     "충북도 공동관으로 2026 태국 국제식품박람회(방콕) 참가",
     "도에서 공동 통역·행정 지원",
@@ -723,6 +749,14 @@
    "output": "온라인 B2B 채널 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
+    "authors": "Cassia & Magno",
+    "year": 2022,
+    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
+    "scope": "일반 전략 연구(이탈리아 식음료 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "글로벌 B2B 사이트에 제품 등록",
     "해외 문의 응대·검증",
@@ -803,6 +837,14 @@
    "output": "중국 마케팅 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "중국 소셜 인플루언서(왕홍) 마케팅 활용",
     "저비용 인지도 확보",
@@ -875,7 +917,8 @@
    "goal": "포화된 글로벌 의료기기 시장에서 차별화로 진출국 확대",
    "process": "제품 차별화 경쟁력 확보 → 국가별 의료기기 인허가·유통망 구축 → 40여 개국 의료시장 진출",
    "fact": "한국무역협회 보고서(2017): 차별화된 경쟁력으로 40여 개국 의료시장 진출에 성공.",
-   "websiteStatus": "미확인",
+   "website": "https://www.dentis.co.kr/",
+   "websiteStatus": "공식 사이트 확인",
    "url": "https://www.kita.net/researchTrade/report/tradeFocus/tradeFocusDetail.do?no=1606",
    "date": "2017",
    "agent": "국가별 인증 요구사항과 유통사 후보 조사",
@@ -883,6 +926,16 @@
    "output": "시장 진입 요건 체크리스트",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "수출국 수",
+   "successFactors": "기술 차별화·공정 품질 관리(전략 해석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "이번 회차 공개 근거 확인",
    "steps": [
     "제품 차별화 경쟁력 확보",
     "국가별 의료기기 인허가·유통망 구축",
@@ -963,6 +1016,16 @@
    "output": "바이어 상담 및 후속 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "수출계약; 이행·매출 미확인",
+   "successFactors": "현지 전시회 상담과 공동 지원 활용(전략 해석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "이번 회차 공개 근거 확인",
    "steps": [
     "충북도 공동관으로 2026 태국 국제식품박람회(방콕) 참가",
     "공동 통역·행정 지원",
@@ -1044,6 +1107,16 @@
    "output": "수입사 후보와 상담 체크리스트",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "outcomeKind": "수출계약; 이행·매출 미확인",
+   "successFactors": "현지 전시회 상담과 공동 지원 활용(전략 해석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "이번 회차 공개 근거 확인",
    "steps": [
     "충북도 공동관으로 2026 태국 국제식품박람회(방콕) 참가",
     "공동 통역·행정 지원",
@@ -1125,6 +1198,14 @@
    "output": "시장 비교표",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "내수 정체 인식",
     "해외진출을 필수 전략으로 전환",
@@ -1205,6 +1286,14 @@
    "output": "수출 준비 체크리스트",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "소수 인력으로 제조 역량 집중",
     "해외 바이어 확보",
@@ -1286,6 +1375,14 @@
    "output": "채널 진입 및 샘플 테스트 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
+    "authors": "Cassia & Magno",
+    "year": 2022,
+    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
+    "scope": "일반 전략 연구(이탈리아 식음료 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "2019년 해외 온라인몰 입점",
     "광고와 상품 관리",
@@ -1367,6 +1464,14 @@
    "output": "총판 평가표",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "2020년 화상상담으로 4개국 바이어를 만난 후 말레이시아 업체와 총판 계약을 체결하고 메신저로 후속 대응"
    ],
@@ -1446,6 +1551,14 @@
    "output": "바이어별 혼적 견적 체크리스트",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "2020년 신북방 화상상담회 참가",
     "우크라이나 바이어의 여러 식품 주문을 혼적 방식으로 구성"
@@ -1526,6 +1639,14 @@
    "output": "휴면 고객 재활성화 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "2023년 경제사절단으로 바이어와 재연결",
     "2025년 APEC 행사와 국내 공장 방문으로 품질 신뢰를 확보"
@@ -1606,6 +1727,14 @@
    "output": "유통 채널 비교표",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "UAE 상담 경험 후 폴란드 상담회에 참가해 현지 식품점 유통사와 계약"
    ],
@@ -1685,6 +1814,14 @@
    "output": "민간 시장 검토표",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "UAE 상담과 베트남 파트너십 박람회를 통해 현지 업체와 연결"
    ],
@@ -1764,6 +1901,14 @@
    "output": "국가별 진입 체크리스트",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "1997년 설립 이후 장기간 해외시장 개척",
     "구체적 국가별 계약 과정은 해당 발표에서 미공개"
@@ -1844,6 +1989,14 @@
    "output": "교육 콘텐츠 파트너 후보표",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "경제사절단 참가 후 현지 도서 유통사와 MOU 체결",
     "후속 거래 진행"
@@ -1924,6 +2077,14 @@
    "output": "현지 실증 체크리스트",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "파트너십 박람회에서 현지 기업과 협력하고 맞춤형 충전 솔루션 제공"
    ],
@@ -2003,6 +2164,14 @@
    "output": "수출상담 및 후속계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "KOTRA 사절단과 APEC 비즈니스 행사 참여",
     "사전 바이어 정보와 공장 방문으로 신뢰 형성"
@@ -2083,6 +2252,14 @@
    "output": "규격 및 바이어 비교표",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "UL·CE 인증을 갖춘 제품으로 경제사절단과 APEC 비즈니스 행사 활용"
    ],
@@ -2162,6 +2339,14 @@
    "output": "국가별 SI 후보와 PoC 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "2020년 아시아 7개국",
     "2022년 유럽 7개국 진출",
@@ -2243,6 +2428,14 @@
    "output": "인허가 및 병원 PoC 체크리스트",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "2021년 미국 FDA 허가",
     "2023년 일본 의료기기 인증 취득 및 전시회 참여",
@@ -2324,6 +2517,14 @@
    "output": "유통망 평가 및 공동 마케팅 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "현지 Pet Prince와 협력하고 2026년 1월 현지 대리점 관계자 대상 생산·품질관리 설명"
    ],
@@ -2403,6 +2604,14 @@
    "output": "미국 유통사 제안 및 원가 체크리스트",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "해외 브랜드와 유통사 PB 제품을 활용해 국내 생산 간편식을 미국·유럽에 공급"
    ],
@@ -2482,6 +2691,14 @@
    "output": "거래처 재활성화 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "KOTRA 지원으로 경제사절단 참가",
     "기존 거래처 신뢰 강화",
@@ -2563,6 +2780,14 @@
    "output": "발전소별 실증 및 ROI 계획",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-12",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "기존 등록 사례 — 이번 회차 원문 재검증 대기",
    "steps": [
     "한국·일본 실증으로 패널 청소에 따른 발전 성능 개선을 확인한 뒤 일본에 제품 공급"
    ],
@@ -2621,6 +2846,1170 @@
     "현장 실증·안전성·보증·유지관리 계약 승인",
     "실증 범위·보증 조건 승인",
     "가격·납기·계약 협상"
+   ]
+  },
+  {
+   "company": "스피드랙",
+   "industry": "기계·장비",
+   "country": "다국가",
+   "type": "글로벌 전자상거래",
+   "product": "조립식 철제 선반",
+   "profile": "1979년 설립된 철제 수납 가구 제조사. 공식 회사소개에서 제조 역량 확인.",
+   "goal": "온라인 수출 전문기업으로 성장; 구체적 첫 타깃 국가는 중기부 자료에 미공개.",
+   "process": "2021년 아마존 판매를 시작한 뒤 해외 마케팅 전담조직을 만들고 현지 시장과 소비자 수요를 분석했다.",
+   "fact": "2022년 온라인 수출 실적 896만 달러(중기부 발표). 국가별 금액 미공개.",
+   "website": "https://speedrack.co.kr/shopinfo/company.html",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1040881&cbIdx=86&parentSeq=1040881",
+   "date": "2023-04-13",
+   "agent": "플랫폼 수요·경쟁 제품·리뷰와 배송비 비교",
+   "human": "규격·안전성·포장·광고 예산 및 물류재고 승인",
+   "output": "SKU별 채널 수익성 및 시장 테스트 표",
+   "sourceStatus": "기관 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출액",
+   "successFactors": "전담 마케팅 인력과 소비자 분석을 결합한 플랫폼 운영이 시사점이다.",
+   "research": {
+    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
+    "authors": "Cassia & Magno",
+    "year": 2022,
+    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
+    "scope": "일반 전략 연구(이탈리아 식음료 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "이번 회차 기관 성과 원문 재확인; 공식 홈페이지는 직전 회차 상태 유지",
+   "agentRoles": {
+    "diagnosis": "제품별 해외 판매 준비도 및 원가 구조 확인",
+    "signal": "플랫폼의 공개 수요·경쟁 신호 조사",
+    "matching": "제품과 국가·채널 조건 매칭",
+    "gtm": "플랫폼 수요·경쟁 제품·리뷰와 배송비 비교",
+    "buyer": "공식 유통·물류 파트너 확인",
+    "sales": "SKU별 채널 수익성 및 시장 테스트 표 초안",
+    "voucher": "현행 온라인수출 지원 및 증빙 검토"
+   },
+   "steps": [
+    "2021년 아마존 판매를 시작한 뒤 해외 마케팅 전담조직을 만들고 현지 시장과 소비자 수요를 분석했다."
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "조립식 철제 선반 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "목표국 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "플랫폼 수요·경쟁 제품·리뷰와 배송비 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "규격·안전성·포장·광고 예산 및 물류재고 승인",
+    "판매 조건·가격 정책 결정",
+    "대금 회수 방식 승인"
+   ]
+  },
+  {
+   "company": "파이네트웍스",
+   "industry": "IT·AI",
+   "country": "미국",
+   "type": "글로벌 전자상거래",
+   "product": "Phigolf 스윙센서·모바일 골프 시뮬레이터",
+   "profile": "스마트 스포츠·레저 솔루션 개발사. 기업 사이트에서 센서와 앱 연동 제품 확인.",
+   "goal": "미국과 일본의 골프 소비자 확보 및 수출국 다변화.",
+   "process": "가정용 스윙센서와 앱을 개발하고 아마존·라쿠텐 등으로 판매했다. 미국 TV 프로그램 소개 이력은 중기부 자료에 명시.",
+   "fact": "2022년 온라인 수출 실적 351만 달러. 미국·일본별 금액 미공개.",
+   "website": "https://phigolf.wixsite.com/phinetworks/enbusiness",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1040881&cbIdx=86&parentSeq=1040881",
+   "date": "2023-04-13",
+   "agent": "국가별 골프 수요·앱 리뷰·경쟁품 조사 및 채널 비교",
+   "human": "센서 성능·앱 현지화·고객지원·플랫폼 가격정책 승인",
+   "output": "미국·일본 채널 및 제품 요구사항 표",
+   "sourceStatus": "기관 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출액",
+   "successFactors": "하드웨어와 소프트웨어 결합 및 골프 수요가 큰 시장을 선정한 점이 시사점이다.",
+   "research": {
+    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
+    "authors": "Cassia & Magno",
+    "year": 2022,
+    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
+    "scope": "일반 전략 연구(이탈리아 식음료 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "이번 회차 기관 성과 원문 재확인; 공식 홈페이지는 직전 회차 상태 유지",
+   "agentRoles": {
+    "diagnosis": "제품별 해외 판매 준비도 및 원가 구조 확인",
+    "signal": "플랫폼의 공개 수요·경쟁 신호 조사",
+    "matching": "제품과 국가·채널 조건 매칭",
+    "gtm": "국가별 골프 수요·앱 리뷰·경쟁품 조사 및 채널 비교",
+    "buyer": "공식 유통·물류 파트너 확인",
+    "sales": "미국·일본 채널 및 제품 요구사항 표 초안",
+    "voucher": "현행 온라인수출 지원 및 증빙 검토"
+   },
+   "steps": [
+    "가정용 스윙센서와 앱을 개발하고 아마존·라쿠텐 등으로 판매했다. 미국 TV 프로그램 소개 이력은 중기부 자료에 명시."
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "Phigolf 스윙센서·모바일 골프 시뮬레이터 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "국가별 골프 수요·앱 리뷰·경쟁품 조사 및 채널 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "센서 성능·앱 현지화·고객지원·플랫폼 가격정책 승인",
+    "판매 조건·가격 정책 결정",
+    "대금 회수 방식 승인"
+   ]
+  },
+  {
+   "company": "코코도르",
+   "industry": "뷰티·소비재",
+   "country": "다국가",
+   "type": "글로벌 전자상거래",
+   "product": "가정·차량용 디퓨저",
+   "profile": "2002년부터 향기 제품을 제조·판매해 온 기업(공식 글로벌 회사소개).",
+   "goal": "미국·일본·중국 등 온라인 해외 시장 확보, 이후 동남아 확대.",
+   "process": "자사 온라인몰을 여러 국가에서 운영하고 2022년 브랜드K 인증을 획득했다. 2023년 온라인수출 지원 프로그램 선정.",
+   "fact": "2022년 온라인 수출 134만 달러; 2023년 발표 당시 5개국 자사몰 운영.",
+   "website": "https://cocodorkorea.com/pages/company",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1040881&cbIdx=86&parentSeq=1040881",
+   "date": "2023-04-13",
+   "agent": "국가별 향기 선호·상품 리뷰·현지 채널·경쟁품 비교",
+   "human": "향료 안전·표시·상표·배송 제한·재고 승인",
+   "output": "시장별 자사몰 운영 및 현지화 계획",
+   "sourceStatus": "기관 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출액",
+   "successFactors": "현지 직접 판매 채널과 제품 브랜드를 결합한 점이 참고할 전략이다.",
+   "research": {
+    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
+    "authors": "Cassia & Magno",
+    "year": 2022,
+    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
+    "scope": "일반 전략 연구(이탈리아 식음료 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "이번 회차 기관 성과 원문 재확인; 공식 홈페이지는 직전 회차 상태 유지",
+   "agentRoles": {
+    "diagnosis": "제품별 해외 판매 준비도 및 원가 구조 확인",
+    "signal": "플랫폼의 공개 수요·경쟁 신호 조사",
+    "matching": "제품과 국가·채널 조건 매칭",
+    "gtm": "국가별 향기 선호·상품 리뷰·현지 채널·경쟁품 비교",
+    "buyer": "공식 유통·물류 파트너 확인",
+    "sales": "시장별 자사몰 운영 및 현지화 계획 초안",
+    "voucher": "현행 온라인수출 지원 및 증빙 검토"
+   },
+   "steps": [
+    "자사 온라인몰을 여러 국가에서 운영하고 2022년 브랜드K 인증을 획득했다. 2023년 온라인수출 지원 프로그램 선정."
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "가정·차량용 디퓨저 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "목표국 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "국가별 향기 선호·상품 리뷰·현지 채널·경쟁품 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "향료 안전·표시·상표·배송 제한·재고 승인",
+    "판매 조건·가격 정책 결정",
+    "대금 회수 방식 승인"
+   ]
+  },
+  {
+   "company": "쌤시크코스메틱",
+   "industry": "뷰티·소비재",
+   "country": "일본",
+   "type": "첫 수출 성공",
+   "product": "스킨케어 제품",
+   "profile": "SAM'U 브랜드를 운영하는 화장품 기업. 공식몰 사업자명 일치.",
+   "goal": "해외 첫 판매처 확보.",
+   "process": "중진공 온라인 수출 플랫폼 고비즈코리아의 거래알선으로 일본 유통업체와 연결되었다. 상세 협상 및 납품 일정은 미공개.",
+   "fact": "2021년 12월 중진공 발표에서 첫 수출 27만 달러로 소개. 주문·매출 인식의 상세 구분은 미공개.",
+   "website": "https://www.sam-u.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.bizinfo.go.kr/biz/biza/selectBIZA200Detail.do?condition=&cpage=35&keyword=&policyNewsId=61084&rows=15",
+   "date": "2021-12-15",
+   "agent": "일본 화장품 유통사·경쟁품·표시 규정·공공 매칭사업 조사",
+   "human": "현지 화장품 규제·샘플·유통 마진·결제 및 계약 승인",
+   "output": "일본 유통사 후보와 첫 상담 체크리스트",
+   "sourceStatus": "기관 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "기관 발표 수출 성과",
+   "successFactors": "신뢰할 수 있는 현지 유통사와의 연결이 초기 수출의 핵심 접점으로 작용했다.",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "이번 회차 기관 성과 원문 재확인; 공식 홈페이지는 직전 회차 상태 유지",
+   "agentRoles": {
+    "diagnosis": "제품 경쟁력과 수출 준비도 확인",
+    "signal": "수입·구매·규제 공개자료 조사",
+    "matching": "제품과 국가·구매처의 적합성 비교",
+    "gtm": "일본 화장품 유통사·경쟁품·표시 규정·공공 매칭사업 조사",
+    "buyer": "공식 구매사·파트너 접점 확인",
+    "sales": "일본 유통사 후보와 첫 상담 체크리스트 초안",
+    "voucher": "현재 적용 가능한 지원사업 및 증빙 검토"
+   },
+   "steps": [
+    "중진공 온라인 수출 플랫폼 고비즈코리아의 거래알선으로 일본 유통업체와 연결되었다. 상세 협상 및 납품 일정은 미공개."
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "스킨케어 제품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "일본 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "일본 화장품 유통사·경쟁품·표시 규정·공공 매칭사업 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "일본 1곳 진입 GTM: 가격대·유통 구조·경쟁제품 비교 후 첫 주문 시나리오 설계",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "일본 수입·유통사 후보 30곳의 공식 접촉 경로와 거래 이력 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "회사·제품 소개서와 첫 연락 메일 초안, 샘플 제안 조건표 작성",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출기반바우처 공고 확인, 해외시장조사·번역·홍보물 제작 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지 화장품 규제·샘플·유통 마진·결제 및 계약 승인",
+    "진출국 1곳 최종 선택",
+    "샘플·첫 주문 가격과 결제조건 승인"
+   ]
+  },
+  {
+   "company": "대홍코스텍",
+   "industry": "소재·부품",
+   "country": "미확인",
+   "type": "정부지원 활용",
+   "product": "정밀 철강 압연 코일",
+   "profile": "대구에 본사를 둔 철강 압연 및 슬리팅 전문기업. 공식 사이트에서 사업장·제품·설비 확인.",
+   "goal": "첫 수출 이후 해외 판매 확대; 목표 국가는 해당 보도자료에 미공개.",
+   "process": "중기부는 첫 수출 후 수출액이 빠르게 증가한 기업으로 소개하고 2022년 수출바우처 참여기업으로 선정했다. 첫 수출 구체 과정과 이전 바우처 활용 내역은 미공개.",
+   "fact": "2022년 6월 중기부가 첫 수출 이후 수출액 증가를 확인; 정확한 금액·국가 미공개. 바우처 선정은 성과의 원인으로 단정하지 않음.",
+   "website": "https://www.daehongkst.com/ko/index.php",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1034557&cbIdx=86&parentSeq=1034557",
+   "date": "2022-06-29",
+   "agent": "철강 구매사·사양·공급망 요구 조사 및 바우처 적합성 확인",
+   "human": "공차·품질시험·원산지·무역구제·가격·납기 승인",
+   "output": "구매사별 사양 대응 및 지원사업 계획",
+   "sourceStatus": "기관 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "기관 발표 수출 증가",
+   "successFactors": "정밀 소재의 구매사 사양 대응과 후속 수출지원 활용을 검토할 만하다(전략 해석).",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "이번 회차 기관 성과 원문 재확인; 공식 홈페이지는 직전 회차 상태 유지",
+   "agentRoles": {
+    "diagnosis": "제품 경쟁력과 수출 준비도 확인",
+    "signal": "수입·구매·규제 공개자료 조사",
+    "matching": "제품과 국가·구매처의 적합성 비교",
+    "gtm": "철강 구매사·사양·공급망 요구 조사 및 바우처 적합성 확인",
+    "buyer": "공식 구매사·파트너 접점 확인",
+    "sales": "구매사별 사양 대응 및 지원사업 계획 초안",
+    "voucher": "현재 적용 가능한 지원사업 및 증빙 검토"
+   },
+   "steps": [
+    "중기부는 첫 수출 후 수출액이 빠르게 증가한 기업으로 소개하고 2022년 수출바우처 참여기업으로 선정했다. 첫 수출 구체 과정과 이전 바우처 활용 내역은 미공개."
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "정밀 철강 압연 코일 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "목표국 소재·부품 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "철강 구매사·사양·공급망 요구 조사 및 바우처 적합성 확인",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "지원사업으로 실행할 국가·활동(조사·출장·홍보) 우선순위 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "경제사절단·상담회 연계 바이어와 기존 거래처 동향 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "지원사업 신청서·실행 계획 초안, 상담 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출바우처·지자체 공고 매일 확인, 수행 기록·산출물·증빙 패키지 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "공차·품질시험·원산지·무역구제·가격·납기 승인",
+    "신청 사업 선택·자부담 승인",
+    "출장·상담 참여와 계약 판단"
+   ]
+  },
+  {
+   "company": "경기수출",
+   "industry": "식품·농업",
+   "country": "다국가",
+   "type": "정부지원 활용",
+   "product": "홍삼·수삼·신선 농산물",
+   "profile": "2021년 1월 설립된 김포 소재 농식품 수출 전문 중소기업(경기도 발표).",
+   "goal": "운송원가 상승에 대응하며 홍콩·싱가포르 등 해외 판로 확대.",
+   "process": "경기도 해외유통망 진출 지원사업에서 항공 물류비 지원을 받아 원가 부담을 완화하고 기존 수준의 바이어 가격을 유지했다.",
+   "fact": "2023년 수출 실적 약 5억 8천만원. 경기도 발표 기준이며 국가별 실적은 미공개.",
+   "website": null,
+   "websiteStatus": "미확인",
+   "url": "https://gnews.gg.go.kr/news/news_detail.do?number=202405231102321543C109&s_code=C109",
+   "date": "2024-05-23",
+   "agent": "항공·냉장 물류비·수입사·지원사업 비교",
+   "human": "검역·신선도·운임·인코텀즈·가격 승인",
+   "output": "수출 원가 및 물류 지원사업 비교표",
+   "sourceStatus": "기관 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출액",
+   "successFactors": "신선 농산물의 물류비와 해외 판매가격을 함께 관리한 점이 핵심이다.",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "reviewStatus": "이번 회차 기관 성과 원문 재확인; 공식 홈페이지는 직전 회차 상태 유지",
+   "agentRoles": {
+    "diagnosis": "제품 경쟁력과 수출 준비도 확인",
+    "signal": "수입·구매·규제 공개자료 조사",
+    "matching": "제품과 국가·구매처의 적합성 비교",
+    "gtm": "항공·냉장 물류비·수입사·지원사업 비교",
+    "buyer": "공식 구매사·파트너 접점 확인",
+    "sales": "수출 원가 및 물류 지원사업 비교표 초안",
+    "voucher": "현재 적용 가능한 지원사업 및 증빙 검토"
+   },
+   "steps": [
+    "경기도 해외유통망 진출 지원사업에서 항공 물류비 지원을 받아 원가 부담을 완화하고 기존 수준의 바이어 가격을 유지했다."
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "홍삼·수삼·신선 농산물 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "목표국 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "항공·냉장 물류비·수입사·지원사업 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "지원사업으로 실행할 국가·활동(조사·출장·홍보) 우선순위 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "경제사절단·상담회 연계 바이어와 기존 거래처 동향 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "지원사업 신청서·실행 계획 초안, 상담 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출바우처·지자체 공고 매일 확인, 수행 기록·산출물·증빙 패키지 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "검역·신선도·운임·인코텀즈·가격 승인",
+    "신청 사업 선택·자부담 승인",
+    "출장·상담 참여와 계약 판단"
+   ]
+  },
+  {
+   "company": "엘트라글로벌",
+   "industry": "바이오·의료",
+   "country": "다국가",
+   "type": "첫 수출 성공",
+   "product": "의료용 레이저 장비",
+   "profile": "2016년 설립된 성남 의료기기 제조사",
+   "goal": "내수 레이저 의료기기를 해외 유통망에 공급",
+   "process": "2019년 KOTRA 신규 수출기업화 사업으로 아제르바이잔·튀르키예 바이어 연결; 2020년 유럽 CE 및 2021년 미국·사우디 인허가를 회사 연혁에 기록",
+   "fact": "2021년 54만 달러, 2022년 108만 달러 수출(Invest Korea 게재 기사). 회사 연혁상 2023년 200만불 수출탑.",
+   "website": "https://www.ltraglobal.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.investkorea.org/ik-en/bbs/i-5073/detail.do?ntt_sn=492343",
+   "date": "2023-10-26",
+   "agent": "현지 의료기기 수입사·인허가·경쟁제품 조사",
+   "human": "국가별 허가와 임상·품질·보증 및 유통 계약 승인",
+   "output": "인허가 및 유통사 평가표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출액·수출탑",
+   "successFactors": "바이어 발굴 지원과 의료기기 인허가의 병행",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 연혁",
+     "url": "https://www.ltraglobal.com/history"
+    }
+   ],
+   "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시",
+   "steps": [
+    "2019년 KOTRA 신규 수출기업화 사업으로 아제르바이잔·튀르키예 바이어 연결",
+    "2020년 유럽 CE 및 2021년 미국·사우디 인허가를 회사 연혁에 기록"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "의료용 레이저 장비 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "목표국 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "현지 의료기기 수입사·인허가·경쟁제품 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "목표국 1곳 진입 GTM: 가격대·유통 구조·경쟁제품 비교 후 첫 주문 시나리오 설계",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "목표국 수입·유통사 후보 30곳의 공식 접촉 경로와 거래 이력 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "회사·제품 소개서와 첫 연락 메일 초안, 샘플 제안 조건표 작성",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출기반바우처 공고 확인, 해외시장조사·번역·홍보물 제작 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "국가별 허가와 임상·품질·보증 및 유통 계약 승인",
+    "진출국 1곳 최종 선택",
+    "샘플·첫 주문 가격과 결제조건 승인"
+   ]
+  },
+  {
+   "company": "유니락",
+   "industry": "소재·부품",
+   "country": "중국",
+   "type": "해외 거점 구축",
+   "product": "산업용 밸브·피팅",
+   "profile": "1984년 설립된 안산 계장·반도체용 밸브 및 피팅 전문기업",
+   "goal": "중국 반도체 고객 관리와 신규 프로젝트 확보",
+   "process": "상하이 GBC의 현지 법인 설립 자문·시장조사·고객 네트워크 지원; 2023년 상하이 대표처 설치 및 중국 신규 반도체 FAB 프로젝트 참여",
+   "fact": "2021년 1,092만 달러, 2023년 1,890만 달러 전 세계 수출. 2024년 2,000만 달러는 사례집의 잠정 수치로 실적 확정 아님.",
+   "website": "https://www.unilok.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.smes.go.kr/exportcenter/expansion-guide/pdf/%28%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80%29%20%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EB%B6%80_%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C%20%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80_%EC%95%84%EC%8B%9C%EC%95%84.pdf#page=31",
+   "date": "2024년 사례(정확한 발행일 미확인)",
+   "agent": "중국 FAB·설비업체 공개 투자 및 벤더 등록 요건 비교",
+   "human": "거점 비용·수출통제·사양·품질 및 계약 결정",
+   "output": "거점 손익 및 고객별 벤더 등록표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출액·현지 거점",
+   "successFactors": "기존 대리점망과 직접 거점을 결합해 기술영업 접근성을 강화한 점",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 뉴스(2024-03-14)",
+     "url": "https://www.unilok.com/bbs/board.php?bo_table=m06_01"
+    },
+    {
+     "label": "지자체 게재 수출 사례",
+     "url": "https://tradesupport.gwd.go.kr/portal/overseasInfo/info01/boardView?board_key=1169&page=33"
+    }
+   ],
+   "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시",
+   "steps": [
+    "상하이 GBC의 현지 법인 설립 자문·시장조사·고객 네트워크 지원",
+    "2023년 상하이 대표처 설치 및 중국 신규 반도체 FAB 프로젝트 참여"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "산업용 밸브·피팅 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "중국 소재·부품 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "중국 FAB·설비업체 공개 투자 및 벤더 등록 요건 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "중국 거점 후보 도시·운영 모델(법인·지사·물류 위탁) 비교",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "중국 거점 주변 핵심 고객·협력사 목록화",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "거점 운영 계획서·현지 영업 프로세스 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 거점·지사화 지원사업 공고 확인과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "거점 비용·수출통제·사양·품질 및 계약 결정",
+    "거점 투자 승인",
+    "현지 책임자 선임"
+   ]
+  },
+  {
+   "company": "쿼드마이너",
+   "industry": "IT·AI",
+   "country": "일본",
+   "type": "해외 거점 구축",
+   "product": "네트워크 보안 소프트웨어",
+   "profile": "국내 네트워크 트래픽 분석·보안 솔루션 개발사",
+   "goal": "일본과 말레이시아 신규 시장 진입",
+   "process": "수출바우처로 특허 출원 및 일본어·영어 홍보물 제작; 2024년 보도 당시 도쿄법인과 나고야지사 운영",
+   "fact": "전체 수출액 2021년 8,500달러에서 2023년 8만5,000달러로 증가. 싱가포르 법인은 당시 계획으로 구분.",
+   "website": "https://quadminers.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://tradesupport.gwd.go.kr/portal/overseasInfo/info01/boardView?board_key=1169&page=33",
+   "date": "2024년 3월",
+   "agent": "일본 보안 SI·기업 보안 담당 조직·현지 규제 및 경쟁 제품 조사",
+   "human": "데이터 보호·보안 검증·거점 투자·라이선스 계약 승인",
+   "output": "현지 SI 파트너 및 PoC 평가표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출액·현지 거점",
+   "successFactors": "현지 언어 홍보물과 현지 영업 거점의 병행",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "동일 보도 기업 게재(2024-03-14)",
+     "url": "https://www.unilok.com/bbs/board.php?bo_table=m06_01"
+    }
+   ],
+   "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시",
+   "steps": [
+    "수출바우처로 특허 출원 및 일본어·영어 홍보물 제작",
+    "2024년 보도 당시 도쿄법인과 나고야지사 운영"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "네트워크 보안 소프트웨어 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "일본 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "일본 보안 SI·기업 보안 담당 조직·현지 규제 및 경쟁 제품 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "일본 거점 후보 도시·운영 모델(법인·지사·물류 위탁) 비교",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "일본 거점 주변 핵심 고객·협력사 목록화",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "거점 운영 계획서·현지 영업 프로세스 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 거점·지사화 지원사업 공고 확인과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "데이터 보호·보안 검증·거점 투자·라이선스 계약 승인",
+    "거점 투자 승인",
+    "현지 책임자 선임"
+   ]
+  },
+  {
+   "company": "영림원소프트랩",
+   "industry": "IT·AI",
+   "country": "일본",
+   "type": "디지털·서비스 수출",
+   "product": "ERP·클라우드 ERP",
+   "profile": "1993년 설립된 기업용 ERP 개발사",
+   "goal": "일본 업무관행에 맞춘 ERP 공급 및 현지 판매망 확대",
+   "process": "도쿄 GBC 활용; 현지 컨설팅사와 ERP 현지화 및 파트너 계약; 일본 법인 에버재팬 중심 고객 교육·기술지원",
+   "fact": "중진공 2023년 사례 기준 파트너 25개사 및 고객 계약 10개사. 일본 계약액·실현 매출은 해당 사례에서 미공개.",
+   "website": "https://www.ksystem.co.kr/",
+   "websiteStatus": "공식 도메인 확인(공식 블로그 본문 확인)",
+   "url": "https://www.smes.go.kr/exportcenter/expansion-guide/pdf/%28%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80%29%20%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EB%B6%80_%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C%20%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80_%EC%95%84%EC%8B%9C%EC%95%84.pdf#page=25",
+   "date": "2023년 사례(정확한 발행일 미확인)",
+   "agent": "일본 ERP 교체 수요·업종별 파트너·현지 기능 차이 조사",
+   "human": "현지 회계 검증·파트너 교육·유지보수 책임 및 가격 승인",
+   "output": "ERP 현지화 및 파트너 영업 계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "고객 계약",
+   "successFactors": "현지 회계·업무 요구에 맞춘 제품 및 파트너 기술지원",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 블로그 일본사업",
+     "url": "https://blog.ksystem.co.kr/with-ceo-%EC%A7%84%EC%A0%95%ED%95%9C-%EC%9A%A9%EA%B8%B0%EB%8A%94-%ED%8F%89%EB%B2%94%ED%95%9C-%EC%9D%BC%EC%83%81%EC%9D%98-%EA%BE%B8%EC%A4%80%ED%95%9C-%EC%8B%A4%EC%B2%9C%EC%9E%85%EB%8B%88-7-2-2-9/"
+    },
+    {
+     "label": "한국SW산업협회 보도",
+     "url": "https://www.sw.or.kr/site/sw/ex/board/View.do?bcIdx=41878&cbIdx=293"
+    }
+   ],
+   "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시",
+   "steps": [
+    "도쿄 GBC 활용",
+    "현지 컨설팅사와 ERP 현지화 및 파트너 계약",
+    "일본 법인 에버재팬 중심 고객 교육·기술지원"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "ERP·클라우드 ERP 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "일본 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "일본 ERP 교체 수요·업종별 파트너·현지 기능 차이 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "일본 산업별 도입 수요·규제·경쟁 솔루션 비교와 PoC 대상 선정",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "일본 도입 후보 기관·기업의 IT·현업 담당 조직 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "PoC 제안서·사례 자료·데모 시나리오 초안, 단계별 파이프라인 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "SW·서비스 수출 지원사업과 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지 회계 검증·파트너 교육·유지보수 책임 및 가격 승인",
+    "PoC 범위·비용 승인",
+    "현지 파트너 계약 결정"
+   ]
+  },
+  {
+   "company": "원테크오토메이션",
+   "industry": "기계·장비",
+   "country": "일본",
+   "type": "해외 거점 구축",
+   "product": "금속가공 자동화·검사 장비",
+   "profile": "2004년 설립된 금속가공 자동화 설비 기업(WTA)",
+   "goal": "현지 대면 영업 및 고객 사후관리 강화",
+   "process": "2022년 도쿄 GBC 입주, 현지 법인 설립 및 대면 영업; 일본 제조 고객과 장비 공급 계약",
+   "fact": "일본 기업과 장비 9대 수출계약. 회사 전체 수출 2021년 838만 달러에서 2022년 1,490만 달러로 증가; 일본 매출 별도 미공개.",
+   "website": "https://www.wta.kr/",
+   "websiteStatus": "기관 자료 기재; 직접 HTTPS 접근 403",
+   "url": "https://www.smes.go.kr/exportcenter/expansion-guide/pdf/%28%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80%29%20%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EB%B6%80_%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C%20%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80_%EC%95%84%EC%8B%9C%EC%95%84.pdf#page=26",
+   "date": "2023년 사례(정확한 발행일 미확인)",
+   "agent": "일본 제조 설비 투자·자동화 OEM·검사 사양 조사",
+   "human": "현장 서비스 체계·기술 검수·법인 투자·장비 납기 승인",
+   "output": "장비 고객별 기술 요구 및 현지 서비스 계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출액·장비 계약",
+   "successFactors": "현지 법인 기반 기술 상담·유지보수 체계",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [],
+   "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시",
+   "steps": [
+    "2022년 도쿄 GBC 입주",
+    "현지 법인 설립 및 대면 영업",
+    "일본 제조 고객과 장비 공급 계약"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "금속가공 자동화·검사 장비 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "일본 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "일본 제조 설비 투자·자동화 OEM·검사 사양 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "일본 거점 후보 도시·운영 모델(법인·지사·물류 위탁) 비교",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "일본 거점 주변 핵심 고객·협력사 목록화",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "거점 운영 계획서·현지 영업 프로세스 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 거점·지사화 지원사업 공고 확인과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현장 서비스 체계·기술 검수·법인 투자·장비 납기 승인",
+    "거점 투자 승인",
+    "현지 책임자 선임"
+   ]
+  },
+  {
+   "company": "광성계측기",
+   "industry": "기계·장비",
+   "country": "베트남",
+   "type": "해외 거점 구축",
+   "product": "전기 계측기",
+   "profile": "부산 기장 소재 전기계측기 제조기업",
+   "goal": "베트남에서 전시회 상담을 실제 거래 및 유통망으로 전환",
+   "process": "호치민 GBC의 시장·법률·회계 자문으로 2019년 3월 현지 법인 설립; 잠재 바이어 상담과 대리점망 구축",
+   "fact": "베트남 수출액 2018년 9,000달러, 2019년 11만4,000달러, 2022년 22만8,000달러(중진공 사례).",
+   "website": "https://www.vaw.co.kr/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.smes.go.kr/exportcenter/expansion-guide/pdf/%28%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80%29%20%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EB%B6%80_%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C%20%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80_%EC%95%84%EC%8B%9C%EC%95%84.pdf#page=14",
+   "date": "2023년 사례(정확한 발행일 미확인)",
+   "agent": "베트남 계측기 유통·전력설비 프로젝트 및 판매가격 조사",
+   "human": "거점·대리점 계약·인증·재고 및 사후지원 승인",
+   "output": "현지 법인 및 대리점 실행계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-12",
+   "outcomeKind": "실현 수출액",
+   "successFactors": "법인 설립과 검증된 유통망 구축을 연계",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업); 개별 기업 성과의 직접 증거가 아님"
+   },
+   "sourceLinks": [],
+   "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시",
+   "steps": [
+    "호치민 GBC의 시장·법률·회계 자문으로 2019년 3월 현지 법인 설립",
+    "잠재 바이어 상담과 대리점망 구축"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "전기 계측기 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "베트남 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "베트남 계측기 유통·전력설비 프로젝트 및 판매가격 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "베트남 거점 후보 도시·운영 모델(법인·지사·물류 위탁) 비교",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "베트남 거점 주변 핵심 고객·협력사 목록화",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "거점 운영 계획서·현지 영업 프로세스 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 거점·지사화 지원사업 공고 확인과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "거점·대리점 계약·인증·재고 및 사후지원 승인",
+    "거점 투자 승인",
+    "현지 책임자 선임"
    ]
   }
  ]
