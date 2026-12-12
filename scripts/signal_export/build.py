@@ -9,7 +9,7 @@
 """
 import json, re, pathlib
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261213-export10'
+V = '20261213-export11'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
 D = json.loads(CP.read_text())
@@ -22,7 +22,8 @@ for c in D['cases']:
     c = {k: c.get(k) for k in BASE if k in c}
     o = P['overrides'].get(c['company'])
     if o:
-        c.update(o)
+        for k, v in o.items():
+            c.setdefault(k, v)
         c.setdefault('sourceStatus', '공개 원문 확인')
         c.setdefault('checkedAt', '2026-12-12')
         c.setdefault('websiteStatus', '미확인')
