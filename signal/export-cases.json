@@ -1305,7 +1305,7 @@
     },
     {
      "label": "병무청 병역일터 2026-06-23 · 기업 식별",
-     "url": "https://work.mma.go.kr/caisBYIS/search/cygonggogeomsaekView.do?byjjeopche_cd=120140154&cygonggo_no=2000001412689"
+     "url": "https://work.mma.go.kr/caisBYIS/search/cygonggogeomsaekView.do?bokrihs_cd_list=&byjjeopche_cd=120140154&cygonggo_no=2000001412689&cyjemok_nm=&eopche_nm=&eopjong_brcd=&eopjong_brcd_list=&gegyumo_cd=&jbc_cd=&jeonjik_yn=&menu_id=&pageIndex=49&pageUnit=10&searchCondition=&searchKeyword=&sido_addr=&sigungu_addr=&yeokjong_brcd="
     }
    ],
    "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인 / 2026-12-13: KITA 2017-01-04 공개 요약과 경기도 일자리재단 기업 연혁 재확인: 2020년 1천만불 수출탑(포상 기준, 특정 시장 매출 아님). NeoCon 공식 참가사 소개에서 도메인 확인; 대표 사이트 본문 접속 실패. / 2026-12-13: KS G 4215 사무용 의자 인증 유효 상태 확인. 국내 인증은 수출 이행 증거가 아니며 공식 기업 사이트 대체 주소도 접속 실패. / 2026-12-13: 경기동부상공회의소 회원 소개에서 사무용·회의용 의자와 의자부품, 남양주 소재 확인. 기업 식별 보조자료이며 수출 실적 증거는 아님. 공식 도메인 및 기관 기재 대체 도메인 접근 실패. / 2026-12-13: NeoCon 공식 참가사 소개에서 기업 자체 제공 설명상 55개국 이상에 의자·부품 공급 확인(개별 국가·금액 미공개). 병무청 2026-06-23 자료에서 남양주 주소 및 대체 도메인 확인. 자체 홈페이지 본문 확인으로 승격하지 않음.",
@@ -5986,7 +5986,7 @@
     },
     {
      "label": "전북 일자리센터 · 기업 및 고용 정보",
-     "url": "https://www.1577-0365.or.kr/pro/workview/KJ21652612100003"
+     "url": "https://www.1577-0365.or.kr/pro/workview/KJ21652612100003?wantedInfoUrl=https%3A%2F%2Fwww.work24.go.kr%2Fwk%2Fa%2Fb%2F1500%2FempDetailAuthView.do%3FwantedAuthNo%3DKJ21652612100003%26infoTypeCd%3DVALIDATION%26infoTypeGroup%3Dtb_workinfoworknet"
     }
    ],
    "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 고용24 2026-12-10 채용공고에서 회사명·김제 소재 냉동만두 생산 확인; 기업 홈페이지 HTTP/HTTPS 모두 접근 403. 네덜란드 계약 이행·법정 기업 규모는 미확인. / 2026-12-13: 전북 일자리센터 2026년 12월 채용정보에서 김제 냉동만두 제조 및 근로자 461명 표기 확인. 법정 중소·중견기업 확인서 또는 네덜란드 계약 이행 근거는 아님.",
