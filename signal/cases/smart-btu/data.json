@@ -1,923 +1,1149 @@
 {
- "ver": "20261210-cases5",
- "meta": {
-  "badge": "공개자료 기반 실전 사례 · 2026-12-10 · 계약 고객 사례 아님",
-  "eyebrow": "CAS × Bluestone DXT",
-  "title": "Smart BTU 글로벌 GTM",
-  "lead": "스마트 수하물 무게·크기 측정, 항공사 규정 판정 및 여객 안내를 공항·호텔·수하물 서비스로 확산하는 영업기회 분석."
- },
- "kpis": [
-  {
-   "v": 244,
-   "d": 0,
-   "u": "대",
-   "l": "인천공항 운영 장비"
+  "ver": "20261214-btu1",
+  "meta": {
+    "badge": "공개자료 기반 실전 사례 · 2026-12-14 조사 갱신 · 계약 고객 사례 아님",
+    "eyebrow": "CAS × Bluestone DXT",
+    "title": "Smart BTU 글로벌 GTM",
+    "lead": "스마트 수하물 무게·크기 측정, 항공사 규정 판정 및 여객 안내를 공항·호텔·수하물 서비스로 확산하는 영업기회 분석."
   },
-  {
-   "v": 20,
-   "d": 0,
-   "u": "%",
-   "p": "약 ",
-   "l": "최근 3년 출발여객 이용률 · 회사 발표"
-  },
-  {
-   "v": 103,
-   "d": 0,
-   "u": "억 명",
-   "l": "2027년 세계 공항 여객 ACI 전망"
-  }
- ],
- "nav": [
-  [
-   "field",
-   "더현대 사례"
+  "kpis": [
+    {
+      "v": 244,
+      "d": 0,
+      "u": "대",
+      "l": "인천공항 운영 장비"
+    },
+    {
+      "v": 20,
+      "d": 0,
+      "u": "%",
+      "p": "약 ",
+      "l": "최근 3년 출발여객 이용률 · 회사 발표"
+    },
+    {
+      "v": 103,
+      "d": 0,
+      "u": "억 명",
+      "l": "2027년 세계 공항 여객 ACI 전망"
+    }
   ],
-  [
-   "market",
-   "시장 지도"
-  ],
-  [
-   "targets",
-   "영업 후보"
-  ],
-  [
-   "product",
-   "제품"
-  ],
-  [
-   "gtm",
-   "GTM"
-  ],
-  [
-   "proposal",
-   "맞춤 제안서"
-  ],
-  [
-   "sales",
-   "영업 실행"
-  ],
-  [
-   "lead",
-   "리드타임"
-  ],
-  [
-   "sim",
-   "수익 계산기"
-  ],
-  [
-   "plan",
-   "4주 계획"
-  ],
-  [
-   "sources",
-   "출처"
-  ]
- ],
- "field": {
-  "tag": "FIELD REFERENCE · 2026-12-10 · 제보 사진 기반",
-  "title": "더현대 서울 — 공항 밖 영업 접점 확대 사례",
-  "body": "2026년 12월 10일 여의도 더현대 서울 1층 Tourist Desk 앞에 CAS Smart BTU를 설치했다는 사용자 제공 현장 정보. 사진에서 터치스크린, 계량 플랫폼, 상부 측정 구조 및 수하물 측정 화면을 확인할 수 있다. 설치 성과나 이용률은 아직 확인되지 않았다.",
-  "rings": [
-   {
-    "k": "관광객 편의",
-    "d": "쇼핑 후 공항 출발 전 수하물 무게와 크기를 확인하는 서비스."
-   },
-   {
-    "k": "호텔 확장",
-    "d": "페어몬트 앰배서더 서울·콘래드 서울을 인접 우선 제안 후보로 선정. 컨시어지·객실 운영·구매 조직에 현장 방문 및 실증을 제안한다."
-   },
-   {
-    "k": "체인 확대",
-    "d": "롯데호텔·L7·롯데시티호텔·신라스테이·앰배서더 호텔 그룹을 후보로 검토. 외국인 이용률, 수하물 문의량, 설치 공간, 전원과 유지보수 조건을 확인한다."
-   },
-   {
-    "k": "유통·관광 확장",
-    "d": "백화점·면세점·복합쇼핑몰·관광안내소·수하물 보관 및 배송 사업자를 신규 탐색 대상으로 추가한다."
-   }
-  ],
-  "note": "후보는 구매 의사나 계약이 확인된 고객이 아니다. 현장 사진은 사용자 제공 자료이며 독립 검증 전이다.",
-  "photos": [
-   {
-    "src": "/signal/cases/assets/field/hyundai-measure.webp",
-    "alt": "더현대 서울 Tourist Desk 앞 Smart BTU가 백팩을 3.0kg, 94cm로 측정한 화면"
-   },
-   {
-    "src": "/signal/cases/assets/field/hyundai-btu.webp",
-    "alt": "CAS 로고 상부 측정 암과 스마트 수하물 저울 화면이 있는 Smart BTU"
-   },
-   {
-    "src": "/signal/cases/assets/field/hyundai-desk.webp",
-    "alt": "Tourist Desk 입구 옆에 설치된 Smart BTU와 안내판"
-   },
-   {
-    "src": "/signal/cases/assets/field/hyundai-hall.webp",
-    "alt": "더현대 서울 1층 매장 홀과 Tourist Desk 방향 안내"
-   }
-  ],
-  "photoNote": "현장 사진: 2026-12-10 사용자 제공 · 독립 검증 전",
-  "deck": {
-   "href": "/signal/cases/smart-btu/thehyundai-seoul.html",
-   "title": "Smart BTU 현장 사례 · 더현대 서울 — 공항 밖 영업 접점 확대",
-   "slides": 10
-  }
- },
- "entry": {
-  "lead": "일본 KOTRA 연계 공항·호텔, 한국 호텔 렌털 실증, 사우디 기존 공급 확대, 베트남 신규공항 협의, 인도 PoC 전환 순으로 검토한다.",
-  "steps": [
-   {
-    "c": "일본",
-    "k": "KOTRA 연계 공항·호텔"
-   },
-   {
-    "c": "한국",
-    "k": "호텔 렌털 실증"
-   },
-   {
-    "c": "사우디",
-    "k": "기존 공급 확대"
-   },
-   {
-    "c": "베트남",
-    "k": "신규공항 협의"
-   },
-   {
-    "c": "인도",
-    "k": "PoC 전환"
-   }
-  ],
-  "refs": [
-   {
-    "c": "홍콩",
-    "k": "2026년 4월 대형 측정 시스템 설치"
-   },
-   {
-    "c": "사우디",
-    "k": "리야드 추가 설치"
-   },
-   {
-    "c": "인도",
-    "k": "하이데라바드 PoC 완료"
-   }
-  ],
-  "notes": [
-   "홍콩 2026년 4월 대형 측정 시스템 설치, 리야드 추가 설치, 하이데라바드 PoC 완료는 기업 발표 보도 기준이다. 호텔 실제 설치 지점과 지분관계는 미확인이다.",
-   "인접 시장: 도심공항터미널, 철도, 수하물 보관·배송, 크루즈, 면세점, 물류 DWS. 경쟁 및 OEM 파트너 후보: SITA, Amadeus, Vanderlande, BEUMER. 규격·인증·보안·현지 유지보수 검증 필요."
-  ],
-  "partners": [
-   "SITA",
-   "Amadeus",
-   "Vanderlande",
-   "BEUMER"
-  ]
- },
- "countries": {
-  "일본": [
-   139.7,
-   35.7
-  ],
-  "한국": [
-   126.9,
-   37.5,
-   "l"
-  ],
-  "사우디": [
-   46.7,
-   24.7
-  ],
-  "베트남": [
-   105.8,
-   21.0,
-   "l"
-  ],
-  "인도": [
-   78.5,
-   17.4
-  ],
-  "싱가포르": [
-   103.8,
-   1.35
-  ],
-  "네덜란드": [
-   4.9,
-   52.3
-  ],
-  "홍콩": [
-   114.2,
-   22.3,
-   "r"
-  ]
- },
- "status": {
-  "후보": "#6b7fa8",
-  "확장 가설": "#7a5cc7",
-  "협의 보도": "#d9822b",
-  "PoC 보도": "#1f8a70"
- },
- "targets": [
-  {
-   "country": "일본",
-   "status": "후보",
-   "name": "Narita International Airport",
-   "angle": "국제선 체크인 전 사전 계측",
-   "org": "공항 여객 운영",
-   "url": "https://www.narita-airport.jp/",
-   "next": "담당 조직 및 조달 일정 확인"
-  },
-  {
-   "country": "일본",
-   "status": "후보",
-   "name": "Kansai Airports",
-   "angle": "터미널 실증",
-   "org": "공항 운영·조달",
-   "url": "https://www.kansai-airports.co.jp/",
-   "next": "담당 조직 및 조달 일정 확인"
-  },
-  {
-   "country": "일본",
-   "status": "후보",
-   "name": "APA Hotels",
-   "angle": "호텔형 렌털 PoC",
-   "org": "본사 운영·구매",
-   "url": "https://www.apahotel.com/",
-   "next": "담당 조직 및 조달 일정 확인"
-  },
-  {
-   "country": "한국",
-   "status": "후보",
-   "name": "롯데호텔앤리조트",
-   "angle": "외국인 다빈도 지점 2곳 실증",
-   "org": "본사 운영·구매",
-   "url": "https://www.lottehotel.com/",
-   "next": "담당 조직 및 조달 일정 확인"
-  },
-  {
-   "country": "한국",
-   "status": "후보",
-   "name": "공항철도",
-   "angle": "도심 사전 계측",
-   "org": "여객 서비스",
-   "url": "https://www.arex.or.kr/",
-   "next": "담당 조직 및 조달 일정 확인"
-  },
-  {
-   "country": "사우디",
-   "status": "확장 가설",
-   "name": "Airports Holding",
-   "angle": "리야드 레퍼런스 타 공항 확산",
-   "org": "공항 운영·조달",
-   "url": "https://www.airports.sa/",
-   "next": "담당 조직 및 조달 일정 확인"
-  },
-  {
-   "country": "베트남",
-   "status": "협의 보도",
-   "name": "ACV",
-   "angle": "신공항 구축 협의 확인",
-   "org": "신공항 프로젝트·조달",
-   "url": "https://www.vietnamairport.vn/",
-   "next": "담당 조직 및 조달 일정 확인"
-  },
-  {
-   "country": "인도",
-   "status": "PoC 보도",
-   "name": "GMR Airports",
-   "angle": "하이데라바드 PoC 후속 검증",
-   "org": "공항 운영·디지털",
-   "url": "https://www.gmrairports.com/",
-   "next": "담당 조직 및 조달 일정 확인"
-  },
-  {
-   "country": "싱가포르",
-   "status": "후보",
-   "name": "Changi Airport Group",
-   "angle": "무인 위탁 연동 실증",
-   "org": "혁신·여객 서비스",
-   "url": "https://www.changiairport.com/",
-   "next": "담당 조직 및 조달 일정 확인"
-  },
-  {
-   "country": "네덜란드",
-   "status": "후보",
-   "name": "Schiphol Group",
-   "angle": "유럽 인증 및 실증",
-   "org": "혁신·조달",
-   "url": "https://www.schiphol.nl/",
-   "next": "담당 조직 및 조달 일정 확인"
-  }
- ],
- "targetsNote": "공식 홈페이지는 접촉 경로 탐색 출발점이며 실제 담당자나 입찰은 미확인. 협의·PoC는 12월 8일 회사 발표 보도에 근거하며 별도 구매 확약이 아니다.",
- "products": [
-  {
-   "name": "Hotel Stand Type",
-   "img": "https://smartbtu.ai/wp-content/uploads/2020/11/btu_main_con03s-4.png",
-   "alt": "Smart BTU 공식 호텔형 제품 이미지",
-   "desc": "공식 사양: 최대 200kg, 27인치 화면, 3D 카메라, 4개 언어.",
-   "specs": [
+  "nav": [
     [
-     "최대 하중",
-     "200kg"
+      "field",
+      "더현대 사례"
     ],
     [
-     "화면",
-     "27인치"
+      "signal-brief",
+      "12/14 신규 신호"
     ],
     [
-     "측정",
-     "3D 카메라"
+      "market",
+      "시장 지도"
     ],
     [
-     "언어",
-     "4개"
+      "targets",
+      "영업 후보"
+    ],
+    [
+      "product",
+      "제품"
+    ],
+    [
+      "gtm",
+      "GTM"
+    ],
+    [
+      "proposal",
+      "맞춤 제안서"
+    ],
+    [
+      "sales",
+      "영업 실행"
+    ],
+    [
+      "lead",
+      "리드타임"
+    ],
+    [
+      "sim",
+      "수익 계산기"
+    ],
+    [
+      "plan",
+      "4주 계획"
+    ],
+    [
+      "sources",
+      "출처"
     ]
-   ]
+  ],
+  "field": {
+    "tag": "FIELD REFERENCE · 2026-12-10 · 제보 사진 기반",
+    "title": "더현대 서울 — 공항 밖 영업 접점 확대 사례",
+    "body": "2026년 12월 10일 여의도 더현대 서울 1층 Tourist Desk 앞에 CAS Smart BTU를 설치했다는 사용자 제공 현장 정보. 사진에서 터치스크린, 계량 플랫폼, 상부 측정 구조 및 수하물 측정 화면을 확인할 수 있다. 설치 성과나 이용률은 아직 확인되지 않았다.",
+    "rings": [
+      {
+        "k": "관광객 편의",
+        "d": "쇼핑 후 공항 출발 전 수하물 무게와 크기를 확인하는 서비스."
+      },
+      {
+        "k": "호텔 확장",
+        "d": "페어몬트 앰배서더 서울·콘래드 서울을 인접 우선 제안 후보로 선정. 컨시어지·객실 운영·구매 조직에 현장 방문 및 실증을 제안한다."
+      },
+      {
+        "k": "체인 확대",
+        "d": "롯데호텔·L7·롯데시티호텔·신라스테이·앰배서더 호텔 그룹을 후보로 검토. 외국인 이용률, 수하물 문의량, 설치 공간, 전원과 유지보수 조건을 확인한다."
+      },
+      {
+        "k": "유통·관광 확장",
+        "d": "백화점·면세점·복합쇼핑몰·관광안내소·수하물 보관 및 배송 사업자를 신규 탐색 대상으로 추가한다."
+      }
+    ],
+    "note": "후보는 구매 의사나 계약이 확인된 고객이 아니다. 현장 사진은 사용자 제공 자료이며 독립 검증 전이다.",
+    "photos": [
+      {
+        "src": "/signal/cases/assets/field/hyundai-measure.webp",
+        "alt": "더현대 서울 Tourist Desk 앞 Smart BTU가 백팩을 3.0kg, 94cm로 측정한 화면"
+      },
+      {
+        "src": "/signal/cases/assets/field/hyundai-btu.webp",
+        "alt": "CAS 로고 상부 측정 암과 스마트 수하물 저울 화면이 있는 Smart BTU"
+      },
+      {
+        "src": "/signal/cases/assets/field/hyundai-desk.webp",
+        "alt": "Tourist Desk 입구 옆에 설치된 Smart BTU와 안내판"
+      },
+      {
+        "src": "/signal/cases/assets/field/hyundai-hall.webp",
+        "alt": "더현대 서울 1층 매장 홀과 Tourist Desk 방향 안내"
+      }
+    ],
+    "photoNote": "현장 사진: 2026-12-10 사용자 제공 · 독립 검증 전",
+    "deck": {
+      "href": "/signal/cases/smart-btu/thehyundai-seoul.html",
+      "title": "Smart BTU 현장 사례 · 더현대 서울 — 공항 밖 영업 접점 확대",
+      "slides": 10
+    }
   },
-  {
-   "name": "3D Camera Volume Type",
-   "img": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/btu_main_con07s-1.png",
-   "alt": "공식 3D 카메라형 제품 이미지",
-   "desc": "최대 200kg, 43인치 화면, 바닥 매립형 계량부.",
-   "specs": [
-    [
-     "최대 하중",
-     "200kg"
+  "entry": {
+    "lead": "단기: 한국 호텔 개장·여의도 시연 및 일본 자동화 파트너. 중기: 사우디 Cluster2 설계·조달, 인도 노선 이전, 싱가포르 배송 연계. 베트남 Long Thành은 일정 변경 위험 검증 뒤 접근한다.",
+    "steps": [
+      {
+        "c": "일본",
+        "k": "KOTRA 연계 공항·호텔"
+      },
+      {
+        "c": "한국",
+        "k": "호텔 렌털 실증"
+      },
+      {
+        "c": "사우디",
+        "k": "기존 공급 확대"
+      },
+      {
+        "c": "베트남",
+        "k": "신규공항 협의"
+      },
+      {
+        "c": "인도",
+        "k": "PoC 전환"
+      }
     ],
-    [
-     "화면",
-     "43인치"
+    "refs": [
+      {
+        "c": "홍콩",
+        "k": "2026년 4월 대형 측정 시스템 설치"
+      },
+      {
+        "c": "사우디",
+        "k": "리야드 추가 설치"
+      },
+      {
+        "c": "인도",
+        "k": "하이데라바드 PoC 완료"
+      }
     ],
-    [
-     "계량부",
-     "바닥 매립형"
+    "notes": [
+      "홍콩 2026년 4월 대형 측정 시스템 설치, 리야드 추가 설치, 하이데라바드 PoC 완료는 기업 발표 보도 기준이다. 호텔 실제 설치 지점과 지분관계는 미확인이다.",
+      "인접 시장: 도심공항터미널, 철도, 수하물 보관·배송, 크루즈, 면세점, 물류 DWS. 경쟁 및 OEM 파트너 후보: SITA, Amadeus, Vanderlande, BEUMER. 규격·인증·보안·현지 유지보수 검증 필요."
+    ],
+    "partners": [
+      "SITA",
+      "Amadeus",
+      "Vanderlande",
+      "BEUMER"
     ]
-   ]
   },
-  {
-   "name": "CMS Dashboard",
-   "img": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/imac2.png",
-   "alt": "공식 CMS 대시보드 이미지",
-   "desc": "장비 모니터링, 콘텐츠 운영 및 데이터 분석.",
-   "specs": [
-    [
-     "모니터링",
-     "장비 상태"
+  "countries": {
+    "일본": [
+      139.7,
+      35.7
     ],
-    [
-     "운영",
-     "콘텐츠"
+    "한국": [
+      126.9,
+      37.5,
+      "l"
     ],
-    [
-     "분석",
-     "이용 데이터"
+    "사우디": [
+      46.7,
+      24.7
+    ],
+    "베트남": [
+      105.8,
+      21,
+      "l"
+    ],
+    "인도": [
+      78.5,
+      17.4
+    ],
+    "싱가포르": [
+      103.8,
+      1.35
+    ],
+    "네덜란드": [
+      4.9,
+      52.3
+    ],
+    "홍콩": [
+      114.2,
+      22.3,
+      "r"
     ]
-   ]
+  },
+  "status": {
+    "후보": "#6b7fa8",
+    "확장 가설": "#7a5cc7",
+    "협의 보도": "#d9822b",
+    "PoC 보도": "#1f8a70"
+  },
+  "targets": [
+    {
+      "country": "일본",
+      "status": "후보",
+      "name": "Narita International Airport",
+      "angle": "T2 자동 보관·판매 실증 신호 확인; BTU 수요 미확인",
+      "org": "공항 여객 운영",
+      "url": "https://www.narita-airport.jp/",
+      "next": "12/17 실증 및 공식 조달·혁신 접점 검증"
+    },
+    {
+      "country": "일본",
+      "status": "후보",
+      "name": "Kansai Airports",
+      "angle": "터미널 실증",
+      "org": "공항 운영·조달",
+      "url": "https://www.kansai-airports.co.jp/",
+      "next": "담당 조직 및 조달 일정 확인"
+    },
+    {
+      "country": "일본",
+      "status": "후보",
+      "name": "APA Hotels",
+      "angle": "호텔형 렌털 PoC",
+      "org": "본사 운영·구매",
+      "url": "https://www.apahotel.com/",
+      "next": "담당 조직 및 조달 일정 확인"
+    },
+    {
+      "country": "한국",
+      "status": "후보",
+      "name": "롯데호텔앤리조트",
+      "angle": "외국인 다빈도 지점 2곳 실증",
+      "org": "본사 운영·구매",
+      "url": "https://www.lottehotel.com/",
+      "next": "담당 조직 및 조달 일정 확인"
+    },
+    {
+      "country": "한국",
+      "status": "후보",
+      "name": "공항철도",
+      "angle": "도심 사전 계측",
+      "org": "여객 서비스",
+      "url": "https://www.arex.or.kr/",
+      "next": "담당 조직 및 조달 일정 확인"
+    },
+    {
+      "country": "사우디",
+      "status": "확장 가설",
+      "name": "Airports Holding",
+      "angle": "리야드 레퍼런스 타 공항 확산",
+      "org": "공항 운영·조달",
+      "url": "https://www.airports.sa/",
+      "next": "담당 조직 및 조달 일정 확인"
+    },
+    {
+      "country": "베트남",
+      "status": "협의 보도",
+      "name": "ACV",
+      "angle": "Long Thành 개장 일정 재검증 필요; 기존 협의 보도 유지",
+      "org": "신공항 프로젝트·조달",
+      "url": "https://www.vietnamairport.vn/",
+      "next": "새 운영 개시일·ORAT·잔여 발주 패키지 확인"
+    },
+    {
+      "country": "인도",
+      "status": "PoC 보도",
+      "name": "GMR Airports",
+      "angle": "하이데라바드 PoC 후속 검증",
+      "org": "공항 운영·디지털",
+      "url": "https://www.gmrairports.com/",
+      "next": "담당 조직 및 조달 일정 확인"
+    },
+    {
+      "country": "싱가포르",
+      "status": "후보",
+      "name": "Changi Airport Group",
+      "angle": "Arrive & Go 호텔 배송 실증 확인; BTU 연계 가설",
+      "org": "혁신·여객 서비스",
+      "url": "https://www.changiairport.com/",
+      "next": "호텔·배송사 접수 흐름, 공급사 접점 및 구매권한 확인"
+    },
+    {
+      "country": "네덜란드",
+      "status": "후보",
+      "name": "Schiphol Group",
+      "angle": "유럽 인증 및 실증",
+      "org": "혁신·조달",
+      "url": "https://www.schiphol.nl/",
+      "next": "담당 조직 및 조달 일정 확인"
+    }
+  ],
+  "targetsNote": "기존 초기 영업 후보 10곳. 12/14 나리타·ACV·창이 신호 갱신, 다른 후보는 기존 상태 유지. 실제 BTU 구매 의사·입찰 미확인. 공식 홈페이지는 접촉 탐색 출발점.",
+  "products": [
+    {
+      "name": "Hotel Stand Type",
+      "img": "https://smartbtu.ai/wp-content/uploads/2020/11/btu_main_con03s-4.png",
+      "alt": "Smart BTU 공식 호텔형 제품 이미지",
+      "desc": "공식 사양: 최대 200kg, 27인치 화면, 3D 카메라, 4개 언어.",
+      "specs": [
+        [
+          "최대 하중",
+          "200kg"
+        ],
+        [
+          "화면",
+          "27인치"
+        ],
+        [
+          "측정",
+          "3D 카메라"
+        ],
+        [
+          "언어",
+          "4개"
+        ]
+      ]
+    },
+    {
+      "name": "3D Camera Volume Type",
+      "img": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/btu_main_con07s-1.png",
+      "alt": "공식 3D 카메라형 제품 이미지",
+      "desc": "최대 200kg, 43인치 화면, 바닥 매립형 계량부.",
+      "specs": [
+        [
+          "최대 하중",
+          "200kg"
+        ],
+        [
+          "화면",
+          "43인치"
+        ],
+        [
+          "계량부",
+          "바닥 매립형"
+        ]
+      ]
+    },
+    {
+      "name": "CMS Dashboard",
+      "img": "https://globalcas1.mycafe24.com/wp-content/uploads/2020/11/imac2.png",
+      "alt": "공식 CMS 대시보드 이미지",
+      "desc": "장비 모니터링, 콘텐츠 운영 및 데이터 분석.",
+      "specs": [
+        [
+          "모니터링",
+          "장비 상태"
+        ],
+        [
+          "운영",
+          "콘텐츠"
+        ],
+        [
+          "분석",
+          "이용 데이터"
+        ]
+      ]
+    }
+  ],
+  "productsNote": "제품 이미지 원본 및 사양: Smart BTU 공식 사이트. 외부 이미지 링크이며 로컬 저장·재사용 권한 확인 전이다.",
+  "regions": [
+    {
+      "k": "일본·한국",
+      "d": "한국 신규 호텔 개장·더현대 시연 우선. 일본 Cuebus와 야마토·오카무라 연동 기회 탐색; 나리타 공식 파트너 창구 활용.",
+      "c": [
+        "일본",
+        "한국"
+      ]
+    },
+    {
+      "k": "사우디·인도·베트남",
+      "d": "사우디 Cluster2 공급사 등록·설계 사양 검토, 인도 Adani 노선 이전 및 GMR 기존 PoC 후속, ACV 개장 일정 재검증.",
+      "c": [
+        "사우디",
+        "인도",
+        "베트남"
+      ]
+    },
+    {
+      "k": "홍콩·싱가포르·유럽",
+      "d": "창이 호텔 배송과 SCC 크루즈 보완, 홍콩 T2 ePROS 공고 관찰, 기존 OEM 협력 및 현지 인증 검증.",
+      "c": [
+        "홍콩",
+        "싱가포르",
+        "네덜란드"
+      ]
+    }
+  ],
+  "markets": [
+    {
+      "k": "공항",
+      "d": "체크인 전 사전 계측과 항공사 규정 판정. 인천공항 운영 레퍼런스가 출발점."
+    },
+    {
+      "k": "호텔",
+      "d": "체크아웃 전 셀프 계측. 렌털 실증 후 체인 확대."
+    },
+    {
+      "k": "백화점·면세점",
+      "d": "쇼핑 후 출국 전 수하물 확인. 더현대 서울 현장 사례(미검증)."
+    },
+    {
+      "k": "도심터미널·철도",
+      "d": "도심공항터미널·공항철도의 사전 계측 동선."
+    },
+    {
+      "k": "수하물 보관·배송",
+      "d": "보관·배송 접수 시 무게·크기 자동 측정."
+    },
+    {
+      "k": "크루즈",
+      "d": "승선 수하물 계측. 인접 시장으로 탐색 단계."
+    },
+    {
+      "k": "물류 DWS",
+      "d": "무게·부피 측정(DWS) 기술의 물류 적용. 탐색 단계."
+    }
+  ],
+  "marketsNote": "항공사 직접 제안(B2A), 중소형 공항 PPP 컨소시엄, 광고·결제 연계 ROI, 국산화·ESG 및 전시회 레퍼런스, RTLS·대형수하물·안전 솔루션 크로스셀을 병행 검토한다. 구매 의사와 데이터 권한, 개인정보, 정산·인증 조건은 별도 검증한다.",
+  "accounts": [
+    {
+      "name": "페어몬트 서울",
+      "seg": "호텔",
+      "country": "한국",
+      "org": "객실운영·컨시어지",
+      "next": "더현대 현장 시연 → 30분 미팅",
+      "url": "https://www.fairmont.com/",
+      "pain": [
+        "체크아웃 직전 외국인 투숙객의 수하물 무게 문의",
+        "로비·컨시어지 응대 시간 부담",
+        "쇼핑 후 출국 고객 편의 차별화"
+      ],
+      "offer": "Hotel Stand Type",
+      "units": 1,
+      "mode": "렌털 실증 → 구매 전환",
+      "hook": "도보권 더현대 서울 Tourist Desk 설치 장비를 직접 보고 로비 적용성을 판단",
+      "kpi": [
+        "일 이용 건수",
+        "수하물 관련 문의 감소",
+        "투숙객 만족 코멘트"
+      ],
+      "weeks": 8,
+      "deck": {
+        "href": "/signal/cases/smart-btu/fairmont-seoul.html",
+        "title": "Smart BTU 맞춤 제안 · 페어몬트 앰배서더 서울",
+        "slides": 10
+      }
+    },
+    {
+      "name": "콘래드 서울",
+      "seg": "호텔",
+      "country": "한국",
+      "org": "프런트·구매",
+      "next": "수하물 문의 빈도 확인 → 로비 실측",
+      "url": "https://www.hilton.com/",
+      "pain": [
+        "프런트 수하물 문의·저울 대여 응대",
+        "글로벌 체인 기준의 서비스 일관성",
+        "설치 공간·전원 제약"
+      ],
+      "offer": "Hotel Stand Type",
+      "units": 1,
+      "mode": "로비 실측 후 렌털 실증",
+      "hook": "여의도 인접 더현대 사례와 로비 동선 실측 결과를 함께 제시",
+      "kpi": [
+        "프런트 응대 시간",
+        "일 이용 건수",
+        "장비 가동률"
+      ],
+      "weeks": 8
+    },
+    {
+      "name": "롯데호텔·L7",
+      "seg": "호텔 체인",
+      "country": "한국",
+      "org": "본사 운영·구매",
+      "next": "외국인 다빈도 2개 지점 선정 → 체인 제안",
+      "url": "https://www.lottehotel.com/",
+      "pain": [
+        "지점별로 다른 수하물 응대 방식",
+        "외국인 비중 높은 지점의 체크아웃 혼잡",
+        "체인 단위 구매 기준 필요"
+      ],
+      "offer": "Hotel Stand Type + CMS Dashboard",
+      "units": 2,
+      "mode": "2개 지점 실증 → 체인 표준화",
+      "hook": "2개 지점 데이터로 체인 확대 여부를 판단하는 단계형 제안",
+      "kpi": [
+        "지점별 이용률",
+        "체크아웃 대기시간",
+        "체인 확대 대상 지점 수"
+      ],
+      "weeks": 12
+    },
+    {
+      "name": "신라스테이",
+      "seg": "호텔 체인",
+      "country": "한국",
+      "org": "본사 운영",
+      "next": "명동·공항 인접 지점 후보 확인",
+      "url": "https://www.shillastay.com/",
+      "pain": [
+        "명동·공항 인접 지점의 출국 전 수하물 확인 수요",
+        "프런트 인력 효율",
+        "소형 로비 공간"
+      ],
+      "offer": "Hotel Stand Type",
+      "units": 2,
+      "mode": "입지형 2개 지점 렌털",
+      "hook": "출국 동선 지점 우선 실증으로 비용 부담을 낮춤",
+      "kpi": [
+        "지점별 이용률",
+        "프런트 응대 감소",
+        "설치 비용 회수 기간"
+      ],
+      "weeks": 10
+    },
+    {
+      "name": "앰배서더 그룹",
+      "seg": "호텔 체인",
+      "country": "한국",
+      "org": "본사 운영·구매",
+      "next": "호텔별 운영사와 구매 권한 확인",
+      "url": "https://www.ambatel.com/",
+      "pain": [
+        "호텔별 운영 주체와 구매 권한이 다름",
+        "브랜드 다양성에 맞는 설치 형태",
+        "도입 의사결정 경로 불명확"
+      ],
+      "offer": "Hotel Stand Type",
+      "units": 1,
+      "mode": "구매 권한 확인 후 단일 호텔 실증",
+      "hook": "운영사별 의사결정 경로를 먼저 정리하고 단일 지점으로 시작",
+      "kpi": [
+        "의사결정 경로 확인",
+        "일 이용 건수",
+        "추가 지점 의향"
+      ],
+      "weeks": 10
+    },
+    {
+      "name": "나리타·간사이",
+      "seg": "공항",
+      "country": "일본",
+      "org": "여객운영·조달",
+      "next": "KOTRA 소개 → 조달 일정·규격 확인",
+      "url": "https://www.narita-airport.jp/",
+      "pain": [
+        "국제선 체크인 카운터 재포장·초과 수하물 지연",
+        "규격·인증 및 조달 절차",
+        "일문 안내와 운영 지원"
+      ],
+      "offer": "3D Camera Volume Type + CMS Dashboard",
+      "units": 4,
+      "mode": "KOTRA 연계 터미널 실증",
+      "hook": "인천공항 244대 운영 레퍼런스와 일문 패키지로 실증 제안",
+      "kpi": [
+        "체크인 재포장 건수",
+        "카운터 대기시간",
+        "장비 가동률"
+      ],
+      "weeks": 16,
+      "deck": {
+        "href": "/signal/cases/smart-btu/narita-kansai.html",
+        "title": "Smart BTU 맞춤 제안 · 나리타국제공항 · 간사이공항",
+        "slides": 10
+      }
+    },
+    {
+      "name": "APA·도요코인",
+      "seg": "호텔 체인",
+      "country": "일본",
+      "org": "체인 운영·구매",
+      "next": "일문 호텔형 패키지 → 지점 실증",
+      "url": "https://www.apahotel.com/",
+      "pain": [
+        "인바운드 관광객의 출국 전 수하물 확인",
+        "소형 로비·무인 운영 지향",
+        "체인 단위 표준 장비"
+      ],
+      "offer": "Hotel Stand Type",
+      "units": 2,
+      "mode": "일문 패키지 지점 렌털",
+      "hook": "4개 언어 지원 호텔형 패키지로 무인 셀프 서비스 실증",
+      "kpi": [
+        "지점별 이용률",
+        "직원 응대 감소",
+        "체인 확대 의향"
+      ],
+      "weeks": 12
+    },
+    {
+      "name": "Airports Holding",
+      "seg": "공항",
+      "country": "사우디",
+      "org": "공항 운영·조달",
+      "next": "리야드 설치 성과 자료 → 타 공항 소개",
+      "url": "https://www.airports.sa/",
+      "pain": [
+        "여객 증가에 따른 체크인 혼잡",
+        "공항 간 표준 장비 확산",
+        "현지 유지보수 체계"
+      ],
+      "offer": "3D Camera Volume Type + CMS Dashboard",
+      "units": 4,
+      "mode": "리야드 레퍼런스 기반 타 공항 확산",
+      "hook": "리야드 추가 설치(기업 발표 보도) 성과를 타 공항 운영 조직에 소개",
+      "kpi": [
+        "공항별 이용률",
+        "체크인 처리 시간",
+        "현지 MRO 대응 시간"
+      ],
+      "weeks": 16
+    },
+    {
+      "name": "ACV",
+      "seg": "공항",
+      "country": "베트남",
+      "org": "신공항 프로젝트·조달",
+      "next": "패키지 발주 일정 및 SI 파트너 확인",
+      "url": "https://www.vietnamairport.vn/",
+      "pain": [
+        "신공항 설계 단계의 수하물 장비 사양 확정",
+        "SI·설계사와의 패키지 구성",
+        "발주 일정 불확실"
+      ],
+      "offer": "3D Camera Volume Type + CMS Dashboard",
+      "units": 4,
+      "mode": "SI·설계사 공동 사양 제안",
+      "hook": "신공항 구축 협의(기업 발표 보도)를 설계 사양 반영 단계로 연결",
+      "kpi": [
+        "설계 사양 반영 여부",
+        "SI 파트너 확정",
+        "발주 일정 확인"
+      ],
+      "weeks": 16
+    },
+    {
+      "name": "GMR Airports",
+      "seg": "공항",
+      "country": "인도",
+      "org": "운영·디지털",
+      "next": "PoC 결과와 본사업 승인 조건 확인",
+      "url": "https://www.gmrairports.com/",
+      "pain": [
+        "하이데라바드 PoC 이후 본사업 승인 기준",
+        "디지털 여객 경험 지표",
+        "현지 서비스 파트너"
+      ],
+      "offer": "3D Camera Volume Type + CMS Dashboard",
+      "units": 4,
+      "mode": "PoC 결과 기반 본사업 전환",
+      "hook": "PoC 완료(기업 발표 보도) 결과를 승인 조건별로 정리해 전환 제안",
+      "kpi": [
+        "PoC KPI 달성률",
+        "승인 조건 충족",
+        "확대 대수"
+      ],
+      "weeks": 14
+    }
+  ],
+  "proposalNote": "맞춤 제안서는 공개자료와 영업 가설로 만든 초안이다. 고객의 과제·대수·비용·일정은 미팅과 현장 조사로 검증 전이며, 단가·CMS·유지보수 금액은 분석용 가정이다. 구매 의사나 계약을 의미하지 않는다.",
+  "salesNote": "아래는 제안 후보와 실행 목표이며 확정 수주·담당자 정보가 아니다. 체크 상태는 이 브라우저에만 저장된다.",
+  "days": [
+    {
+      "d": "D1–2",
+      "k": "영업 준비",
+      "t": "제품별 견적·인증·설치조건·영문/일문 소개서 확보. 더현대 사진 공개 권한 및 방문 시연 가능 시간 확인.",
+      "s": 1,
+      "e": 2
+    },
+    {
+      "d": "D3–5",
+      "k": "접점 발굴",
+      "t": "호텔 대표번호/공식 문의에서 운영·구매 담당 연결 요청. LinkedIn 공개 직책 확인. 10개 계정 접촉 목표.",
+      "s": 3,
+      "e": 5
+    },
+    {
+      "d": "D6–10",
+      "k": "미팅·시연",
+      "t": "15~30분 현장 시연 제안. 수하물 문의량, 고객 동선, 공간, 전원, 네트워크, 예산권자 질문.",
+      "s": 6,
+      "e": 10
+    },
+    {
+      "d": "D11–15",
+      "k": "현장 조사",
+      "t": "장비 위치와 안전 동선 실측. 고객 IT·시설·구매 부서와 요구사항 및 설치 조건 합의.",
+      "s": 11,
+      "e": 15
+    },
+    {
+      "d": "D16–20",
+      "k": "제안·견적",
+      "t": "판매·렌털·CMS·유지보수 옵션, 예상 비용, SLA, 검교정 및 납기 명시. 구매 프로세스 확인.",
+      "s": 16,
+      "e": 20
+    },
+    {
+      "d": "D21–30",
+      "k": "후속 및 전환",
+      "t": "실증 필요성 합의, 성공 KPI와 기간 설정, 승인권자 미팅, 다음 결정일 기록. 미응답은 3회 후 보류.",
+      "s": 21,
+      "e": 30
+    }
+  ],
+  "crm": [
+    [
+      "발굴",
+      "근거 URL"
+    ],
+    [
+      "접촉",
+      "담당 조직 확인"
+    ],
+    [
+      "미팅",
+      "문제·예산·권한"
+    ],
+    [
+      "현장",
+      "요구조건 합의"
+    ],
+    [
+      "제안",
+      "견적·결정일"
+    ],
+    [
+      "계약",
+      "서면 발주"
+    ],
+    [
+      "납품",
+      "검수·SLA"
+    ]
+  ],
+  "pitch": "안녕하세요. 공항에서 사용되는 스마트 수하물 계측 솔루션 Smart BTU를 소개드립니다. 최근 더현대 서울 관광안내 데스크 앞 설치 사례를 바탕으로 호텔 고객의 출국 전 수하물 확인 편의를 높이는 방안을 제안드리고 싶습니다. 고객서비스 또는 운영·구매 담당자와 20분 정도 현장 시연 및 적용 가능성을 논의할 수 있을까요?",
+  "checklist": [
+    "외국인 체크아웃 비중",
+    "수하물 문의 건수",
+    "현재 저울 사용 방식",
+    "설치 공간",
+    "예산권자",
+    "구매 일정",
+    "유지보수 요구",
+    "개인정보 및 IT 보안",
+    "실증 성공 기준"
+  ],
+  "weekly": [
+    {
+      "k": "신규 후보",
+      "v": 10
+    },
+    {
+      "k": "유효 접점",
+      "v": 5
+    },
+    {
+      "k": "미팅",
+      "v": 2
+    },
+    {
+      "k": "현장 시연",
+      "v": 1
+    }
+  ],
+  "weeklyNote": "주간 목표 가설: 신규 후보 10개, 유효 접점 5개, 미팅 2건, 현장 시연 1건. 실적은 CRM에서 별도 집계하며 자동 연락하지 않는다.",
+  "lead": {
+    "lead": "표준 10~17개월: 수주 5~9개월 + 인도 5~8개월. 순차 진행 가정.",
+    "phases": [
+      [
+        "제안·협의",
+        2,
+        4,
+        "수주"
+      ],
+      [
+        "설계·PoC",
+        2,
+        3,
+        "수주"
+      ],
+      [
+        "계약·발주",
+        1,
+        2,
+        "수주"
+      ],
+      [
+        "생산·조달",
+        2,
+        3,
+        "인도"
+      ],
+      [
+        "SW 연동",
+        1,
+        2,
+        "인도"
+      ],
+      [
+        "설치·교정",
+        2,
+        3,
+        "인도"
+      ]
+    ],
+    "opt": {
+      "phase": 0,
+      "cut": 2,
+      "label": "제안 기간 2개월 단축 목표"
+    },
+    "legend": "남색 최소 / 금색 추가 기간",
+    "body": "완제품 패키지와 기존 검증 자료로 반복 PoC를 줄이고, 표준 CMS와 생산을 병행하며, 현지 검교정·유지보수 파트너를 확보한다. 제안 기간 2개월 단축은 목표 가설이며 현지 인증을 생략하지 않는다."
+  },
+  "sim": {
+    "lead": "대당 2,000만원은 분석용 가정. 50대 이상 1,800만원 할인 가설도 비교 가능.",
+    "inputs": [
+      [
+        "proj",
+        "연간 프로젝트",
+        5,
+        0,
+        30,
+        1
+      ],
+      [
+        "unit",
+        "프로젝트당 대수",
+        50,
+        0,
+        300,
+        1
+      ],
+      [
+        "price",
+        "단가(만원)",
+        2000,
+        0,
+        5000,
+        50
+      ],
+      [
+        "cost",
+        "원가(만원)",
+        1400,
+        0,
+        5000,
+        50
+      ],
+      [
+        "cms",
+        "연 CMS(만원/대)",
+        120,
+        0,
+        1000,
+        10
+      ],
+      [
+        "mro",
+        "연 유지보수(만원/대)",
+        100,
+        0,
+        1000,
+        10
+      ]
+    ],
+    "discount": {
+      "min": 50,
+      "price": 1800
+    },
+    "note": "실제 가격·원가·마진이 아닌 가정. 반복매출은 신규 공급분 12개월 유료 유지 기준이며 당해 인식 매출과 다르다. SW·MRO 원가, 세금·영업비용 제외.",
+    "upsell": "수익 확대: 터미널 일괄 공급 + CMS 구독 + MRO 정기계약 + RTLS·대형수하물 크로스셀. 80% SW 마진 및 1.5배 객단가는 검증 목표로만 관리한다."
+  },
+  "plan": {
+    "weeks": [
+      "12/14~20: Cuebus 실증(12/17) 공개 결과·야마토 기존 기능 확인, 한국 신규 호텔 실제 운영사 및 개장일 조사. 더현대 시연용 제품 사양·사진·1페이지 제안 초안 준비.",
+      "12/21~27: Cluster2 벤더 등록 조건·EPC와 ACV 개장 일정·잔여 패키지 확인. UH·Anook·조선호텔 구매권한, 기존 창이 서비스 운영사 매핑; 담당자 연락 초안만 준비.",
+      "12/28~01/03: 호텔 로비 1대 렌털 가설, 일본 연동 사양 및 사우디·인도 법정계량/현지 서비스 체크리스트 작성. 연말 휴무 고려.",
+      "01/04~10: 후보별 문제·예산·권한·시점 확인 여부로 접촉/현장/보류 분류; 실증 성공 KPI, 견적 조건 및 다음 결정일 정의. 실제 연락·미팅은 담당자 실행."
+    ],
+    "kpi": "검증 KPI: 이용률, 체크인 재포장·대기시간, 직원 응대 감소, 장비 가동률, 설치 비용 및 반복 구매 의향."
+  },
+  "brief": "2026-12-14 조사: 신규 등록 후보 10개(일부 과거·예정 신호 포함), 기존 3곳 신호 변화, 나머지 7곳 기존 상태 유지. 직접 BTU 입찰·구매 확인 0건. 공개자료 기준, 실제 고객 연락 미발송.",
+  "sources": [
+    [
+      "Smart BTU 공식 제품",
+      "https://smartbtu.ai/"
+    ],
+    [
+      "블루스톤디엑스티 공식",
+      "https://blustone.co.kr/"
+    ],
+    [
+      "2026-12-08 한국경제",
+      "https://www.hankyung.com/article/202612074059O"
+    ],
+    [
+      "2026-12-08 이데일리",
+      "https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02027046645676552"
+    ],
+    [
+      "2026-12-09 ACI 전망",
+      "https://aci.aero/2026/12/09/travellers-keep-flying-through-turbulent-2026-with-a-record-2027-ahead-aci-world-forecasts/"
+    ]
+  ],
+  "signalBrief": {
+    "date": "2026-12-14",
+    "note": "기존 사례의 최초 후보 10개와 맞춤 제안서는 유지. 신규 등록 후보 Top 10은 이번 조사에서 새로 확인한 계정·프로젝트를 뜻하며, 모두 최근 발행된 신규 사건은 아니다. 과거 근거는 장기 관찰로 표시했다. 확정 BTU 입찰·구매 의사 0건. 공식 접촉 URL은 접점 탐색 시작점이며 실제 구매 담당자·권한은 미확인.",
+    "newRows": [
+      {
+        "id": "cuebus-nrt",
+        "country": "일본",
+        "name": "Cuebus",
+        "kind": "신규 발표·파트너 후보",
+        "event": "2026-12-17 실증 예정",
+        "published": "2026-12-11",
+        "fact": "나리타 T2 출발 로비에서 자동 보관·판매 시스템 실증 예정. 장래 EBS 적용 가능성도 언급.",
+        "source": "https://cuebus.jp/news20261211/",
+        "org": "Cuebus 사업개발·기술 / NAA 혁신 조직(가설)",
+        "contact": "https://cuebus.jp/contact/",
+        "offer": "BTU 사전 계측과 자동 보관의 데이터 연동 공동 실증",
+        "risk": "현재 실증은 상품 판매이며 수하물 구매 프로젝트 아님. 일본 계량 규정·API 책임 확인.",
+        "next": "12/17 실증 후 공개 결과 확인, 1페이지 연동 개념도와 기술 미팅 요청 초안 준비."
+      },
+      {
+        "id": "yamato-hnd",
+        "country": "일본",
+        "name": "야마토운수 × 오카무라",
+        "kind": "신규 발표·파트너 후보",
+        "event": "2026-11-30 카운터 이전",
+        "published": "2026-12-09",
+        "fact": "오카무라가 하네다 T3 야마토 수하물 카운터에 무인 접수형 BAGGAGE KEEPER 2기를 납품했다고 발표.",
+        "source": "https://www.okamura.co.jp/corporate/news/product/2026/20261209.html",
+        "org": "야마토 수하물 서비스·사업개발 / 오카무라 솔루션(가설)",
+        "contact": "https://business.kuronekoyamato.co.jp/contact/",
+        "offer": "보관 접수 전 무게·크기 측정 모듈, 호텔·역 동시 확산",
+        "risk": "기존 장비 기능과 중복 가능. 현행 요금·분류 로직, 계량 인증 및 기존 공급사 역할 확인.",
+        "next": "접수 플로우와 수동 계측 구간 파악, 일본어 비교 자료와 인터페이스 질문 준비."
+      },
+      {
+        "id": "uh-insadong",
+        "country": "한국",
+        "name": "UH Seoul Insadong",
+        "kind": "신규 등록·개장 확인 필요",
+        "event": "2026년 4분기 개장 예정 목록",
+        "published": "발행일 미표기 · 2026-12-14 확인",
+        "fact": "Marriott 공식 신규 호텔 목록에 51객실 규모 등재, 호텔 상세 페이지도 공개.",
+        "source": "https://www.marriott.com/marriott-brands/portfolio/openings",
+        "org": "현지 운영사·총지배인·객실 운영(가설)",
+        "contact": "https://www.marriott.com/en-us/hotels/selui-uh-seoul-insadong-series/overview/",
+        "offer": "더현대 사례 기반 호텔형 1대 실증·렌털",
+        "risk": "정확한 개장일·구매권한 미확인. 15층 로비 공간 및 이용량 검토.",
+        "next": "공식 호텔 연락 경로에서 운영·시설 담당 확인, 로비 도면과 수하물 문의량 확인용 질문 준비."
+      },
+      {
+        "id": "cluster2-baha-hail",
+        "country": "사우디",
+        "name": "Cluster2 Airports — 알바하·하일",
+        "kind": "신규 등록·개발 신호",
+        "event": "2026-12-08 알바하 설계 승인 발표 / 12-02 하일 점검",
+        "published": "2026-12-08 / 12-02",
+        "fact": "사우디 국영통신 발표: 알바하 공항 개발에 20개 체크인 카운터 계획, 하일 확장에는 15개 카운터 계획.",
+        "source": "https://www.spa.gov.sa/en/N2746281",
+        "org": "Cluster2 조달·터미널 개발(가설)",
+        "contact": "https://www.cluster2airports.sa/",
+        "offer": "중소형 공항 공통 BTU 사전 계측 사양 및 현지 유지보수 패키지",
+        "risk": "설계 승인과 BTU 입찰은 별개. SASO/SABER·계량 규정·현지 공급 조건 검토.",
+        "next": "공식 공급사 등록 조건과 EPC/설계사, 장비 패키지 발주 시점 확인. 하일·알바하 동일 구매 그룹으로 통합."
+      },
+      {
+        "id": "anook-korea",
+        "country": "한국",
+        "name": "Anook Signature — 인천 구월·안양",
+        "kind": "신규 등록·개장 예정",
+        "event": "인천 2026년 4분기 / 안양 2027년 1분기 예정",
+        "published": "발행일 미표기 · 2026-12-14 확인",
+        "fact": "Marriott 공식 신규 호텔 목록에 인천 118객실 및 안양 154객실 등재.",
+        "source": "https://www.marriott.com/marriott-brands/portfolio/openings",
+        "org": "호텔 운영사·개장 준비·구매(가설)",
+        "contact": "https://www.marriott.com/marriott-brands/portfolio/openings",
+        "offer": "신규 지점 1대 렌털 후 체인 표준화",
+        "risk": "실제 개장일·운영사·구매 주체 미확인, 객실 수가 수요를 보장하지 않음.",
+        "next": "공식 목록의 한국 문의 창구에서 현지 운영사 확인; 인천 지점 관광객 수요 먼저 조사."
+      },
+      {
+        "id": "adani-nmia",
+        "country": "인도",
+        "name": "Adani Airports — Navi Mumbai",
+        "kind": "기등록 전 신규 계정·예정 신호",
+        "event": "2026년 12월부터 단계적 노선 이전 예정",
+        "published": "2026-10-25",
+        "fact": "Air India Group과 Adani가 Navi Mumbai로 일부 노선 단계 이전 계획 발표. 2027년 여름까지 확대 계획.",
+        "source": "https://www.adanienterprises.com/newsroom/media-releases/air-india-group-and-adani-airports-announce-phased-transition-of-flight-operations",
+        "org": "NMIA 터미널 운영·항공사 지상조업·조달(가설)",
+        "contact": "https://navimumbai.adaniairports.com/en/contact-us",
+        "offer": "체크인 전 셀프 계측 및 기존 bag drop 보완",
+        "risk": "기존 BHS·SBD 공급사 계약, 인도 법정계량·현지 서비스·실제 노선 이전 여부 확인.",
+        "next": "공항 운영·조달 접점과 항공사별 터미널 이전 일정 검증; GMR 사례와 별개 계정으로 관리."
+      },
+      {
+        "id": "josun-2027",
+        "country": "한국",
+        "name": "조선호텔앤리조트",
+        "kind": "신규 등록·중기 개장 신호",
+        "event": "2026년 12월 리뉴얼 공사 예정 / 2027년 종로·여수 개장 계획",
+        "published": "2026-11-02",
+        "fact": "신세계그룹 뉴스룸에 신규 위탁운영 호텔 2곳 및 조선 팰리스 리뉴얼 계획 발표.",
+        "source": "https://www.shinsegaegroupnewsroom.com/josun-hotels-and-resorts-accelerates-growth-by-expanding-its-hotel-portfolio-and-strengthening-competitiveness/",
+        "org": "본사 호텔개발·운영·구매(가설)",
+        "contact": "https://josunhotel.com/",
+        "offer": "개장 FF&E 검토 단계 호텔형 장비 옵션, 외국인 고객 서비스 실증",
+        "risk": "리뉴얼 범위가 BTU를 포함하지 않음. 소유·운영·구매 권한 확인.",
+        "next": "본사 신규 호텔 개발 일정, FF&E 조달 시점 및 개장 준비 담당 조직 확인."
+      },
+      {
+        "id": "scc-harbourfront",
+        "country": "싱가포르",
+        "name": "Singapore Cruise Centre",
+        "kind": "신규 등록·기존 시설 관찰",
+        "event": "2026-07-15 운영 / 09-22 공식 개장",
+        "published": "2026-09-22",
+        "fact": "HarbourFront 신터미널 공식 개장 및 통합 여객·수하물 처리 기술 발표.",
+        "source": "https://singaporecruise.com.sg/blogs/singapore-cruise-centre-officially-opens-new-harbourfront-terminal-unveils-integrated-passenger-technology/",
+        "org": "터미널 운영·기술·조달(가설)",
+        "contact": "https://singaporecruise.com.sg/contact-us/",
+        "offer": "승선 전 초과 수하물 확인 또는 접수 보완",
+        "risk": "통합 BHS가 이미 구축됨. 항공용 판정 규칙과 페리·크루즈 규칙 차이, 현지 인증 확인.",
+        "next": "현행 수하물 규정과 기존 시스템에서 미충족 접점 확인; 교체가 아닌 보완 제안."
+      },
+      {
+        "id": "aahk-t2",
+        "country": "홍콩",
+        "name": "Airport Authority Hong Kong — T2",
+        "kind": "신규 등록·기존 시설 관찰",
+        "event": "2026-05-27 출국 시설 운영 개시",
+        "published": "2026-05-27",
+        "fact": "HKIA T2 신규 출국 시설 및 스마트 셀프 체크인·bag drop 운영 개시 공식 발표.",
+        "source": "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1868",
+        "org": "AAHK 터미널 운영·조달(가설)",
+        "contact": "https://epros.hkairport.com/",
+        "offer": "기존 셀프 체크인 전 사전 계측 보완 또는 대형 수하물 특화",
+        "risk": "이미 자동화 설치됨. 기존 공급사·현지 계량·데이터 보안 및 벤더 등록 필요.",
+        "next": "ePROS 게스트 공고에서 신규 장비/보완 계약 여부 확인; 4월 설치 보도와 T2 구매 수요를 혼동하지 않음."
+      },
+      {
+        "id": "msc-homeport",
+        "country": "싱가포르",
+        "name": "MSC Cruises",
+        "kind": "신규 등록·장기 관찰",
+        "event": "2028년 4분기 모항 운영 예정",
+        "published": "2026-11-16",
+        "fact": "싱가포르 관광청과 MSC Cruises가 3년 모항 운영 파트너십을 발표.",
+        "source": "https://www.stb.gov.sg/about-stb/media-publications/media-centre/msc-cruises-and-singapore-tourism-board-announce-three-year-partnership-for-homeport-deployment-in-singapore-/",
+        "org": "MSC 항만운영·터미널 파트너(가설)",
+        "contact": "https://www.mscgroup.com/en/contact-us",
+        "offer": "향후 승선 수하물 계측 표준 옵션",
+        "risk": "장기 사업으로 현재 구매 일정·터미널 계약 미확인, 선사/터미널 구매권한 구분.",
+        "next": "당장 견적보다 모항 터미널·운영 파트너 확정과 공급사 등록 시점 관찰."
+      }
+    ],
+    "changed": [
+      {
+        "id": "naa-cuebus",
+        "country": "일본",
+        "name": "Narita International Airport",
+        "kind": "기존 후보·신호 추가",
+        "event": "2026-12-17 실증 예정",
+        "published": "2026-12-11",
+        "fact": "NAA가 Cuebus와 T2 리테일 자동화 실증 발표. Cuebus 신규 카드와 같은 사건으로 별도 신규 건수에 합산하지 않음.",
+        "source": "https://www.narita-airport.jp/ja/company/media-center/news/20261211_caracuricube/",
+        "org": "NAA 혁신·조달(가설)",
+        "contact": "https://www.narita-airport.jp/en/company/business/",
+        "offer": "사전 계측과 자동 보관 연계 검토",
+        "risk": "현 실증은 리테일, 구매 공고 미확인.",
+        "next": "공식 파트너 창구에서 문의 경로 확인, 본사 대표전화 영업전화 금지 준수."
+      },
+      {
+        "id": "acv-delay",
+        "country": "베트남",
+        "name": "ACV — Long Thành",
+        "kind": "기존 후보·일정 위험",
+        "event": "2026-12-24 기존 개장 목표 변경 요청",
+        "published": "2026-12-02",
+        "fact": "베트남 공산당 기관지 동나이 지역 공식 보도: 3개 항공사가 기존 12/24 운항 목표보다 늦출 것을 요청. 확정 개장일은 재확인 필요.",
+        "source": "https://dangcongsan.vn/dongnai/tin-tuc-hoat-dong/ba-hang-bay-thong-nhat-lui-thoi-gian-khai-thac-san-bay-long-thanh.html",
+        "org": "ACV 프로젝트·조달(가설)",
+        "contact": "https://www.vietnamairport.vn/",
+        "offer": "개장 후 보완 장비 또는 차기 단계 사양 제안",
+        "risk": "일정 지연·기존 장비 발주 완료 가능성, 공식 후속 공고 필요.",
+        "next": "새 운영 개시일·ORAT 결과와 설계사·SI 패키지 잔여 범위 검증."
+      },
+      {
+        "id": "cag-arrive",
+        "country": "싱가포르",
+        "name": "Changi Airport Group — Arrive & Go",
+        "kind": "기존 후보·서비스 추가",
+        "event": "2026년 10월 실증 시작(회사 답변 보도)",
+        "published": "2026-12-08 보도 / 공식 서비스 페이지 날짜 미표기",
+        "fact": "공식 페이지에서 공항 도착 수하물을 제휴 호텔에 배송하는 서비스 확인. CNA의 회사 답변 보도는 10월부터 실증이라고 명시.",
+        "source": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/arrive-and-go-baggage-delivery.html",
+        "org": "CAG 여객서비스·Smarte Carte 운영사·호텔(가설)",
+        "contact": "https://arrivalbaggagedelivery.changiairport.com/",
+        "offer": "호텔 측 출국 전 계측과 배송 접수 단계의 무게·크기 검증 연계",
+        "risk": "도착 배송 서비스에 사전 계측이 필수라는 근거 없음. 통관·수하물 책임·요금 체계 검증.",
+        "next": "공식 서비스 FAQ의 운영사 확인 후 제휴·구매 창구와 출국 서비스 확대 가능성 파악."
+      }
+    ],
+    "unchanged": "나리타·ACV·창이를 제외한 간사이·APA·롯데호텔·공항철도·Airports Holding·GMR·Schiphol 등 기존 초기 후보 7곳은 별도 최신 BTU 발주 근거 미확인으로 기존 상태 유지. Cluster2는 Airports Holding 산하 지역 공항 운영 계정으로 구분하며 중복 수주 합산 금지. 새 철도 단독 발주 신호와 신규 호텔 실제 구매는 미확인.",
+    "additionalSources": [
+      [
+        "NAA 공식 파트너 안내",
+        "https://www.narita-airport.jp/en/company/business/"
+      ],
+      [
+        "사우디 하일 점검 12/02",
+        "https://spa.gov.sa/en/N2741634"
+      ],
+      [
+        "창이 10월 실증 회사 답변 보도 12/08",
+        "https://www.channelnewsasia.com/singapore/changi-airport-arrive-go-baggage-luggage-delivery-hotel-6634181"
+      ],
+      [
+        "Marriott UH 공식 호텔",
+        "https://www.marriott.com/en-us/hotels/selui-uh-seoul-insadong-series/overview/"
+      ]
+    ]
   }
- ],
- "productsNote": "제품 이미지 원본 및 사양: Smart BTU 공식 사이트. 외부 이미지 링크이며 로컬 저장·재사용 권한 확인 전이다.",
- "regions": [
-  {
-   "k": "일본·한국",
-   "d": "호텔·공항 동시 공략, KOTRA와 체인 본사 연계. 더현대 현장 시연을 국내 영업 출발점으로 활용.",
-   "c": [
-    "일본",
-    "한국"
-   ]
-  },
-  {
-   "k": "사우디·인도·베트남",
-   "d": "리야드 확산, 인도 PoC 전환, 베트남 신규 공항 발주 확인. 공항 운영사·SI·설계사 공동 제안.",
-   "c": [
-    "사우디",
-    "인도",
-    "베트남"
-   ]
-  },
-  {
-   "k": "홍콩·싱가포르·유럽",
-   "d": "전시회·기존 레퍼런스 및 OEM 파트너를 활용. 현지 인증·서비스 역량 확인.",
-   "c": [
-    "홍콩",
-    "싱가포르",
-    "네덜란드"
-   ]
-  }
- ],
- "markets": [
-  {
-   "k": "공항",
-   "d": "체크인 전 사전 계측과 항공사 규정 판정. 인천공항 운영 레퍼런스가 출발점."
-  },
-  {
-   "k": "호텔",
-   "d": "체크아웃 전 셀프 계측. 렌털 실증 후 체인 확대."
-  },
-  {
-   "k": "백화점·면세점",
-   "d": "쇼핑 후 출국 전 수하물 확인. 더현대 서울 현장 사례(미검증)."
-  },
-  {
-   "k": "도심터미널·철도",
-   "d": "도심공항터미널·공항철도의 사전 계측 동선."
-  },
-  {
-   "k": "수하물 보관·배송",
-   "d": "보관·배송 접수 시 무게·크기 자동 측정."
-  },
-  {
-   "k": "크루즈",
-   "d": "승선 수하물 계측. 인접 시장으로 탐색 단계."
-  },
-  {
-   "k": "물류 DWS",
-   "d": "무게·부피 측정(DWS) 기술의 물류 적용. 탐색 단계."
-  }
- ],
- "marketsNote": "항공사 직접 제안(B2A), 중소형 공항 PPP 컨소시엄, 광고·결제 연계 ROI, 국산화·ESG 및 전시회 레퍼런스, RTLS·대형수하물·안전 솔루션 크로스셀을 병행 검토한다. 구매 의사와 데이터 권한, 개인정보, 정산·인증 조건은 별도 검증한다.",
- "accounts": [
-  {
-   "name": "페어몬트 서울",
-   "seg": "호텔",
-   "country": "한국",
-   "org": "객실운영·컨시어지",
-   "next": "더현대 현장 시연 → 30분 미팅",
-   "url": "https://www.fairmont.com/",
-   "pain": [
-    "체크아웃 직전 외국인 투숙객의 수하물 무게 문의",
-    "로비·컨시어지 응대 시간 부담",
-    "쇼핑 후 출국 고객 편의 차별화"
-   ],
-   "offer": "Hotel Stand Type",
-   "units": 1,
-   "mode": "렌털 실증 → 구매 전환",
-   "hook": "도보권 더현대 서울 Tourist Desk 설치 장비를 직접 보고 로비 적용성을 판단",
-   "kpi": [
-    "일 이용 건수",
-    "수하물 관련 문의 감소",
-    "투숙객 만족 코멘트"
-   ],
-   "weeks": 8,
-   "deck": {
-    "href": "/signal/cases/smart-btu/fairmont-seoul.html",
-    "title": "Smart BTU 맞춤 제안 · 페어몬트 앰배서더 서울",
-    "slides": 10
-   }
-  },
-  {
-   "name": "콘래드 서울",
-   "seg": "호텔",
-   "country": "한국",
-   "org": "프런트·구매",
-   "next": "수하물 문의 빈도 확인 → 로비 실측",
-   "url": "https://www.hilton.com/",
-   "pain": [
-    "프런트 수하물 문의·저울 대여 응대",
-    "글로벌 체인 기준의 서비스 일관성",
-    "설치 공간·전원 제약"
-   ],
-   "offer": "Hotel Stand Type",
-   "units": 1,
-   "mode": "로비 실측 후 렌털 실증",
-   "hook": "여의도 인접 더현대 사례와 로비 동선 실측 결과를 함께 제시",
-   "kpi": [
-    "프런트 응대 시간",
-    "일 이용 건수",
-    "장비 가동률"
-   ],
-   "weeks": 8
-  },
-  {
-   "name": "롯데호텔·L7",
-   "seg": "호텔 체인",
-   "country": "한국",
-   "org": "본사 운영·구매",
-   "next": "외국인 다빈도 2개 지점 선정 → 체인 제안",
-   "url": "https://www.lottehotel.com/",
-   "pain": [
-    "지점별로 다른 수하물 응대 방식",
-    "외국인 비중 높은 지점의 체크아웃 혼잡",
-    "체인 단위 구매 기준 필요"
-   ],
-   "offer": "Hotel Stand Type + CMS Dashboard",
-   "units": 2,
-   "mode": "2개 지점 실증 → 체인 표준화",
-   "hook": "2개 지점 데이터로 체인 확대 여부를 판단하는 단계형 제안",
-   "kpi": [
-    "지점별 이용률",
-    "체크아웃 대기시간",
-    "체인 확대 대상 지점 수"
-   ],
-   "weeks": 12
-  },
-  {
-   "name": "신라스테이",
-   "seg": "호텔 체인",
-   "country": "한국",
-   "org": "본사 운영",
-   "next": "명동·공항 인접 지점 후보 확인",
-   "url": "https://www.shillastay.com/",
-   "pain": [
-    "명동·공항 인접 지점의 출국 전 수하물 확인 수요",
-    "프런트 인력 효율",
-    "소형 로비 공간"
-   ],
-   "offer": "Hotel Stand Type",
-   "units": 2,
-   "mode": "입지형 2개 지점 렌털",
-   "hook": "출국 동선 지점 우선 실증으로 비용 부담을 낮춤",
-   "kpi": [
-    "지점별 이용률",
-    "프런트 응대 감소",
-    "설치 비용 회수 기간"
-   ],
-   "weeks": 10
-  },
-  {
-   "name": "앰배서더 그룹",
-   "seg": "호텔 체인",
-   "country": "한국",
-   "org": "본사 운영·구매",
-   "next": "호텔별 운영사와 구매 권한 확인",
-   "url": "https://www.ambatel.com/",
-   "pain": [
-    "호텔별 운영 주체와 구매 권한이 다름",
-    "브랜드 다양성에 맞는 설치 형태",
-    "도입 의사결정 경로 불명확"
-   ],
-   "offer": "Hotel Stand Type",
-   "units": 1,
-   "mode": "구매 권한 확인 후 단일 호텔 실증",
-   "hook": "운영사별 의사결정 경로를 먼저 정리하고 단일 지점으로 시작",
-   "kpi": [
-    "의사결정 경로 확인",
-    "일 이용 건수",
-    "추가 지점 의향"
-   ],
-   "weeks": 10
-  },
-  {
-   "name": "나리타·간사이",
-   "seg": "공항",
-   "country": "일본",
-   "org": "여객운영·조달",
-   "next": "KOTRA 소개 → 조달 일정·규격 확인",
-   "url": "https://www.narita-airport.jp/",
-   "pain": [
-    "국제선 체크인 카운터 재포장·초과 수하물 지연",
-    "규격·인증 및 조달 절차",
-    "일문 안내와 운영 지원"
-   ],
-   "offer": "3D Camera Volume Type + CMS Dashboard",
-   "units": 4,
-   "mode": "KOTRA 연계 터미널 실증",
-   "hook": "인천공항 244대 운영 레퍼런스와 일문 패키지로 실증 제안",
-   "kpi": [
-    "체크인 재포장 건수",
-    "카운터 대기시간",
-    "장비 가동률"
-   ],
-   "weeks": 16,
-   "deck": {
-    "href": "/signal/cases/smart-btu/narita-kansai.html",
-    "title": "Smart BTU 맞춤 제안 · 나리타국제공항 · 간사이공항",
-    "slides": 10
-   }
-  },
-  {
-   "name": "APA·도요코인",
-   "seg": "호텔 체인",
-   "country": "일본",
-   "org": "체인 운영·구매",
-   "next": "일문 호텔형 패키지 → 지점 실증",
-   "url": "https://www.apahotel.com/",
-   "pain": [
-    "인바운드 관광객의 출국 전 수하물 확인",
-    "소형 로비·무인 운영 지향",
-    "체인 단위 표준 장비"
-   ],
-   "offer": "Hotel Stand Type",
-   "units": 2,
-   "mode": "일문 패키지 지점 렌털",
-   "hook": "4개 언어 지원 호텔형 패키지로 무인 셀프 서비스 실증",
-   "kpi": [
-    "지점별 이용률",
-    "직원 응대 감소",
-    "체인 확대 의향"
-   ],
-   "weeks": 12
-  },
-  {
-   "name": "Airports Holding",
-   "seg": "공항",
-   "country": "사우디",
-   "org": "공항 운영·조달",
-   "next": "리야드 설치 성과 자료 → 타 공항 소개",
-   "url": "https://www.airports.sa/",
-   "pain": [
-    "여객 증가에 따른 체크인 혼잡",
-    "공항 간 표준 장비 확산",
-    "현지 유지보수 체계"
-   ],
-   "offer": "3D Camera Volume Type + CMS Dashboard",
-   "units": 4,
-   "mode": "리야드 레퍼런스 기반 타 공항 확산",
-   "hook": "리야드 추가 설치(기업 발표 보도) 성과를 타 공항 운영 조직에 소개",
-   "kpi": [
-    "공항별 이용률",
-    "체크인 처리 시간",
-    "현지 MRO 대응 시간"
-   ],
-   "weeks": 16
-  },
-  {
-   "name": "ACV",
-   "seg": "공항",
-   "country": "베트남",
-   "org": "신공항 프로젝트·조달",
-   "next": "패키지 발주 일정 및 SI 파트너 확인",
-   "url": "https://www.vietnamairport.vn/",
-   "pain": [
-    "신공항 설계 단계의 수하물 장비 사양 확정",
-    "SI·설계사와의 패키지 구성",
-    "발주 일정 불확실"
-   ],
-   "offer": "3D Camera Volume Type + CMS Dashboard",
-   "units": 4,
-   "mode": "SI·설계사 공동 사양 제안",
-   "hook": "신공항 구축 협의(기업 발표 보도)를 설계 사양 반영 단계로 연결",
-   "kpi": [
-    "설계 사양 반영 여부",
-    "SI 파트너 확정",
-    "발주 일정 확인"
-   ],
-   "weeks": 16
-  },
-  {
-   "name": "GMR Airports",
-   "seg": "공항",
-   "country": "인도",
-   "org": "운영·디지털",
-   "next": "PoC 결과와 본사업 승인 조건 확인",
-   "url": "https://www.gmrairports.com/",
-   "pain": [
-    "하이데라바드 PoC 이후 본사업 승인 기준",
-    "디지털 여객 경험 지표",
-    "현지 서비스 파트너"
-   ],
-   "offer": "3D Camera Volume Type + CMS Dashboard",
-   "units": 4,
-   "mode": "PoC 결과 기반 본사업 전환",
-   "hook": "PoC 완료(기업 발표 보도) 결과를 승인 조건별로 정리해 전환 제안",
-   "kpi": [
-    "PoC KPI 달성률",
-    "승인 조건 충족",
-    "확대 대수"
-   ],
-   "weeks": 14
-  }
- ],
- "proposalNote": "맞춤 제안서는 공개자료와 영업 가설로 만든 초안이다. 고객의 과제·대수·비용·일정은 미팅과 현장 조사로 검증 전이며, 단가·CMS·유지보수 금액은 분석용 가정이다. 구매 의사나 계약을 의미하지 않는다.",
- "salesNote": "아래는 제안 후보와 실행 목표이며 확정 수주·담당자 정보가 아니다. 체크 상태는 이 브라우저에만 저장된다.",
- "days": [
-  {
-   "d": "D1–2",
-   "k": "영업 준비",
-   "t": "제품별 견적·인증·설치조건·영문/일문 소개서 확보. 더현대 사진 공개 권한 및 방문 시연 가능 시간 확인.",
-   "s": 1,
-   "e": 2
-  },
-  {
-   "d": "D3–5",
-   "k": "접점 발굴",
-   "t": "호텔 대표번호/공식 문의에서 운영·구매 담당 연결 요청. LinkedIn 공개 직책 확인. 10개 계정 접촉 목표.",
-   "s": 3,
-   "e": 5
-  },
-  {
-   "d": "D6–10",
-   "k": "미팅·시연",
-   "t": "15~30분 현장 시연 제안. 수하물 문의량, 고객 동선, 공간, 전원, 네트워크, 예산권자 질문.",
-   "s": 6,
-   "e": 10
-  },
-  {
-   "d": "D11–15",
-   "k": "현장 조사",
-   "t": "장비 위치와 안전 동선 실측. 고객 IT·시설·구매 부서와 요구사항 및 설치 조건 합의.",
-   "s": 11,
-   "e": 15
-  },
-  {
-   "d": "D16–20",
-   "k": "제안·견적",
-   "t": "판매·렌털·CMS·유지보수 옵션, 예상 비용, SLA, 검교정 및 납기 명시. 구매 프로세스 확인.",
-   "s": 16,
-   "e": 20
-  },
-  {
-   "d": "D21–30",
-   "k": "후속 및 전환",
-   "t": "실증 필요성 합의, 성공 KPI와 기간 설정, 승인권자 미팅, 다음 결정일 기록. 미응답은 3회 후 보류.",
-   "s": 21,
-   "e": 30
-  }
- ],
- "crm": [
-  [
-   "발굴",
-   "근거 URL"
-  ],
-  [
-   "접촉",
-   "담당 조직 확인"
-  ],
-  [
-   "미팅",
-   "문제·예산·권한"
-  ],
-  [
-   "현장",
-   "요구조건 합의"
-  ],
-  [
-   "제안",
-   "견적·결정일"
-  ],
-  [
-   "계약",
-   "서면 발주"
-  ],
-  [
-   "납품",
-   "검수·SLA"
-  ]
- ],
- "pitch": "안녕하세요. 공항에서 사용되는 스마트 수하물 계측 솔루션 Smart BTU를 소개드립니다. 최근 더현대 서울 관광안내 데스크 앞 설치 사례를 바탕으로 호텔 고객의 출국 전 수하물 확인 편의를 높이는 방안을 제안드리고 싶습니다. 고객서비스 또는 운영·구매 담당자와 20분 정도 현장 시연 및 적용 가능성을 논의할 수 있을까요?",
- "checklist": [
-  "외국인 체크아웃 비중",
-  "수하물 문의 건수",
-  "현재 저울 사용 방식",
-  "설치 공간",
-  "예산권자",
-  "구매 일정",
-  "유지보수 요구",
-  "개인정보 및 IT 보안",
-  "실증 성공 기준"
- ],
- "weekly": [
-  {
-   "k": "신규 후보",
-   "v": 10
-  },
-  {
-   "k": "유효 접점",
-   "v": 5
-  },
-  {
-   "k": "미팅",
-   "v": 2
-  },
-  {
-   "k": "현장 시연",
-   "v": 1
-  }
- ],
- "weeklyNote": "주간 목표 가설: 신규 후보 10개, 유효 접점 5개, 미팅 2건, 현장 시연 1건. 실적은 CRM에서 별도 집계하며 자동 연락하지 않는다.",
- "lead": {
-  "lead": "표준 10~17개월: 수주 5~9개월 + 인도 5~8개월. 순차 진행 가정.",
-  "phases": [
-   [
-    "제안·협의",
-    2,
-    4,
-    "수주"
-   ],
-   [
-    "설계·PoC",
-    2,
-    3,
-    "수주"
-   ],
-   [
-    "계약·발주",
-    1,
-    2,
-    "수주"
-   ],
-   [
-    "생산·조달",
-    2,
-    3,
-    "인도"
-   ],
-   [
-    "SW 연동",
-    1,
-    2,
-    "인도"
-   ],
-   [
-    "설치·교정",
-    2,
-    3,
-    "인도"
-   ]
-  ],
-  "opt": {
-   "phase": 0,
-   "cut": 2,
-   "label": "제안 기간 2개월 단축 목표"
-  },
-  "legend": "남색 최소 / 금색 추가 기간",
-  "body": "완제품 패키지와 기존 검증 자료로 반복 PoC를 줄이고, 표준 CMS와 생산을 병행하며, 현지 검교정·유지보수 파트너를 확보한다. 제안 기간 2개월 단축은 목표 가설이며 현지 인증을 생략하지 않는다."
- },
- "sim": {
-  "lead": "대당 2,000만원은 분석용 가정. 50대 이상 1,800만원 할인 가설도 비교 가능.",
-  "inputs": [
-   [
-    "proj",
-    "연간 프로젝트",
-    5,
-    0,
-    30,
-    1
-   ],
-   [
-    "unit",
-    "프로젝트당 대수",
-    50,
-    0,
-    300,
-    1
-   ],
-   [
-    "price",
-    "단가(만원)",
-    2000,
-    0,
-    5000,
-    50
-   ],
-   [
-    "cost",
-    "원가(만원)",
-    1400,
-    0,
-    5000,
-    50
-   ],
-   [
-    "cms",
-    "연 CMS(만원/대)",
-    120,
-    0,
-    1000,
-    10
-   ],
-   [
-    "mro",
-    "연 유지보수(만원/대)",
-    100,
-    0,
-    1000,
-    10
-   ]
-  ],
-  "discount": {
-   "min": 50,
-   "price": 1800
-  },
-  "note": "실제 가격·원가·마진이 아닌 가정. 반복매출은 신규 공급분 12개월 유료 유지 기준이며 당해 인식 매출과 다르다. SW·MRO 원가, 세금·영업비용 제외.",
-  "upsell": "수익 확대: 터미널 일괄 공급 + CMS 구독 + MRO 정기계약 + RTLS·대형수하물 크로스셀. 80% SW 마진 및 1.5배 객단가는 검증 목표로만 관리한다."
- },
- "plan": {
-  "weeks": [
-   "레퍼런스 영문·일문 자료, 호텔 제품 및 가격 검증, 후보별 조달 담당 조직 확인.",
-   "KOTRA·공항 운영사·호텔 본사 접촉 계획 수립, PoC KPI 합의 제안.",
-   "호텔 소형 장비와 공항 통합 솔루션의 현장 실증 조건 확인.",
-   "후보별 상담·PoC·보류 상태 평가 및 다음 영업 단계 결정."
-  ],
-  "kpi": "검증 KPI: 이용률, 체크인 재포장·대기시간, 직원 응대 감소, 장비 가동률, 설치 비용 및 반복 구매 의향."
- },
- "brief": "월·목 오전 한국시간 신규 입찰·공항 투자·호텔 개장·파트너 신호 조사. 원문과 사건일, 구매조직, 제안, 리스크, 다음 행동을 검증 후 갱신한다. 첫 판은 초기 후보이며 신규 확정 입찰은 확인되지 않았다.",
- "sources": [
-  [
-   "Smart BTU 공식 제품",
-   "https://smartbtu.ai/"
-  ],
-  [
-   "블루스톤디엑스티 공식",
-   "https://blustone.co.kr/"
-  ],
-  [
-   "2026-12-08 한국경제",
-   "https://www.hankyung.com/article/202612074059O"
-  ],
-  [
-   "2026-12-08 이데일리",
-   "https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02027046645676552"
-  ],
-  [
-   "2026-12-09 ACI 전망",
-   "https://aci.aero/2026/12/09/travellers-keep-flying-through-turbulent-2026-with-a-record-2027-ahead-aci-world-forecasts/"
-  ]
- ]
 }

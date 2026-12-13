@@ -104,6 +104,14 @@
     var field = sec('field', f.tag, f.title, '<p>' + esc(f.body) + '</p><div class="cx-orbit"><div class="cx-orbit-vis" aria-hidden="true"><svg viewBox="0 0 220 220"><circle class="o3" cx="110" cy="110" r="100"/><circle class="o2" cx="110" cy="110" r="72"/><circle class="o1" cx="110" cy="110" r="44"/><circle class="o0" cx="110" cy="110" r="20"/><text x="110" y="114">더현대</text></svg></div><div>' +
       seg('ring', f.rings.map(function (r) { return r.k; }), 0) + '<div class="cx-panel" id="ringOut" aria-live="polite"></div></div></div>' + (f.photos ? '<div class="cx-field-ph">' + f.photos.map(function (p) { return '<figure><img src="' + esc(p.src) + '" alt="' + esc(p.alt) + '" loading="lazy"></figure>'; }).join('') + '</div><p class="cx-small">' + esc(f.photoNote || '') + '</p>' : '') + '<p class="cx-note">' + esc(f.note) + '</p>' + (f.deck ? '<a class="cx-deck cx-deck-wide" href="' + esc(f.deck.href) + '"><span class="cx-deck-k">SLIDE CASE · ' + f.deck.slides + '장</span><b>더현대 서울 현장 사례 슬라이드</b><span>' + esc(f.deck.title) + '</span><em>슬라이드로 보기 →</em></a>' : ''));
 
+    var sb = d.signalBrief;
+    function signalCards(rows) {
+      return '<div class="cx-grid cx-g2">' + rows.map(function (x, i) {
+        return '<article class="cx-card"><p class="cx-eyebrow">' + esc(x.country + ' · ' + x.kind) + '</p><h3>' + (i + 1) + '. ' + esc(x.name) + '</h3><p class="cx-small">사건: ' + esc(x.event) + '<br>발행: ' + esc(x.published) + '</p><p><b>공개 사실:</b> ' + esc(x.fact) + '</p><p><b>접촉 조직 가설:</b> ' + esc(x.org) + '</p><p><b>제안 가설:</b> ' + esc(x.offer) + '</p><p><b>경쟁·인증 리스크:</b> ' + esc(x.risk) + '</p><p><b>다음 행동:</b> ' + esc(x.next) + '</p><p>' + ext(x.source, '공식·공개 원문 ↗') + ' · ' + ext(x.contact, '공개 접촉 경로 ↗') + '</p></article>';
+      }).join('') + '</div>';
+    }
+    var signalBrief = sb ? sec('signal-brief', 'SALES INTELLIGENCE · ' + esc(sb.date), '신규 등록 영업 후보 Top ' + sb.newRows.length, '<p class="cx-note">' + esc(sb.note) + '</p>' + signalCards(sb.newRows) + '<h3 class="cx-h3">기존 후보 변경 사항</h3>' + signalCards(sb.changed) + '<p class="cx-note">' + esc(sb.unchanged) + '</p><h3 class="cx-h3">추가 근거</h3><ul class="cx-src">' + sb.additionalSources.map(function (x) { return '<li>' + ext(x[1], esc(x[0])) + '</li>'; }).join('') + '</ul>') : '';
+
     var e = d.entry;
     var market = sec('market', 'MARKET ENTRY', '시장 진입 전략', '<p>' + esc(e.lead) + '</p><ol class="cx-steps">' + e.steps.map(function (s, i) { return '<li><button type="button" data-c="' + esc(s.c) + '"><b>' + (i + 1) + '</b><strong>' + esc(s.c) + '</strong><span>' + esc(s.k) + '</span></button></li>'; }).join('') + '</ol>' +
       '<div class="cx-mapbox">' + mapSvg(d) + '<div class="cx-legend">' + Object.keys(d.status).map(function (s) { return '<span><i style="background:' + d.status[s] + '"></i>' + esc(s) + '</span>'; }).join('') + '<span><i class="refdot"></i>보도 레퍼런스</span><span class="cx-small">원 크기 = 후보 수 · 숫자 = 진입 순서 · 한국 기점</span></div></div>' +
@@ -147,7 +155,7 @@
       '<article class="cx-card cx-brief"><h3>주 2회 영업 브리프</h3><p>' + esc(d.brief) + '</p></article>');
     var sources = sec('sources', 'SOURCES', '출처', '<ul class="cx-src">' + d.sources.map(function (s) { return '<li>' + ext(s[1], esc(s[0]) + ' <small>' + esc(host(s[1])) + '</small>') + '</li>'; }).join('') + '</ul><p><a href="/signal/cases/">← Case Study 목록</a></p>');
 
-    app.innerHTML = hero + nav + field + market + targets + product + gtm + proposal + sales + lead + sim + plan + sources;
+    app.innerHTML = hero + nav + field + signalBrief + market + targets + product + gtm + proposal + sales + lead + sim + plan + sources;
     wire(d);
     countUp(app); reveal(app);
   }
