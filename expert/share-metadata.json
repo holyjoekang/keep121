@@ -1,7 +1,7 @@
 {
   "index.html": {
-    "title": "KeepExpert | 전문가 홈페이지 · 디지털 이력서",
-    "description": "경력의 나열을 넘어 전문성을 전하는 전문가 홈페이지. 12가지 디자인, 한국어·글로벌 프로필, 개인 맞춤 Daily Brief.",
+    "title": "KeepExpert | 전문가 홈페이지 제작과 무료 프로필 편집",
+    "description": "12가지 디자인으로 경력과 대표 실적을 담은 프로필을 무료로 편집하세요. 개인·기관 홈페이지 제작과 운영 지원 범위를 상담할 수 있습니다.",
     "lang": "ko",
     "image": "assets/share-expert-card-v3.jpg",
     "alt": "KeepExpert 로고와 전문가 홈페이지 소개: 쌓아온 전문성을, 당신의 홈페이지로.",
@@ -20,8 +20,8 @@
     "height": 630
   },
   "templates.html": {
-    "title": "템플릿 스튜디오 | KeepExpert",
-    "description": "전문가 디지털 이력서의 디자인과 소개 내용을 직접 편집하고 미리 확인하세요.",
+    "title": "무료 프로필 편집 | KeepExpert",
+    "description": "사진, 대표 실적, 협업 제안을 넣어 12가지 디자인을 미리 보고 초안을 저장하거나 다시 불러오세요.",
     "lang": "ko",
     "image": "assets/share-expert-card-v3.jpg",
     "alt": "KeepExpert 로고와 전문가 홈페이지 소개: 쌓아온 전문성을, 당신의 홈페이지로.",
@@ -40,8 +40,8 @@
     "height": 630
   },
   "thanks.html": {
-    "title": "제작 상담 접수 안내 | KeepExpert",
-    "description": "전문가 홈페이지 제작 상담 접수 안내입니다.",
+    "title": "상담 전송 안내 | KeepExpert",
+    "description": "홈페이지 제작 문의 후 회신 방법과 제작 절차를 안내합니다.",
     "lang": "ko",
     "image": "assets/share-expert-card-v3.jpg",
     "alt": "KeepExpert 로고와 전문가 홈페이지 소개: 쌓아온 전문성을, 당신의 홈페이지로.",
