@@ -145,7 +145,7 @@ s = re.sub(r'<script src="assets/signal-journey.js\?v=[^"]*"[^>]*></script>', ''
 s = re.sub(r'<link rel="stylesheet" href="assets/signal-commercial.css\?v=[^"]*">', '', s)
 s = s.replace('</head>', f'<link rel="stylesheet" href="assets/signal-commercial.css?v={V}"></head>', 1)
 s = re.sub(r'<script src="assets/signal-commercial.js\?v=[^"]*" defer></script>', '', s)
-s = s.replace('</body>', f'<script src="assets/signal-commercial.js?v={V}" defer></script></body>', 1)
+s = s.replace('</body>', f'<script src="assets/signal-commercial.js?v=20261214-book" defer></script></body>', 1)
 s = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="중소기업의 AI 해외영업팀 KeepSignal. 해외 기업의 투자·증설·입찰 신호를 매일 찾아 지금 연락할 고객과 제안 방법을 정리합니다. 월 9.9만원 구독, 전문가 대행, 수출바우처 결제.">', s, count=1)
 P.write_text(s, encoding='utf-8')
 print('restructured signal/index.html:', ' → '.join(home), '| subs:', ', '.join(subs))
