@@ -1,0 +1,248 @@
+{
+  "edition": "2026-12-14",
+  "updatedAt": "2026-12-14T05:58:28.371+09:00",
+  "windowStart": "2026-12-13T06:00:00+09:00",
+  "windowEnd": "2026-12-14T06:00:00+09:00",
+  "note": "오전 6시 이전 사전판 · 일반 뉴스 13건, GoodNews 3건. Reuters·AP·Guardian·Al Jazeera·연합뉴스·CNA·Straits Times·The Star·기상청 등 조사. EST, AEDT, 싱가포르·말레이시아 시간은 KST로 환산했으며 세르비아는 신규 피해와 안전 대책이 반영된 갱신 시각, 기상청은 특보 발표 시각을 적용했다. BBC·Nikkei·네이버 접근 제한, FT와 일부 Reuters·Al Jazeera의 정확한 시각 확인 부족, GoodNews 전문매체의 신규 기사 시각 미확인으로 목표 미달. 인기도는 동일 기사 순위 검증을 하지 못해 null이며 중요도·교차보도·최신성 중심으로 편집했다. 수집은 실제 편집 시각까지이며 06:00까지의 마지막 보도는 미포함.",
+  "articles": [
+    {
+      "id": "20261214-1",
+      "category": "world",
+      "title": "마이애미 G20 정상회의 개막 앞두고 각국 정상 집결",
+      "summary": "미국이 주최하는 주요 20개국 정상회의를 앞두고 각국 대표단이 플로리다에 모이고 있다. 14일부터 이틀간 진행될 회의에서는 성장과 규제 개선, 에너지 공급망, 신기술 협력이 주요 의제로 다뤄지며 싱가포르의 로런스 웡 총리도 참석한다. 우크라이나 전쟁과 통상 갈등이 이어지는 가운데 별도 정상 간 협의의 성과는 아직 확정되지 않았다.",
+      "why": "다자협력의 실효성과 주요국 통상정책의 방향을 파악할 기회다.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/singapore/prime-minister-lawrence-wong-g20-miami-6712746",
+      "publishedAt": "2026-12-13T19:00:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit"
+        }
+      ]
+    },
+    {
+      "id": "20261214-2",
+      "category": "korea",
+      "title": "헌재, 대법원장 탄핵심판 준비…14일 재판관회의",
+      "summary": "헌법재판소는 조희대 대법원장 탄핵 사건의 주심을 배정한 뒤 14일 재판관회의에서 심리 준비 방안을 논의할 예정이다. 13일 보도에 따르면 전담 연구팀 구성과 변론준비절차 담당 재판관 지정 등이 안건으로 예상되며, 조 대법원장에게는 답변서 제출 요청이 전달됐다. 심판의 최종 결과와 구체적인 변론 일정은 아직 정해지지 않았다.",
+      "why": "사법 독립과 헌법상 책임의 경계를 다룰 사안으로, 당사자의 주장과 재판부 판단을 구별해 볼 필요가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261213030800004",
+      "publishedAt": "2026-12-13T14:08:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "연합뉴스 절차 보도",
+          "url": "https://www.yna.co.kr/view/AKR20261212037700004"
+        }
+      ]
+    },
+    {
+      "id": "20261214-3",
+      "category": "tech",
+      "title": "HBM 시장 삼성전자 추격…SK하이닉스와 격차 9%p",
+      "summary": "시장조사업체 카운터포인트리서치에 따르면 2026년 3분기 고대역폭메모리 매출 점유율은 SK하이닉스 44%, 삼성전자 35%, 마이크론 21%로 나타났다. 국내 두 회사의 차이는 지난해 같은 분기 33%포인트에서 9%포인트로 줄었다. 세 업체에서 HBM4 매출이 발생하기 시작했으며 향후 경쟁 구도는 신제품 출하 추이에 따라 달라질 수 있다.",
+      "why": "AI 인프라의 핵심 부품 조달과 공급업체 다변화에 영향을 미칠 지표다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261213029200003",
+      "publishedAt": "2026-12-13T13:08:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/tech_it/2026/12/13/V3YC6VRPGJF4VH6AERWV2LBADI/"
+        }
+      ]
+    },
+    {
+      "id": "20261214-4",
+      "category": "world",
+      "title": "세르비아 산업시설 폭발 이후 안전 대책 강화",
+      "summary": "세르비아 당국은 12일 발생한 산업시설 폭발로 피해가 커지자 13일 관련 시설의 경비를 강화하겠다고 발표했다. 현지에서는 주택 파손과 주민 대피가 이어졌으며 당국의 집계에 따르면 사망자는 14명 이상으로 늘었다. 사고의 원인에 대한 조사가 계속되고 있어 현재 단계에서는 고의적인 행위인지 산업 안전 사고인지 단정하기 어렵다.",
+      "why": "피해 주민 지원과 조사 투명성, 산업시설의 안전관리 체계 개선이 중요하다.",
+      "source": "CBS News (AP)",
+      "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+      "publishedAt": "2026-12-14T03:38:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters 후속",
+          "url": "https://www.reuters.com/world/europe/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-2026-12-13/"
+        }
+      ]
+    },
+    {
+      "id": "20261214-5",
+      "category": "economy",
+      "title": "영국 중앙은행, 추가 금리 인상 가능성에 시장 주목",
+      "summary": "영국 금융시장에서는 17일 예정된 영란은행 통화정책회의에서 기준금리를 0.25%포인트 높여 4.25%로 결정할 가능성이 거론된다. 13일 가디언은 중동발 에너지 충격과 물가 압력 때문에 성장 둔화에도 추가 긴축 전망이 이어진다고 전했다. 이는 시장 참가자와 전문가의 예상이며 중앙은행의 실제 결정은 발표 전까지 확정되지 않았다.",
+      "why": "영국과 거래하는 기업은 환율과 조달 비용에 영향을 미치는 정책 변화를 점검할 필요가 있다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+      "publishedAt": "2026-12-14T00:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261214-6",
+      "category": "tech",
+      "title": "삼성전자, AI칩 설계기업 리벨리온 지분 투자 검토",
+      "summary": "삼성전자가 미국 법인을 통해 국내 AI 반도체 설계업체 리벨리온의 지분을 취득하는 방안을 논의 중이라고 13일 업계 관계자들이 전했다. 투자 규모로 약 3천억원이 거론되며 기존에도 두 회사는 데이터센터용 반도체 생산 분야에서 협력해 왔다. 투자 방식과 조건은 결정되지 않아 실제 계약 체결이나 자금 납입이 확인된 단계는 아니다.",
+      "why": "AI 추론용 반도체 생태계에서 설계와 제조의 연계가 강화될 가능성에 주목할 만하다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261213032100003",
+      "publishedAt": "2026-12-13T14:19:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01725286645678192"
+        }
+      ]
+    },
+    {
+      "id": "20261214-7",
+      "category": "industry",
+      "title": "호주 울워스, 사이버 공격 여파로 식료품 공급 차질",
+      "summary": "호주 유통업체 울워스는 13일 일부 매장에서 식료품 공급이 원활하지 않다고 밝혔다. 브리즈번과 애들레이드 물류센터가 사이버 공격의 영향을 받아 퀸즐랜드 남동부와 애들레이드의 피해가 컸으며 멜버른에서도 신선식품 공급에 차질이 나타났다. 일부 시스템은 복구되고 있지만 지역별 재고 정상화에는 차이가 있는 것으로 전해졌다.",
+      "why": "유통기업의 IT 복구 계획과 대체 물류망 확보가 고객 서비스 유지에 직접 연결된다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+      "publishedAt": "2026-12-13T08:16:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261214-8",
+      "category": "tech",
+      "title": "호주 총리, G20 계기 AI 기업에 사이버 보안 협력 요청 예고",
+      "summary": "앤서니 앨버니지 호주 총리는 마이애미 방문을 계기로 주요 AI 기업 경영진에게 사이버 공격 대응에 협력해 달라고 요청할 계획이라고 밝혔다. 호주 기업과 공공기관의 보안 문제가 잇따르는 가운데 오픈AI, 앤트로픽, 구글 경영진과 각각 만날 예정이다. 구체적인 공동 대응책이나 기업의 약속이 확정됐다는 발표는 아직 없었다.",
+      "why": "AI 개발사의 보안 책임과 기업 차원의 방어 역량을 함께 논의할 계기다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+      "publishedAt": "2026-12-13T12:46:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261214-9",
+      "category": "industry",
+      "title": "유럽 비타민 제조업계, 중국산 원료 의존 우려",
+      "summary": "유럽의 일부 비타민 제조업체들은 중국 중심의 생산 구조가 공급 안정성을 약화할 수 있다고 지적했다. 가디언이 13일 인용한 유럽 화학·사료 업계 단체의 자료에서는 중국이 전 세계 비타민 생산의 약 80%를 차지하는 것으로 추산됐다. 이 수치는 업계 집계이며 제품별 의존도가 달라 모든 비타민의 공급 상황을 동일하게 볼 수는 없다.",
+      "why": "식품·제약·사료 기업의 원료 공급망 다변화와 전략 재고 정책에 참고할 만하다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports",
+      "publishedAt": "2026-12-13T22:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261214-10",
+      "category": "economy",
+      "title": "재경부, 글로벌 투자자와 주식 결제제도 개선 논의",
+      "summary": "재정경제부는 11일 글로벌 핵심 투자자 협의체 회의를 열어 외국인 투자자와 금융회사의 의견을 들었다고 13일 밝혔다. 정부는 주식 거래의 결제 기간을 거래 다음 날로 단축하는 방안을 준비하면서 투자자 의견을 반영하고 한국은행 국제망의 내년 1월 정식 가동도 준비하고 있다고 설명했다. 세부 시행 조건은 후속 발표를 확인해야 한다.",
+      "why": "결제 인프라 개선은 해외 투자자의 국내 시장 접근성과 거래 운영 비용에 영향을 준다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261213017600002",
+      "publishedAt": "2026-12-13T12:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261214-11",
+      "category": "science",
+      "title": "강원 북부 산지 대설경보…동해안 추가 강수 주의",
+      "summary": "기상청은 14일 오전 1시 고성군과 인제군 산지의 대설특보를 경보로 격상했다. 속초와 양양 등 다른 산지에는 대설주의보가 이어지고 있으며, 13일 발표된 전망에서는 강원 산지에 15일까지 많은 눈이 내릴 가능성이 제시됐다. 강수 형태와 적설량은 고도 및 기온에 따라 달라지므로 지역별 최신 특보를 확인해야 한다.",
+      "why": "산간 도로 운행과 시설물 관리에서 적설 및 결빙 위험에 대비할 필요가 있다.",
+      "source": "기상청",
+      "url": "https://www.weather.go.kr/w/wnuri-fct/weather/warning.do",
+      "publishedAt": "2026-12-14T01:00:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261213024500530"
+        },
+        {
+          "name": "뉴시스",
+          "url": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261213_0003906970"
+        }
+      ]
+    },
+    {
+      "id": "20261214-12",
+      "category": "health",
+      "title": "싱가포르, 공공 건강관리용 활동 추적기에 움직임 알림 도입 계획",
+      "summary": "싱가포르 건강증진위원회는 새로 공급할 활동 추적기에 장시간 움직이지 않을 경우 활동을 권하는 기능을 포함할 계획이다. 스트레이츠타임스의 13일 보도에 따르면 2027년부터 2029년까지 최소 40만 대의 기기 구매를 추진하며 안정 시 심박수 측정 등 기능도 확대할 예정이다. 실제 도입 일정과 최종 제품 사양은 조달 과정에 따라 달라질 수 있다.",
+      "why": "웨어러블을 활용한 일상 건강관리 정책이 단순 걸음 수 측정을 넘어 행동 변화 지원으로 발전하고 있다.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/singapore/health/hpb-fitness-trackers-will-sport-new-function-that-nudges-sedentary-users-to-move",
+      "publishedAt": "2026-12-13T06:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261214-13",
+      "category": "culture",
+      "title": "하남 국제 트레일런, 약 5천명 참가 속 대회 마무리",
+      "summary": "경기 하남에서 12일부터 이틀간 열린 국제 트레일런 행사가 큰 사고 없이 13일 마무리됐다. 주최 측인 연합뉴스에 따르면 34개국 출신 외국인 약 300명을 포함해 총 5천명가량이 참가했으며 남한산성 일대 산악 코스도 운영됐다. 의료진과 산악구조대, 자원봉사 인력 등을 배치해 겨울철 산악 경기의 안전에 대비했다.",
+      "why": "지역 문화유산과 생활체육을 연계할 때 전문적인 현장 안전관리가 뒷받침되어야 한다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261213024600007",
+      "publishedAt": "2026-12-13T11:46:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261214-good-01",
+      "category": "goodnews",
+      "title": "말레이시아·싱가포르 비영리단체 6곳에 아동 지원 보조금",
+      "summary": "허벌라이프 가족재단은 말레이시아와 싱가포르의 비영리단체 6곳에 100만 링깃을 넘는 지원금을 제공했다고 밝혔다. 말레이시아의 다섯 단체에는 총 77만 링깃, 싱가포르의 아동지원 단체에는 약 29만 링깃이 배정됐다. 지원금은 취약계층 어린이들의 식사와 생필품, 복지 프로그램 등에 쓰일 예정이며 실제 집행 성과는 향후 확인이 필요하다.",
+      "why": "아동 복지기관의 일상적인 운영 부담을 줄이고 돌봄의 연속성을 지원하는 나눔이다.",
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/13/six-charities-in-malaysia-singapore-receive-more-than-rm1mil-in-grants",
+      "publishedAt": "2026-12-13T17:32:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261214-good-02",
+      "category": "goodnews",
+      "title": "싱가포르, 이주노동자 위한 여가·학습 공간 확대",
+      "summary": "싱가포르 인력부는 13일 세계 이주민의 날 행사에서 이주노동자들이 휴일에 이용할 수 있는 임시 공간을 8곳 더 운영할 계획을 발표했다. 이미 운영 중인 두 장소에 더해 종교시설과 지역사회 공간 등을 활용하며 체육활동이나 교육 프로그램을 제공할 예정이다. 기존 운영 사례를 바탕으로 신규 장소는 12월부터 단계적으로 확대된다.",
+      "why": "낯선 환경에서 생활하는 노동자들이 쉬고 배우며 새로운 관계를 형성할 기회를 넓힌다는 점에서 의미가 있다.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/singapore/migrant-workers-pop-up-ministry-manpower-6712741",
+      "publishedAt": "2026-12-13T18:00:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "싱가포르 인력부",
+          "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1213-new-pop-up-spaces-and-pilots-to-give-migrant-community-more-places-to-connect-and-learn"
+        },
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/singapore/more-spaces-for-migrant-workers-to-unwind-and-learn-launched-on-international-migrants-day"
+        }
+      ]
+    },
+    {
+      "id": "20261214-good-03",
+      "category": "goodnews",
+      "title": "전남광주 시의회, 재사용 가능한 물품 4,762점 기부",
+      "summary": "전남광주통합특별시의회는 의원과 사무처 직원들이 모은 물품 4,762점을 아름다운가게의 순천중앙점과 광주운천점에 전달했다고 13일 밝혔다. 물품 전달은 11일 이뤄졌으며 행정통합 이후 기존 전남도의회의 기부 활동을 확대하는 방식으로 진행됐다. 기부 물품 수는 지난해보다 80% 증가한 것으로 전해져 참여 규모가 확대된 모습을 보여줬다.",
+      "why": "일상에서 사용하지 않는 물품을 공동체 자원으로 돌려보내는 실천이 지역 나눔 문화를 확장한다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261213012600054?section=society%2Fwelfare-labor",
+      "publishedAt": "2026-12-13T09:09:00+09:00",
+      "popularity": null,
+      "related": []
+    }
+  ]
+}
