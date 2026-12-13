@@ -14,7 +14,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 P = ROOT / 'signal' / 'index.html'
 VER = '20261209-gtm-module'
-BOOK = 'https://holyjoekang.github.io/joyhouse/global-sales-book.html'
+BOOK = '/signal/book/'
 
 h = P.read_text(encoding='utf-8')
 

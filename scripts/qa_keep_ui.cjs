@@ -175,7 +175,10 @@ async function run() {
           }
 
           assert((await page.locator('#cards .card:visible').count()) <= 5, 'Signal main radar shows Top 5');
-          assert(await page.locator('a[href*="joyhouse/global-sales-book.html"]').count() >= 2, 'Signal book link');
+          for (const selector of ['.sx-book','#site-nav','.cm-origin','footer']) {
+            const link = selector === '.sx-book' ? page.locator(selector) : page.locator(selector+' a[href="/signal/book/"]');
+            assert.equal(await link.getAttribute('href'), '/signal/book/', 'Internal workbook entry '+selector);
+          }
           const menu = page.locator('.menu-toggle');
           if (await menu.isVisible()) {
             await menu.click();
@@ -303,7 +306,38 @@ async function run() {
           assert((await page.locator('#activeProfile').textContent()).includes('한빛 글로벌로지스'));
           console.log(width + 'px: Signal persona, menu, brief modal, contact search and persistence passed');
         }
-        if (shared.includes(route) || family.includes(route)) {
+        if (route.startsWith('/signal/book/')) {
+          await page.locator('main[data-ready=true]').waitFor();
+          assert.equal(await page.locator('h1').count(),1);
+          assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://keep121.co.kr'+route);
+          for (const href of await page.locator('main a[href]').evaluateAll(links => links.map(el=>el.href))) {
+            const dest=new URL(href);
+            if (dest.origin!==new URL(base).origin) continue;
+            const target=path.join(root,decodeURIComponent(dest.pathname),dest.pathname.endsWith('/')?'index.html':'');
+            assert(fs.existsSync(target), route+' missing workbook destination '+dest.pathname);
+          }
+          if (route === '/signal/book/') {
+            assert.equal(await page.locator('.gs-card').count(),11);
+            assert.equal(await page.locator('.steps button').count(),5);
+            assert.equal(await page.locator('.team-pick button').count(),7);
+            await page.locator('[data-part="build"]').click();
+            assert.equal(await page.locator('#lesson .jump a').count(),3);
+            await page.locator('[data-lesson=ch08]').click();
+            assert.equal(await page.locator('#lesson .gs-btn').first().getAttribute('href'),'ch08.html');
+            await page.waitForFunction(()=>document.querySelector('.cover img')?.naturalWidth>0);
+          } else if (route.endsWith('/intro.html')) {
+            assert.equal(await page.locator('.wb-toc li').count(),11);
+          } else {
+            const chapter=path.basename(route,'.html');
+            const book=JSON.parse(fs.readFileSync(path.join(root,'signal/book/content/global-sales-book.json'),'utf8'));
+            const count=book.chapters.find(c=>c.id===chapter).exercises.length;
+            assert.equal(await page.locator('.wb-lab').count(),count);
+            assert.equal(await page.locator('.wb-outs').count(),count);
+            await page.waitForFunction(()=>document.querySelector('.bridge img')?.naturalWidth>0);
+            if (chapter==='ch06') await page.locator('#field .fact').waitFor();
+          }
+        }
+        if (shared.includes(route) || family.includes(route) || route.startsWith('/signal/book/')) {
           const logo = page.locator('header .keep-ci').first();
           await logo.waitFor({state:'visible'});
           assert((await logo.locator('svg').first().boundingBox()).width >= 24);

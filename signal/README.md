@@ -40,7 +40,7 @@
 ## V0.5 (2026-12-08) — Top 5 레이더와 전체 기회 서브 페이지
 - 메인 화면 레이더는 기회점수 상위 5건만 표시. `전체 기회 N건 보기 →`, 메뉴 `전체 기회`, 산업 타일 클릭 시 `#radar-all` 서브 페이지로 이동하며 다른 섹션은 숨김. 지역 탭(전체·한국·중국·일본·동남아·아시아), 검색·필터, 12건씩 더 보기. `← KeepSignal 메인으로`나 뒤로 가기로 복귀하면 필터 초기화.
 - 카드 본문 요약 2줄 제한, 왜 우리 회사·왜 지금·제안·첫 행동은 `세부 내용 더 보기`로 접음.
-- 출발점 책 『AI 플러스 해외영업』 소개(https://holyjoekang.github.io/joyhouse/global-sales-book.html) 링크: 히어로, 메뉴 `책 소개 ↗`, 바닥글.
+- [『AI 플러스 해외영업』 실무 워크북](book/)은 히어로, 서비스 메뉴, 회사 소개, 바닥글과 AX 교육에서 연결한다. 공개 기업 브리프는 6장, 영업팀은 10장으로 이어진다.
 
 
 ## V0.6 (2026-12-09) — 검증 기회 100건과 하루 2회 운영
@@ -94,3 +94,10 @@
 ## V1.3 글로벌 B2B 벤치마킹 홈 전환 레이어 (2026-12-12)
 - 홈: 히어로 → 신뢰 지표·추적 기업 로고 → 결과물 미리보기(4탭) → 한눈에 보기 → 역할별 활용 → 무료 진단 → 4주 파일럿·요금 요약 → 마지막 CTA. 30분 데모 예약 대화상자(메일 초안), 모바일 고정 CTA. 도입 신청 폼에 해외영업 인원·희망 일정 추가.
 - 원본: `scripts/signal_home/{home.json,signal-home.js,signal-home.css}` → `python3 scripts/signal_home/build.py` (재실행 안전, signal_commercial 빌드 뒤에 실행). 벤치마킹·매출 모델: `docs/signal-benchmark-2026-12.md`.
+
+## 해외영업 실무 워크북
+
+- /signal/book/ · intro.html · ch01.html ~ ch11.html. Joyhouse 공개본 08bceda8e0682bbb83381d71dabf54a15f89184b의 원고 요약, 도해, 실습 데이터를 복사해 독립적으로 관리한다. 원본 저장소에 쓰거나 런타임에 의존하지 않는다.
+- signal/book/content/의 두 JSON 파일이 원본이다. 본문과 실습은 book.js와 workbook.js로 표시한다. 제목·요약·장 구성 또는 헤더를 고치면 `node scripts/build_signal_book.cjs`로 정적 페이지를 다시 만든다.
+- 워크북에서 회사 정보 불러오기는 브라우저의 keepSignal.v1을 읽고, 직접 저장할 때만 워크북 전용 키에 복사한다. 회사 정보·직접 등록한 기회는 URL로 전달하지 않는다. 6장은 공개 signals.json과 기존 signal-ops.js의 활성 판정을 사용한다.
+- 사진은 기존 media.json의 Unsplash 사진과 워크북용으로 생성한 항만 사무실 연출 이미지(sales-desk.webp)를 사용한다. 실제 등장인물의 사진이 아니다.
