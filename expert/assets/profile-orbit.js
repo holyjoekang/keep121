@@ -16,14 +16,14 @@ export async function mountProfileOrbit(stage) {
   if (profiles.length < 3) throw new Error('Incomplete profile collection');
   const stylesheet = element('link');
   stylesheet.rel = 'stylesheet';
-  stylesheet.href = new URL('./profile-orbit.css?v=20261207', import.meta.url).href;
+  stylesheet.href = new URL('./profile-orbit.css?v=20261214', import.meta.url).href;
   await new Promise((resolve,reject) => {
     stylesheet.onload=resolve; stylesheet.onerror=reject;
     document.head.append(stylesheet);
   });
   const n=profiles.length;
   const head=element('div','orbit-head');
-  head.append(element('strong','', '전문가 디자인 컬렉션'),element('span','orbit-label','12개 가상 프로필'));
+  head.append(element('strong','', '직업별 디자인'),element('span','orbit-label','12가지 디자인'));
   const viewport=element('div','orbit-viewport');
   const cards=profiles.map(p => {
     const card=element('a','orbit-card');
@@ -35,6 +35,7 @@ export async function mountProfileOrbit(stage) {
     photo.src=new URL('../demos/'+p.slug+'/'+p.portrait.path,import.meta.url).href;
     photo.alt='AI 생성 가상 인물 '+p.name;
     photo.width=240; photo.height=300; photo.decoding='async';
+    photo.fetchPriority=p===profiles[0]?'high':'low';
     const copy=element('div','orbit-copy');
     copy.append(element('span','orbit-category',p.category),element('strong','orbit-name',p.name),element('span','orbit-role',p.role));
     const career=element('div','orbit-career');
@@ -51,6 +52,8 @@ export async function mountProfileOrbit(stage) {
     viewport.append(card);
     return card;
   });
+  // Keep the static portrait visible until the first carousel image is ready.
+  await cards[0].querySelector('img').decode();
   const controls=element('div','orbit-controls');
   const previous=element('button','orbit-nav','‹');
   const next=element('button','orbit-nav','›');
@@ -101,8 +104,8 @@ export async function mountProfileOrbit(stage) {
       const front=i===active();
       card.style.transform='translate(-50%,-50%) translateX('+x.toFixed(2)+'px) scale('+scale.toFixed(3)+') rotateY('+(-Math.sin(angle)*26).toFixed(2)+'deg)';
       card.style.zIndex=String(Math.round((near+1)*100));
-      card.style.opacity=near<.5?'0':front?'1':String(Math.max(.38,near*.72));
-      card.style.visibility=near<.5?'hidden':'visible';
+      card.style.opacity=near<.56?'0':front?'1':String(Math.max(.38,near*.72));
+      card.style.visibility=near<.56?'hidden':'visible';
       card.style.pointerEvents=front?'auto':'none';
     });
   }
@@ -186,3 +189,4 @@ export async function mountProfileOrbit(stage) {
   sync();render();schedule();
   stage.dataset.orbitReady='true';
 }
+

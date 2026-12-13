@@ -1,34 +1,54 @@
-/* KeepExpert Three.js HTML card orbit. Local, no WebGL context required. */
-.hero .profile-orbit{transform:none;min-width:0;max-width:640px;width:100%;justify-self:center;padding:14px 12px 10px;background:radial-gradient(ellipse at 50% 45%,#334970 0,#192c46 65%,#142538 100%);border:1px solid #9caed34d;border-radius:14px;color:#f5f7fc;box-shadow:0 22px 48px #07172570}
-.orbit-head,.orbit-footer{display:flex;align-items:center;justify-content:space-between;gap:6px 12px;padding:0 5px;flex-wrap:wrap;font-size:12px}
-.orbit-head strong{font-size:15px;font-weight:700}
-.orbit-label{color:#e6c48b;font-size:12px}
-.orbit-viewport{position:relative;height:310px;overflow:hidden;isolation:isolate;perspective:850px;touch-action:pan-y;margin:6px 0;min-width:0}
-.orbit-card{display:grid;grid-template-columns:35% minmax(0,1fr);position:absolute;left:50%;top:50%;width:80%;height:286px;transform-origin:center;overflow:hidden;border-radius:12px;border:1px solid #dce2ef;background:#f8f9fc;color:#172b3c;box-shadow:0 12px 30px #08182b66;align-items:stretch;line-height:1.4;text-align:left;word-break:keep-all}
-.orbit-card:focus-visible{outline:3px solid #f2a541;outline-offset:-3px}
-.orbit-photo{width:100%;height:100%;min-width:0;object-fit:cover;object-position:center 28%;background:#dce3eb}
-.orbit-copy{display:flex;flex-direction:column;justify-content:center;min-width:0;gap:6px;padding:14px 12px;border-top:4px solid var(--orbit-accent)}
-.orbit-category{color:var(--orbit-accent);font-size:12px;font-weight:700}
-.orbit-name{font-size:clamp(21px,2.1vw,30px);letter-spacing:-.045em;line-height:1.2;color:#172b3c}
-.orbit-role{font-size:13px;font-weight:600;overflow-wrap:anywhere}
-.orbit-career{display:grid;gap:3px;border-top:1px solid #d9e0eb;padding-top:8px;margin-top:3px;overflow-wrap:anywhere}
-.orbit-caption{font-size:11px;color:#536479}
-.orbit-career strong{font-size:12px;line-height:1.4}
-.orbit-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:2px 0}
-.orbit-metric{display:flex;flex-direction:column;gap:2px;min-width:0}
-.orbit-metric b{font-size:20px;line-height:1.2;color:#23306b}
-.orbit-metric span{font-size:11px;color:#536479;overflow-wrap:anywhere}
-.orbit-link{font-size:13px;font-weight:700;color:#23306b;margin-top:3px}
-.orbit-controls{display:flex;align-items:center;justify-content:center;gap:6px}
-.orbit-controls button{background:#233c5a;border:1px solid #8298b65e;color:#fff;border-radius:6px;min-width:44px;min-height:44px;padding:4px 9px;line-height:1.2}
-.orbit-controls button:hover{background:#355579}
-.orbit-nav{font-size:25px;font-weight:600}
-.orbit-play{font-size:13px;margin-left:4px}
-.orbit-play:disabled{opacity:.65}
-.orbit-counter{font-size:13px;min-width:58px;text-align:center;font-variant-numeric:tabular-nums;color:#e2e8f1}
-.orbit-footer{margin-top:7px;color:#c3d0e0;font-size:11px}
-.orbit-footer a{color:#f1d49c;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
-.orbit-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-@media(max-width:900px){.hero:has(.profile-orbit) .hero-inner{min-height:0;gap:22px;padding-block:34px}.hero:has(.profile-orbit) .hero-copy{padding-bottom:0}}
-@media(max-width:600px){.hero .profile-orbit{padding:9px 6px 5px;border-radius:10px}.orbit-head{padding:0 4px}.orbit-head strong{font-size:14px}.orbit-label{font-size:11px}.orbit-viewport{height:254px;margin:3px 0}.orbit-card{height:238px;width:86%;grid-template-columns:33% minmax(0,1fr)}.orbit-copy{padding:8px;gap:5px}.orbit-name{font-size:22px}.orbit-role,.orbit-career strong{font-size:12px}.orbit-metric b{font-size:19px}.orbit-metric span{font-size:11px}.orbit-metrics{grid-template-columns:1fr}.orbit-metric:nth-child(2){display:none}.orbit-career{padding-top:5px;margin-top:0}.orbit-link{font-size:12px}.orbit-footer{margin-top:1px;font-size:10px;gap:0 6px}.hero:has(.profile-orbit) .hero-inner{padding-block:25px;gap:16px}.hero:has(.profile-orbit) .lead{margin:12px 0}.hero:has(.profile-orbit) .actions{margin-top:13px}.hero:has(.profile-orbit) .micro{margin-top:10px}.hero:has(.profile-orbit) .eyebrow{margin-bottom:9px}}
-@media(max-width:360px){.orbit-card{width:91%;grid-template-columns:30% minmax(0,1fr)}.orbit-copy{padding:7px;gap:4px}.orbit-name{font-size:20px}.orbit-head strong{font-size:13px}.orbit-footer a{font-size:11px}.orbit-controls{gap:4px}.orbit-play{margin-left:0}}
+/* The positions are projected by Three.js. Keep the side cards secondary. */
+.profile-orbit{position:relative;min-width:0;width:100%;isolation:isolate}
+.orbit-head,.orbit-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.orbit-viewport{position:relative;height:366px;overflow:hidden;overflow:clip;isolation:isolate;perspective:900px;touch-action:pan-y;min-width:0;mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent)}
+.orbit-card{display:grid;grid-template-columns:44% minmax(0,1fr);position:absolute;left:50%;top:50%;width:79%;height:316px;transform-origin:center;overflow:hidden;border-radius:22px;background:white;color:#192648;box-shadow:0 8px 18px #23306b21,0 0 0 1px #23306b0d;align-items:stretch;line-height:1.4;text-align:left;word-break:keep-all}
+.orbit-card:focus-visible{outline:4px solid #f2a541;outline-offset:-4px}
+.orbit-photo{display:block;width:100%;height:100%;min-height:0;min-width:0;object-fit:cover;object-position:center 27%;background:#dce3eb}
+.orbit-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-width:0;gap:7px;padding:14px clamp(14px,1.6vw,26px)}
+.orbit-category{font-size:13px;color:var(--orbit-accent);font-weight:700}
+.orbit-name{font-size:clamp(24px,2.3vw,33px);letter-spacing:-.045em;line-height:1.22;color:#192648}
+.orbit-role{font-size:15px;font-weight:600;overflow-wrap:anywhere;letter-spacing:-.04em}
+.orbit-career{display:grid;gap:2px;width:100%;border-top:1px solid #e3e7ef;padding-top:10px;margin-top:5px;overflow-wrap:anywhere}
+.orbit-caption,.orbit-metric span{font-size:12px;color:#55627c}
+.orbit-career strong{font-size:13px;line-height:1.4;font-weight:500}
+.orbit-metrics{display:flex;gap:14px;margin:2px 0}
+.orbit-metric{display:flex;flex-direction:column;gap:1px;min-width:0}
+.orbit-metric b{font-size:20px;line-height:1.25;color:#23306b}
+.orbit-metric span{overflow-wrap:anywhere}
+.orbit-link{font-size:14px;font-weight:700;color:#3043a0;margin-top:3px}
+.orbit-card:hover .orbit-link{text-decoration:underline}
+.orbit-controls,.orbit-footer{display:flex;align-items:center;justify-content:center;gap:8px}
+.orbit-controls button{display:flex;align-items:center;justify-content:center;background:#ffffff9e;border:1px solid #cbd3e8;color:#23306b;border-radius:50%;min-width:44px;min-height:44px;padding:0;line-height:1}
+.orbit-controls button:hover{background:#fff}
+.orbit-nav{font-size:27px}
+.orbit-controls .orbit-play{font-size:13px;margin-left:4px;border-radius:24px;padding:0 14px}
+.orbit-play:disabled{display:none}
+.orbit-counter{font-size:14px;min-width:58px;text-align:center;font-variant-numeric:tabular-nums;color:#23306b;font-weight:600}
+.orbit-footer{color:#536080;gap:18px;font-size:13px}
+.orbit-footer a{color:#23306b;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:1070px) and (min-width:901px){
+  .orbit-card{width:84%;grid-template-columns:39% minmax(0,1fr)}
+  .orbit-copy{gap:5px}
+}
+@media(max-width:600px){
+  .orbit-viewport{height:290px;mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent)}
+  .orbit-card{height:254px;width:89%;grid-template-columns:41% minmax(0,1fr);border-radius:16px}
+  .orbit-copy{padding:10px 12px;gap:5px}
+  .orbit-name{font-size:23px}
+  .orbit-category,.orbit-career strong{font-size:12px}
+  .orbit-role{font-size:14px}
+  .orbit-metric b{font-size:18px}
+  .orbit-metric span{font-size:11px}
+  .orbit-career{padding-top:6px;margin-top:1px}
+  .orbit-caption,.orbit-metric:nth-child(2){display:none}
+  .orbit-link,.orbit-footer{font-size:12px}
+}
+@media(max-width:359px){
+  .orbit-viewport{height:276px}
+  .orbit-card{width:90%;grid-template-columns:37% minmax(0,1fr)}
+  .orbit-copy{padding:8px;gap:4px}
+  .orbit-name{font-size:21px}
+  .orbit-controls{gap:5px}
+  .orbit-footer{gap:8px;font-size:11px}
+}
