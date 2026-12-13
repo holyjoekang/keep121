@@ -184,7 +184,10 @@ summary{color:var(--navy);font-weight:700}
 .steps button{font-size:14px;letter-spacing:-.04em;align-items:center;text-align:center;padding:8px 3px;gap:4px;line-height:1.25}
 .steps button small{display:none}
 .steps b{font-size:14px}
-.steps strong{max-width:2.1em;word-spacing:2em}
+.steps strong{max-width:2.2em;word-spacing:2em}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,122px),1fr))}
+.choices button{padding-inline:4px}
+.route-head+p a{display:inline-block}
 .choices,.team-pick{gap:6px;margin-block:12px}
 .choices button,.team-pick button{font-size:14px;padding:6px 10px}
 .plan,.bridge>div:last-child,.gs-ex,.field-box,.fact{padding:15px}

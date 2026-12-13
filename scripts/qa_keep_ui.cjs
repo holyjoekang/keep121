@@ -310,6 +310,12 @@ async function run() {
           await page.locator('main[data-ready=true]').waitFor();
           assert.equal(await page.locator('h1').count(),1);
           assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://keep121.co.kr'+route);
+          for (const href of await page.locator('main a[href]').evaluateAll(links => links.map(el=>el.href))) {
+            const dest=new URL(href);
+            if (dest.origin!==new URL(base).origin) continue;
+            const target=path.join(root,decodeURIComponent(dest.pathname),dest.pathname.endsWith('/')?'index.html':'');
+            assert(fs.existsSync(target), route+' missing workbook destination '+dest.pathname);
+          }
           if (route === '/signal/book/') {
             assert.equal(await page.locator('.gs-card').count(),11);
             assert.equal(await page.locator('.steps button').count(),5);

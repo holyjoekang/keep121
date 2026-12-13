@@ -161,7 +161,7 @@ export function intro(data, root) {
   sec('reader', 'FOR WHOM', '누구를 위한 책인가', `<ul class="gs-readers">${data.readers.map(r => `<li><strong>${esc(r[0])}</strong> ${esc(r[1])}<br><span>→ ${esc(r[2])}</span></li>`).join('')}</ul><p>저자: 강신조(Joe Kang). 중국을 중심으로 해외사업·마케팅·사업개발 및 물류·IT 분야에서 쌓은 경험을 AI 실무 교육으로 연결합니다. 이 페이지에는 출간 준비 원고의 요약과 워크북을 실었습니다.</p>`) +
   sec('signal', 'KEEPSIGNAL', '기업 발표를 영업 질문으로 바꾸는 법', '<p>예를 들어 한 제조사가 새 공장을 짓겠다고 발표했다고 합시다. 공장 신설은 확인한 사실입니다. 그 회사가 외부 물류사를 찾는지는 아직 모릅니다. 이때 첫 질문은 “신규 공장의 물류 운영사를 언제, 어떤 절차로 검토하십니까?”가 됩니다.</p><p>6장에서는 KeepSignal이 수집한 발표를 직접 고르고 제안 근거와 확인 질문을 만듭니다. 10장에서는 이 질문을 담당자와 기한이 있는 주간 브리핑에 담습니다.</p><div class="gs-actions"><a class="gs-btn" href="ch06.html#field">기업 발표로 실습하기</a><a class="gs-btn ghost" href="./#map">전체 구성도</a></div>') +
   sec('contents', 'CONTENTS', `전체 목차 · ${data.chapters.length}장 / 실습 ${total}개`, `<div class="wb-toc">${data.parts.map(p => `<article><h3>${esc(p.name)}</h3><p>${esc(p.text)}</p><ol>${data.chapters.filter(c => c.part === p.id).map(c => `<li><a href="${encodeURIComponent(c.id)}.html">${c.no}장. ${esc(c.title)}</a><p>${esc(c.oneLine)} · 실습 ${c.exercises.length}개</p></li>`).join('')}</ol></article>`).join('')}</div>`) +
-  sec('how-to', 'HOW TO', '한 실습을 따라 하는 순서', viz({v:'flow', title:'실습 한 개 = 20~40분', steps:[['샘플 입력 보기', '가상 회사 케이정보기술의 자료로 감을 잡는다'], ['프롬프트 복사', '내 회사 정보를 넣으면 빈칸이 자동으로 바뀐다'], ['완성 예시와 비교', '내 결과의 형식·근거·빈칸 표시를 예시와 맞춰 본다'], ['검수 체크', 'AI가 자주 틀리는 곳을 직접 확인하고 체크한다']]}) + '<p class="gs-note">교육용 가상 자료와 실제 회사 데이터는 구별합니다. 개인정보·계약 정보는 익명화하고 외부 발송은 사람이 승인합니다.</p><div class="gs-actions"><a class="gs-btn" href="global-sales-chapter.html?id=ch01">첫 장 시작</a><a class="gs-btn ghost" href="./#map">전체 구성도 보기</a></div>') + '</div>';
+  sec('how-to', 'HOW TO', '한 실습을 따라 하는 순서', viz({v:'flow', title:'실습 한 개 = 20~40분', steps:[['샘플 입력 보기', '가상 회사 케이정보기술의 자료로 감을 잡는다'], ['프롬프트 복사', '내 회사 정보를 넣으면 빈칸이 자동으로 바뀐다'], ['완성 예시와 비교', '내 결과의 형식·근거·빈칸 표시를 예시와 맞춰 본다'], ['검수 체크', 'AI가 자주 틀리는 곳을 직접 확인하고 체크한다']]}) + '<p class="gs-note">교육용 가상 자료와 실제 회사 데이터는 구별합니다. 개인정보·계약 정보는 익명화하고 외부 발송은 사람이 승인합니다.</p><div class="gs-actions"><a class="gs-btn" href="ch01.html">첫 장 시작</a><a class="gs-btn ghost" href="./#map">전체 구성도 보기</a></div>') + '</div>';
 }
 
 /* ---------- live calculators (education-only assumptions) ---------- */
@@ -183,7 +183,7 @@ export function bind(w, ch, root) {
   const refresh = () => {
     const inputs = [...root.querySelectorAll('[data-wb-range]')]; if (!m || !inputs.length) return;
     const v = inputs.map((e, i) => { document.getElementById('wb-val-' + i).textContent = e.value; return Number(e.value); });
-    const rows = m.calc(v), max = Math.max(1, ...rows.map(r => Math.abs(r[1]))), fmt = n => num(n) + m.unit, extra = m.extra?.(v) || '';
+    const rows = m.calc(v), max = Math.max(1, ...rows.map(r => Math.abs(r[1]))), fmt = n => num(n, ch.no===8 ? 2 : 1) + m.unit, extra = m.extra?.(v) || '';
     document.getElementById('wb-bars').innerHTML = rows.map(([n, x]) => `<div class="wb-bar"><span>${esc(n)}</span><b>${esc(fmt(x))}</b><div><i class="${x < 0 ? 'negative' : ''}" style="width:${Math.abs(x) / max * 100}%"></i></div></div>`).join('') + (extra ? `<p><b>${esc(extra)}</b></p>` : '');
     document.getElementById('wb-calctext').textContent = rows.map(([n, x]) => n + ': ' + fmt(x)).join('\n') + '\n' + extra + '\n' + m.note;
   };

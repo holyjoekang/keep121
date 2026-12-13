@@ -49,7 +49,7 @@ function mapView(data) {
   return `<section class="gs-section route" id="map" aria-labelledby="map-title">
     <div class="route-head"><div><p class="gs-eyebrow">WORKBOOK MAP</p><h2 id="map-title">해외영업 전체 구성도</h2></div>
     <div class="meter"><label for="progress">실습 체크 ${checked} / ${all}</label><progress id="progress" value="${checked}" max="${all}"></progress></div></div>
-    <p>단계를 선택하면 관련 장과 실습이 열립니다. <a href="#gs-toc">전체 ${data.chapters.length}장 · 실습 ${total}개 보기</a></p>
+    <p>단계별로 실습을 골라 보세요. <a href="#gs-toc">${data.chapters.length}장 · 실습 ${total}개 보기</a></p>
     <div class="steps" role="group" aria-label="워크북 단계 선택">${data.parts.map((part,i)=>{
       const list=data.chapters.filter(c=>c.part===part.id);
       return `<button data-part="${part.id}" aria-pressed="false" aria-controls="part-view"><b>0${i+1}</b><strong>${esc(part.step)}</strong><small>${list.map(c=>c.no).join(' · ')}장</small></button>`;
@@ -185,7 +185,7 @@ function hub(data, workbook) {
   <img src="sales-desk.webp" alt="항만이 내려다보이는 사무실에서 자료를 검토하는 젊은 해외영업 담당자. 실습용으로 연출한 장면" fetchpriority="high" width="1672" height="941">
   <div class="gs-wrap"><div class="cover-copy"><p class="gs-eyebrow">KEEPSIGNAL &nbsp; / &nbsp; 해외영업 실무 워크북</p>
   <h1>${esc(data.title)}</h1>
-  <p class="gs-sub">중국 대리상 세 곳에서 같은 날 도착한 메일.<br>가격과 영업권, 인센티브가 왜 함께 꼬였을까요?</p>
+  <p class="gs-sub">중국 대리상 세 곳에서 같은 날 도착한 메일. <br>가격과 영업권, 인센티브가 왜 함께 꼬였을까요?</p>
   <p class="byline">강신조 지음 &nbsp; · &nbsp; 출간 준비 중 &nbsp; · &nbsp; 11장 29개 실습</p>
   <div class="gs-actions"><a class="gs-btn light" href="#map">전체 구성도 보기 ↓</a><a class="gs-btn line" href="ch01.html">1장부터 읽기 →</a></div>
   <nav class="cover-nav" aria-label="빠른 이동"><a href="intro.html">집필 배경과 목차</a><a href="#gs-ctx-title">내 회사 설정</a><a href="ch06.html#field">실제 기회로 실습</a></nav></div></div></header>

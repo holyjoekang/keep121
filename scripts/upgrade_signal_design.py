@@ -43,7 +43,7 @@ if 'id="sxRadarMore"' not in h:
     h = h.replace('<div id="cards" class="cards radar-grid" aria-live="polite"></div>', '<div id="cards" class="cards radar-grid" aria-live="polite"></div><div id="sxRadarMore" class="sx-radar-more"></div>', 1)
 if 'class="sx-book"' not in h:
     h = h.replace('<a href="../related.html">Keep Family ↗</a></nav>', f'<a href="{BOOK}">해외영업 실무 워크북</a><a href="../related.html">Keep Family ↗</a></nav>', 1)
-    h = h.replace('<p class="small">가입 없이 공개 체험', f'<a class="sx-book" href="{BOOK}"><b>BOOK</b> 『AI 플러스 해외영업』 · 11장 실습하기 →</a><p class="small">가입 없이 공개 체험', 1)
+    h = h.replace('<p class="small">가입 없이 공개 체험', f'<a class="sx-book" href="{BOOK}"><b>BOOK</b> 『AI 플러스 해외영업』 · 실습 29개 →</a><p class="small">가입 없이 공개 체험', 1)
     h = h.replace('<a href="../">Keep121</a> · <a href="../related.html">Keep Family</a>', f'<a href="../">Keep121</a> · <a href="{BOOK}">『AI 플러스 해외영업』 워크북</a> · <a href="../related.html">Keep Family</a>', 1)
 if 'id="sxRadarTitle"' not in h:
     h = h.replace('<span class="kicker light">03 / OPPORTUNITY RADAR</span><h2>Opportunity Radar</h2>',
