@@ -4,8 +4,8 @@
  "head": {
   "kicker": "EXPORT SUCCESS LIBRARY",
   "title": "수출에 성공한 기업은 <em>무엇을, 어떤 순서로</em> 했을까요",
-  "lead": "공개 원문으로 확인한 국내 중소기업 수출 사례를 10개 성공 유형으로 나눴습니다. 사례마다 기업 프로필, 진출 목표, 실제 과정, 공개 성과를 정리하고, 같은 길을 지금 간다면 KeepSignal 7개 AI Agent가 무엇을 준비하고 대표·수출책임자가 무엇을 결정해야 하는지 나란히 보여 드립니다.",
-  "notice": "사례의 역사적 사실(원문)과 KeepSignal의 적용 제안을 분리해 표시합니다. 사례 기업이 KeepSignal을 사용했다는 뜻이 아니며, 계약 성과를 보장하지 않습니다. 금액은 보도 기준 계약액으로 실제 매출과 다를 수 있습니다.",
+  "lead": "국내 중소·중견기업 수출 성공사례 100선(10개 유형별 10개)을 최신 실제 성과 기준으로 재선별합니다. 기업 홈페이지와 공식 성과 원문을 확인한 사례만 공개하고, 계약·발주·선적·실현 매출을 구분합니다. 미검증 사례는 교체·재확인 중이며 목표 100건은 유지합니다.",
+  "notice": "성과 발생일 기준 최신순입니다. 발표일과 실제 발생일을 분리하며 기간만 확인되면 기간 종료일로 정렬합니다. 계약은 매출이 아니며 MOU·전시 참가·인증만으로는 선정하지 않습니다. KeepSignal 적용안은 사례 기업의 실제 이용 기록이 아닌 제안입니다.",
   "how": [
    [
     "유형 고르기",
@@ -465,6 +465,1460 @@
  ],
  "cases": [
   {
+   "company": "섬진강의 봄",
+   "industry": "식품·농업",
+   "country": "독일·홍콩",
+   "type": "정부지원 활용",
+   "product": "매실 스파클링 와인 섬진강의 별",
+   "profile": "광양 소재 4명 규모 농업회사법인, 매실 기반 주류 개발·생산.",
+   "goal": "내수 중심 판매에서 독일 등 해외 판로 개척",
+   "process": "2026년 3월 제품 출시 → 세관 해외진출 컨설팅 → 8월 베를린 유통사 소주할래 계약 → 9월 독일 첫 수출 → 10월 홍콩 판촉용 수출 및 독일 2차 선적",
+   "fact": "관세청 2026년 12월 3일 발표 독일 첫 수출 확인; 광양시 10월 26일 발표 독일 2차 선적 및 홍콩 첫 물량 확인. 수출금액·미국 예정 물량 실적 미확인.",
+   "website": "https://seomjinspring.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792155&pWise=mSub&pWiseSub=C5",
+   "date": "2026-12-03",
+   "agent": "세관 컨설팅·주류 수입요건·유통 파트너 후보와 제품 적합성 비교",
+   "human": "수출국·유통 계약·주류 관련 규정 검토·운송 조건 승인",
+   "output": "통관 요건 체크리스트·지원기관 연계표·선적 증빙 패키지",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "실제 수출·선적(금액 미공개)",
+   "successFactors": "세관 컨설팅 활용, 지역 특산물 차별화와 현지 유통 계약(분석)",
+   "research": {
+    "title": "Impact of Export Promotion Programs on Export Performance",
+    "authors": "Jorge Mota, António Moreira & Alexandra Alves",
+    "year": 2021,
+    "url": "https://doi.org/10.3390/economies9030127",
+    "scope": "일반 전략 연구(포르투갈 기업 198개 패널 분석; 기존 수출 경험 기업에서 지원 프로그램 효과 관찰). 개별 기업의 성과나 바우처 효과 증거 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "광양시 2026-10-26 수출 발표",
+     "url": "https://gwangyang.go.kr/kor/board.es?act=view&bid=0057&list_no=310305&mid=a11007000000"
+    },
+    {
+     "label": "기업 수출 기념식 발표",
+     "url": "https://seomjinspring.com/?bmode=view&idx=175292125&q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&t=board"
+    }
+   ],
+   "reviewStatus": "관세청·광양시·기업 공식 사이트 확인. 관세청 발표 소상공인 4명 규모; 법정 증명서 및 해외 구매자 독립 발표 별도 미확인. / 2026-12-14 재확인: 광양시 10월 26일 발표와 회사 사이트 대조. 정확한 선적일 미공개, 월말은 정렬 키로만 사용.",
+   "achievementDate": "2026-10",
+   "achievementSort": "2026-10-31",
+   "selectionStatus": "verified",
+   "selectionReason": "2026-12-14 기업 홈페이지 및 실제 성과 발표 원문 재대조",
+   "steps": [
+    "2026년 3월 제품 출시",
+    "세관 해외진출 컨설팅",
+    "8월 베를린 유통사 소주할래 계약",
+    "9월 독일 첫 수출",
+    "10월 홍콩 판촉용 수출 및 독일 2차 선적"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "매실 스파클링 와인 섬진강의 별 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "독일·홍콩 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "세관 컨설팅·주류 수입요건·유통 파트너 후보와 제품 적합성 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "지원사업으로 실행할 국가·활동(조사·출장·홍보) 우선순위 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "경제사절단·상담회 연계 바이어와 기존 거래처 동향 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "지원사업 신청서·실행 계획 초안, 상담 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출바우처·지자체 공고 매일 확인, 수행 기록·산출물·증빙 패키지 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "수출국·유통 계약·주류 관련 규정 검토·운송 조건 승인",
+    "신청 사업 선택·자부담 승인",
+    "출장·상담 참여와 계약 판단"
+   ]
+  },
+  {
+   "company": "에이치티테크",
+   "industry": "소재·부품",
+   "country": "베트남",
+   "type": "글로벌 B2B 영업",
+   "product": "건설중장비 유압부품",
+   "profile": "2001년 설립 경남 양산 소재 굴삭기 유압펌프·주행모터·감속기 제조 중소기업(KOTRA 대표 인터뷰); 별도 법정 증명서 미확인.",
+   "goal": "단절된 기존 거래관계 복원",
+   "process": "2023년 경제사절단으로 바이어와 재연결, 2025년 APEC 행사와 국내 공장 방문으로 품질 신뢰를 확보",
+   "fact": "20만 달러 수출계약 체결; 이행 매출 미확인",
+   "website": "https://www.httechbest.co.kr/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=391",
+   "date": "2026-01-20",
+   "agent": "부품 구매기업 조사, 기존 고객 재접촉 계획",
+   "human": "생산공정 공개 범위와 품질보증·납품조건 승인",
+   "output": "휴면 고객 재활성화 계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "수출 공급계약(20만 달러; 이행·수금 미확인)",
+   "successFactors": "KOTRA 사례 및 기업 인터뷰에서 기존 베트남 바이어 관계 복원, 국제행사 참여를 통한 신뢰 확보, 현지 무역관 후속 소통을 주요 요인으로 설명. 개별 요인의 정량 효과는 미확인.",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 제품 목록(유압펌프·모터 등; 게시일 미표기)",
+     "url": "https://www.httechbest.co.kr/"
+    }
+   ],
+   "reviewStatus": "2026-12-12 KOTRA 2026-01-20 원문 재확인: 2025년 베트남 바이어와 20만 달러 계약, 매출 미확인. 기존 기업 홈페이지 확인 상태는 이번 회차 재검증하지 않음. / 2026-12-13: 기존 사례 원문을 재열람해 성공 요인 필드 보강; 개별 거래 인과관계는 별도 미확인. / 2026-12-13: 공식 사이트에서 양산 소재 기업 및 유압펌프·모터·부품 제품군 재확인. 베트남 계약 이행 증빙은 별도 미확인. / 2026-12-14: 기업 공식 제품군 및 KOTRA 2026-01-20 원문 대조: 2025년 베트남 바이어 계약. 행사 사진 월 표기와 실제 행사 시점 혼동 방지 위해 연도만 표시. 해외 구매자 독립 원문·개별 이행/수금 및 미공개 정보는 별도 미확인. 연구 DOI는 출판사 메타데이터·초록에서 재대조(일반 전략 연구).",
+   "achievementDate": "2025년 (한-APEC 행사, 정확한 계약일 미공개)",
+   "achievementSort": "2025-12-31",
+   "selectionStatus": "verified",
+   "selectionReason": "기업 공식 제품군 및 KOTRA 2026-01-20 원문 대조: 2025년 베트남 바이어 계약. 행사 사진 월 표기와 실제 행사 시점 혼동 방지 위해 연도만 표시.",
+   "steps": [
+    "2023년 경제사절단으로 바이어와 재연결",
+    "2025년 APEC 행사와 국내 공장 방문으로 품질 신뢰를 확보"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "건설중장비 유압부품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "베트남 소재·부품 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "부품 구매기업 조사, 기존 고객 재접촉 계획",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "베트남 고객군별 우선순위와 가치 제안(ROI·규격·레퍼런스) 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "베트남 수요 기업의 구매·기술 담당 조직과 공식 접점 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "산업별 제안서·기술자료 초안, 단계별 파이프라인과 다음 행동 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출성장패키지 연계 가능성, 시장조사·전시·인증 비용 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "생산공정 공개 범위와 품질보증·납품조건 승인",
+    "실증 범위·보증 조건 승인",
+    "가격·납기·계약 협상"
+   ]
+  },
+  {
+   "company": "지수씨",
+   "industry": "뷰티·소비재",
+   "country": "베트남",
+   "type": "현지 파트너 발굴",
+   "product": "엑소좀·펩타이드 스킨케어",
+   "profile": "인천 소재 스킨케어 제조·판매사; 공식 브랜드 사이트에서 제품군 확인. 법정 규모 미확인.",
+   "goal": "유럽과 동남아에서 현지 유통 파트너 확보",
+   "process": "해외 전시회에서 제품 홍보; 2025년 폴란드·체코 사절단 참여로 폴란드 첫 수출 계약; 9월 베트남 경제협력 사절단에서 유통사와 상담",
+   "fact": "KOTRA 2026-01-21 원문: 2025년 9월 베트남 사절단 상담 이후 대형 현지 유통사 독점 계약 및 1차 수출. 스페인 수출 확대 계약은 별도. 개별 금액·계약/선적일·수금 미공개.",
+   "website": "https://www.zisuc.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=398",
+   "date": "2026-01-21",
+   "agent": "베트남 화장품 유통사·제품 등록 요건·가격대·판매채널 비교",
+   "human": "독점 범위·최소발주·화장품 규정·공급가격 및 현지 마케팅 승인",
+   "output": "유통사 실사와 독점 계약 검토표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "독점 유통계약 및 1차 수출(금액 미공개)",
+   "successFactors": "제품 차별화와 현지 독점 유통망의 결합",
+   "research": {
+    "title": "The Uppsala internationalization process model revisited: From liability of foreignness to liability of outsidership",
+    "authors": "Jan Johanson & Jan-Erik Vahlne",
+    "year": 2009,
+    "url": "https://doi.org/10.1057/jibs.2009.24",
+    "scope": "일반 국제화 이론 연구(네트워크 참여, 신뢰 형성 및 지식 축적); 개별 기업의 성과 증거 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "지수씨 공식 제품 소개",
+     "url": "https://www.zisuc.com/"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 성과 원문 및 기업 정보 검토; 해외 고객 직접 확인 미실시; 기관 페이지 상단에 타사 문구 혼입, 지수씨 기업 개요·본문만 사용 / 2026-12-13: 공식 홈페이지에서 엑소좀·펩타이드 제품군 확인. KOTRA 2026-01-21 지수씨 본문에 베트남 독점계약 후 1차 수출 명시. 해당 원문 상단에는 다른 기업 사례 문구도 섞여 있어 지수씨 본문만 근거로 채택. 거래금액·구매자 자체 발표 미확인. / 2026-12-14: 기업 공식 스킨케어 사이트 및 KOTRA 지수씨 본문 교차 확인. 2025년 사절단 이후 계약 기준 연도말 정렬키; 선적일 확정 아님. 해외 구매자 독립 원문·개별 이행/수금 및 미공개 정보는 별도 미확인. 연구 DOI는 출판사 메타데이터·초록에서 재대조(일반 전략 연구).",
+   "achievementDate": "2025년 9월 사절단 이후 계약, 2026년 1월 발표 전 1차 수출(정확한 날짜 미공개)",
+   "achievementSort": "2025-12-31",
+   "selectionStatus": "verified",
+   "selectionReason": "기업 공식 스킨케어 사이트 및 KOTRA 지수씨 본문 교차 확인. 2025년 사절단 이후 계약 기준 연도말 정렬키; 선적일 확정 아님.",
+   "steps": [
+    "해외 전시회에서 제품 홍보",
+    "2025년 폴란드·체코 사절단 참여로 폴란드 첫 수출 계약",
+    "9월 베트남 경제협력 사절단에서 유통사와 상담"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "엑소좀·펩타이드 스킨케어 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "베트남 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "베트남 화장품 유통사·제품 등록 요건·가격대·판매채널 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "베트남 유통 채널 구조와 마진 구조 분석, 채널별 진입 전략",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "베트남 수입·유통·대리점 후보의 취급 품목·거래처·신용 정보 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "파트너 제안서·조건표 초안, 협상 질문 목록과 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "현지 파트너 발굴·신용조사·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "독점 범위·최소발주·화장품 규정·공급가격 및 현지 마케팅 승인",
+    "파트너 선정·독점 범위 결정",
+    "가격·마진·목표 물량 협상"
+   ]
+  },
+  {
+   "company": "프라임",
+   "industry": "기계·장비",
+   "country": "싱가포르·베트남",
+   "type": "정부지원 활용",
+   "product": "업소용 식기세척기·종합 주방 설비",
+   "profile": "인천 소재 업소용 주방기기 제조·설치·유지보수 기업; KOTRA 사례에서 중소기업으로 소개",
+   "goal": "기존 수출국 확대 및 신규 바이어 확보",
+   "process": "개별 전시에서 성과 부족 경험; 2023년 베트남 경제사절단 및 KOTRA 사후 지원 활용; 2025년 하노이 엑스포 기존 바이어 재접촉 및 싱가포르 전시 신규 바이어 미팅",
+   "fact": "2026-01-19 KOTRA 사례: 싱가포르 A사와 30만 달러 단일 계약 체결 및 수출 진행, 후속 계약·수출 실적 10여 건 이상. 베트남 수출은 2025년 하반기 증가세로 전환. 실현 매출·수금액 별도 미공개.",
+   "website": "https://praimkitchen.co.kr/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=390",
+   "date": "2026-01-19",
+   "agent": "현지 호텔·급식·주방설비 시공사 수요와 설치 서비스 역량 비교",
+   "human": "설비 규격·설치 인력·부품 공급 및 보증·거래 조건 승인",
+   "output": "동남아 주방설비 파트너 후보 및 설치·A/S 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "수출 진행 및 30만 달러 계약(실현 금액 미공개)",
+   "successFactors": "전시회 사전 매칭, 장기 후속 영업 및 설치·사후관리 결합(분석)",
+   "research": {
+    "title": "Impact of Export Promotion Programs on Export Performance",
+    "authors": "Jorge Mota, António Moreira & Alexandra Alves",
+    "year": 2021,
+    "url": "https://doi.org/10.3390/economies9030127",
+    "scope": "일반 전략 연구(포르투갈 기업 198개 패널 분석; 기존 수출 경험 기업에서 지원 프로그램 효과 관찰). 개별 기업의 성과나 바우처 효과 증거 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 연혁(2018 수출유망중소기업 선정·2022 해외 대리점)",
+     "url": "https://praimkitchen.co.kr/history/"
+    }
+   ],
+   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 법정 기업 규모 증빙 별도 미확인. / 2026-12-13: 기업 자체 연혁에서 2018년 수출유망중소기업 선정과 2022년 베트남·대만·인도네시아 등 10여국 신규 대리점 기록 확인. 현재 법정 규모 및 싱가포르 계약 이행 금액은 별도 미확인. / 2026-12-14: 공식 제품·연혁 및 KOTRA 2026-01-19 사례 대조. 2025년 신규 베트남 거래와 하반기 증가세 확인; 싱가포르 계약액은 매출로 환산하지 않음. 해외 구매자 독립 원문·개별 이행/수금 및 미공개 정보는 별도 미확인. 연구 DOI는 출판사 메타데이터·초록에서 재대조(일반 전략 연구).",
+   "achievementDate": "2025년 하반기 베트남 신규 거래 및 수출 회복(싱가포르 계약 정확한 날짜 미공개)",
+   "achievementSort": "2025-12-31",
+   "selectionStatus": "verified",
+   "selectionReason": "공식 제품·연혁 및 KOTRA 2026-01-19 사례 대조. 2025년 신규 베트남 거래와 하반기 증가세 확인; 싱가포르 계약액은 매출로 환산하지 않음.",
+   "steps": [
+    "개별 전시에서 성과 부족 경험",
+    "2023년 베트남 경제사절단 및 KOTRA 사후 지원 활용",
+    "2025년 하노이 엑스포 기존 바이어 재접촉 및 싱가포르 전시 신규 바이어 미팅"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "업소용 식기세척기·종합 주방 설비 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "싱가포르·베트남 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "현지 호텔·급식·주방설비 시공사 수요와 설치 서비스 역량 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "지원사업으로 실행할 국가·활동(조사·출장·홍보) 우선순위 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "경제사절단·상담회 연계 바이어와 기존 거래처 동향 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "지원사업 신청서·실행 계획 초안, 상담 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출바우처·지자체 공고 매일 확인, 수행 기록·산출물·증빙 패키지 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "설비 규격·설치 인력·부품 공급 및 보증·거래 조건 승인",
+    "신청 사업 선택·자부담 승인",
+    "출장·상담 참여와 계약 판단"
+   ]
+  },
+  {
+   "company": "휴먼피아코스텍",
+   "industry": "뷰티·소비재",
+   "country": "중국",
+   "type": "전시회·상담회",
+   "product": "스킨케어·마스크팩 등 화장품",
+   "profile": "전북 전주 소재 화장품 제조기업, 대표 김양수. NICE 기업정보상 중소기업; 회사 제공 자료상 2009년 설립.",
+   "goal": "중국 화장품 유통 거래처 확보",
+   "process": "기초화장품 제조·해외 판매 경험 축적 → 2025년 11월 25일 전주시 수출상담회 참여 → 중국 수출계약 체결; 구체적 제품 및 협상 단계 미공개",
+   "fact": "전주시 2025-11-27 발표: 휴먼피아코스텍 중국 수출계약. 에니에스 러시아 계약과 합계 40만 달러; 개별 금액·납품·매출 미공개. 2사 합산액을 개별 성과로 계산하지 않음.",
+   "website": "https://humanpia.kr/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.jeonju.go.kr/planweb/board/view.9is?boardUid=ff8080818b5bc5cf018ba8ca7216641f&categoryUid1=&categoryUid2=&categoryUid3=www%2F&contentUid=ff8080818990c349018b041a87fe3960&contextRootPath=&dataUid=9be517a89a2f11b2019ac3b42b12605b&extention=9is&keyword=&page=170&searchType=&subPath=",
+   "date": "2025-11-27",
+   "agent": "중국 화장품 수입·유통사 및 상담회 구매수요·제품군 매칭",
+   "human": "현지 화장품 등록·표시·상표·가격·최소주문 및 대금조건 승인",
+   "output": "유통사 후보와 상담·현지 등록 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "수출계약(2사 합산 발표, 개별 매출 미확인)",
+   "successFactors": "제조 제품군과 수출상담 접점의 결합(분석); 개별 계약 성사 요인은 미공개.",
+   "research": {
+    "title": "Trade Shows and SME Internationalisation: Networking for Performance",
+    "authors": "Stephan Gerschewski, Natasha Evers, Anh Tuan Nguyen & Fabian Jintae Froese",
+    "year": 2020,
+    "url": "https://doi.org/10.1007/s11575-020-00421-y",
+    "scope": "일반 전략 연구(호주·뉴질랜드 중소기업 229개 설문; 전시회 네트워크와 운영 성과의 관계, 재무 성과 효과는 확인되지 않음). 개별 기업의 성과 증거 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "NICE 중소기업 분류 참고",
+     "url": "https://m.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=I48624"
+    },
+    {
+     "label": "기업 제공 제품·연혁 소개",
+     "url": "https://biz.megashow.co.kr/shop/new_detail.php?uid=41949"
+    }
+   ],
+   "reviewStatus": "공식 기업 사이트 법인·제품 정보와 전주시 원문 확인. 구매자 독립 발표 및 이행 미확인.",
+   "achievementDate": "2025-11-25",
+   "achievementSort": "2025-11-25",
+   "selectionStatus": "verified",
+   "selectionReason": "기업 홈페이지 본문·법인과 최근 실제 계약 원문 대조; 미공개 세부 사항은 별도 표시",
+   "replacedCompany": "아리너스",
+   "steps": [
+    "기초화장품 제조·해외 판매 경험 축적",
+    "2025년 11월 25일 전주시 수출상담회 참여",
+    "중국 수출계약 체결",
+    "구체적 제품 및 협상 단계 미공개"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "스킨케어·마스크팩 등 화장품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "중국 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "중국 화장품 수입·유통사 및 상담회 구매수요·제품군 매칭",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "중국 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지 화장품 등록·표시·상표·가격·최소주문 및 대금조건 승인",
+    "참가 예산 승인",
+    "현장 가격·물량 결정, 계약 이행"
+   ]
+  },
+  {
+   "company": "에니에스",
+   "industry": "기계·장비",
+   "country": "러시아",
+   "type": "전시회·상담회",
+   "product": "천장형 난방기·탄소 난방필름",
+   "profile": "전북 전주 소재 난방기기 제조기업. 대표 전승민. 시 기업 목록 소규모 인원 확인; 법정 중소기업 확인서는 별도 미확인.",
+   "goal": "러시아 난방기기 수출 거래처 확보",
+   "process": "협회 차원의 해외교류 및 상담 준비 → 2025년 11월 25일 전주시 수출상담회 참여 → 러시아 거래처 수출계약 체결; 개별 시험·상담 세부는 미공개",
+   "fact": "전주시 2025-11-27 발표: 에니에스 러시아 수출계약. 휴먼피아코스텍 중국 계약과 합계 40만 달러; 회사별 금액·계약 모델·선적·수금 미공개.",
+   "website": "https://www.nesq.co.kr/sub01/sub01_01.php",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.jeonju.go.kr/planweb/board/view.9is?boardUid=ff8080818b5bc5cf018ba8ca7216641f&categoryUid1=&categoryUid2=&categoryUid3=www%2F&contentUid=ff8080818990c349018b041a87fe3960&contextRootPath=&dataUid=9be517a89a2f11b2019ac3b42b12605b&extention=9is&keyword=&page=170&searchType=&subPath=",
+   "date": "2025-11-27",
+   "agent": "난방기기 수입업체·현지 설치환경·가격 및 상담 기회 비교",
+   "human": "러시아 수출통제·제재·결제·운송·제품 안전규격과 거래 승인",
+   "output": "바이어 후보 검증표·상담 견적·수출통제 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "수출계약(2사 합산 발표, 개별 매출 미확인)",
+   "successFactors": "전시·상담을 통한 거래 접점 확보(분석); 협회 활동의 기업별 기여도는 미확인.",
+   "research": {
+    "title": "Trade Shows and SME Internationalisation: Networking for Performance",
+    "authors": "Stephan Gerschewski, Natasha Evers, Anh Tuan Nguyen & Fabian Jintae Froese",
+    "year": 2020,
+    "url": "https://doi.org/10.1007/s11575-020-00421-y",
+    "scope": "일반 전략 연구(호주·뉴질랜드 중소기업 229개 설문; 전시회 네트워크와 운영 성과의 관계, 재무 성과 효과는 확인되지 않음). 개별 기업의 성과 증거 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "전주시 기업 목록(규모 참고)",
+     "url": "https://www.jeonju.go.kr/wansangu/index.9is?contentUid=ff8080818990c349018b041ab00b3b0f"
+    }
+   ],
+   "reviewStatus": "회사 대표 인사말과 전주시 원문 확인. 시 기업 목록 규모 참고. 해외 구매자 독립 발표·개별 계약액·이행 미확인.",
+   "achievementDate": "2025-11-25",
+   "achievementSort": "2025-11-25",
+   "selectionStatus": "verified",
+   "selectionReason": "기업 홈페이지 본문·법인과 최근 실제 계약 원문 대조; 미공개 세부 사항은 별도 표시",
+   "replacedCompany": "보성특산교역",
+   "steps": [
+    "협회 차원의 해외교류 및 상담 준비",
+    "2025년 11월 25일 전주시 수출상담회 참여",
+    "러시아 거래처 수출계약 체결",
+    "개별 시험·상담 세부는 미공개"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "천장형 난방기·탄소 난방필름 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "러시아 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "난방기기 수입업체·현지 설치환경·가격 및 상담 기회 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "러시아 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "러시아 수출통제·제재·결제·운송·제품 안전규격과 거래 승인",
+    "참가 예산 승인",
+    "현장 가격·물량 결정, 계약 이행"
+   ]
+  },
+  {
+   "company": "윤커뮤니케이션즈",
+   "industry": "IT·AI",
+   "country": "일본",
+   "type": "디지털·서비스 수출",
+   "product": "통합 DX 플랫폼(CMS·LMS 등)",
+   "profile": "서울 소재 기업용 콘텐츠·교육·업무 소프트웨어 개발사. 중소기업 분류는 공개 조달 정보 기준.",
+   "goal": "일본 공공·민간 시장에 자체 플랫폼 공급",
+   "process": "2025년 10월 13일 도쿄에서 WBJ소프트와 계약; 플랫폼 7종을 공급하고 일본 파트너가 영업·유통·유지보수·기술지원을 맡는 구조",
+   "fact": "회사 발표 기준 약 20억원(145만 달러) 수출계약; 납품·수금 실적은 미공개",
+   "website": "https://www.yooncoms.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.yooncoms.com/notice/view?nttNo=291",
+   "date": "2025-10-31",
+   "agent": "일본 CMS/LMS 조달 수요와 SI·리셀러 후보 비교, 라이선스·지원 역할 제안",
+   "human": "일본어 UI·SLA·보안·수익배분·유지보수 책임과 계약조건 승인",
+   "output": "일본 리셀러 평가표 및 라이선스 계약 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "수출계약",
+   "successFactors": "제품군과 현지 영업·지원 역량의 결합",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구: 튀르키예 중소 수출기업 346개 조사; 해당 기업의 성공을 직접 입증하지 않음"
+   },
+   "sourceLinks": [
+    {
+     "label": "전자신문 보도",
+     "url": "https://www.etnews.com/20251103000049"
+    },
+    {
+     "label": "중소기업 분류 참고",
+     "url": "https://boim.io/vendors/c/b6a03e91c2/"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 성과 원문 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-14 재확인: 기업 공식 계약 발표 확인. 계약 체결일과 게시일 분리.",
+   "achievementDate": "2025-10-13",
+   "achievementSort": "2025-10-13",
+   "selectionStatus": "verified",
+   "selectionReason": "2026-12-14 기업 홈페이지 및 실제 성과 발표 원문 재대조",
+   "steps": [
+    "2025년 10월 13일 도쿄에서 WBJ소프트와 계약",
+    "플랫폼 7종을 공급하고 일본 파트너가 영업·유통·유지보수·기술지원을 맡는 구조"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "통합 DX 플랫폼(CMS·LMS 등) 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "일본 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "일본 CMS/LMS 조달 수요와 SI·리셀러 후보 비교, 라이선스·지원 역할 제안",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "일본 산업별 도입 수요·규제·경쟁 솔루션 비교와 PoC 대상 선정",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "일본 도입 후보 기관·기업의 IT·현업 담당 조직 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "PoC 제안서·사례 자료·데모 시나리오 초안, 단계별 파이프라인 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "SW·서비스 수출 지원사업과 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "일본어 UI·SLA·보안·수익배분·유지보수 책임과 계약조건 승인",
+    "PoC 범위·비용 승인",
+    "현지 파트너 계약 결정"
+   ]
+  },
+  {
+   "company": "비나텍",
+   "industry": "소재·부품",
+   "country": "미국",
+   "type": "글로벌 B2B 영업",
+   "product": "AI 데이터센터 비상전원용 슈퍼커패시터",
+   "profile": "1999년 설립, 전북 전주 본사. 2025년 반기보고서상 중소기업. 베트남 생산법인과 완주 생산거점 운영.",
+   "goal": "미국 데이터센터 전력 공급망에 에너지 저장부품 공급",
+   "process": "슈퍼커패시터 생산 역량 축적 → 완주 2공장 2024년 준공 → 2025년 5월 21일 미국 Bloom Energy 공급계약 체결; 구매자 평가 과정은 미공개",
+   "fact": "기업 홈페이지 2025-12-18 게재 자료: 2025-05-21 Bloom Energy와 AI 데이터센터 비상전원용 슈퍼커패시터 공급계약. 개별 계약액·납품·매출 미확인.",
+   "website": "https://www.vinatech.com/kr/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.vinatech.com/kr/sub/pr/news.php?bid=16&idx=3365&mode=view",
+   "date": "2025-12-18",
+   "agent": "미국 데이터센터 전력망 공급사·ESS 기술 요구·고객 적합성 비교",
+   "human": "전력 품질 시험·양산 투자·수율·보증·계약 승인",
+   "output": "데이터센터 공급망 바이어 브리프·기술 검증 및 견적 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "공급계약(개별 매출 미확인)",
+   "successFactors": "고출력 저장부품의 생산역량과 데이터센터 비상전원 수요 연계(분석); 계약 협상 세부는 미공개.",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업 성과에 대한 직접 증거가 아님. 출판사 및 Penn State 연구정보 확인."
+   },
+   "sourceLinks": [
+    {
+     "label": "KRX 2025 반기보고서(법인·중소기업·생산거점)",
+     "url": "https://kind.krx.co.kr/external/2025/08/14/000907/20250814002679/11012.htm"
+    },
+    {
+     "label": "전북도 발표(검색 결과 대조, 본문 직접 접속 실패)",
+     "url": "https://www.jeonbuk.go.kr/newsroom/board/view.jeonbuk?boardId=BBS_0000090&dataSid=612132&menuCd=DOM_000001101000000000&orderBy=REGISTER_DATE%3ADESC&paging=ok&startPage=1"
+    }
+   ],
+   "reviewStatus": "기업 공식 사이트 본문과 회사 게재 계약 기사·KRX 공시 대조. 구매자 독립 발표·개별 계약 금액 및 이행 미확인.",
+   "achievementDate": "2025-05-21",
+   "achievementSort": "2025-05-21",
+   "selectionStatus": "verified",
+   "selectionReason": "기업 홈페이지 본문·법인과 최근 실제 계약 원문 대조; 미공개 세부 사항은 별도 표시",
+   "replacedCompany": "한주라이트메탈(구 한주금속)",
+   "steps": [
+    "슈퍼커패시터 생산 역량 축적",
+    "완주 2공장 2024년 준공",
+    "2025년 5월 21일 미국 Bloom Energy 공급계약 체결",
+    "구매자 평가 과정은 미공개"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "AI 데이터센터 비상전원용 슈퍼커패시터 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국 소재·부품 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "미국 데이터센터 전력망 공급사·ESS 기술 요구·고객 적합성 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "미국 고객군별 우선순위와 가치 제안(ROI·규격·레퍼런스) 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "미국 수요 기업의 구매·기술 담당 조직과 공식 접점 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "산업별 제안서·기술자료 초안, 단계별 파이프라인과 다음 행동 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출성장패키지 연계 가능성, 시장조사·전시·인증 비용 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "전력 품질 시험·양산 투자·수율·보증·계약 승인",
+    "실증 범위·보증 조건 승인",
+    "가격·납기·계약 협상"
+   ]
+  },
+  {
+   "company": "우리엘소프트",
+   "industry": "IT·AI",
+   "country": "부룬디",
+   "type": "디지털·서비스 수출",
+   "product": "공용여객처리시스템",
+   "profile": "공항·항공 운영 솔루션 전문 중소기업",
+   "goal": "국산 공항 시스템의 아프리카 시장 진입",
+   "process": "2010년부터 인천국제공항공사와 공용여객처리시스템 공동 개발; 해외 판로 협력체계 구축; 2023년 KOTRA 무역관 지원으로 부룬디 민간항공청 접촉(언론 보도); 2025년 4월 계약",
+   "fact": "부줌부라 국제공항 시스템 약 7억원 수출계약; 실제 납품·대금 회수는 해당 발표 미공개",
+   "website": "https://www.urielsoft.co.kr/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1062076&cbIdx=86",
+   "date": "2025-09-25",
+   "agent": "공항 현대화·여객처리시스템 조달 신호와 시스템 통합사 조사",
+   "human": "공항 요구사양·보안·현지 설치·유지보수·계약 승인",
+   "output": "공항별 조달 및 기술제안 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "시스템 수출계약(약 7억원; 납품·수금 미확인)",
+   "successFactors": "국내 공항 레퍼런스와 공기업·KOTRA 협력(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구: 튀르키예 중소 수출기업 346개 조사; 해당 기업 성과의 직접 근거 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "2025년 4월 계약 보도",
+     "url": "https://m.news.nate.com/view/20250430n10722"
+    },
+    {
+     "label": "기업 공동개발 뉴스",
+     "url": "https://www.urielsoft.co.kr/board/news/view?boIdx=404"
+    }
+   ],
+   "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-14: 중기부 2025-09-25 윈윈 아너스 발표에 2025년 4월 계약 명시. 기업 공식 공항 시스템 홈페이지 확인. 계약 당일 미공개. 해외 구매자 독립 원문·개별 이행/수금 및 미공개 정보는 별도 미확인. 연구 DOI는 출판사 메타데이터·초록에서 재대조(일반 전략 연구).",
+   "achievementDate": "2025-04",
+   "achievementSort": "2025-04-30",
+   "selectionStatus": "verified",
+   "selectionReason": "중기부 2025-09-25 윈윈 아너스 발표에 2025년 4월 계약 명시. 기업 공식 공항 시스템 홈페이지 확인. 계약 당일 미공개.",
+   "steps": [
+    "2010년부터 인천국제공항공사와 공용여객처리시스템 공동 개발",
+    "해외 판로 협력체계 구축",
+    "2023년 KOTRA 무역관 지원으로 부룬디 민간항공청 접촉(언론 보도)",
+    "2025년 4월 계약"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "공용여객처리시스템 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "부룬디 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "공항 현대화·여객처리시스템 조달 신호와 시스템 통합사 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "부룬디 산업별 도입 수요·규제·경쟁 솔루션 비교와 PoC 대상 선정",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "부룬디 도입 후보 기관·기업의 IT·현업 담당 조직 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "PoC 제안서·사례 자료·데모 시나리오 초안, 단계별 파이프라인 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "SW·서비스 수출 지원사업과 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "공항 요구사양·보안·현지 설치·유지보수·계약 승인",
+    "PoC 범위·비용 승인",
+    "현지 파트너 계약 결정"
+   ]
+  },
+  {
+   "company": "이에이치엘바이오",
+   "industry": "바이오·의료",
+   "country": "인도네시아",
+   "type": "디지털·서비스 수출",
+   "product": "세포 배양·보관 및 의료관광 연계 서비스",
+   "profile": "경기 의왕 소재 세포 연구·보관 서비스 기업. 대표 이홍기. NICE 기업정보 중소기업 분류 및 2012년 설립 참고.",
+   "goal": "인도네시아 의료서비스 사업자와 서비스 공급계약 확보",
+   "process": "세포 연구 및 보관 서비스 사업 운영 → 2025년 3월 20~21일 메디컬코리아 수출상담회 참가 → Global Doctor Indonesia와 의료관광 연계 서비스 계약 체결; 개별 구매자 발굴 과정 미공개",
+   "fact": "보건산업진흥원 2025-03-26 발표: Global Doctor Indonesia와 의료관광 연계 세포치료·배양·보관 서비스 35만 달러 계약. 실제 서비스 제공·수금·현지 허가 및 의학적 효능은 이 계약 발표로 확인되지 않음.",
+   "website": "https://www.ehlbio.co.kr/company/about/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.khidi.or.kr/board/view?linkId=48926825&menuId=MENU00100",
+   "date": "2025-03-26",
+   "agent": "현지 의료기관·서비스 사업자 및 의료관광 규제·품질 요구 비교",
+   "human": "의료법·세포 관련 인허가·환자 안전·개인정보·계약 범위와 책임 승인",
+   "output": "의료서비스 파트너 평가표·규제 실사·서비스 계약 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "서비스 수출계약(실현 매출 미확인)",
+   "successFactors": "전문 서비스 역량과 현지 의료 파트너의 접점 확보(분석); 의료적 효능이나 치료 성과의 근거는 아님.",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업 성과에 대한 직접 증거가 아님. 출판사 및 Penn State 연구정보 확인."
+   },
+   "sourceLinks": [
+    {
+     "label": "NICE 중소기업 분류 참고",
+     "url": "https://m.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=E91056"
+    }
+   ],
+   "reviewStatus": "회사 공식 사이트 및 KHIDI 계약 원문 직접 확인. 구체적 계약일은 행사 기간 내 미공개, 의료 행위 이행 및 수금 미확인.",
+   "achievementDate": "2025-03-20~2025-03-21",
+   "achievementSort": "2025-03-21",
+   "selectionStatus": "verified",
+   "selectionReason": "기업 홈페이지 본문·법인과 최근 실제 계약 원문 대조; 미공개 세부 사항은 별도 표시",
+   "replacedCompany": "라라스테이션",
+   "steps": [
+    "세포 연구 및 보관 서비스 사업 운영",
+    "2025년 3월 20~21일 메디컬코리아 수출상담회 참가",
+    "Global Doctor Indonesia와 의료관광 연계 서비스 계약 체결",
+    "개별 구매자 발굴 과정 미공개"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "세포 배양·보관 및 의료관광 연계 서비스 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "인도네시아 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "현지 의료기관·서비스 사업자 및 의료관광 규제·품질 요구 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "인도네시아 산업별 도입 수요·규제·경쟁 솔루션 비교와 PoC 대상 선정",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "인도네시아 도입 후보 기관·기업의 IT·현업 담당 조직 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "PoC 제안서·사례 자료·데모 시나리오 초안, 단계별 파이프라인 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "SW·서비스 수출 지원사업과 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "의료법·세포 관련 인허가·환자 안전·개인정보·계약 범위와 책임 승인",
+    "PoC 범위·비용 승인",
+    "현지 파트너 계약 결정"
+   ]
+  },
+  {
+   "company": "힐세리온",
+   "industry": "바이오·의료",
+   "country": "미국·푸에르토리코",
+   "type": "글로벌 B2B 영업",
+   "product": "무선 휴대용 초음파 진단기기",
+   "profile": "서울 소재 모바일 초음파 전문기업; 2014년 SONON 300C 출시(공식 홈페이지)",
+   "goal": "북미 의료기기 공급망 확대",
+   "process": "휴대용 초음파 제품 개발; 2025년 3월 메디컬코리아 수출상담회 참여; 미국 A2A Integrated Logistics와 공급계약 체결",
+   "fact": "보건산업진흥원 2025-03-26 발표: 북미·푸에르토리코 대상 2년간 150만 달러 공급계약. 실제 납품·매출·수금 미확인.",
+   "website": "https://www.healcerion.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.khidi.or.kr/board/view?linkId=48926825&menuId=MENU00100",
+   "date": "2025-03-26",
+   "agent": "북미 의료기기 유통사·병원 구매 수요·초음파 규격 비교",
+   "human": "현지 허가·임상자료·보증·유통권·가격·계약 승인",
+   "output": "북미 유통사 평가표 및 기술 제안서",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "공급계약(실현 매출 미확인)",
+   "successFactors": "휴대형 제품 차별화와 현지 공급 파트너 연계(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사; 온라인 2020-09-02, 권호 2022). 해당 기업의 성과 직접 근거가 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "미국 FDA 510(k) K212400(2022-04-22)",
+     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K212400"
+    }
+   ],
+   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 법정 기업 규모 증빙 별도 미확인. / 2026-12-13: 미국 FDA 510(k) 데이터베이스에서 SONON 500L K212400의 2022-04-22 실질적 동등성 결정 및 신청 기업 확인. 북미 공급계약의 실제 모델·납품·매출 증거와는 별개. / 2026-12-14 재확인: KHIDI 원문과 기업 사이트 본문 확인. 정확한 계약일 미공개, 행사 종료일은 정렬 키로만 사용.",
+   "achievementDate": "2025-03-20~2025-03-21",
+   "achievementSort": "2025-03-21",
+   "selectionStatus": "verified",
+   "selectionReason": "2026-12-14 기업 홈페이지 및 실제 성과 발표 원문 재대조",
+   "steps": [
+    "휴대용 초음파 제품 개발",
+    "2025년 3월 메디컬코리아 수출상담회 참여",
+    "미국 A2A Integrated Logistics와 공급계약 체결"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "무선 휴대용 초음파 진단기기 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국·푸에르토리코 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "북미 의료기기 유통사·병원 구매 수요·초음파 규격 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "미국·푸에르토리코 고객군별 우선순위와 가치 제안(ROI·규격·레퍼런스) 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "미국·푸에르토리코 수요 기업의 구매·기술 담당 조직과 공식 접점 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "산업별 제안서·기술자료 초안, 단계별 파이프라인과 다음 행동 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출성장패키지 연계 가능성, 시장조사·전시·인증 비용 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지 허가·임상자료·보증·유통권·가격·계약 승인",
+    "실증 범위·보증 조건 승인",
+    "가격·납기·계약 협상"
+   ]
+  },
+  {
+   "company": "오톰",
+   "industry": "바이오·의료",
+   "country": "루마니아",
+   "type": "전시회·상담회",
+   "product": "휴대용 X선 장비 및 AI 솔루션",
+   "profile": "광주 소재 휴대용 X선 장비 전문기업; 공식 제품 사이트에 MINE 시리즈 소개",
+   "goal": "유럽 의료기기 유통망 진입",
+   "process": "휴대형 장비 개발; 메디컬코리아 2025 수출상담회 참가; 루마니아 Tehnoplus Medical과 공급계약",
+   "fact": "보건산업진흥원 2025-03-26 발표: Generator·Detector·AI 솔루션 포함 약 79만 2천 달러 공급계약. 실제 선적·매출·수금 미확인.",
+   "website": "https://nooka-otom.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.khidi.or.kr/board/view?linkId=48926825&menuId=MENU00100",
+   "date": "2025-03-26",
+   "agent": "유럽 의료기기 유통사 및 전시 상담 후보·장비 요구 조건 비교",
+   "human": "EU 인허가·방사선 안전·설치 및 A/S·공급계약 승인",
+   "output": "유럽 의료기기 전시 상담·규제 확인표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "공급계약(실현 매출 미확인)",
+   "successFactors": "전문 수출상담회에서 현지 유통 파트너 연결(분석)",
+   "research": {
+    "title": "Trade Shows and SME Internationalisation: Networking for Performance",
+    "authors": "Stephan Gerschewski, Natasha Evers, Anh Tuan Nguyen & Fabian Jintae Froese",
+    "year": 2020,
+    "url": "https://doi.org/10.1007/s11575-020-00421-y",
+    "scope": "일반 전략 연구(호주·뉴질랜드 중소기업 229개 설문; 전시회 네트워크와 운영 성과의 관계, 재무 성과 효과는 확인되지 않음). 개별 기업의 성과 증거 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 휴대용 X선 제품 소개",
+     "url": "https://nooka-otom.com/"
+    }
+   ],
+   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 법정 기업 규모 증빙 별도 미확인. / 2026-12-13: 공식 제품 사이트에서 휴대용 X선 장비 MINE 2·MINE ALNU 등 제품군 확인. 루마니아 계약의 실현 매출 및 구매자 독립 발표는 별도 미확인. / 2026-12-14 재확인: KHIDI 원문과 기업 사이트 본문 확인. 정확한 계약일 미공개, 행사 종료일은 정렬 키로만 사용.",
+   "achievementDate": "2025-03-20~2025-03-21",
+   "achievementSort": "2025-03-21",
+   "selectionStatus": "verified",
+   "selectionReason": "2026-12-14 기업 홈페이지 및 실제 성과 발표 원문 재대조",
+   "steps": [
+    "휴대형 장비 개발",
+    "메디컬코리아 2025 수출상담회 참가",
+    "루마니아 Tehnoplus Medical과 공급계약"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "휴대용 X선 장비 및 AI 솔루션 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "루마니아 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "유럽 의료기기 유통사 및 전시 상담 후보·장비 요구 조건 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "루마니아 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "EU 인허가·방사선 안전·설치 및 A/S·공급계약 승인",
+    "참가 예산 승인",
+    "현장 가격·물량 결정, 계약 이행"
+   ]
+  },
+  {
+   "company": "아이메디신",
+   "industry": "바이오·의료",
+   "country": "인도·베트남",
+   "type": "제품 현지화",
+   "product": "건식 뇌파 측정기 및 광자극 장비",
+   "profile": "디지털 멘탈 헬스케어 기업; 공식 사이트에 iSyncWave·iSyncMe 등 소개",
+   "goal": "인도 전용 제품과 동남아 판로 확보",
+   "process": "메디컬코리아 2025 수출상담회 참가; 인도 Valuetime Online Services와 인도 전용 모델 생산 및 독점공급 조건 계약; 베트남 Tam Duc TDG와 별도 공급계약",
+   "fact": "보건산업진흥원 2025-03-26 발표: 인도 37만 5천 달러 및 베트남 15만 달러 공급계약(합계 52만 5천 달러). 인도 전용 모델 생산은 계약 조건이며 양산 완료 및 매출 미확인.",
+   "website": "https://imedisync.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.khidi.or.kr/board/view?linkId=48926825&menuId=MENU00100",
+   "date": "2025-03-26",
+   "agent": "인도 의료기기 규제·사용환경·유통사 요구 및 전용 모델 사양 비교",
+   "human": "현지 모델 개발비·인허가·독점권·최소 구매 조건 승인",
+   "output": "인도 전용 사양 및 파트너 계약 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "공급계약(현지화 조건 포함; 실현 매출 미확인)",
+   "successFactors": "현지 전용 제품과 파트너 공급계약 결합(분석)",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구(중소기업 수출시장 지향성과 마케팅 역량). 개별 계약·현지화 성과 증거 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "미국 FDA 510(k) K220056(2022-08-10)",
+     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K220056"
+    },
+    {
+     "label": "미국 FDA 510(k) K222838(2023-03-16)",
+     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K222838"
+    }
+   ],
+   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 법정 기업 규모 증빙 별도 미확인. / 2026-12-13: 미국 FDA 510(k)에서 iSyncWave K220056(2022-08-10), iSyncBrain-C K222838(2023-03-16) 실질적 동등성 결정 확인. 미국 규제 증빙이며 인도·베트남 인증 또는 공급계약 이행 증거는 아님. / 2026-12-14 재확인: KHIDI 원문과 기업 사이트 본문 확인. 정확한 계약일 미공개, 행사 종료일은 정렬 키로만 사용.",
+   "achievementDate": "2025-03-20~2025-03-21",
+   "achievementSort": "2025-03-21",
+   "selectionStatus": "verified",
+   "selectionReason": "2026-12-14 기업 홈페이지 및 실제 성과 발표 원문 재대조",
+   "steps": [
+    "메디컬코리아 2025 수출상담회 참가",
+    "인도 Valuetime Online Services와 인도 전용 모델 생산 및 독점공급 조건 계약",
+    "베트남 Tam Duc TDG와 별도 공급계약"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "건식 뇌파 측정기 및 광자극 장비 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "인도·베트남 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "인도 의료기기 규제·사용환경·유통사 요구 및 전용 모델 사양 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "인도·베트남 사용 환경·규격·소비자 선호를 반영한 제품 포지셔닝",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "인도·베트남에서 사양 테스트에 참여할 구매사·유통사 후보 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "현지화 사양서·샘플 제안서 초안, 테스트 피드백 기록",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "현지 인증·디자인 개선·시험 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지 모델 개발비·인허가·독점권·최소 구매 조건 승인",
+    "개선 투자 규모 승인",
+    "샘플 시험·양산 결정"
+   ]
+  },
+  {
+   "company": "동양호이스트크레인",
+   "industry": "기계·장비",
+   "country": "베트남",
+   "type": "글로벌 B2B 영업",
+   "product": "호이스트·크레인",
+   "profile": "김포 소재 물품 취급장비 제조사. 법정 규모 확인서 미확인.",
+   "goal": "낮은 국내 브랜드 인지도를 극복하고 해외 수출국 다변화",
+   "process": "베트남 경제사절단 참가로 바이어 6개사와 관계 구축; 후속 소통과 지사화 지원으로 거래 추진",
+   "fact": "KOTRA 사례 기준 2024년 베트남 C사에 2회 수출, 수출국 3→7개국. 2020~21년 총매출 약 31억원에서 2022~23년 43억원으로 증가(수출액 아님)",
+   "website": "https://www.dyhoist.kr/main/main.php",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=375",
+   "date": "2025-02-12",
+   "agent": "베트남 공장 증설·물류설비·크레인 유통사 수요 조사",
+   "human": "설비 안전·설치·보증·부품 공급과 계약조건 승인",
+   "output": "공장별 장비 수요 및 설치·서비스 계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "실제 수출 2회(금액 미공개)",
+   "successFactors": "가격만이 아닌 품질 차별화와 지속적인 바이어 소통",
+   "research": {
+    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
+    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
+    "year": 2022,
+    "url": "https://doi.org/10.1080/10696679.2020.1809461",
+    "scope": "일반 전략 연구: 튀르키예 중소 수출기업 346개 조사; 해당 기업의 성공을 직접 입증하지 않음"
+   },
+   "sourceLinks": [
+    {
+     "label": "제품 전시장(외부 플랫폼)",
+     "url": "https://dyhoist.bizdaara.com/"
+    },
+    {
+     "label": "기업 공식 홈페이지·제품",
+     "url": "https://www.dyhoist.kr/main/main.php"
+    },
+    {
+     "label": "코머신 기업 소개(외부 플랫폼)",
+     "url": "https://www.komachine.com/ko/companies/dong-yang-hoist/product-files"
+    }
+   ],
+   "reviewStatus": "이번 회차 공개 성과 원문 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 기업 공식 홈페이지 본문에서 전동 와이어 호이스트·윈치·기어드 모터와 인증서·카탈로그 메뉴 확인; KOTRA 사례 원문 재열람. 해외 고객 직접 발표 및 수출금액 미확인. / 2026-12-14: 공식 제품 홈페이지와 KOTRA 2025-02-12 원문 대조: 2024년 베트남 C사 2회 수출. 2025년 발표일을 성과일로 사용하지 않음. 해외 구매자 독립 원문·개별 이행/수금 및 미공개 정보는 별도 미확인. 연구 DOI는 출판사 메타데이터·초록에서 재대조(일반 전략 연구).",
+   "achievementDate": "2024년 (2회 수출, 정확한 일자 미공개)",
+   "achievementSort": "2024-12-31",
+   "selectionStatus": "verified",
+   "selectionReason": "공식 제품 홈페이지와 KOTRA 2025-02-12 원문 대조: 2024년 베트남 C사 2회 수출. 2025년 발표일을 성과일로 사용하지 않음.",
+   "steps": [
+    "베트남 경제사절단 참가로 바이어 6개사와 관계 구축",
+    "후속 소통과 지사화 지원으로 거래 추진"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "호이스트·크레인 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "베트남 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "베트남 공장 증설·물류설비·크레인 유통사 수요 조사",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "베트남 고객군별 우선순위와 가치 제안(ROI·규격·레퍼런스) 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "베트남 수요 기업의 구매·기술 담당 조직과 공식 접점 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "산업별 제안서·기술자료 초안, 단계별 파이프라인과 다음 행동 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출성장패키지 연계 가능성, 시장조사·전시·인증 비용 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "설비 안전·설치·보증·부품 공급과 계약조건 승인",
+    "실증 범위·보증 조건 승인",
+    "가격·납기·계약 협상"
+   ]
+  },
+  {
    "company": "웰마크",
    "industry": "소재·부품",
    "country": "베트남",
@@ -507,6 +1961,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인 / 2026-12-13: KITA 2017-01-04 공개 요약표에서 베트남 기후 맞춤형 인조피혁 수출 재확인. 기업 공식 홈페이지, 구체적 개발 단계·금액은 미확인. / 2026-12-13: 공식 기업소개 및 소재지 본문에서 PVC·PU 인조피혁, 청주 본사와 중국 공장 확인. 그룹의 50개국 이상 수출은 회사 자체 소개이며 베트남 개별 거래금액·법정 중소기업 확인서는 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "베트남의 고온다습한 기후를 시장 조건으로 파악",
     "현지 환경에 맞춘 맞춤형 인조피혁 개발",
@@ -611,6 +2067,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인 / 2026-12-13: KITA 2017-01-04 공개 요약표에서 일본 소주시장 틈새시장 진출 확인. 기업 공식 홈페이지·바이어·거래 규모는 미확인. / 2026-12-13: 2015-10-22 보도에서 민코리아를 경유해 일본 GENKY에 1.8L 한라산소주 7,600병 OEM 수출 확인. 4만5천병은 한라산소주의 해당 연도 일본 수출 전체량이며 민코리아 자체 매출 아님. 일본 구매자 직접 발표 및 민코리아 자체 사이트 미확인. / 2026-12-13: 기존 두 언론 링크를 직접 재확인하여 2015년 1월과 10월의 별도 선적 보도를 구분. 제조사 전체 연간 실적은 민코리아 실적으로 합산하지 않음. / 2026-12-14: 2014년 전시회 현장 기사에서 동일 기업명과 대표자 확인. 당시 화장품 사업 자료는 소주 수출 성과의 독립 증거가 아니며, 과거 도메인은 현재 본문 접근 실패로 활성 홈페이지로 등록하지 않음.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "일본 소주시장 틈새 개척(KITA 2017년 요약)",
     "2015년 1월 28일 한라산소주 OEM 7,600병 선적 보도",
@@ -716,6 +2174,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 근거 확인 / 2026-12-13: 기업 직영 쇼핑몰의 음성 주소·상호·복숭아 아이스티 확인; 대표 홈페이지 별도 접속 불가. KITA 게재 2026-06-09 연합뉴스(충북도 인용)에서 60만 달러 계약 확인, 실제 매출 미공개. / 2026-12-13: 충북도 글로벌 마케팅 시스템의 2026-06-11 재게시 자료에서 5월 26~30일 행사 및 기업별 계약액 재대조. 같은 충북도 발표 기반의 재게시로 독립 구매자 증빙이 아니며 실제 선적·매출·대금회수 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "충북도 공동관으로 2026 태국 국제식품박람회(5월 26~30일, 방콕) 참가",
     "도에서 공동 통역·행정 지원",
@@ -814,6 +2274,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인 / 2026-12-13: 공식 사이트의 법인·제품·해외영업 안내와 KITA 2017-01-04 요약의 B2B 사이트 활용 수출 비중 80% 확인; 금액·기간별 실적 별도 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "글로벌 B2B 사이트에 제품 등록",
     "해외 문의 응대·검증",
@@ -904,6 +2366,8 @@
     "scope": "일반 전략 연구(한국 수출기업 147개 설문; 현지화와 수출 성과의 관계). DBpia 학술 메타데이터·초록 확인, DOI 리디렉션 접근 실패. 개별 기업의 성과 증거 아님"
    },
    "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인 / 2026-12-13: KITA 2017-01-04 공개 요약표에서 왕홍 마케팅을 통한 중국 진출 확인. 제품별 매출 및 기업 공식 홈페이지 미확인. / 2026-12-13: KITA 2017-01-04 공개 요약표 재확인. 비앤에프인터내셔널 공식 연혁에 2006~2007년 동명 화장품사 공급계약이 있으나 동일 법인인지 입증되지 않아 보조 증빙으로 등록하지 않음. 자체 사이트와 수출액 미확인. / 2026-12-13: KITA 원문 요약표를 다시 열어 왕홍 마케팅과 중국 시장 진출만 확인. 기존 단계의 인지도 확보 및 실제 판매는 별도 증거가 없어 제거. 동명 기업 자료는 추가 증빙으로 등록하지 않음.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "중국 왕홍 마케팅 활용",
     "저비용 중국 시장 진출(한국무역협회 요약표 확인",
@@ -1005,6 +2469,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 근거 확인 / 2026-12-13: 기업 공식 연혁에 2012년 1천만불·2018년 2천만불 수출탑, 2009년 미국법인·2016년 중국법인 설립, 2014년 MAIN-BIZ 확인 기록. 2014년 확인은 현재 법정 규모의 증명이 아님. / 2026-12-13: KITA 보고서 게시일 2017-01-04 및 요약표의 40여국 진출 재확인. 보고서 전체 본문 및 국가별 매출 별도 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "제품 차별화 경쟁력 확보",
     "국가별 의료기기 인허가·유통망 구축",
@@ -1106,6 +2572,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 근거 확인 / 2026-12-13: 기업 공식 사이트와 KFISH 등록 정보의 상호·청주 주소 일치. KITA 게재 2026-06-09 기사에서 130만 달러 수출계약 및 별도 30만 달러 MOU 확인; 실현 매출 미확인. / 2026-12-13: 충북도 글로벌 마케팅 시스템의 2026-06-11 재게시 자료에서 5월 26~30일 행사 및 기업별 계약액 재대조. 같은 충북도 발표 기반의 재게시로 독립 구매자 증빙이 아니며 실제 선적·매출·대금회수 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "충북도 공동관으로 2026 태국 국제식품박람회(5월 26~30일, 방콕) 참가",
     "공동 통역·행정 지원",
@@ -1165,132 +2633,6 @@
    ],
    "decide": [
     "제품 시식·협상, 계약 이행 및 납품",
-    "참가 예산 승인",
-    "현장 가격·물량 결정, 계약 이행"
-   ]
-  },
-  {
-   "company": "아리너스",
-   "industry": "식품·농업",
-   "country": "태국",
-   "type": "전시회·상담회",
-   "product": "강황농축액·칼슘젤리",
-   "profile": "충북 제천 소재 건강식품 기업(강황농축액·칼슘젤리). 식약처 등록 자료에서 강황추출물 분말 스틱 및 경질캡슐 제조신고 확인.",
-   "goal": "건강기능 식품의 동남아 수출 판로 확보",
-   "process": "충북도 공동관으로 2026 태국 국제식품박람회(5월 26~30일, 방콕) 참가 → 공동 통역·행정 지원 → 현장 상담 → 계약 체결",
-   "fact": "수출계약 96만 달러(약 14.4억 원)(연합뉴스·KITA 게재).",
-   "website": "https://www.arihnus.com/",
-   "websiteStatus": "기업 인증 공개자료 재가공 정보 기재 후보; 본문 접속 실패",
-   "url": "https://www.kita.net/board/totalTradeNews/totalTradeNewsDetail.do?no=102160&siteId=1",
-   "date": "2026-06-09",
-   "agent": "수입사·전시회 조사, 제품별 상담 질문 초안",
-   "human": "식품 표시·허가 확인, 샘플 및 가격 협상",
-   "output": "수입사 후보와 상담 체크리스트",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "수출계약; 이행·매출 미확인",
-   "successFactors": "현지 전시회 상담과 공동 지원 활용(전략 해석)",
-   "research": {
-    "title": "Trade Shows and SME Internationalisation: Networking for Performance",
-    "authors": "Stephan Gerschewski, Natasha Evers, Anh Tuan Nguyen & Fabian Jintae Froese",
-    "year": 2020,
-    "url": "https://doi.org/10.1007/s11575-020-00421-y",
-    "scope": "일반 전략 연구(호주·뉴질랜드 중소기업 229개 설문; 전시회 네트워크와 운영 성과의 관계, 재무 성과 효과는 확인되지 않음). 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "식약처 제품 제조신고(2023-08-21)",
-     "url": "https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/searchHomeHFDetail.do?prdlstReportLedgNo=2023021000359217"
-    },
-    {
-     "label": "식약처 강황추출물 제품 제조신고(2023-04-21)",
-     "url": "https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/searchHomeHFDetail.do?prdlstReportLedgNo=2023021000170942"
-    },
-    {
-     "label": "식약처 건강기능식품 강해 등록(2021-05-26)",
-     "url": "https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/searchHomeHFDetail.do?prdlstReportLedgNo=2021021000222548"
-    },
-    {
-     "label": "식약처 강황추출물 분말 스틱 제조신고(2023-06-19)",
-     "url": "https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/searchHomeHFDetail.do?prdlstReportLedgNo=2023021000262186"
-    },
-    {
-     "label": "식약처 강황추출물 경질캡슐 제조신고(2023-06-20)",
-     "url": "https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/searchHomeHFDetail.do?prdlstReportLedgNo=2023021000263350"
-    },
-    {
-     "label": "기업 인증 공개자료 재가공(홈페이지 후보 확인용)",
-     "url": "https://open.114.ai.kr/company/07ab7a7f5de6c2044762"
-    },
-    {
-     "label": "충북 글로벌 마케팅 시스템(2026-06-11, 한국무역신문 재게시; 동일 발표 교차 확인)",
-     "url": "https://cbgms.chungbuk.go.kr/info/biznewsView.jsp?seqno=NjQyNDc%3D"
-    },
-    {
-     "label": "제천단양상공회의소 회원사 동정(2026-06-12, 충청일보 재게시)",
-     "url": "https://jdcci.korcham.net/front/board/boardContentsView.do?boardId=51429&contId=129295&menuId=10149"
-    }
-   ],
-   "reviewStatus": "이번 회차 공개 근거 확인 / 2026-12-13: 식약처 식품안전나라 2023-08-21 등록 강황 젤리 제조업체명 확인. 태국 수출계약의 실제 선적 및 자체 홈페이지는 별도 미확인. / 2026-12-13: 식약처 등록 자료에서 강황추출물 제조업체명·등록일 확인. 수출 거래 증빙은 아님. / 2026-12-13: 식약처 등록 제품 강해(2021-05-26, 액상)에서 제조업소명 주식회사 아리너스 확인. 기존 강황추출물·젤리 등록과 함께 제조역량을 보강하는 자료이며 태국 계약 품목과 동일 제품인지 및 실제 납품은 미확인. / 2026-12-13: 식약처 등록 2건에서 강황추출물 분말 스틱·경질캡슐 제조업체명 확인. 인증 공개자료 재가공 기업정보에서 arihnus.com 주소 후보를 찾았으나 www 및 비-www 본문 접근 실패. 제조 신고는 태국 수출계약의 실제 납품 증거가 아님. / 2026-12-13: 충북도 글로벌 마케팅 시스템의 2026-06-11 재게시 자료에서 5월 26~30일 행사 및 기업별 계약액 재대조. 제천단양상공회의소 2026-06-12 회원사 동정 추가 확인. 같은 충북도 발표 기반의 재게시로 독립 구매자 증빙이 아니며 실제 선적·매출·대금회수 미확인.",
-   "steps": [
-    "충북도 공동관으로 2026 태국 국제식품박람회(5월 26~30일, 방콕) 참가",
-    "공동 통역·행정 지원",
-    "현장 상담",
-    "계약 체결"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "강황농축액·칼슘젤리 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "태국 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "수입사·전시회 조사, 제품별 상담 질문 초안",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "태국 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "식품 표시·허가 확인, 샘플 및 가격 협상",
     "참가 예산 승인",
     "현장 가격·물량 결정, 계약 이행"
    ]
@@ -1386,6 +2728,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인 / 2026-12-13: KITA 2017-01-04 공개 요약과 경기도 일자리재단 기업 연혁 재확인: 2020년 1천만불 수출탑(포상 기준, 특정 시장 매출 아님). NeoCon 공식 참가사 소개에서 도메인 확인; 대표 사이트 본문 접속 실패. / 2026-12-13: KS G 4215 사무용 의자 인증 유효 상태 확인. 국내 인증은 수출 이행 증거가 아니며 공식 기업 사이트 대체 주소도 접속 실패. / 2026-12-13: 경기동부상공회의소 회원 소개에서 사무용·회의용 의자와 의자부품, 남양주 소재 확인. 기업 식별 보조자료이며 수출 실적 증거는 아님. 공식 도메인 및 기관 기재 대체 도메인 접근 실패. / 2026-12-13: NeoCon 공식 참가사 소개에서 기업 자체 제공 설명상 55개국 이상에 의자·부품 공급 확인(개별 국가·금액 미공개). 병무청 2026-06-23 자료에서 남양주 주소 및 대체 도메인 확인. 자체 홈페이지 본문 확인으로 승격하지 않음. / 2026-12-13: KITA 기업 제공 영문 소개에서 인체공학 의자·부품, OEM 디자인 대응 확인. 기업 프로필별 창업·법인 설립연도 차이가 있어 확정하지 않음. 자체 도메인 본문 없음; 전시회 소개는 구매자 독립 증빙이 아님. / 2026-12-13: 중진공 플랫폼의 법인 프로필과 SOUL 의자 제품 사양 확인. 설립연도 2001년 표기는 다른 기업 소개의 1994·1997년과 불일치하므로 확정하지 않음. 자체 도메인과 과거 주소 본문 미확인. / 2026-12-13: 경기동부상공회의소 회원 소개 및 KS 인증 주소 일치 재확인. 기관별 설립 기준 차이와 최초 수출 과정 미공개를 명확히 표시; 내수 정체 인식 등 확인되지 않은 실제 단계 서술 삭제. dawonchair.com 본문 미확인. / 2026-12-13: KITA 상세 소개에서 UAE·미국 시장 및 www.dawonchair.co.kr 주소 확인; 대체 사이트 본문은 접근 실패. NeoCon 공급국 수는 기업 제공 정보, 최초 수출국·시점·매출은 미확인. / 2026-12-13: K-NEISS의 KOTRA 연계 상세 사례 본문(2019-02-22, 기업 작성) 및 고용노동부 보도자료 직접 열람. 간접→직접 수출과 동유럽 거래·납품 구체화; KOTRA 원 발간물 링크는 접근 실패. 최초 해외 수출국·금액, 구매자 자체 발표·회계 매출·대금회수 및 자체 사이트 본문 미확인. / 2026-12-14: KITA 기업 상세 페이지에서 100만 달러 이상 수출 정부 포상 배지와 PRO MAX 제품 확인. 배지에는 포상연도 및 세부 실적 미표기이며 2020년 수출탑 또는 동유럽 거래액과 별도 합산하지 않음. 중진공 PRO MAX 제품 페이지에 한국 원산지 및 PM 100M 모델 표시. 자체 도메인 재접속 실패. / 2026-12-14: ORGATEC 2026 주최측 공식 명단에서 기업명·국가·부스 확인. 개별 참가사 페이지와 자체 도메인 본문 접근 실패. 등재는 계약·납품 증빙이 아님. / 2026-12-14: KFFIC 안내서 PDF 6쪽 이미지 직접 확인. 미국 상담회 참가사 등재 및 과거 도메인 확인; 실제 상담·계약·미국 수출액 미확인. 현재·과거 자체 도메인 본문 접근 실패.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "의자 부품 국내 납품 및 딜러 간접수출",
     "2012년 직접 수출 본격 추진, 해외사업부 신설 및 품질·R&D 강화",
@@ -1479,6 +2823,8 @@
     "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
    },
    "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인 / 2026-12-13: KITA 2017-01-04 공개 요약표에서 당시 종업원 11명과 의료용 밴드 제조·수출 성공 확인. 정확한 법인·현재 규모·거래국·자체 홈페이지 미확인. / 2026-12-13: KITA 2017-01-04 공개 요약표 재확인. 2010-04-29 한라일보의 제주 동명 패치 제조사 기사를 찾았으나 KITA 사례와 동일 법인인지 확인 불가하여 성과나 사이트를 합치지 않음. 자체 사이트·목표국·실현 금액 미확인. / 2026-12-13: KITA 원문 요약표에서 11명과 제조·수출 성공을 다시 확인. 기존 해외 바이어 확보 과정은 원문 요약에서 확인되지 않아 제거. 동명 기업 자료는 추가 증빙으로 등록하지 않음.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "종업원 11명 규모로 의료용 밴드 제조",
     "수출 성공(한국무역협회 요약표 확인",
@@ -1576,6 +2922,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 원문 재확인; 구매자 독립 증빙 및 법정 기업 규모 별도 미확인 / 2026-12-13: 공식몰의 기업명·대표·청주 소재지와 KITA 2025-07-22 대표 인터뷰를 대조. 2019년 큐텐·쇼피 입점과 싱가포르달러 결제 지원은 인터뷰 근거; 판매 순위 및 개별 수출매출 독립 자료 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2019년 해외 온라인몰 입점",
     "광고와 상품 관리",
@@ -1685,6 +3033,8 @@
     }
    ],
    "reviewStatus": "이번 회차 KITA 보도자료 원문 재확인; 공식 사이트 현재 접속 미확인 / 2026-12-13: 연합뉴스의 KITA 사례집 인용에서 8월 100대 초도 출고, 9월부터 월 300대 주문, 연말 30만 달러 예상 확인. 예상액 및 3년 약정은 실현 매출 아님. 공식 사이트 재접속 실패. / 2026-12-13: KITA 보도자료 게시일 확인(사례집은 2020-12-07 발간). 초도 100대 출고 및 3년 약정·예상 수출액을 구분. / 2026-12-13: 경기도 일자리 플랫폼 기업소개에서 ALLDA-1000 제품과 기업 인증 소개 확인. 제품 증빙이며 말레이시아 계약 이행 증빙은 아님. 자체 홈페이지 접근 실패. / 2026-12-13: www 없는 공식 도메인 본문 및 회사소개서 페이지 이미지에서 설립일·주소·제품·2017년 올다 중국 수출 개시를 확인. 중국 수출 연혁은 말레이시아 2020년 약정 이행과 별개. 말레이시아 구매자 독립 발표와 실현 매출 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "2020년 5월 브랜드K 화상상담에서 4개국 바이어 상담",
     "7월 6일 말레이시아 업체와 총판 계약",
@@ -1748,207 +3098,6 @@
    ]
   },
   {
-   "company": "보성특산교역",
-   "industry": "식품·농업",
-   "country": "우크라이나",
-   "type": "전시회·상담회",
-   "product": "혼적 식품 수출",
-   "profile": "서울 송파구 소재 식품 콘솔 수출 전문기업. KITA 2021-01-18 취재에 하남·광주 물류거점, 냉동·냉장·포장 설비와 국내 식품사 조달망 소개. 2026/27 전문무역상사 안내서 65쪽에서 동일 대표자·소재지와 스낵·장류·라면, 주요 시장 태국·말레이시아·멕시코 확인. 1984년 창업과 안내서의 1991년 설립 표기는 구분.",
-   "goal": "소량 다품목 주문을 해외 판로로 연결",
-   "process": "국가·바이어 사전 조사 → 2020년 신북방 화상상담회 참가 및 루마니아·우크라이나 바이어 각각 2회 상담 → 우크라이나 바이어의 다품목 소량 수출 주문을 혼적 방식으로 구성",
-   "fact": "우크라이나 바이어와 소량 다품목 혼적 수출 주문 2건(1000만원·2000만원, 약 2만7000달러). KITA 2021-01-18 개별 사례는 이를 수출 성사로 보고했으나 실제 선적서류·회계 매출은 미확인. 별도로 2017년 전체 수출 2500만 달러 달성 보도.",
-   "website": "http://www.bosungfc.co.kr/",
-   "websiteStatus": "기관 자료에 기재; 현재 접속 재확인 필요",
-   "url": "https://www.kita.net/board/pressData/pressDataDetail.do?no=9593",
-   "date": "2020-12-09",
-   "agent": "수입사·품목별 수요 조사, 혼적 제안 초안",
-   "human": "식품 통관·유통기한·운임·대금조건 검토",
-   "output": "바이어별 혼적 견적 체크리스트",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "수출 주문·기관 보고 수출 성사(선적·회계 매출 별도 미확인)",
-   "successFactors": "여러 식품의 혼적 공급과 화상 상담을 통한 소량 주문 대응; KITA 개별 취재에서 기존 국내 조달망, 혼적과 냉장·냉동 물류 기반, 사전 국가·바이어 조사 확인.",
-   "research": {
-    "title": "Trade Shows and SME Internationalisation: Networking for Performance",
-    "authors": "Stephan Gerschewski, Natasha Evers, Anh Tuan Nguyen & Fabian Jintae Froese",
-    "year": 2020,
-    "url": "https://doi.org/10.1007/s11575-020-00421-y",
-    "scope": "일반 전략 연구(호주·뉴질랜드 중소기업 229개 설문; 전시회 네트워크와 운영 성과의 관계, 재무 성과 효과는 확인되지 않음). 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "KITA 개별 성공사례(2021-01-18)",
-     "url": "https://www.kita.net/board/exportSuccess/exportSuccessDetail.do?ContentsID=KI_cmmrcCase_01_1806200&postIndex=1806200&query=%ED%95%B4%EC%99%B8+%EC%B0%A8"
-    },
-    {
-     "label": "기업등록정보(보조, 법정 확인서 아님)",
-     "url": "https://bizno.net/article/2158121436"
-    },
-    {
-     "label": "KITA 2026/27 전문무역상사 지정기업 안내서 65쪽(기업 프로필·주요 시장)",
-     "url": "https://fliphtml5.com/phwzi/lzsi/"
-    }
-   ],
-   "reviewStatus": "이번 회차 KITA 보도자료 원문 재확인; 선적 미확인으로 성과 분류 수정 / 2026-12-13: KITA 개별 취재 원문은 우크라이나 1·2차 주문 합계 3000만원을 수출 성사로 표현하고, 2017년 전체 수출 2500만 달러도 별도 기재. 주문과 수출 성사 표현을 함께 보존하되 선적서류·회계 매출은 미확인. / 2026-12-13: 기존 KITA 보도자료의 게시일 2020-12-09 확인. 사례집 발간일 및 개별 취재일과 구분. / 2026-12-13: KITA 2020-12-09 보도자료 및 2021-01-18 개별 사례 재확인. 기업등록정보 서비스의 업종·주소·사이트 기재를 추가 대조했으나 공식 홈페이지 직접 접속 실패. 별도 법정 규모 확인서 미확인. / 2026-12-13: KITA 2021-01-18 사례 원문 및 2026/27 안내서 65쪽의 동일 대표자·소재지 대조. 1984년 창업과 1991년 설립 표기는 구분, 새 주요 시장 표기는 2020년 우크라이나 개별 계약과 별개. 자체 홈페이지 본문 확인 없음.",
-   "steps": [
-    "국가·바이어 사전 조사",
-    "2020년 신북방 화상상담회 참가 및 루마니아·우크라이나 바이어 각각 2회 상담",
-    "우크라이나 바이어의 다품목 소량 수출 주문을 혼적 방식으로 구성"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "혼적 식품 수출 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "우크라이나 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "수입사·품목별 수요 조사, 혼적 제안 초안",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "우크라이나 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "식품 통관·유통기한·운임·대금조건 검토",
-    "참가 예산 승인",
-    "현장 가격·물량 결정, 계약 이행"
-   ]
-  },
-  {
-   "company": "에이치티테크",
-   "industry": "소재·부품",
-   "country": "베트남",
-   "type": "글로벌 B2B 영업",
-   "product": "건설중장비 유압부품",
-   "profile": "건설중장비 유압부품 분야 기업",
-   "goal": "단절된 기존 거래관계 복원",
-   "process": "2023년 경제사절단으로 바이어와 재연결, 2025년 APEC 행사와 국내 공장 방문으로 품질 신뢰를 확보",
-   "fact": "20만 달러 수출계약 체결; 이행 매출 미확인",
-   "website": "https://www.httechbest.co.kr/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=391",
-   "date": "2026-01-20",
-   "agent": "부품 구매기업 조사, 기존 고객 재접촉 계획",
-   "human": "생산공정 공개 범위와 품질보증·납품조건 승인",
-   "output": "휴면 고객 재활성화 계획",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "수출계약(이행 매출 미확인)",
-   "successFactors": "KOTRA 사례 및 기업 인터뷰에서 기존 베트남 바이어 관계 복원, 국제행사 참여를 통한 신뢰 확보, 현지 무역관 후속 소통을 주요 요인으로 설명. 개별 요인의 정량 효과는 미확인.",
-   "research": {
-    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
-    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
-    "year": 2022,
-    "url": "https://doi.org/10.1080/10696679.2020.1809461",
-    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "기업 공식 제품 목록(유압펌프·모터 등; 게시일 미표기)",
-     "url": "https://www.httechbest.co.kr/"
-    }
-   ],
-   "reviewStatus": "2026-12-12 KOTRA 2026-01-20 원문 재확인: 2025년 베트남 바이어와 20만 달러 계약, 매출 미확인. 기존 기업 홈페이지 확인 상태는 이번 회차 재검증하지 않음. / 2026-12-13: 기존 사례 원문을 재열람해 성공 요인 필드 보강; 개별 거래 인과관계는 별도 미확인. / 2026-12-13: 공식 사이트에서 양산 소재 기업 및 유압펌프·모터·부품 제품군 재확인. 베트남 계약 이행 증빙은 별도 미확인.",
-   "steps": [
-    "2023년 경제사절단으로 바이어와 재연결",
-    "2025년 APEC 행사와 국내 공장 방문으로 품질 신뢰를 확보"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "건설중장비 유압부품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "베트남 소재·부품 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "부품 구매기업 조사, 기존 고객 재접촉 계획",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "베트남 고객군별 우선순위와 가치 제안(ROI·규격·레퍼런스) 정리",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "베트남 수요 기업의 구매·기술 담당 조직과 공식 접점 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "산업별 제안서·기술자료 초안, 단계별 파이프라인과 다음 행동 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "수출성장패키지 연계 가능성, 시장조사·전시·인증 비용 증빙 관리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "생산공정 공개 범위와 품질보증·납품조건 승인",
-    "실증 범위·보증 조건 승인",
-    "가격·납기·계약 협상"
-   ]
-  },
-  {
    "company": "엔티에스인터내셔날",
    "industry": "식품·농업",
    "country": "폴란드",
@@ -1999,6 +3148,8 @@
     }
    ],
    "reviewStatus": "이번 회차 KOTRA 원문 재확인; 폴란드 실제 출항 확인 필요 / 2026-12-13: tradeKorea NTS INTL 기업 페이지에서 냉동·냉장·상온 식품 수출 및 제품 목록 확인. KITA 성공스토리 목록 2025-08-11에도 동일 기업 등재 확인(개별 상세 본문 미확인). 자체 도메인 ntsintl.kr 본문 접근 실패. 폴란드 선적 및 계약 실현 매출 미확인. / 2026-12-13: KOTRA 2025-01-08 발간 목록의 기업명 및 사례 분류를 개별 사례와 대조. 목록은 별도의 구매자 발표 또는 계약 이행 증빙이 아니며 전체 첨부 PDF는 이번 회차 미검토. / 2026-12-13: KITA 기업 제공 상세 프로필에서 2018년 설립, 식품 무역업, 호주·베트남 주요 시장 및 별도 Wix 주소 확인. 해당 주소 직접 접속 실패. 주요 시장은 UAE·폴란드 계약의 실제 이행 증거가 아님. / 2026-12-14: KOTRA 2025-01-09 상세 본문에서 기존 동남아 거래, OEM 맞춤화, 샘플·설비 최적화, 유럽 규정 및 통관서류 지원 확인. 삼각김밥용 김 관련 바이어와 M사가 동일한지는 미확인. UAE 계약액과 15차 발주 완료는 회계 매출과 구분. KITA 안내서 57쪽의 전문무역상사 등재 및 품목·시장 확인; 폴란드 선적·대금회수와 자체 사이트는 여전히 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "생활용품 수입·유통 경험에서 K-Food 수출로 확대",
     "기존 동남아 파트너망을 바탕으로 유럽 진출 모색, 이메일 협의 한계로 경제사절단 대면 상담",
@@ -2102,6 +3253,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 원문 재확인; 구매자 독립 증빙 및 법정 기업 규모 별도 미확인 / 2026-12-13: 기업 소개에서 2011년 설립·영상개선기 확인. KOTRA 원문에서 2천 달러 샘플 계약, 6만 달러 실증 수출, 행사 후 전체 약 10만 달러 수출을 별도 확인(합산 금지).",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "UAE 상담과 베트남 파트너십 박람회를 통해 현지 업체와 연결"
    ],
@@ -2197,6 +3350,8 @@
     }
    ],
    "reviewStatus": "이번 회차 2025-04-22 기업 공식 뉴스 원문 재확인; 국가별 수출액·인증 역할 미공개 / 2026-12-13: 기업 연혁에 2019년 1천만불·2023년 2천만불 수출탑 및 2010년 CE·ISO 13485·FDA 인증 기록 확인. 수출탑은 포상 기준이며 인증의 계약별 인과관계와 현재 유효 여부 미확인. / 2026-12-13: 기존 사례 원문을 재열람해 성공 요인 필드 보강; 개별 거래 인과관계는 별도 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "1997년 설립 이후 장기간 해외시장 개척",
     "구체적 국가별 계약 과정은 해당 발표에서 미공개"
@@ -2293,6 +3448,8 @@
     }
    ],
    "reviewStatus": "이번 회차 KOTRA 원문과 회사 공식 사이트 재확인; 해외 고객 직접 확인 미실시 / 2026-12-13: 2026-03-18 제출 2025 사업보고서상 중소기업·벤처기업 해당. 2000년 설립, 교육 콘텐츠·출판업 및 중국·캄보디아·폴란드·튀르키예·태국 계약 연혁 확인. 해당 공시는 베트남 계약액·매출의 독립 증빙은 아님.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "경제사절단 참가 후 현지 도서 유통사와 MOU 체결",
     "후속 거래 진행"
@@ -2417,6 +3574,8 @@
     }
    ],
    "reviewStatus": "이번 회차 KOTRA 원문 재확인; 자체 홈페이지와 구매자 독립 검증 미실시 / 2026-12-13: 경기도 일자리재단에 공식 도메인 기재; 직접 접근 실패. 국가 제품안전정보센터의 ENC-50T 국내 인증과 KOTRA의 2024-10-30 베트남 충전소 개소·시범운영 확인; MOU·파일럿이며 실현 수출매출 미확인. / 2026-12-13: KOTRA 2025-01-08 발간 목록의 기업명 및 사례 분류를 개별 사례와 대조. 목록은 별도의 구매자 발표 또는 계약 이행 증빙이 아니며 전체 첨부 PDF는 이번 회차 미검토. / 2026-12-13: 해외 거래 상대방 PV Power의 MOU·개소 공식 발표 직접 확인. 개소 당시 11월 1일 상업운전 개시를 발표했으며 이후 실제 운영 실적 및 한국 기업의 매출·대금 회수는 미확인. 자체 홈페이지 본문 미확인. / 2026-12-13: 경기도 일자리재단 공개 기업 소개에서 중소기업 분류 및 2025년 12월 직원 41명 표기를 확인. 자체 홈페이지 및 법정 확인서·거래 매출은 여전히 미확인. / 2026-12-13: 영국 반도체 장비 유통사 Megatech 자체 사이트에서 EN Technologies 플라즈마 공정 전원장치 및 한국·일본·대만·중국·유럽 영업망 소개, 공식 도메인 연결 확인. 베트남 충전기 계약이나 매출 증빙이 아닌 별도 제품군의 해외 채널 자료이며 국내 공식 홈페이지 본문은 여전히 미확인. / 2026-12-14: PV Power의 2024-08-09 투자 계획 원문 및 2026년 주총 자료 PDF 8쪽 원본 이미지 확인. 2024-10-31 가동 기록과 11월 1일 상업운전 예정일을 구분. V-Green 30대 협상 및 전체 투자비는 한국 공급사 수주·수출액이 아님. 자체 홈페이지 확인 상태 유지.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "2023년 6월 20일 PV Power와 ESS 시장 연구·실증 MOU 체결",
     "베트남 ESS 시장 초기 단계에 맞춰 EV 충전기로 협력 방향 전환",
@@ -2517,6 +3676,8 @@
     }
    ],
    "reviewStatus": "이번 회차 KOTRA 원문 재확인: 실제 계약 3건, 수금 미공개; 공식 홈페이지 재확인 필요 / 2026-12-13: 기업 공식 사이트와 KOTRA 원문의 음성 소재지·화장품 제조 일치. KOTRA 원문 신규 수출계약 3건과 기존 우즈베키스탄 거래 확대 확인; 실현 매출 금액 미공개. / 2026-12-13: 기존 사례 원문을 재열람해 성공 요인 필드 보강; 개별 거래 인과관계는 별도 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "KOTRA 사절단과 APEC 비즈니스 행사 참여",
     "사전 바이어 정보와 공장 방문으로 신뢰 형성"
@@ -2617,6 +3778,8 @@
     }
    ],
    "reviewStatus": "이번 회차 KOTRA 원문 재확인; 공식 홈페이지 별도 미확인 / 2026-12-13: 공식 사이트의 INFINITAE 방염 작업복·제품군과 KOTRA 원문 기업 및 품목 일치; 안전보호구협회 회원 명부로 도메인 교차확인. 계약 이행 매출은 별도 미확인. / 2026-12-13: 기존 사례 원문을 재열람해 성공 요인 필드 보강; 개별 거래 인과관계는 별도 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "UL·CE 인증을 갖춘 제품으로 경제사절단과 APEC 비즈니스 행사 활용"
    ],
@@ -2740,6 +3903,8 @@
     }
    ],
    "reviewStatus": "이번 회차 회사 연혁 재검토; 국가별 매출과 40여개국 수치 미확인 / 2026-12-13: 공식 회사소개 본문 재열람에서 해외 40개국 사업 전개 문구 확인. 공식 파트너 네트워크와 지역 영업·솔루션 통합·기술 제휴 지원 방식 확인; 기업 자체 발표이며 개별 해외 고객 거래와 매출은 미확인. / 2026-12-13: 해외 기술 파트너 공식 발표와 국내 공급사 발표를 교차 대조. 공동 기술 솔루션 및 전시 확인; 최종 구매자·계약액·매출 미확인. 기존 전체 사업 전개 수치와 합산하지 않음. / 2026-12-13: 국문 공식 발표 및 대만 Portwell 공식 페이지 재대조; Neuro-T·Neuro-R과 엣지 하드웨어 협력 내용 확인. 기존 회사소개 게시일 및 유상 공급액은 미공개 유지. / 2026-12-14: 일본 전시 주최측 본문과 공식 세일즈 파트너 절차를 확인. 기술 검토·샘플 시험·라이선스 조건·현지 파트너 연계는 자체 공개 운영 모델이며 개별 고객의 실제 도입이나 매출 증명 아님. 주 원문 발행일은 미공개 유지.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "2020년 아시아 7개국",
     "2022년 유럽 7개국 진출",
@@ -2850,6 +4015,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공식 일본 제품 페이지 및 구루메대학병원 표기 재확인; 인증서 원본 및 계약 금액 미확인 / 2026-12-13: 공급사 보도자료에서 2025년 9월 말 구루메대학병원 MRI 3대 임상운용 개시 확인. 병원 자체 공지·계약금액은 미확인. / 2026-12-13: 발행일이 있는 공급사 보도자료를 대표 사례 원문으로 지정하고 기존 제품 페이지는 보조 링크 유지. 공급사 공식 병원 의료진 인터뷰 사례에서 3대 적용 및 특정 검사 촬영시간 단축 확인. 병원 독립 발행 공지 및 계약·매출은 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2021년 미국 FDA 허가",
     "2023년 일본 의료기기 인증 취득 및 전시회 참여",
@@ -2947,6 +4114,8 @@
     }
    ],
    "reviewStatus": "이번 회차 기업 공식 뉴스 재확인; 파트너 직접 검증 및 수출액 확인 미실시 / 2026-12-13: 2026-03-19 제출 2025 사업보고서상 중소기업·벤처기업 해당. 별도 기준 2025년 직접수출 매출 1,739백만원, 간접수출 4백만원(전체 시장); 2024년 직접수출 1,316백만원. 베트남 30개 대리점 행사 성과나 신규 계약 매출로 귀속 불가.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "현지 Pet Prince와 협력하고 2026년 1월 현지 대리점 관계자 대상 생산·품질관리 설명"
    ],
@@ -3042,6 +4211,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 원문 재확인; 구매자 독립 증빙 및 법정 기업 규모 별도 미확인 / 2026-12-13: 공식몰에서 식물성 직화 갈비살·제육 제품 및 제조·OEM/ODM 메뉴 확인. 미국 거래별 매출·수출탑 독립 증빙은 별도 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "해외 브랜드와 유통사 PB 제품을 활용해 국내 생산 간편식을 미국·유럽에 공급"
    ],
@@ -3149,6 +4320,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 KOTRA 2025-01-31 원문 재확인: 베트남 실제 수출 성과, 금액 및 자체 홈페이지 미확인; 폴란드 성과 별도 미확인. / 2026-12-13: KOTRA 2025-01-31 원문과 동일 영문 법인명·대구 침산로67길 12 주소를 Panjiva 공급사 공개 프로필에서 교차 확인. 상세 통관 기록은 열람하지 못했으며 거래·금액의 독립 증거로 사용하지 않음. / 2026-12-13: KOTRA 2025-01-08 발간 목록의 기업명 및 사례 분류를 개별 사례와 대조. 목록은 별도의 구매자 발표 또는 계약 이행 증빙이 아니며 전체 첨부 PDF는 이번 회차 미검토. / 2026-12-13: 기존 사례 원문을 재열람해 성공 요인 필드 보강; 개별 거래 인과관계는 별도 미확인. / 2026-12-13: KOTRA 개별 사례 본문에서 블라인드 원단, 상담 시간 부족에 대한 영상 미팅 지원, 샘플 발송, 반복 방문과 베트남 수출 확인. 폴란드 네트워크 구축은 수출 실적과 분리. 공식 자체 홈페이지 및 구매자 독립 증빙 미확인. / 2026-12-13: 공장등록 데이터 재가공 페이지의 대구 침산로67길 12 소재 블라인드·시트지 생산 및 폴리에스텔 원자재 표기를 KOTRA의 기업 주소·제품군과 대조. 자체 홈페이지, 공장 현재 가동 및 법정 기업 규모는 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "기존 베트남 거래 기반에서 시장 다변화 모색",
     "KOTRA 지사화 사업·해외 전시회 및 경제사절단 활용",
@@ -3269,6 +4442,8 @@
     }
    ],
    "reviewStatus": "이번 회차 넥스트라운드 기업 소개의 일본 수출 및 공식 뉴스 재검토; 금액 미공개 / 2026-12-13: 넥스트라운드의 www 주소 검색 본문과 기업 공식 소개를 대조. 원 주소 직접 접근은 서비스 점검 페이지로 전환; 일본 수출 금액 미확인. / 2026-12-13: 환경부의 2024-09-25 우수환경산업체 선정 발표로 기업 기술·사업 역량 확인. 2024-11-26 보도에서 일본 실증 장비 통관 및 7% 이상 효율 개선 확인(언론 보도). 원래 NextRound 소개 게시일은 미공개로 유지. / 2026-12-13: 공식 홈페이지의 날짜가 있는 일본 영업 활동 2건 추가 확인. 기존 NextRound 원문 게시일은 미공개 유지; 미팅 성과를 수출 계약으로 계산하지 않음.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "한국·일본 실증으로 패널 청소에 따른 발전 성능 개선을 확인한 뒤 일본에 제품 공급"
    ],
@@ -3377,6 +4552,8 @@
     "sales": "SKU별 채널 수익성 및 시장 테스트 표 초안",
     "voucher": "현행 온라인수출 지원 및 증빙 검토"
    },
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "2021년 아마존 판매를 시작한 뒤 해외 마케팅 전담조직을 만들고 현지 시장과 소비자 수요를 분석했다."
    ],
@@ -3485,6 +4662,8 @@
     "sales": "미국·일본 채널 및 제품 요구사항 표 초안",
     "voucher": "현행 온라인수출 지원 및 증빙 검토"
    },
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "가정용 스윙센서와 앱을 개발하고 아마존·라쿠텐 등으로 판매했다. 미국 TV 프로그램 소개 이력은 중기부 자료에 명시."
    ],
@@ -3593,6 +4772,8 @@
     "sales": "시장별 자사몰 운영 및 현지화 계획 초안",
     "voucher": "현행 온라인수출 지원 및 증빙 검토"
    },
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "자사 온라인몰을 여러 국가에서 운영하고 2022년 브랜드K 인증을 획득했다. 2023년 온라인수출 지원 프로그램 선정."
    ],
@@ -3697,6 +4878,8 @@
     "sales": "일본 유통사 후보와 첫 상담 체크리스트 초안",
     "voucher": "현재 적용 가능한 지원사업 및 증빙 검토"
    },
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "중진공 온라인 수출 플랫폼 고비즈코리아의 거래알선으로 일본 유통업체와 연결되었다. 상세 협상 및 납품 일정은 미공개."
    ],
@@ -3801,6 +4984,8 @@
     "sales": "구매사별 사양 대응 및 지원사업 계획 초안",
     "voucher": "현재 적용 가능한 지원사업 및 증빙 검토"
    },
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "중기부는 첫 수출 후 수출액이 빠르게 증가한 기업으로 소개하고 2022년 수출바우처 참여기업으로 선정했다. 첫 수출 구체 과정과 이전 바우처 활용 내역은 미공개."
    ],
@@ -3917,6 +5102,8 @@
     "sales": "수출 원가 및 물류 지원사업 비교표 초안",
     "voucher": "현재 적용 가능한 지원사업 및 증빙 검토"
    },
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "경기도 해외유통망 진출 지원사업에서 항공 물류비 지원을 받아 원가 부담을 완화하고 기존 수준의 바이어 가격을 유지했다."
    ],
@@ -4012,6 +5199,8 @@
     }
    ],
    "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "2019년 KOTRA 신규 수출기업화 사업으로 아제르바이잔·튀르키예 바이어 연결",
     "2020년 유럽 CE 및 2021년 미국·사우디 인허가를 회사 연혁에 기록"
@@ -4112,6 +5301,8 @@
     }
    ],
    "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "상하이 GBC의 현지 법인 설립 자문·시장조사·고객 네트워크 지원",
     "2023년 상하이 대표처 설치 및 중국 신규 반도체 FAB 프로젝트 참여"
@@ -4224,6 +5415,8 @@
     }
    ],
    "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시 / 2026-12-13: 강원 수출기업서포트 검색 색인 본문에서 게시일·전체 수출액 재확인(직접 열기 실패); 관련성이 낮은 유니락 링크 제거. 일본 법인 및 거래 상대방 자체 발표, 일본 SI 공식 제품 소개로 계약과 서비스 제공 확인. 별도 법인 매출·최종 구매자 계약액 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2021년 일본 법인 설립",
     "수출바우처 활용으로 국내외 특허 및 일본어·영어 홍보물 제작(2024년 보도)",
@@ -4331,6 +5524,8 @@
     }
    ],
    "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시 / 2026-12-13: 대표 홈페이지 본문 및 일본 법인 Ever Japan의 SystemEver 제품 안내 확인; 일본 법인 자체 사이트는 고객 독립 증빙이 아니며 개별 계약금액 확인 범위 아님. / 2026-12-13: 중진공 사례집 47~48쪽 이미지 직접 대조: 2022년 5월 도쿄 GBC 입주, 일본 파트너 25개 및 고객 10개사 계약 수치 확인. 계약액·실현 매출 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "도쿄 GBC 활용",
     "현지 컨설팅사와 ERP 현지화 및 파트너 계약",
@@ -4452,6 +5647,8 @@
     }
    ],
    "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시 / 2026-12-13: 중진공 사례집 49~50쪽 이미지와 고용24·중진공 채용자료의 상호·업종을 대조하여 윈텍오토메이션으로 정정. 중진공 사례의 미쓰비시 외 2개 기업과 9대 수출계약은 납품 완료와 구별. 탕가로이 외 3개 기업은 견적 의뢰 단계. 고객 독립 자료와 일본 매출 미확인. wta.kr HTTPS 403. / 2026-12-13: 일본 공작기계 전시회 주최측 공식 명단에서 Wintech Automation Co., Ltd W3051 확인. 회사 자체 영상 채널에서 공구 생산 자동화·검사 제품군 및 wta.kr 링크 확인. 전시회 참가 등록은 일본 구매자의 9대 납품 증거가 아니며 홈페이지 HTTPS는 403 유지. / 2026-12-14: K-Work 본문에서 중소기업 표시·73명·수출탑 기업 자체 소개 확인, 경기도 기업 소개 검색 색인에서 초기 수출탑·전시회 이력 확보(직접 페이지 접근 실패). 2026 제대군인 박람회 본문에는 중국 거주 가능 기술영업과 일본 현지 셋업·유지보수 담당 모집 확인; 채용은 실제 고용·계약 납품 증거가 아님. wta.kr HTTPS 403 재확인. 구매자 자체 발표·일본 개별 매출·납품 이행 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "경기도 일자리재단 기업 연혁 검색 색인 기준 2017년 100만불 수출탑 및 베이징 CIMT 참가",
     "2018년 도쿄 JIMTOF 참가",
@@ -4551,6 +5748,8 @@
     }
    ],
    "reviewStatus": "이번 회차 원문 및 기업 사이트 상태 확인; 고객사 직접 확인 미실시 / 2026-12-13: 공식 대표 인사말에서 1979년 창립, 아날로그·디지털 계측기와 시험장비, KS·CE·JIS·ABS·ISO 인증 보유 확인(기업 자체 설명). 베트남 거래별 인증·구매자 증빙은 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "호치민 GBC의 시장·법률·회계 자문으로 2019년 3월 현지 법인 설립",
     "잠재 바이어 상담과 대리점망 구축"
@@ -4613,106 +5812,6 @@
    ]
   },
   {
-   "company": "윤커뮤니케이션즈",
-   "industry": "IT·AI",
-   "country": "일본",
-   "type": "디지털·서비스 수출",
-   "product": "통합 DX 플랫폼(CMS·LMS 등)",
-   "profile": "서울 소재 기업용 콘텐츠·교육·업무 소프트웨어 개발사. 중소기업 분류는 공개 조달 정보 기준.",
-   "goal": "일본 공공·민간 시장에 자체 플랫폼 공급",
-   "process": "2025년 10월 13일 도쿄에서 WBJ소프트와 계약; 플랫폼 7종을 공급하고 일본 파트너가 영업·유통·유지보수·기술지원을 맡는 구조",
-   "fact": "회사 발표 기준 약 20억원(145만 달러) 수출계약; 납품·수금 실적은 미공개",
-   "website": "https://www.yooncoms.com/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.yooncoms.com/notice/view?nttNo=291",
-   "date": "2025-10-31",
-   "agent": "일본 CMS/LMS 조달 수요와 SI·리셀러 후보 비교, 라이선스·지원 역할 제안",
-   "human": "일본어 UI·SLA·보안·수익배분·유지보수 책임과 계약조건 승인",
-   "output": "일본 리셀러 평가표 및 라이선스 계약 체크리스트",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
-   "outcomeKind": "수출계약",
-   "successFactors": "제품군과 현지 영업·지원 역량의 결합",
-   "research": {
-    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
-    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
-    "year": 2022,
-    "url": "https://doi.org/10.1080/10696679.2020.1809461",
-    "scope": "일반 전략 연구: 튀르키예 중소 수출기업 346개 조사; 해당 기업의 성공을 직접 입증하지 않음"
-   },
-   "sourceLinks": [
-    {
-     "label": "전자신문 보도",
-     "url": "https://www.etnews.com/20251103000049"
-    },
-    {
-     "label": "중소기업 분류 참고",
-     "url": "https://boim.io/vendors/c/b6a03e91c2/"
-    }
-   ],
-   "reviewStatus": "이번 회차 공개 성과 원문 및 기업 정보 검토; 해외 고객 직접 확인 미실시",
-   "steps": [
-    "2025년 10월 13일 도쿄에서 WBJ소프트와 계약",
-    "플랫폼 7종을 공급하고 일본 파트너가 영업·유통·유지보수·기술지원을 맡는 구조"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "통합 DX 플랫폼(CMS·LMS 등) 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "일본 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "일본 CMS/LMS 조달 수요와 SI·리셀러 후보 비교, 라이선스·지원 역할 제안",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "일본 산업별 도입 수요·규제·경쟁 솔루션 비교와 PoC 대상 선정",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "일본 도입 후보 기관·기업의 IT·현업 담당 조직 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "PoC 제안서·사례 자료·데모 시나리오 초안, 단계별 파이프라인 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "SW·서비스 수출 지원사업과 바우처 활용 가능성 확인",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "일본어 UI·SLA·보안·수익배분·유지보수 책임과 계약조건 승인",
-    "PoC 범위·비용 승인",
-    "현지 파트너 계약 결정"
-   ]
-  },
-  {
    "company": "인터랙트",
    "industry": "IT·AI",
    "country": "베트남",
@@ -4747,6 +5846,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 성과 원문 및 기업 정보 검토; 해외 고객 직접 확인 미실시",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2023년 하노이 한-베트남 상담회에서 DU Capital과 One Space Education에 각 100만 달러 MOU",
     "베트남 바이어 소개로 후속 거래 연결"
@@ -4855,6 +5956,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 성과 원문 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 경제외교활용포털 원문에서 오만 상대방 및 라이선스 계약 유형 확인. 별도 2026년 Splashtop 전략적 제휴는 양사 공식 발표로 교차 확인; 한국 고객 대상 솔루션 결합을 포함하는 별도 협력이며 2023년 오만 계약 이행이나 수출매출 증거가 아님. / 2026-12-13: 과기정통부 영문 공식 발표 계약표에서 오만 Technical Lines Investment 100만 달러 사용자 라이선스 계약 재확인. 첨부파일명과 KDI 정책자료의 원 보도자료 발행일은 2023-10-17, 계약 행사는 10-16. KOTRA 재게시일 및 계약 이행·실현 매출은 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "2023년 두바이 GITEX 연계 민관 수출개척단에서 오만 Technical Lines Investment와 이메일 보안 솔루션 라이선스 계약"
    ],
@@ -4958,6 +6061,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 성과 원문 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 경제외교활용포털 2023-10-15~17 행사 원문에서 Retailo 공급계약 금액 재확인. 2024-05-14 협회 회원사 소식에서 사우디 Retailo와 후속 전략적 제휴 발표 확인(기업 발표 인용); 별도 파트너 자체 발표 및 계약 이행·매출 미확인. / 2026-12-13: 과기정통부 영문 공식 발표 계약표에서 사우디 Retailo 30만 달러 공급계약 재확인. 첨부파일명과 KDI 정책자료의 원 보도자료 발행일은 2023-10-17, 계약 행사는 10-16. KOTRA 재게시일 및 계약 이행·실현 매출은 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "2023년 GITEX 연계 수출개척단에서 사우디 Retailo와 유통지원 소프트웨어 인프라 공급계약 체결",
     "이전 협상 및 실제 구축 일정은 미공개"
@@ -5020,103 +6125,6 @@
    ]
   },
   {
-   "company": "지수씨",
-   "industry": "뷰티·소비재",
-   "country": "베트남",
-   "type": "현지 파트너 발굴",
-   "product": "엑소좀·펩타이드 스킨케어",
-   "profile": "인천 소재 스킨케어 제조·판매사; 공식 브랜드 사이트에서 제품군 확인. 법정 규모 미확인.",
-   "goal": "유럽과 동남아에서 현지 유통 파트너 확보",
-   "process": "해외 전시회에서 제품 홍보; 2025년 폴란드·체코 사절단 참여로 폴란드 첫 수출 계약; 9월 베트남 경제협력 사절단에서 유통사와 상담",
-   "fact": "KOTRA 사례의 지수씨 본문 기준 베트남 대형 유통사 독점계약 및 수출 성공; 금액 미공개. 폴란드 계약은 별도 성과",
-   "website": "https://www.zisuc.com/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=398",
-   "date": "2026-01-21",
-   "agent": "베트남 화장품 유통사·제품 등록 요건·가격대·판매채널 비교",
-   "human": "독점 범위·최소발주·화장품 규정·공급가격 및 현지 마케팅 승인",
-   "output": "유통사 실사와 독점 계약 검토표",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
-   "outcomeKind": "계약 및 수출",
-   "successFactors": "제품 차별화와 현지 독점 유통망의 결합",
-   "research": {
-    "title": "The Uppsala internationalization process model revisited: From liability of foreignness to liability of outsidership",
-    "authors": "Jan Johanson & Jan-Erik Vahlne",
-    "year": 2009,
-    "url": "https://doi.org/10.1057/jibs.2009.24",
-    "scope": "일반 국제화 이론 연구(네트워크 참여, 신뢰 형성 및 지식 축적); 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "지수씨 공식 제품 소개",
-     "url": "https://www.zisuc.com/"
-    }
-   ],
-   "reviewStatus": "이번 회차 공개 성과 원문 및 기업 정보 검토; 해외 고객 직접 확인 미실시; 기관 페이지 상단에 타사 문구 혼입, 지수씨 기업 개요·본문만 사용 / 2026-12-13: 공식 홈페이지에서 엑소좀·펩타이드 제품군 확인. KOTRA 2026-01-21 지수씨 본문에 베트남 독점계약 후 1차 수출 명시. 해당 원문 상단에는 다른 기업 사례 문구도 섞여 있어 지수씨 본문만 근거로 채택. 거래금액·구매자 자체 발표 미확인.",
-   "steps": [
-    "해외 전시회에서 제품 홍보",
-    "2025년 폴란드·체코 사절단 참여로 폴란드 첫 수출 계약",
-    "9월 베트남 경제협력 사절단에서 유통사와 상담"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "엑소좀·펩타이드 스킨케어 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "베트남 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "베트남 화장품 유통사·제품 등록 요건·가격대·판매채널 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "베트남 유통 채널 구조와 마진 구조 분석, 채널별 진입 전략",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "베트남 수입·유통·대리점 후보의 취급 품목·거래처·신용 정보 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "파트너 제안서·조건표 초안, 협상 질문 목록과 후속 일정 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "현지 파트너 발굴·신용조사·번역 비용의 바우처 활용 가능성 확인",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "독점 범위·최소발주·화장품 규정·공급가격 및 현지 마케팅 승인",
-    "파트너 선정·독점 범위 결정",
-    "가격·마진·목표 물량 협상"
-   ]
-  },
-  {
    "company": "대모엔지니어링",
    "industry": "기계·장비",
    "country": "사우디아라비아",
@@ -5151,6 +6159,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 성과 원문 및 기업 정보 검토; 해외 고객 직접 확인 미실시",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "폴란드 및 중동 경제사절단에서 신제품을 소개",
     "기존 카타르 바이어 추가 주문과 신제품 시험 MOU",
@@ -5214,110 +6224,6 @@
    ]
   },
   {
-   "company": "동양호이스트크레인",
-   "industry": "기계·장비",
-   "country": "베트남",
-   "type": "글로벌 B2B 영업",
-   "product": "호이스트·크레인",
-   "profile": "김포 소재 물품 취급장비 제조사. 법정 규모 확인서 미확인.",
-   "goal": "낮은 국내 브랜드 인지도를 극복하고 해외 수출국 다변화",
-   "process": "베트남 경제사절단 참가로 바이어 6개사와 관계 구축; 후속 소통과 지사화 지원으로 거래 추진",
-   "fact": "KOTRA 사례 기준 2024년 베트남 C사에 2회 수출, 수출국 3→7개국. 2020~21년 총매출 약 31억원에서 2022~23년 43억원으로 증가(수출액 아님)",
-   "website": "https://www.dyhoist.kr/main/main.php",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=375",
-   "date": "2025-02-12",
-   "agent": "베트남 공장 증설·물류설비·크레인 유통사 수요 조사",
-   "human": "설비 안전·설치·보증·부품 공급과 계약조건 승인",
-   "output": "공장별 장비 수요 및 설치·서비스 계획",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "실현 수출 및 시장 확대",
-   "successFactors": "가격만이 아닌 품질 차별화와 지속적인 바이어 소통",
-   "research": {
-    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
-    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
-    "year": 2022,
-    "url": "https://doi.org/10.1080/10696679.2020.1809461",
-    "scope": "일반 전략 연구: 튀르키예 중소 수출기업 346개 조사; 해당 기업의 성공을 직접 입증하지 않음"
-   },
-   "sourceLinks": [
-    {
-     "label": "제품 전시장(외부 플랫폼)",
-     "url": "https://dyhoist.bizdaara.com/"
-    },
-    {
-     "label": "기업 공식 홈페이지·제품",
-     "url": "https://www.dyhoist.kr/main/main.php"
-    },
-    {
-     "label": "코머신 기업 소개(외부 플랫폼)",
-     "url": "https://www.komachine.com/ko/companies/dong-yang-hoist/product-files"
-    }
-   ],
-   "reviewStatus": "이번 회차 공개 성과 원문 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 기업 공식 홈페이지 본문에서 전동 와이어 호이스트·윈치·기어드 모터와 인증서·카탈로그 메뉴 확인; KOTRA 사례 원문 재열람. 해외 고객 직접 발표 및 수출금액 미확인.",
-   "steps": [
-    "베트남 경제사절단 참가로 바이어 6개사와 관계 구축",
-    "후속 소통과 지사화 지원으로 거래 추진"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "호이스트·크레인 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "베트남 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "베트남 공장 증설·물류설비·크레인 유통사 수요 조사",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "베트남 고객군별 우선순위와 가치 제안(ROI·규격·레퍼런스) 정리",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "베트남 수요 기업의 구매·기술 담당 조직과 공식 접점 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "산업별 제안서·기술자료 초안, 단계별 파이프라인과 다음 행동 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "수출성장패키지 연계 가능성, 시장조사·전시·인증 비용 증빙 관리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "설비 안전·설치·보증·부품 공급과 계약조건 승인",
-    "실증 범위·보증 조건 승인",
-    "가격·납기·계약 협상"
-   ]
-  },
-  {
    "company": "그린웨일글로벌",
    "industry": "소재·부품",
    "country": "베트남",
@@ -5352,6 +6258,8 @@
     }
    ],
    "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 잡코리아 기업 등록 연혁에서 2024년 8월 해외 바이어 2개사와 380만 달러 공급계약 기재 확인. 기업 제공 정보로 독립 거래 검증은 아니며 실제 이행 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2023년 포스코인터내셔널 상생협력기금으로 생산설비 확충",
     "2024년 해외 바이어 B2B 미팅 26회 및 업무협약 4건",
@@ -5457,6 +6365,8 @@
     }
    ],
    "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 2026-03-18 제출 2025 사업보고서에서 중견기업 해당 및 연마지석 생산·판매 확인; 홈페이지는 본문 확인 불가. KOTRA 사례 원문 재열람. 국내 KS 인증은 해당 해외 공급계약 이행 증빙이 아님. / 2026-12-13: www 없는 공식 홈페이지 본문에서 기업명·포항 주소·철강/조선/자동차 등 제품 적용 분야 확인. 대표 사이트 접근 문제 해결; 이집트·네덜란드 개별 계약 이행은 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "해외 전시회에서 고객 요구와 샘플 테스트 대응",
     "KOTRA 지원으로 EN12413 품질인증 요건 파악·취득",
@@ -5554,6 +6464,8 @@
     }
    ],
    "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "충남경제진흥원 국제특송 지원 신청",
     "여러 해외 구매사에 소량 샘플 반복 발송",
@@ -5617,108 +6529,6 @@
    ]
   },
   {
-   "company": "우리엘소프트",
-   "industry": "IT·AI",
-   "country": "부룬디",
-   "type": "디지털·서비스 수출",
-   "product": "공용여객처리시스템",
-   "profile": "공항·항공 운영 솔루션 전문 중소기업",
-   "goal": "국산 공항 시스템의 아프리카 시장 진입",
-   "process": "2010년부터 인천국제공항공사와 공용여객처리시스템 공동 개발; 해외 판로 협력체계 구축; 2023년 KOTRA 무역관 지원으로 부룬디 민간항공청 접촉(언론 보도); 2025년 4월 계약",
-   "fact": "부줌부라 국제공항 시스템 약 7억원 수출계약; 실제 납품·대금 회수는 해당 발표 미공개",
-   "website": "https://www.urielsoft.co.kr/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1062076&cbIdx=86",
-   "date": "2025-09-25",
-   "agent": "공항 현대화·여객처리시스템 조달 신호와 시스템 통합사 조사",
-   "human": "공항 요구사양·보안·현지 설치·유지보수·계약 승인",
-   "output": "공항별 조달 및 기술제안 체크리스트",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
-   "outcomeKind": "수출계약",
-   "successFactors": "국내 공항 레퍼런스와 공기업·KOTRA 협력(분석)",
-   "research": {
-    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
-    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
-    "year": 2022,
-    "url": "https://doi.org/10.1080/10696679.2020.1809461",
-    "scope": "일반 전략 연구: 튀르키예 중소 수출기업 346개 조사; 해당 기업 성과의 직접 근거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "2025년 4월 계약 보도",
-     "url": "https://m.news.nate.com/view/20250430n10722"
-    },
-    {
-     "label": "기업 공동개발 뉴스",
-     "url": "https://www.urielsoft.co.kr/board/news/view?boIdx=404"
-    }
-   ],
-   "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시",
-   "steps": [
-    "2010년부터 인천국제공항공사와 공용여객처리시스템 공동 개발",
-    "해외 판로 협력체계 구축",
-    "2023년 KOTRA 무역관 지원으로 부룬디 민간항공청 접촉(언론 보도)",
-    "2025년 4월 계약"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "공용여객처리시스템 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "부룬디 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "공항 현대화·여객처리시스템 조달 신호와 시스템 통합사 조사",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "부룬디 산업별 도입 수요·규제·경쟁 솔루션 비교와 PoC 대상 선정",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "부룬디 도입 후보 기관·기업의 IT·현업 담당 조직 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "PoC 제안서·사례 자료·데모 시나리오 초안, 단계별 파이프라인 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "SW·서비스 수출 지원사업과 바우처 활용 가능성 확인",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "공항 요구사양·보안·현지 설치·유지보수·계약 승인",
-    "PoC 범위·비용 승인",
-    "현지 파트너 계약 결정"
-   ]
-  },
-  {
    "company": "이앤켐솔루션",
    "industry": "소재·부품",
    "country": "베트남",
@@ -5753,6 +6563,8 @@
     }
    ],
    "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "한국광해광업공단과 광산 수질정화 슬러지 활용 공동 연구개발",
     "특허·노하우 및 개발비 지원",
@@ -5854,6 +6666,8 @@
     }
    ],
    "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 중기부 원문과 연합뉴스 보도에서 2024년 약 3.8만 달러, 2026년 약 27만 달러 수출 및 장관상 재확인. 집계기간·국가·해외 구매자·감사 재무자료 미확인. 언론은 정부 발표 인용으로 독립 수출실적 검증이 아님.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "연어 유래 원료 화장품 개발",
     "2026년 글로벌 소상공인 육성사업 참여",
@@ -5972,6 +6786,8 @@
     }
    ],
    "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 기업 소개 플랫폼 및 2026-11-02 미국 전시회 참가 보도에서 홍삼 부산물 원료·제품 확인. 미국 전시회 참가 사실은 첫 수출 대상국의 증거가 아님. 기업 홈페이지 재접속 실패. / 2026-12-13: www.reinsam.com 공식 홈페이지 및 브랜드·제품 상세 본문 확인. Korea Expo LA 주최측 브랜드 소개 및 tradeKorea 제품 페이지에서 회사와 제품 교차 확인. 미국은 제품 페이지의 주요 수출시장 표기이며 중기부가 발표한 첫 수출의 목적국 또는 고객별 매출을 입증하지 않음.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "홍삼 제조 부산물을 활용한 간식 개발",
     "2026년 글로벌 소상공인 육성사업 참여",
@@ -6070,6 +6886,8 @@
     }
    ],
    "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "전북도·재외동포청 사전 매칭 지원",
     "2024년 10월 제22차 세계한인비즈니스대회에서 TAEYANG DE MEXICO와 계약"
@@ -6218,6 +7036,8 @@
     }
    ],
    "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 남원 소재 교통안전시설물 업체의 주소·제품 및 대체 홈페이지 ksikorea.com을 기업정보에서 확인했으나 본문 접속 실패. 법정 중소기업 확인서와 300만 달러 계약 이행은 미확인. / 2026-12-13: 전북도 계약 발표와 2024-10-22 영문 보도의 남아공 LIB Africa 300만 달러 계약 일치 확인. 보도는 행사 발표 기반으로 독립 구매자 증빙이 아니며 직접 납품·대금 회수 미확인. 자체 도메인 두 곳 본문 재접속 실패. / 2026-12-13: 미국 Gregory Industries의 자체 발표에서 한국 KSI 제조 제품 및 북미 독점 유통계약 확인. 호주 KSI Global Australia 자체 소개에서 한국 KSI와 전략적 제휴 및 공식 도메인 확인. FHWA B-252는 호주 법인 명의의 MASH TL4 시험 조건부 연방지원금 적격성 결정이며 일반 제품 인증·승인 또는 남아공 수출 이행 증빙이 아님. KITA 기업 제공 프로필에 도로안전제품과 기존 도메인 기재; 국내 법인 자체 홈페이지 두 주소 접근 실패. 설립연도는 자료별 사업 개시·법인 설립 기준 차이 가능성으로 확정하지 않음. / 2026-12-13: ksikorea.com 검색 색인에서 케이에스아이 명의 공고 및 도로안전시설 관련 페이지를 확인했으나 실제 페이지와 대표 홈페이지 직접 열람 실패. KITA 기업 제공 프로필과 대체 도메인 후보를 교차 확인하되 공식 사이트 확인으로 승격하지 않음. / 2026-12-14: KITA 별도 상세 프로필에서 정부 수출 포상 배지와 Safety Roller Cushion 등 제품 확인. 포상연도 미표기; 남아공 공급계약의 이행·대금 회수와 별개. / 2026-12-14: 협동조합 공식 조합원 명단 본문에서 법인명·남원 주소 교차 확인. 제목 기준 시점과 페이지 표시 게시일이 다름을 명시. 대체 공식 도메인은 검색 색인만 확인, 직접 접근 실패; 남아공 납품 실적 근거 아님. / 2026-12-14: SATAS 공식 PDF 파싱 본문에서 인증번호 327과 281 구분 확인(페이지 이미지 조회 실패). 현지 iTraffic 공식 제품 페이지와 대조했으나 2024년 LIB Africa와 동일 거래인지, 현재 인증 상태·수출매출은 미확인. 국내 자체 도메인 접근 실패 상태 유지.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "전북도·재외동포청 사전 바이어 매칭",
     "2024년 10월 세계한인비즈니스대회에서 LIB Africa와 공급계약"
@@ -6330,6 +7150,8 @@
     }
    ],
    "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 고용24 2026-12-10 채용공고에서 회사명·김제 소재 냉동만두 생산 확인; 기업 홈페이지 HTTP/HTTPS 모두 접근 403. 네덜란드 계약 이행·법정 기업 규모는 미확인. / 2026-12-13: 전북 일자리센터 2026년 12월 채용정보에서 김제 냉동만두 제조 및 근로자 461명 표기 확인. 법정 중소·중견기업 확인서 또는 네덜란드 계약 이행 근거는 아님. / 2026-12-13: 헤이밀 공식몰 회사소개 본문 및 하단 운영 법인·주소를 대조해 푸드웨어 자체 운영 사이트로 확인. 2014~2021년 식약처 신고 기준 연평균 생산 25,000톤은 생산량이며 수출량 아님. 회사가 중견기업이라고 소개하나 법정 확인서 및 네덜란드 계약 이행은 미확인. 기존 본사 도메인은 직접 접근 실패.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "품질관리·생산시설 투자 및 2014년 일본 수출용 열처리 시설 지정",
     "2024년 세계한인비즈니스대회 사전 매칭으로 KAICO B.V.와 계약"
@@ -6462,6 +7284,8 @@
     }
    ],
    "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 호주 계약 상대방 KS Global Trading의 공식 홈페이지에서 한국 식품 도매·호주 유통 활동 확인. 해당 계약의 직접 발표 및 실제 납품은 미확인; 디자인농부 자체 사이트 재접속 실패. / 2026-12-13: 농식품부 2018년 발표에서 지역 농가 협력·소포장 제품 개발·중국 등 5개국 수출 이력 확인. 약 10억원은 국내외 전체 연매출로 2024년 호주 공급계약의 실현 매출이 아님. 우체국 판매자 페이지는 자체 홈페이지가 아님. / 2026-12-13: 고용24 2026-12-08 공고에서 전주시 소재 곡물 혼합분말 제조업, 근로자 15명, 기업규모 중소기업 표기 확인(별도 법정 확인서 미확인). 자체 홈페이지 본문 접속 실패; 호주 계약 이행 여부 미확인. / 2026-12-13: 우체국쇼핑의 법인명·사업자정보 및 미숫가루 제품 확인. 자체 도메인은 본문 접근 실패, 호주 거래 이행은 별도 미확인. / 2026-12-13: 2026년 메가쇼 주최측 소개에서 곡물 가공·소포장, 10~29명 규모 구간(기업 제공), 홈페이지 주소 확인. 공식 도메인은 www 없는 주소 및 HTTP도 본문 접근 실패. 호주 계약 이행과 법정 규모 확인서는 별도 미확인. / 2026-12-13: 정부 정책브리핑 대표 인터뷰에서 지역 농가 조달·소포장 제품의 차별화 확인. 2018년 당시 내용이며 2024년 호주 계약 납품 증거가 아님. 자체 도메인은 본문 확인 실패. / 2026-12-13: 중진공 제공 고용24 공고 본문에서 국내산 곡물 기반 선식·차류 생산 및 가공 업무 확인. 제조 역량의 보조자료로 호주 계약 이행 근거는 아님. 자체 사이트 본문 접근 재실패. / 2026-12-13: 전주시 공식 소식지 2022년 1월호 원문에서 2017년 홍콩 수출 및 2021-12-23 미국 수출 이력, 연구기관 협력과 디자인 차별화 확인. 호주 계약 이행 및 미국 매출은 미확인. 소식지 기재 스마트스토어와 자체 홈페이지 본문 접근 실패. / 2026-12-14: 우체국쇼핑 판매자 본문을 다시 열어 법인명·사업자 정보·주소 및 곡물 단백질 쉐이크·선식 판매를 확인. 기존 링크 재검증이며 자체 홈페이지 확인 또는 호주 공급계약 이행을 의미하지 않음. / 2026-12-14: 정부 정책브리핑 2018-01-25 인터뷰의 기존 링크 본문에서 베트남 20만 달러 계약과 2016년부터 5개국 수출을 추가 확인. 2017년 홍콩 첫 수출이라는 후속 전주시 기록과 충돌하므로 최초연도 미확인 처리. 전북생물산업진흥원 2019-06-28 소식지 PDF 파싱 본문에서 보육 이력 확인(페이지 이미지 접근 실패). 계약 이행과 자체 홈페이지는 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "국산 쌀·잡곡 소포장과 디자인 차별화, 온라인 판매 개척",
     "2014년 10월 바이오플렉스 창업보육센터 입주(2019년 기관 소식지)",
@@ -6563,6 +7387,8 @@
     }
    ],
    "reviewStatus": "이번 회차 기업 공식 사이트 및 성과 원문 검토; 해외 구매자 독립 확인 미실시",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "브랜드K 선정 이후 해외 바이어 상담 및 미국 온라인 판촉에 공동상표 사용",
     "2021년 아마존으로 미국·독일·일본·영국·캐나다 등 8개국 수출 확대"
@@ -6659,6 +7485,8 @@
     }
    ],
    "reviewStatus": "이번 회차 기업 공식 사이트 및 성과 원문 검토; 해외 구매자 독립 확인 미실시",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "브랜드K 2기 선정",
     "해외 소비자 홍보를 강화하고 미국 코스트코 직접 납품",
@@ -6756,6 +7584,8 @@
     }
    ],
    "reviewStatus": "이번 회차 기업 공식 사이트 및 성과 원문 검토; 해외 구매자 독립 확인 미실시 / 2026-12-13: 2026-03-16 제출 2025 사업보고서상 중소기업·벤처기업 해당 및 2015년 설립, 자율주행 로봇청소기 제조·판매 확인. 2020년 미국·태국 시장별 성과는 기존 중기부 자료 기준이며 공시 시점과 구분.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "바퀴 없는 회전형 로봇청소기 개발",
     "브랜드K 지원",
@@ -6861,6 +7691,8 @@
     }
    ],
    "reviewStatus": "이번 회차 기업 공식 사이트 및 성과 원문 검토; 해외 구매자 독립 확인 미실시 / 2026-12-13: 공식 연혁에 2020년 싱가포르 Guardian 및 홍콩 Mannings 입점 기재. 2026-12-13 두 현지 유통사의 공식 상품 페이지에서 쿤달 샴푸 판매 확인. 현재 유통 채널의 독립 증거이며 2020년 715만 달러 수출액이나 과거 매장 수의 독립 증거는 아님.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "저자극 샴푸 등 헤어 제품 공급",
     "Dairy Farm과 여러 국가 동시 출시 협약",
@@ -6962,6 +7794,8 @@
     }
    ],
    "reviewStatus": "기업·산업부·현지 파트너 발표 대조; 공급계약 이행 미확인",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2025년 숍인숍 진출",
     "KOTRA 지원과 현지 파트너 협력으로 2026년 6월 알마티 단독 매장 개설",
@@ -7063,6 +7897,8 @@
     }
    ],
    "reviewStatus": "이번 회차 기업 공식 사이트 및 성과 원문 검토; 해외 구매자 독립 확인 미실시",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2025년 10월 충칭 특판전에서 테스트 수출",
     "12월 중국 총판매 협력 계약",
@@ -7161,6 +7997,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인. / 2026-12-13: KOTRA 2023년 사례집 본문에서 2022년 UAE 지사화 지원과 2023년 1월 경제사절단 참가 및 당시 해외 8개국 진출 확인. PDF 화면 재확인 시도는 접근 실패. 2024년 계약 이행·현지 인증 번호와 구매자 공식 자료는 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2022년 KOTRA UAE 지사화 지원",
     "2023년 1월 한-UAE 경제사절단 참가",
@@ -7267,6 +8105,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "태국 번호판 인식 기술 개발",
     "방콕 GBC 현지 사무소 운영",
@@ -7408,6 +8248,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인. / 2026-12-13: 2019-11-27 공시에서 당시 중소기업 해당 및 터보블로워·터보압축기 제조 판매 확인. 2023년 사례 시점과 현재 법정 규모는 별도 미확인; 대표 홈페이지 재접속 실패. / 2026-12-13: 인도 합작법인 공식 연혁과 네팔 유통 파트너 소개에서 한국 기술·인도 생산 및 서비스 결합 확인. Xylem 등 고객 증언은 공급자 홈페이지 게시물로 구매자 자체 공시 아님. 한국 본사 홈페이지 재접속 실패; 중진공 PDF 이미지 접근 실패로 기존 원문 수치 유지. / 2026-12-14: 기존 뉴로스와 앤에스의 상호 변경 연혁, 설립연도와 터보기기 일치 확인. ENVEX 참가사 소개의 2024년 기준 전 세계 8,000대 이상 공급은 기업 제공 누적 수치로 한국 직접수출·인도 매출과 구분. 새 홈페이지 HTTP/HTTPS 접속 시 읽을 수 있는 본문이 없어 공식 사이트 확인으로 승격하지 않음. / 2026-12-14: KONETIC 공식 게시물에서 앤에스 제품 및 신규 홈페이지 주소 확인(ENVEX 기반 재게시 자료로 독립 거래 증빙 아님). 인도 합작 상대 Usha Compressors 자체 제품 페이지에서 뉴로스 기술 적용 확인; 합작법인은 제조시설 1만㎡, 연 600대 생산능력을 자체 소개(게시일 미표기). 생산능력은 실제 생산량·한국 본사 수출 실적이 아니며 한국 본사 홈페이지는 본문 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "2017년 인도 Usha와 제조 계약(합작법인 연혁)",
     "2018년 인도 합작법인 설립",
@@ -7507,6 +8349,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2019년 플랫폼 시작",
     "앱·직구 채널 확장",
@@ -7604,6 +8448,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2023년 경제사절단 참가 및 현지 병원 MOU",
     "하노이·호치민 병원 시범 설치",
@@ -7717,6 +8563,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인. / 2026-12-13: KOTRA 2025-02-12 자료상 대구 소재 안경테 제조·수출 기업과 NICE 기업정보의 대표·업종 일치; NICE 분류상 중소기업(법정 확인서 아님). 계약 35만 달러의 실제 이행 및 고객 독립 발표 미확인. / 2026-12-13: KOTRA 2025-01-08 발간 목록의 기업명 및 사례 분류를 개별 사례와 대조. 목록은 별도의 구매자 발표 또는 계약 이행 증빙이 아니며 전체 첨부 PDF는 이번 회차 미검토. / 2026-12-13: NICE 제공 기업정보에서 대구 소재 안경테 제조업 및 중소기업 분류 확인. 민간 사업자 조회에 휴업 표시가 있으나 공적 최신 상태 및 계약 이행을 확인하지 못해 현재 영업상태는 미확인으로 유지. / 2026-12-13: KOTRA 사례 원문과 참가기업 직접 후기에서 호치민 바이어 첫 주문, 상담회 5개사 중 4개사 거래 성사 확인. 참가기업 후기는 고객 독립 증빙 아님. 대구국제안경전 주최측 명단의 영문명 KWANG WON OPTICAL CO. 및 제품군 확인; 현재 법적 영업 상태·홈페이지·계약 이행은 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "미국 결제조건·시장 변화에 대응해 아시아 다변화 추진",
     "친환경 플라스틱 소재 안경테 개발",
@@ -7781,167 +8629,6 @@
    ]
   },
   {
-   "company": "라라스테이션",
-   "industry": "IT·AI",
-   "country": "태국",
-   "type": "디지털·서비스 수출",
-   "product": "AI 라이브커머스 SaaS",
-   "profile": "라이브 콘텐츠 제작·송출 기술 스타트업; 중진공 지원 사례 2020년 8월 설립, 2023년 12월 방콕 GBC 입주(중진공 사례집 91~92쪽).",
-   "goal": "태국 유통그룹 플랫폼 공급",
-   "process": "2023년 방콕 GBC 입주; 사하그룹 연결; 2024년 4월 프로그램 공급계약; 6월 공동 사업 협약 및 플랫폼 베타 공개; 2024년 12월 문체부·관광공사 방콕 관광기업지원센터 입주기업 목록에 포함(중진공 GBC와 별도); 2025년 7월 DHL 공식 발표에 사하그룹과 BigXShow 플랫폼 개발 및 국제배송 지원 확인; 2025년 7월 14일 사하그룹 계열 SPI 공식 발표에서 플랫폼 출시와 DHL 협업 확인",
-   "fact": "중진공 2024-10-31 공개데이터상 4월 공급계약 및 6월 공동 투자 협약. 실제 매출과 투자 집행은 미확인. 별도 2026년 X THE LEAGUE 시즌1은 9개국 40명 셀러의 총거래액(GMV) 약 770억원으로 제작사 발표를 인용한 보도에서 확인. 태국 계약 매출이나 라라스테이션 자체 수출매출과 구분. 중진공 사례집의 기업 전체 수출액은 2023년 6.9만 달러, 2024년 60만 달러(잠정); 2024년 전체 매출액 70억원(잠정)은 수출액과 구분. 태국 개별 계약의 이행 및 최종 확정 수출액은 미확인. 2025-07-02 DHL 공식 발표는 한국 라라스테이션과 사하그룹의 BigXShow 개발, 5개국 인플루언서 연결 및 DHL Express의 주문관리·국제배송 역할을 명시. 2025-07-14 SPI 공식 발표는 BigXShow 출시를 확인. 플랫폼 웹사이트에서 실제 상품 표시 확인; 계약별 공급대금·투자 집행·수출 매출은 여전히 미확인.",
-   "website": "https://lalastations.com/",
-   "websiteStatus": "협회 기재 공식 주소; 본문 접속 실패",
-   "url": "https://www.data.go.kr/data/15139238/fileData.do",
-   "date": "2024-11-11",
-   "agent": "태국 유통그룹·커머스 플랫폼 기술 환경·현지 언어 요구 조사",
-   "human": "데이터 이전·라이선스·투자·서비스 운영 계약 승인",
-   "output": "태국 SaaS 공급 및 실증 계획",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-14",
-   "outcomeKind": "공급계약·공동투자 협약 및 해외 플랫폼 출시 교차 확인; 기업 전체 수출액(2024년 잠정)",
-   "successFactors": "현지 대형 유통망과 기술 플랫폼의 결합(분석) 태국 유통망·한국 콘텐츠 기술·국제 물류 결합(해외 파트너 발표로 확인; 매출 인과관계 미확인).",
-   "research": {
-    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
-    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
-    "year": 2022,
-    "url": "https://doi.org/10.1080/10696679.2020.1809461",
-    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업 성과의 직접 증거가 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "기업명을 확인한 2024-07-09 보도",
-     "url": "https://www.ajunews.com/view/20240709133513714"
-    },
-    {
-     "label": "국내 제휴사 제품 소개",
-     "url": "https://www.godo.co.kr/echost/power/add/livecommerce/lalastation-intro.gd?bn=add-new2"
-    },
-    {
-     "label": "하이서울기업협회 회원 소개",
-     "url": "https://www.hiseoulbiz.org/34/?bmode=view&idx=157353874"
-    },
-    {
-     "label": "태국 보도자료 배포 매체(2024년 6월 행사 협업)",
-     "url": "https://www.thaipr.net/en/business_en/3488460"
-    },
-    {
-     "label": "서울신문(기업 발표 인용, 2025-02-10)",
-     "url": "https://member.seoul.co.kr/news/life/2025/02/10/20250210500188"
-    },
-    {
-     "label": "KDB NextRound 기업 소개",
-     "url": "https://www.nextround.kr/startup/detail/3061"
-    },
-    {
-     "label": "라라스테이션 자체 영상 채널(홈페이지 본문 아님)",
-     "url": "https://www.youtube.com/@lalastation"
-    },
-    {
-     "label": "전자신문(2026-11-23, 제작사 발표 인용 GMV)",
-     "url": "https://www.etnews.com/20261123000251"
-    },
-    {
-     "label": "연합뉴스 대표 인터뷰(2026-12-08, 글로벌 커머스 후속 사례)",
-     "url": "https://www.yna.co.kr/view/AKR20261208145100371"
-    },
-    {
-     "label": "중진공 해외진출 우수사례 아시아 91~92쪽(2024년 사례; 발행일 미확인)",
-     "url": "https://www.smes.go.kr/exportcenter/expansion-guide/pdf/%28%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80%29%20%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EB%B6%80_%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C%20%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80_%EC%95%84%EC%8B%9C%EC%95%84.pdf#page=47"
-    },
-    {
-     "label": "X THE LEAGUE 브랜드 페이지(운영 법인 검색 색인; 직접 본문 미확인)",
-     "url": "https://xtheleague.com/brand"
-    },
-    {
-     "label": "X THE LEAGUE 팀 페이지(운영 법인 검색 색인)",
-     "url": "https://xtheleague.com/teams/2"
-    },
-    {
-     "label": "문화체육관광부 방콕 관광기업지원센터 개소 보도자료(2024-12-03, 붙임2 입주기업 목록)",
-     "url": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21523"
-    },
-    {
-     "label": "DHL 공식 사하그룹 협업 발표(2025-07-02; LALA Stations·BigXShow 명시)",
-     "url": "https://www.dhl.com/discover/en-th/about-dhl/reports-and-press-releases/DHL-Saha-group-partnership"
-    },
-    {
-     "label": "사하그룹 계열 SPI 공식 보도자료(2025-07-14; 플랫폼 출시)",
-     "url": "https://www.spi.co.th/th/investor-relations/newsroom/press-release/364/เครือสหพัฒน์-ผนึกกำลัง-dhl-ยกระดับอีคอมเมิร์ซและห่วงโซ่อุปทาน-มุ่งขับเคลื่อนการเติบโตระดับโลก?category=27"
-    },
-    {
-     "label": "BigXShow 실제 상품 웹사이트(게시일 미표기; 한국 본사 사이트 아님)",
-     "url": "https://www.bigxshow.com/en"
-    }
-   ],
-   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인. / 2026-12-13: 하이서울기업협회 회원 페이지의 홈페이지 표기 lalastations.com 확인; 해당 도메인 본문 미확인. 태국 현지 보도자료 배포 매체에서 사하그룹 행사 협업 내용 교차 확인; 사하그룹 자체 사이트 발표·투자 집행·실현 매출 미확인. / 2026-12-13: 2025-02-10 서울신문에서 기업 발표 인용으로 사하그룹 합작법인 설립 발표와 3월 플랫폼 출시 계획 확인. 실제 출시·투자 집행·수출매출 및 파트너 자체 공시는 미확인. LinkedIn 기재 공식 사이트 상세 주소도 본문 미확인. / 2026-12-13: NHN커머스의 공식 제휴 서비스 소개에서 라이브커머스 솔루션·API 연동 기능 확인. 태국 거래 매출 증빙은 아님. / 2026-12-13: 산업은행 NextRound 기업소개에서 2020-08-18 설립 및 중소기업 분류 확인(별도 법정 확인서 미확인). 공식 상세 URL 본문은 읽을 수 없어 공식 사이트 확인으로 승격하지 않음. / 2026-12-13: 자체 영상 채널의 글로벌 커머스 콘텐츠 확인. 협회 기재 홈페이지 상세 주소 재접속 결과 읽을 수 있는 본문 없음. 영상은 태국 공급계약의 실현 매출이나 구매자 독립 증거가 아님. / 2026-12-13: 2026년 글로벌 판매 리그 후속 활동을 보강. 770억원은 전체 참여 셀러 거래액으로 회사의 매출·한국 수출액·태국 거래 이행 증거가 아님. 기존 태국 공급계약 및 공동투자 협약의 실제 이행은 미확인. 자체 홈페이지는 읽을 수 있는 본문 없음. / 2026-12-13: 중진공 사례집 원본 이미지 91~92쪽을 직접 대조하여 2023년 수출액 6.9만 달러 및 2024년 잠정 수출액 60만 달러, 2024년 잠정 전체 매출 70억원, 사하그룹 4월 공급계약과 6월 공동 투자 협약을 확인. 기업 전체 수출액을 태국 계약 매출이나 2026년 셀러 GMV와 합산하지 않음. 발행일 및 최종 확정액 미확인. 자체 홈페이지 재조회 결과 읽을 수 있는 본문 없음. / 2026-12-14: X THE LEAGUE 브랜드 및 팀 페이지의 검색 색인에 운영 법인 Lala Station Co., Ltd.와 대표자·사업자번호가 명시되어 있음. 실제 열린 페이지는 동적 렌더링으로 읽을 수 있는 본문이 없어 자체 공식 홈페이지 확인으로 승격하지 않음. 리그 운영주체 식별 참고이며 GMV 또는 태국 계약 이행에 대한 독립 증빙 아님. / 2026-12-14: 문체부 2024-12-03 보도자료의 PDF 텍스트(붙임2)에서 태국·동남아 대상 OTA 라이브커머스 SaaS 및 관광기업지원센터 입주 명단 확인. PDF 페이지 이미지 접근은 실패. 2023년 중진공 GBC와 별도 지원 거점이며, 계약 이행·매출 증거는 아님. 공식 도메인 상세 경로 본문은 여전히 미확인. / 2026-12-14: DHL 및 SPI 공식 발표에서 태국 플랫폼 개발·출시와 물류 협력 확인, BigXShow 상품 페이지 직접 열람. 이는 별도 해외 이해관계자 증빙이며 한국 법인의 수출 신고액·계약금·투자 납입을 입증하지 않음. lalastations.com 상세 경로 본문 0줄로 자체 사이트 확인 상태 유지.",
-   "steps": [
-    "2023년 방콕 GBC 입주",
-    "사하그룹 연결",
-    "2024년 4월 프로그램 공급계약",
-    "6월 공동 사업 협약 및 플랫폼 베타 공개",
-    "2024년 12월 문체부·관광공사 방콕 관광기업지원센터 입주기업 목록에 포함(중진공 GBC와 별도)",
-    "2025년 7월 DHL 공식 발표에 사하그룹과 BigXShow 플랫폼 개발 및 국제배송 지원 확인",
-    "2025년 7월 14일 사하그룹 계열 SPI 공식 발표에서 플랫폼 출시와 DHL 협업 확인"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "AI 라이브커머스 SaaS 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "태국 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "태국 유통그룹·커머스 플랫폼 기술 환경·현지 언어 요구 조사",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "태국 산업별 도입 수요·규제·경쟁 솔루션 비교와 PoC 대상 선정",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "태국 도입 후보 기관·기업의 IT·현업 담당 조직 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "PoC 제안서·사례 자료·데모 시나리오 초안, 단계별 파이프라인 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "SW·서비스 수출 지원사업과 바우처 활용 가능성 확인",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "데이터 이전·라이선스·투자·서비스 운영 계약 승인",
-    "PoC 범위·비용 승인",
-    "현지 파트너 계약 결정"
-   ]
-  },
-  {
    "company": "뉴트리패밀리",
    "industry": "식품·농업",
    "country": "중국",
@@ -7980,6 +8667,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인. / 2026-12-13: 기업정보 서비스에서 2018년 8월 설립 및 종로구 소재 법인 정보 대조. 자체 사이트와 중국 고객 측 증빙 미확인. / 2026-12-13: 중진공 플랫폼에서 브랜드·중국 거점·서울 종로구 소재·자체 도메인 후보 확인. 같은 프로필 내 설립월과 상세 설립일 표기가 달라 2018년만 유지. 자체 사이트 HTTP·HTTPS 본문 미확인. 기업 제공 소개이며 2021년 47.6만 달러 수출의 독립 증빙은 아님. / 2026-12-14: 중진공 사례집 5~6쪽 텍스트 본문 직접 재검토. 중국법인 설립월·GBC 입주월·약 15개 대리상·지원사업 및 통관 대응 계획을 구분해 반영. 페이지 이미지 조회 실패, 자체 사이트·구매자 발표·국별 매출 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "2018년 8월 한국 본사 설립, 국내 OEM 생산과 중국 판매 분리",
     "2019년 4월 중국법인 설립",
@@ -8080,6 +8769,8 @@
     }
    ],
    "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "국제 품질관리·제품 설계 기술 구축",
     "해외 딜러 판매망 운영",
@@ -8185,6 +8876,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 정부 발표 및 기업 공식 홈페이지 본문 검토; 해외 구매자 독립 확인·법정 기업규모 증빙은 별도 미확인 / 2026-12-13: 이노백 공식 연혁에서 2021년 12월 베트남 품목허가 및 2023년 8월 첫 수출 확인. 포스코인터내셔널 공식 발표는 거래 중개·수출 참여사 증빙. NAVETCO 자체 사이트에서 기업 활동 확인했으나 이노백 구매 발표·통관서류는 확인하지 못함.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "포스코인터내셔널과 해외 공동 마케팅",
     "베트남 판매용 백신 개발·생산 및 현지 품목허가",
@@ -8286,6 +8979,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 정부 발표 및 기업 공식 홈페이지 본문 검토; 해외 구매자 독립 확인·법정 기업규모 증빙은 별도 미확인",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "aT와 시험분석·포장 개발 및 해외 소비자 테스트",
     "비건 냉동김밥 상품화",
@@ -8383,6 +9078,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 정부 발표 및 기업 공식 홈페이지 본문 검토; 해외 구매자 독립 확인·법정 기업규모 증빙은 별도 미확인",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "롯데홈쇼핑과 호주 현지 시장성 검토 및 구매자 모집",
     "상품 포장·수출 가격 조정",
@@ -8480,6 +9177,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 정부 발표 및 기업 공식 홈페이지 본문 검토; 해외 구매자 독립 확인·법정 기업규모 증빙은 별도 미확인",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2024년 K-수출전략품목 선정",
     "올리브영 인플루언서 마케팅과 신세계디에프 기획전",
@@ -8577,6 +9276,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 정부 발표 및 기업 공식 홈페이지 본문 검토; 해외 구매자 독립 확인·법정 기업규모 증빙은 별도 미확인",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2025년 K-수출전략품목 선정",
     "무신사 Japan 기획전 및 인플루언서 마케팅",
@@ -8674,6 +9375,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 공개 원문 본문 검토; 해외 구매자 독립 증빙·법정 기업 규모 증명서는 별도 미확인. 기업 공식 홈페이지 본문 확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "경기TP 스마트공장 구축·컨설팅 지원",
     "경기도주식회사 마케팅 사업 물류비 지원",
@@ -8771,6 +9474,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 공개 원문 본문 검토; 해외 구매자 독립 증빙·법정 기업 규모 증명서는 별도 미확인. 기업 공식 홈페이지 본문 확인. / 2026-12-13: 공식 사업 소개에서 전자칠판 OEM/ODM 및 고객 요구 사양 맞춤 개발 확인. 인도네시아·태국 샘플 주문의 실제 매출 증빙은 별도 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2025년 APEC 비즈니스 파트너십 및 수출 붐업코리아 참가",
     "바이어 초청 및 공장 품질관리 공개",
@@ -8872,6 +9577,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 공개 원문 본문 검토; 해외 구매자 독립 증빙·법정 기업 규모 증명서는 별도 미확인. 독립 공식 홈페이지 미확인. / 2026-12-13: 몽골 NEXT CARA 브랜드 공식 회사 소개에서 2021년 한국 설립, 2022년 울란바토르 대표사무소, 2025년 우즈베키스탄 현지 법인과 베트남 합작법인 등록을 확인. 회사 자체 발표이며 고객 독립 증빙·매출 미확인. 국내 대표 주소 nextcosmetic.net 본문 접근 실패.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "기존 바이어 의존과 통관 손실 경험",
     "KOTRA 타슈켄트 무역관 소개로 파트너 신뢰 구축",
@@ -8970,6 +9677,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 공개 원문 PDF 파싱 텍스트 검토(페이지 이미지 접근 실패); 해외 구매자 독립 증빙·법정 기업 규모 증명서는 별도 미확인. 기업 공식 홈페이지 본문 확인. / 2026-12-13: 공식 Healux Media 소개에 약 60개국 수출 및 브라질 등 남미 시장 집중 기재(기업 자체 발표, 게시일 미공개). 250만 달러 계약의 선적·수금은 별도 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "고비즈수출지원으로 제품 영상·모바일 자료 제작 및 해외전시회 대행 참가",
     "남미 바이어 매칭 및 협상"
@@ -9078,6 +9787,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 공개 원문 PDF 파싱 텍스트 검토(페이지 이미지 접근 실패); 해외 구매자 독립 증빙·법정 기업 규모 증명서는 별도 미확인. 독립 공식 홈페이지 미확인. / 2026-12-13: 파시랩 유사 브랜드 사이트는 2026년 제이에이치글로벌 운영으로 표시되어 2022년 사례 법인과 동일성 미확인; 공식 홈페이지로 채택하지 않음. 수출 원문 추가 확인 필요. / 2026-12-13: KITA 기업 프로필에 FASCY CO LTD, 2013년 설립, 미국 등 주요시장 기재. 중진공 사례 기업과 동일 법인인지 추가 근거 필요. 프로필에 기재된 영문 사이트 접속 실패; 상위 도메인은 무관한 내용으로 확인되어 링크 등록 금지. 기존 유사 브랜드 직접 링크를 삭제하고 법인 후보 기관 프로필만 남김. 거래 실적 합산 금지. / 2026-12-14: InterCHARM Korea 2026 및 KITA 상세 프로필에서 FASCY CO LTD의 대표자 표기와 브랜드 정보가 일치. 2021-08-10 보도에서 해당 브랜드의 전문무역상사 지정·미국 진출 언급 확인. 중진공 2022년 사례와 동일 법인인지 아직 미확인. 기존 기관에 기재된 fascy.com 상위 도메인이 무관한 도박 사이트로 표시되는 것을 재확인하여 직접 링크를 등록하지 않음. fascylab.co.kr 운영 법인이 제이에이치글로벌로 표시되므로 파시 자체 사이트로 채택하지 않음. 미국 17만 달러 주문의 이행 증거로 합산하지 않음.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "고비즈수출지원 콘텐츠 제작·전시회 대행",
     "바이어 발굴 및 샘플·무역서류 지원",
@@ -9191,6 +9902,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 공개 원문 PDF 파싱 텍스트 검토(페이지 이미지 접근 실패); 해외 구매자 독립 증빙·법정 기업 규모 증명서는 별도 미확인. 독립 공식 홈페이지 미확인. / 2026-12-13: 서울장신구사업협동조합 업체 현황에서 체인 제조 품목 확인. 자체 홈페이지 및 해외 구매자 독립 발표 미확인. / 2026-12-13: 중진공 상품 페이지에서 nonsanchain.com 및 황동 체인 제품 확인. 설립연도 차이는 미해결, 자체 홈페이지 본문 접근 실패. 해외 구매자 발표나 거래 이행 자료는 아님. / 2026-12-14: KITA 기업 프로필을 중진공 기업 제공 소개와 비교. 미국은 주요 시장 표기일 뿐 2022년 수출액의 국가별 귀속을 입증하지 않음. 1970년 사업 연혁과 2009년 설립 표기 차이는 유지. / 2026-12-14: 기업 제공 상품 목록에서 1970년 사업 연혁 및 중국 생산라인 확대 설명을 확인. 2009년 법인 설립 표기와의 관계, 중국 생산량·미국 및 호주 개별 수출액은 미확인. 자체 도메인 확인 상태 유지.",
+   "selectionStatus": "pending",
+   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
     "2021년 고비즈수출지원",
     "2022년 구매오퍼 사후관리",
@@ -9254,398 +9967,6 @@
    ]
   },
   {
-   "company": "프라임",
-   "industry": "기계·장비",
-   "country": "싱가포르·베트남",
-   "type": "정부지원 활용",
-   "product": "업소용 식기세척기·종합 주방 설비",
-   "profile": "인천 소재 업소용 주방기기 제조·설치·유지보수 기업; KOTRA 사례에서 중소기업으로 소개",
-   "goal": "기존 수출국 확대 및 신규 바이어 확보",
-   "process": "개별 전시에서 성과 부족 경험; 2023년 베트남 경제사절단 및 KOTRA 사후 지원 활용; 2025년 하노이 엑스포 기존 바이어 재접촉 및 싱가포르 전시 신규 바이어 미팅",
-   "fact": "2026-01-19 KOTRA 사례: 싱가포르 A사와 30만 달러 단일 계약 체결 및 수출 진행, 후속 계약·수출 실적 10여 건 이상. 베트남 수출은 2025년 하반기 증가세로 전환. 실현 매출·수금액 별도 미공개.",
-   "website": "https://praimkitchen.co.kr/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=390",
-   "date": "2026-01-19",
-   "agent": "현지 호텔·급식·주방설비 시공사 수요와 설치 서비스 역량 비교",
-   "human": "설비 규격·설치 인력·부품 공급 및 보증·거래 조건 승인",
-   "output": "동남아 주방설비 파트너 후보 및 설치·A/S 체크리스트",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "계약 및 수출 진행",
-   "successFactors": "전시회 사전 매칭, 장기 후속 영업 및 설치·사후관리 결합(분석)",
-   "research": {
-    "title": "Impact of Export Promotion Programs on Export Performance",
-    "authors": "Jorge Mota, António Moreira & Alexandra Alves",
-    "year": 2021,
-    "url": "https://doi.org/10.3390/economies9030127",
-    "scope": "일반 전략 연구(포르투갈 기업 198개 패널 분석; 기존 수출 경험 기업에서 지원 프로그램 효과 관찰). 개별 기업의 성과나 바우처 효과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "기업 공식 연혁(2018 수출유망중소기업 선정·2022 해외 대리점)",
-     "url": "https://praimkitchen.co.kr/history/"
-    }
-   ],
-   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 법정 기업 규모 증빙 별도 미확인. / 2026-12-13: 기업 자체 연혁에서 2018년 수출유망중소기업 선정과 2022년 베트남·대만·인도네시아 등 10여국 신규 대리점 기록 확인. 현재 법정 규모 및 싱가포르 계약 이행 금액은 별도 미확인.",
-   "steps": [
-    "개별 전시에서 성과 부족 경험",
-    "2023년 베트남 경제사절단 및 KOTRA 사후 지원 활용",
-    "2025년 하노이 엑스포 기존 바이어 재접촉 및 싱가포르 전시 신규 바이어 미팅"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "업소용 식기세척기·종합 주방 설비 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "싱가포르·베트남 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "현지 호텔·급식·주방설비 시공사 수요와 설치 서비스 역량 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "지원사업으로 실행할 국가·활동(조사·출장·홍보) 우선순위 정리",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "경제사절단·상담회 연계 바이어와 기존 거래처 동향 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "지원사업 신청서·실행 계획 초안, 상담 후속 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "수출바우처·지자체 공고 매일 확인, 수행 기록·산출물·증빙 패키지 관리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "설비 규격·설치 인력·부품 공급 및 보증·거래 조건 승인",
-    "신청 사업 선택·자부담 승인",
-    "출장·상담 참여와 계약 판단"
-   ]
-  },
-  {
-   "company": "힐세리온",
-   "industry": "바이오·의료",
-   "country": "미국·푸에르토리코",
-   "type": "글로벌 B2B 영업",
-   "product": "무선 휴대용 초음파 진단기기",
-   "profile": "서울 소재 모바일 초음파 전문기업; 2014년 SONON 300C 출시(공식 홈페이지)",
-   "goal": "북미 의료기기 공급망 확대",
-   "process": "휴대용 초음파 제품 개발; 2025년 3월 메디컬코리아 수출상담회 참여; 미국 A2A Integrated Logistics와 공급계약 체결",
-   "fact": "보건산업진흥원 2025-03-26 발표: 북미·푸에르토리코 대상 2년간 150만 달러 공급계약. 실제 납품·매출·수금 미확인.",
-   "website": "https://www.healcerion.com/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.khidi.or.kr/board/view?linkId=48926825&menuId=MENU00100",
-   "date": "2025-03-26",
-   "agent": "북미 의료기기 유통사·병원 구매 수요·초음파 규격 비교",
-   "human": "현지 허가·임상자료·보증·유통권·가격·계약 승인",
-   "output": "북미 유통사 평가표 및 기술 제안서",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "공급계약(실현 매출 미확인)",
-   "successFactors": "휴대형 제품 차별화와 현지 공급 파트너 연계(분석)",
-   "research": {
-    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
-    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
-    "year": 2022,
-    "url": "https://doi.org/10.1080/10696679.2020.1809461",
-    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사; 온라인 2020-09-02, 권호 2022). 해당 기업의 성과 직접 근거가 아님."
-   },
-   "sourceLinks": [
-    {
-     "label": "미국 FDA 510(k) K212400(2022-04-22)",
-     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K212400"
-    }
-   ],
-   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 법정 기업 규모 증빙 별도 미확인. / 2026-12-13: 미국 FDA 510(k) 데이터베이스에서 SONON 500L K212400의 2022-04-22 실질적 동등성 결정 및 신청 기업 확인. 북미 공급계약의 실제 모델·납품·매출 증거와는 별개.",
-   "steps": [
-    "휴대용 초음파 제품 개발",
-    "2025년 3월 메디컬코리아 수출상담회 참여",
-    "미국 A2A Integrated Logistics와 공급계약 체결"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "무선 휴대용 초음파 진단기기 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "미국·푸에르토리코 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "북미 의료기기 유통사·병원 구매 수요·초음파 규격 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "미국·푸에르토리코 고객군별 우선순위와 가치 제안(ROI·규격·레퍼런스) 정리",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "미국·푸에르토리코 수요 기업의 구매·기술 담당 조직과 공식 접점 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "산업별 제안서·기술자료 초안, 단계별 파이프라인과 다음 행동 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "수출성장패키지 연계 가능성, 시장조사·전시·인증 비용 증빙 관리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "현지 허가·임상자료·보증·유통권·가격·계약 승인",
-    "실증 범위·보증 조건 승인",
-    "가격·납기·계약 협상"
-   ]
-  },
-  {
-   "company": "오톰",
-   "industry": "바이오·의료",
-   "country": "루마니아",
-   "type": "전시회·상담회",
-   "product": "휴대용 X선 장비 및 AI 솔루션",
-   "profile": "광주 소재 휴대용 X선 장비 전문기업; 공식 제품 사이트에 MINE 시리즈 소개",
-   "goal": "유럽 의료기기 유통망 진입",
-   "process": "휴대형 장비 개발; 메디컬코리아 2025 수출상담회 참가; 루마니아 Tehnoplus Medical과 공급계약",
-   "fact": "보건산업진흥원 2025-03-26 발표: Generator·Detector·AI 솔루션 포함 약 79만 2천 달러 공급계약. 실제 선적·매출·수금 미확인.",
-   "website": "https://nooka-otom.com/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.khidi.or.kr/board/view?linkId=48926825&menuId=MENU00100",
-   "date": "2025-03-26",
-   "agent": "유럽 의료기기 유통사 및 전시 상담 후보·장비 요구 조건 비교",
-   "human": "EU 인허가·방사선 안전·설치 및 A/S·공급계약 승인",
-   "output": "유럽 의료기기 전시 상담·규제 확인표",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "공급계약(실현 매출 미확인)",
-   "successFactors": "전문 수출상담회에서 현지 유통 파트너 연결(분석)",
-   "research": {
-    "title": "Trade Shows and SME Internationalisation: Networking for Performance",
-    "authors": "Stephan Gerschewski, Natasha Evers, Anh Tuan Nguyen & Fabian Jintae Froese",
-    "year": 2020,
-    "url": "https://doi.org/10.1007/s11575-020-00421-y",
-    "scope": "일반 전략 연구(호주·뉴질랜드 중소기업 229개 설문; 전시회 네트워크와 운영 성과의 관계, 재무 성과 효과는 확인되지 않음). 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "기업 공식 휴대용 X선 제품 소개",
-     "url": "https://nooka-otom.com/"
-    }
-   ],
-   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 법정 기업 규모 증빙 별도 미확인. / 2026-12-13: 공식 제품 사이트에서 휴대용 X선 장비 MINE 2·MINE ALNU 등 제품군 확인. 루마니아 계약의 실현 매출 및 구매자 독립 발표는 별도 미확인.",
-   "steps": [
-    "휴대형 장비 개발",
-    "메디컬코리아 2025 수출상담회 참가",
-    "루마니아 Tehnoplus Medical과 공급계약"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "휴대용 X선 장비 및 AI 솔루션 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "루마니아 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "유럽 의료기기 유통사 및 전시 상담 후보·장비 요구 조건 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "루마니아 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "EU 인허가·방사선 안전·설치 및 A/S·공급계약 승인",
-    "참가 예산 승인",
-    "현장 가격·물량 결정, 계약 이행"
-   ]
-  },
-  {
-   "company": "아이메디신",
-   "industry": "바이오·의료",
-   "country": "인도·베트남",
-   "type": "제품 현지화",
-   "product": "건식 뇌파 측정기 및 광자극 장비",
-   "profile": "디지털 멘탈 헬스케어 기업; 공식 사이트에 iSyncWave·iSyncMe 등 소개",
-   "goal": "인도 전용 제품과 동남아 판로 확보",
-   "process": "메디컬코리아 2025 수출상담회 참가; 인도 Valuetime Online Services와 인도 전용 모델 생산 및 독점공급 조건 계약; 베트남 Tam Duc TDG와 별도 공급계약",
-   "fact": "보건산업진흥원 2025-03-26 발표: 인도 37만 5천 달러 및 베트남 15만 달러 공급계약(합계 52만 5천 달러). 인도 전용 모델 생산은 계약 조건이며 양산 완료 및 매출 미확인.",
-   "website": "https://imedisync.com/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.khidi.or.kr/board/view?linkId=48926825&menuId=MENU00100",
-   "date": "2025-03-26",
-   "agent": "인도 의료기기 규제·사용환경·유통사 요구 및 전용 모델 사양 비교",
-   "human": "현지 모델 개발비·인허가·독점권·최소 구매 조건 승인",
-   "output": "인도 전용 사양 및 파트너 계약 체크리스트",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "공급계약(현지화 조건 포함; 실현 매출 미확인)",
-   "successFactors": "현지 전용 제품과 파트너 공급계약 결합(분석)",
-   "research": {
-    "title": "Product Adaptation and Export Performance: the Moderating Roles of International Experience and Competitive Intensity",
-    "authors": "조효은",
-    "year": 2024,
-    "url": "https://doi.org/10.29331/JKRAIC.2024.4.24.2.19",
-    "scope": "일반 전략 연구(한국 수출기업 147개 설문; 현지화와 수출 성과의 관계). DBpia 학술 메타데이터·초록 확인, DOI 리디렉션 접근 실패. 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "미국 FDA 510(k) K220056(2022-08-10)",
-     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K220056"
-    },
-    {
-     "label": "미국 FDA 510(k) K222838(2023-03-16)",
-     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K222838"
-    }
-   ],
-   "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 법정 기업 규모 증빙 별도 미확인. / 2026-12-13: 미국 FDA 510(k)에서 iSyncWave K220056(2022-08-10), iSyncBrain-C K222838(2023-03-16) 실질적 동등성 결정 확인. 미국 규제 증빙이며 인도·베트남 인증 또는 공급계약 이행 증거는 아님.",
-   "steps": [
-    "메디컬코리아 2025 수출상담회 참가",
-    "인도 Valuetime Online Services와 인도 전용 모델 생산 및 독점공급 조건 계약",
-    "베트남 Tam Duc TDG와 별도 공급계약"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "건식 뇌파 측정기 및 광자극 장비 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "인도·베트남 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "인도 의료기기 규제·사용환경·유통사 요구 및 전용 모델 사양 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "인도·베트남 사용 환경·규격·소비자 선호를 반영한 제품 포지셔닝",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "인도·베트남에서 사양 테스트에 참여할 구매사·유통사 후보 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "현지화 사양서·샘플 제안서 초안, 테스트 피드백 기록",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "현지 인증·디자인 개선·시험 비용의 바우처 활용 가능성 확인",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "현지 모델 개발비·인허가·독점권·최소 구매 조건 승인",
-    "개선 투자 규모 승인",
-    "샘플 시험·양산 결정"
-   ]
-  },
-  {
    "company": "하이즈항공",
    "industry": "소재·부품",
    "country": "중국",
@@ -9684,6 +10005,8 @@
     }
    ],
    "reviewStatus": "2026-12-12 기관 공개 원문 및 기업 사이트 본문 대조; 해외 구매자 독립 발표 및 계약 이행액 미확인. 2025-03-18 공시상 중소기업 해당 확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "2009년 미국 FAA 검사 통과 및 보잉 1차 벤더 등록",
     "중국 고객과 반복 미팅 및 요구 반영 생산시설 구축",
@@ -9786,6 +10109,8 @@
     }
    ],
    "reviewStatus": "법정 기업규모 증빙 별도 미확인. 해외 구매자 독립 발표 별도 미확인. / 2026-12-13: 농식품부 2023-09-27 A-벤처스 선정 공식 보도와 펫테크 제품군 확인. 기업 공식 연혁상 2024년 미국 법인 설립, 2025년 4월 일본·싱가포르 법인 설립, 2026년 4월 Chewy·10월 Walmart Online 입점 발표. 각 입점은 회사 자체 발표로 판매액·2025년 정부 발표 수출액의 국가별 귀속은 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "아마존 입점 후 약 7개월 동안 마케팅 심화교육·일대일 컨설팅 및 마케팅 지원 활용"
    ],
@@ -9885,6 +10210,8 @@
     }
    ],
    "reviewStatus": "경기도 중소기업 지원 사례; 법정 규모 별도 증빙 미확인. 해외 구매자 독립 발표 별도 미확인. / 2026-12-13: 한국산업기술진흥협회 RND JOB 기업소개에서 2016년 설립, 의료·동물헬스케어 제품과 기업부설연구소 확인. 공식 연락처 페이지에서 성남 R&D 및 GMP 시설 주소 일치 확인. 326만 달러 계약 이행·법정 규모 확인서 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "GBC 광저우 지원을 통한 구매자 의견 수집·시장조사·인허가 및 중국어 자료 준비",
     "2019년 5월 중국 상하이·홍콩 유통사 계약"
@@ -9985,6 +10312,8 @@
     }
    ],
    "reviewStatus": "경기도 중소기업 지원 사례; 법정 규모 별도 증빙 미확인. 역사적 사례로 현재 러시아 거래를 권유하지 않음. 해외 구매자 독립 발표 별도 미확인. / 2026-12-13: 기업 공식 2019-09-25 공지에서 러시아 200만 달러 수출계약 재확인. 경기도 2019-09-23 보도자료는 3년 독점 공급 계약으로 설명. 공식 연혁에는 2020년 IMG 그룹 200만 달러 계약으로 기재되어 시점·동일성 불일치 가능성을 남기고 합산하지 않음. 실현 매출과 러시아 구매자 직접 발표 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
    "steps": [
     "GBC 모스크바 구매자 매칭·제품 홍보·계약 검토 및 번역 지원",
     "2019년 3월 독점 공급계약"
@@ -10081,6 +10410,8 @@
     }
    ],
    "reviewStatus": "법정 중견기업 해당 여부 2026년 공시 확인. 해외 구매자 독립 발표 별도 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2024년 2월 23일 이사회 결정에 따라 멕시코 판매법인 설립",
     "현지 법인 매출 확대"
@@ -10185,6 +10516,8 @@
     }
    ],
    "reviewStatus": "법정 기업규모 증빙 별도 미확인. 해외 구매자 독립 발표 별도 미확인. / 2026-12-13: 판교테크노밸리 기업 인터뷰상 일본 약 100개 매장 납품 및 대리점 확대 확인. 일본 Mirart 사이트에서 AR/AI 스마트미러 및 현지 도입 예시 확인. 과거 납품은 2026년 NIPA 계약과 별개, 매출 및 계약 상대방 독립 증빙 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2026년 10월 28~29일 도쿄 비즈니스 매칭 행사 참가",
     "수출계약"
@@ -10281,6 +10614,8 @@
     }
    ],
    "reviewStatus": "2025년 반기보고서상 법정 중견기업 확인. 해외 구매자 독립 발표 별도 미확인. / 2026-12-13: 일본 법인 공식 페이지에서 2000년 6월 설립과 2026-04-01 직원 92명, 한국·중국 생산 거점 확인. 현지 법인 정보는 해외 구매자 독립 증빙이나 수출액 증거가 아님.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "국가별 판매법인 및 대리점 운영",
     "해외 직접판매 및 대리점 판매 병행"
@@ -10381,6 +10716,8 @@
     }
    ],
    "reviewStatus": "경과원 중소기업 지원 사례; 법정 규모 증빙 별도 미확인. 경과원 원문은 KHIDI 공식 전재본으로 확인. 해외 구매자 독립 발표 별도 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2025년 6월 11~13일 WHX Miami 한국관 참가",
     "남미 구매자 상담",
@@ -10444,104 +10781,6 @@
    ]
   },
   {
-   "company": "한주라이트메탈(구 한주금속)",
-   "industry": "소재·부품",
-   "country": "미국 등 글로벌",
-   "type": "글로벌 B2B 영업",
-   "product": "알루미늄 자동차 엔진 부품",
-   "profile": "1987년 설립 울산 알루미늄 주조 기업; 2022년 한주금속에서 상호 변경, 2026년 사업보고서상 중견기업.",
-   "goal": "글로벌 완성차 공급망 진입 및 고객 다변화",
-   "process": "친환경·경량화 독자기술 개발 → 글로벌 완성차 부품 공급 → 2014년 포드 수주 → 2015년 수출탑 수상",
-   "fact": "2014년 포드 부품 수주, 2015년 7천만불 수출탑 수상(전사 기준). 포드 계약액·개별 실현 매출 미공개.",
-   "website": "https://www.hanjoolightmetal.com/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.korea.kr/news/issueQAView.do?newsId=148809920",
-   "date": "2016-03-03",
-   "agent": "완성차 구매조직 및 경량화 부품 요구조건·기술 적합성 비교",
-   "human": "적용 부품·품질 승인·설비 투자·가격·납기 조건 결정",
-   "output": "OEM 공급망 타깃 브리프·품질 요구조건표·견적 계획",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "수주 및 전사 수출탑(개별 매출 미확인)",
-   "successFactors": "독자 주조 기술과 완성차 고객 다변화(분석); 정부 발표상 포드 구매 접점 확보.",
-   "research": {
-    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
-    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
-    "year": 2022,
-    "url": "https://doi.org/10.1080/10696679.2020.1809461",
-    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사). 개별 기업 성과에 대한 직접 증거가 아님. 출판사 및 Penn State 연구정보 확인."
-   },
-   "sourceLinks": [
-    {
-     "label": "2025 사업보고서(상호·중견기업 확인)",
-     "url": "https://kind.krx.co.kr/external/2026/03/17/000456/20260317001757/11011.htm"
-    }
-   ],
-   "reviewStatus": "정부 공식 사례 및 기업 홈페이지 확인. 2026년 공시 중견기업. 포드 독립 발표 및 개별 거래 매출 미확인.",
-   "steps": [
-    "친환경·경량화 독자기술 개발",
-    "글로벌 완성차 부품 공급",
-    "2014년 포드 수주",
-    "2015년 수출탑 수상"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "알루미늄 자동차 엔진 부품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "미국 등 글로벌 소재·부품 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "완성차 구매조직 및 경량화 부품 요구조건·기술 적합성 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "미국 등 글로벌 고객군별 우선순위와 가치 제안(ROI·규격·레퍼런스) 정리",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "미국 등 글로벌 수요 기업의 구매·기술 담당 조직과 공식 접점 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "산업별 제안서·기술자료 초안, 단계별 파이프라인과 다음 행동 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "수출성장패키지 연계 가능성, 시장조사·전시·인증 비용 증빙 관리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "적용 부품·품질 승인·설비 투자·가격·납기 조건 결정",
-    "실증 범위·보증 조건 승인",
-    "가격·납기·계약 협상"
-   ]
-  },
-  {
    "company": "우양",
    "industry": "식품·농업",
    "country": "독일·유럽",
@@ -10580,6 +10819,8 @@
     }
    ],
    "reviewStatus": "충남경제진흥원 공식 보도와 KRX 공시 확인. 기업 운영 비즈몰 확인; 공시 기재 본사 사이트는 보안 절차로 본문 미확인. 해외 바이어 독립 발표 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "충남 독일 해외사무소 초청 바이어 상담회 참여",
     "유럽 유통 바이어의 OEM 생산 요청",
@@ -10677,6 +10918,8 @@
     }
    ],
    "reviewStatus": "충남경제진흥원 원문과 기업 공식 연혁 확인. 법정 규모 증빙 및 Pan Asia 독립 발표 별도 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2024년 6월 독일 Pan Asia 상담",
     "동물 유래 성분 제약 확인",
@@ -10780,6 +11023,8 @@
     }
    ],
    "reviewStatus": "KRX 공시 및 미국 FDA 독립 규제자료 확인. 공식 메디케어 홈페이지 본문 확인, 공시 기재 대표 홈페이지는 접근 제한. 해외 구매자 발표 미확인.",
+   "selectionStatus": "pending",
+   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
    "steps": [
     "2023년 미국 판매허가 확보(공시)",
     "2024년 12월 FDA 510(k) K241856",
@@ -10841,109 +11086,6 @@
     "인허가 대상 모델·시험 예산·품질 책임 및 생산설비 투자 승인",
     "인증 투자·일정 승인",
     "판로 파트너 선정·계약"
-   ]
-  },
-  {
-   "company": "섬진강의 봄",
-   "industry": "식품·농업",
-   "country": "독일·홍콩",
-   "type": "정부지원 활용",
-   "product": "매실 스파클링 와인 섬진강의 별",
-   "profile": "광양 소재 4명 규모 농업회사법인, 매실 기반 주류 개발·생산.",
-   "goal": "내수 중심 판매에서 독일 등 해외 판로 개척",
-   "process": "2026년 3월 제품 출시 → 세관 해외진출 컨설팅 → 8월 베를린 유통사 소주할래 계약 → 9월 독일 첫 수출 → 10월 홍콩 판촉용 수출 및 독일 2차 선적",
-   "fact": "관세청 2026년 12월 3일 발표 독일 첫 수출 확인; 광양시 10월 26일 발표 독일 2차 선적 및 홍콩 첫 물량 확인. 수출금액·미국 예정 물량 실적 미확인.",
-   "website": "https://seomjinspring.com/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792155&pWise=mSub&pWiseSub=C5",
-   "date": "2026-12-03",
-   "agent": "세관 컨설팅·주류 수입요건·유통 파트너 후보와 제품 적합성 비교",
-   "human": "수출국·유통 계약·주류 관련 규정 검토·운송 조건 승인",
-   "output": "통관 요건 체크리스트·지원기관 연계표·선적 증빙 패키지",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "실제 수출·선적(금액 미공개)",
-   "successFactors": "세관 컨설팅 활용, 지역 특산물 차별화와 현지 유통 계약(분석)",
-   "research": {
-    "title": "Impact of Export Promotion Programs on Export Performance",
-    "authors": "Jorge Mota, António Moreira & Alexandra Alves",
-    "year": 2021,
-    "url": "https://doi.org/10.3390/economies9030127",
-    "scope": "일반 전략 연구(포르투갈 기업 198개 패널 분석; 기존 수출 경험 기업에서 지원 프로그램 효과 관찰). 개별 기업의 성과나 바우처 효과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "광양시 2026-10-26 수출 발표",
-     "url": "https://gwangyang.go.kr/kor/board.es?act=view&bid=0057&list_no=310305&mid=a11007000000"
-    },
-    {
-     "label": "기업 수출 기념식 발표",
-     "url": "https://seomjinspring.com/?bmode=view&idx=175292125&q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&t=board"
-    }
-   ],
-   "reviewStatus": "관세청·광양시·기업 공식 사이트 확인. 관세청 발표 소상공인 4명 규모; 법정 증명서 및 해외 구매자 독립 발표 별도 미확인.",
-   "steps": [
-    "2026년 3월 제품 출시",
-    "세관 해외진출 컨설팅",
-    "8월 베를린 유통사 소주할래 계약",
-    "9월 독일 첫 수출",
-    "10월 홍콩 판촉용 수출 및 독일 2차 선적"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "매실 스파클링 와인 섬진강의 별 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "독일·홍콩 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "세관 컨설팅·주류 수입요건·유통 파트너 후보와 제품 적합성 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "지원사업으로 실행할 국가·활동(조사·출장·홍보) 우선순위 정리",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "경제사절단·상담회 연계 바이어와 기존 거래처 동향 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "지원사업 신청서·실행 계획 초안, 상담 후속 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "수출바우처·지자체 공고 매일 확인, 수행 기록·산출물·증빙 패키지 관리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "수출국·유통 계약·주류 관련 규정 검토·운송 조건 승인",
-    "신청 사업 선택·자부담 승인",
-    "출장·상담 참여와 계약 판단"
    ]
   }
  ]

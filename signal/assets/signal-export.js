@@ -4,17 +4,17 @@
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const uniq=a=>[...new Set(a)].filter(Boolean);
   let D,T={},st={type:'',q:'',ind:'전체',cty:'전체',fit:false};
-  fetch('export-cases.json?v=20261213-export11',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
+  fetch('export-cases.json?v=20261214-selection1',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
 
   function render(){
-    const h=D.head,cs=D.cases,countries=uniq(cs.map(c=>c.country)),verified=cs.filter(c=>c.sourceStatus).length;
+    const h=D.head,cs=D.cases.filter(c=>c.selectionStatus==='verified'),countries=uniq(cs.map(c=>c.country));
     root.innerHTML=`<div class="es-head"><span class="kicker light">${esc(h.kicker)}</span><h2>${h.title}</h2><p class="section-lead">${esc(h.lead)}</p>
-      <div class="es-kpi"><div><b>${cs.length}</b><span>공개 원문 사례<small>목표 ${D.target}건</small></span></div><div><b>${D.types.length}</b><span>성공 유형<small>유형별 플레이북</small></span></div><div><b>${countries.filter(c=>c!=='미확인').length}</b><span>진출 국가·지역</span></div><div><b>7</b><span>AI Agent 적용안<small>사례마다 제시</small></span></div></div>
+      <div class="es-kpi"><div><b>${cs.length}</b><span>선별 완료 사례<small>목표 ${D.target}건 · 검토 ${D.target-cs.length}건</small></span></div><div><b>${D.types.length}</b><span>성공 유형<small>유형별 플레이북</small></span></div><div><b>${countries.filter(c=>c!=='미확인').length}</b><span>진출 국가·지역</span></div><div><b>7</b><span>AI Agent 적용안<small>사례마다 제시</small></span></div></div>
       <ol class="es-how">${h.how.map((x,i)=>`<li><b>${i+1}</b><div><strong>${esc(x[0])}</strong><span>${esc(x[1])}</span></div></li>`).join('')}</ol></div>
       <div class="es-block"><div class="es-bh"><h3>① 10개 성공 유형 플레이북</h3><p>유형을 누르면 성공 조건과 단계가 열리고, 아래 사례가 그 유형으로 걸러집니다.</p></div>
-      <div class="es-types" role="tablist">${D.types.map(t=>`<button type="button" role="tab" data-type="${esc(t.name)}" style="--c:${t.color}" aria-selected="false"><i>${esc(t.code)}<em>${t.count?t.count+'건':'수집 중'}</em></i>${esc(t.name)}</button>`).join('')}</div>
+      <div class="es-types" role="tablist">${D.types.map(t=>`<button type="button" role="tab" data-type="${esc(t.name)}" style="--c:${t.color}" aria-selected="false"><i>${esc(t.code)}<em>${cs.filter(c=>c.type===t.name).length}/${t.count}건</em></i>${esc(t.name)}</button>`).join('')}</div>
       <div id="esPlay" class="es-play"></div></div>
-      <div class="es-block"><div class="es-bh"><h3>② 우리 회사와 닮은 기업 찾기</h3><p>업종·국가를 고르면 일치하는 사례를 보여 줍니다. ‘닮은 순 정렬’은 조건이 하나라도 맞는 사례를 일치 개수 순으로 보여 줍니다.</p></div>
+      <div class="es-block"><div class="es-bh"><h3>② 우리 회사와 닮은 기업 찾기</h3><p>실제 성과 발생일 최신순으로 보여 줍니다. 업종·국가를 고르면 일치하는 사례가 표시됩니다. ‘닮은 순 정렬’은 조건이 하나라도 맞는 사례를 일치 개수 순으로 보여 줍니다.</p></div>
       <div class="es-find"><label class="es-q"><span>기업·제품·국가 검색</span><input id="esQuery" type="search" placeholder="예: 김, 베트남, 임플란트"></label>
       <label><span>업종</span><select id="esIndustry"><option>전체</option>${uniq(cs.map(c=>c.industry)).map(x=>`<option>${esc(x)}</option>`).join('')}</select></label>
       <label><span>국가</span><select id="esCountry"><option>전체</option>${countries.map(x=>`<option>${esc(x)}</option>`).join('')}</select></label>
@@ -49,7 +49,7 @@
   function score(c){return Number(st.ind!=='전체'&&c.industry===st.ind)+Number(st.cty!=='전체'&&c.country===st.cty)+Number(!!st.type&&c.type===st.type)}
   function list(){
     const q=st.q.trim().toLowerCase();
-    let rows=D.cases.map((c,i)=>({c,i,s:score(c)})).filter(({c})=>!q||[c.company,c.product,c.country,c.industry,c.type,c.profile,c.fact].join(' ').toLowerCase().includes(q));
+    let rows=D.cases.map((c,i)=>({c,i,s:score(c)})).filter(({c})=>c.selectionStatus==='verified').filter(({c})=>!q||[c.company,c.product,c.country,c.industry,c.type,c.profile,c.fact].join(' ').toLowerCase().includes(q));
     if(st.fit)rows=rows.filter(r=>r.s>0||(st.ind==='전체'&&st.cty==='전체'&&!st.type)).sort((a,b)=>b.s-a.s);
     else rows=rows.filter(({c})=>(st.ind==='전체'||c.industry===st.ind)&&(st.cty==='전체'||c.country===st.cty)&&(!st.type||c.type===st.type));
     const max=(st.ind!=='전체')+(st.cty!=='전체')+!!st.type;
@@ -57,19 +57,19 @@
     document.getElementById('esResults').innerHTML=rows.length?rows.map(({c,i,s})=>{const t=T[c.type];return `<article class="es-card" style="--c:${t.color}">
       <div class="es-card-top"><span class="es-chip">${esc(c.type)}</span><span class="es-cty">${esc(c.country)}</span>${st.fit&&max?`<span class="es-match">${s}/${max} 일치</span>`:''}</div>
       <h4>${esc(c.company)}</h4><p class="es-prod">${esc(c.industry)} · ${esc(c.product)}</p><p class="es-res">${esc(c.fact)}</p>
-      <div class="es-card-ft"><span class="es-src${c.sourceStatus?'':' off'}">${c.sourceStatus?'원문 확인':'확인 중'} · ${esc(c.date)}</span><button type="button" data-case="${i}">과정·AI 적용 보기 →</button></div></article>`}).join(''):`<p class="es-empty">조건에 맞는 사례가 아직 없습니다. ${st.type&&!T[st.type].count?'이 유형은 사례를 수집 중입니다. ':''}<button type="button" onclick="document.getElementById('esReset').click()">조건 초기화</button></p>`;
+      <div class="es-card-ft"><span class="es-src${c.sourceStatus?'':' off'}">성과 ${esc(c.achievementDate)}</span><button type="button" data-case="${i}">과정·AI 적용 보기 →</button></div></article>`}).join(''):`<p class="es-empty">조건에 맞는 사례가 아직 없습니다. ${st.type&&!D.cases.some(c=>c.type===st.type&&c.selectionStatus==='verified')?'이 유형은 공개 사례를 재선별 중입니다. ':''}<button type="button" onclick="document.getElementById('esReset').click()">조건 초기화</button></p>`;
   }
 
   function open(i){
-    const c=D.cases[i],t=T[c.type],dlg=document.getElementById('esDlg');
+    const c=D.cases[i];if(!c||c.selectionStatus!=='verified')return;const t=T[c.type],dlg=document.getElementById('esDlg');
     dlg.style.setProperty('--c',t.color);
     dlg.innerHTML=`<div class="es-dh"><div><span class="es-chip">${esc(c.type)}</span> <span class="es-cty">${esc(c.country)}</span><h3 id="esDlgT">${esc(c.company)} <small>${esc(c.product)}</small></h3></div><button type="button" class="es-x" data-close aria-label="닫기">×</button></div>
       <div class="es-db">
       <section class="es-fact"><h4><span>A</span>원문으로 확인한 사실</h4>
-        <dl class="es-prof"><div><dt>기업 프로필</dt><dd>${esc(c.profile||c.industry+' 기업')}</dd></div><div><dt>업종 · 제품</dt><dd>${esc(c.industry)} · ${esc(c.product)}</dd></div><div><dt>진출 목표</dt><dd>${esc(c.goal||'원문에 별도 기재 없음')}</dd></div><div><dt>공식 홈페이지</dt><dd>${c.website?`<a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.website.replace(/^https?:\/\//,''))} ↗</a> · ${esc(c.websiteStatus||'확인 상태 미기재')}`:esc(c.websiteStatus||'미확인')}</dd></div></dl>
+        <dl class="es-prof"><div><dt>기업 프로필</dt><dd>${esc(c.profile||c.industry+' 기업')}</dd></div><div><dt>업종 · 제품</dt><dd>${esc(c.industry)} · ${esc(c.product)}</dd></div><div><dt>성과 발생일</dt><dd>${esc(c.achievementDate)}</dd></div><div><dt>진출 목표</dt><dd>${esc(c.goal||'원문에 별도 기재 없음')}</dd></div><div><dt>공식 홈페이지</dt><dd>${c.website?`<a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.website.replace(/^https?:\/\//,''))} ↗</a> · ${esc(c.websiteStatus||'확인 상태 미기재')}`:esc(c.websiteStatus||'미확인')}</dd></div></dl>
         ${c.steps.length?`<b class="es-lbl">실제 진출 과정</b><ol class="es-tl">${c.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}
         <div class="es-out"><b>공개 성과${c.outcomeKind?` · ${esc(c.outcomeKind)}`:""}</b>${esc(c.fact)}</div>${c.successFactors?`<p><b>성공 요인(분석)</b> ${esc(c.successFactors)}</p>`:""}
-        <p class="es-cite">출처: <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">원문 보기 (${esc(c.date)}) ↗</a>${c.checkedAt?` · 확인일 ${esc(c.checkedAt)}`:''} · ${esc(c.sourceStatus||'원문 확인 중')}</p>${c.reviewStatus?`<p class="es-cite">검증 상태: ${esc(c.reviewStatus)}</p>`:''}${(c.sourceLinks||[]).map(s=>`<p class="es-cite"><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a></p>`).join('')}${c.research?`<p class="es-cite"><b>관련 연구 (성과 직접 근거 아님)</b><br><a href="${esc(c.research.url)}" target="_blank" rel="noopener noreferrer">${esc(c.research.title)} (${esc(c.research.year)}) ↗</a><br>${esc(c.research.authors)} · ${esc(c.research.scope)}</p>`:''}</section>
+        <p class="es-cite">발표 원문: <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">원문 보기 (${esc(c.date)}) ↗</a>${c.checkedAt?` · 확인일 ${esc(c.checkedAt)}`:''} · ${esc(c.sourceStatus||'원문 확인 중')}</p>${c.reviewStatus?`<p class="es-cite">검증 상태: ${esc(c.reviewStatus)}</p>`:''}${(c.sourceLinks||[]).map(s=>`<p class="es-cite"><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a></p>`).join('')}${c.research?`<p class="es-cite"><b>관련 연구 (성과 직접 근거 아님)</b><br><a href="${esc(c.research.url)}" target="_blank" rel="noopener noreferrer">${esc(c.research.title)} (${esc(c.research.year)}) ↗</a><br>${esc(c.research.authors)} · ${esc(c.research.scope)}</p>`:''}</section>
       <section class="es-apply"><h4><span>B</span>지금 같은 길을 간다면: KeepSignal 적용안</h4><p class="es-note">사례 기업이 KeepSignal을 쓴 것이 아니라, 같은 목표를 지금 추진할 때의 작업 분담 제안입니다.</p>
         <ol class="es-agents">${c.plan.map(a=>`<li><a href="agents/#agent-${a.id}"><i>${a.no}</i><b>${esc(a.name)}</b></a><span>${esc(a.task)}</span><small>산출물: ${esc(a.output)}</small></li>`).join('')}</ol>
         <div class="es-cols2"><div class="es-dec"><b>대표·수출책임자 결정</b><ul>${c.decide.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="es-deliv"><b>받게 되는 산출물</b><ul><li>${esc(c.output)}</li><li>GTM 전략서 · 90일 로드맵</li><li>검증된 잠재 고객·파트너 목록</li><li>수행 기록 · 증빙 패키지</li></ul></div></div>

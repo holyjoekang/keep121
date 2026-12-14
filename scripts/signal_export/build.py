@@ -9,13 +9,13 @@
 """
 import json, re, pathlib
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261213-export11'
+V = '20261214-selection1'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
 D = json.loads(CP.read_text())
 AG = {a['id']: a for a in json.loads((R / 'signal/agents/agents.json').read_text())['agents']}
 BASE = ('company industry country type product profile goal process fact website websiteStatus '
-        'url date agent human output sourceStatus checkedAt outcomeKind successFactors research sourceLinks reviewStatus agentRoles').split()
+        'url date agent human output sourceStatus checkedAt outcomeKind successFactors research sourceLinks reviewStatus agentRoles achievementDate achievementSort selectionStatus selectionReason replacedCompany').split()
 
 cases = []
 for c in D['cases']:
@@ -27,6 +27,11 @@ for c in D['cases']:
         c.setdefault('sourceStatus', '공개 원문 확인')
         c.setdefault('checkedAt', '2026-12-12')
         c.setdefault('websiteStatus', '미확인')
+    c.setdefault('selectionStatus', 'pending')
+    if c['selectionStatus'] == 'verified':
+        assert c.get('websiteStatus') == '공식 사이트 확인' and c.get('sourceStatus') == '공개 원문 확인', c['company']
+        assert all(c.get(k) for k in ('website', 'url', 'date', 'achievementDate', 'achievementSort', 'research', 'outcomeKind')), c['company']
+        assert re.fullmatch(r'202[456]-\d{2}-\d{2}', c['achievementSort']), c['company']
     t = P['types'][c['type']]
     ctx = {'product': c['product'], 'country': c['country'] if c['country'] not in ('미확인', '다국가') else '목표국',
            'industry': c['industry'], 'agent': c['agent'],
@@ -39,6 +44,11 @@ for c in D['cases']:
                  for k, a in P['agents'].items()]
     c['decide'] = [c['human']] + [h for h in t['human'] if h != c['human']]
     cases.append(c)
+
+cases.sort(key=lambda c: c.get('achievementSort', ''), reverse=True)
+assert len(cases) == D.get('target', 100) == 100
+assert len({c['company'] for c in cases}) == 100
+assert all(sum(c['type'] == name for c in cases) == 10 for name in P['types'])
 
 types = []
 for name, t in P['types'].items():

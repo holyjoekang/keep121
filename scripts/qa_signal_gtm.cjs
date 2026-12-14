@@ -55,12 +55,14 @@ fs.mkdirSync(out,{recursive:true});
   await page.locator('#companyTabs a').nth(1).click();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));await page.screenshot({path:path.join(out,'company-'+width+'.png'),fullPage:width===1440});
   await page.goto(base+'/signal/');await page.locator('#gtm-intro').waitFor({state:'attached'});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   // Export case library regression: dynamic cards, matching, source/research popup, responsive layout.
-  const exports=require('../signal/export-cases.json'), selected=exports.cases.find(c=>c.company==='광성계측기')||exports.cases[0];
+  const exports=require('../signal/export-cases.json'), verified=exports.cases.filter(c=>c.selectionStatus==='verified'), selected=verified[0];
+  assert.equal(exports.cases.length,100);assert.equal(new Set(exports.cases.map(c=>c.company)).size,100);assert(exports.types.every(t=>exports.cases.filter(c=>c.type===t.name).length===10));assert(verified.length>0);assert(verified.every((c,i)=>!i||verified[i-1].achievementSort>=c.achievementSort));
   // Commercial navigation hides this section on the default home view. Open its public deep link before asserting visibility.
   await page.goto(base+'/signal/#export-success');
   await page.locator('#export-success').waitFor({state:'visible'});
   await page.locator('#esResults .es-card').first().waitFor({state:'visible'});
-  assert.equal(await page.locator('#esResults .es-card').count(),exports.cases.length);
+  assert.equal(await page.locator('#esResults .es-card').count(),verified.length);
+  const pending=exports.cases.find(c=>c.selectionStatus!=='verified');if(pending){await page.fill('#esQuery',pending.company);assert.equal(await page.locator('#esResults .es-card').count(),0);await page.click('#esReset');}
   await page.fill('#esQuery',selected.company);
   assert.equal(await page.locator('#esResults .es-card').count(),1);
   await page.locator('#esResults [data-case]').first().click();
@@ -71,9 +73,9 @@ fs.mkdirSync(out,{recursive:true});
   assert(await page.locator('#esDlg').evaluate(e=>e.scrollWidth<=e.clientWidth+2),'export dialog overflow '+width);
   await page.keyboard.press('Escape');assert.equal(await page.locator('#esDlg[open]').count(),0);
   await page.click('#esReset');await page.selectOption('#esIndustry',selected.industry);await page.selectOption('#esCountry',selected.country);
-  assert.equal(await page.locator('#esResults .es-card').count(),exports.cases.filter(c=>c.industry===selected.industry&&c.country===selected.country).length);
+  assert.equal(await page.locator('#esResults .es-card').count(),verified.filter(c=>c.industry===selected.industry&&c.country===selected.country).length);
   await page.click('#esMode');
-  assert.equal(await page.locator('#esResults .es-card').count(),exports.cases.filter(c=>c.industry===selected.industry||c.country===selected.country).length);
+  assert.equal(await page.locator('#esResults .es-card').count(),verified.filter(c=>c.industry===selected.industry||c.country===selected.country).length);
   const ranks=await page.locator('#esResults .es-match').allTextContents();assert(ranks.every((x,i)=>i===0||Number(ranks[i-1].split('/')[0])>=Number(x.split('/')[0])));
   await page.click('#esReset');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'export page overflow '+width);
