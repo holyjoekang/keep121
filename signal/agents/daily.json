@@ -1,15 +1,15 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-13",
- "generatedAt": "2026-12-13T18:04:41+09:00",
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T18:29:38+09:00",
  "timezone": "Asia/Seoul",
  "schedule": "매일 06:10 KST",
  "scoringVersion": "2026-12-09.1",
- "feedRunId": "2026-12-13-0000-kst",
+ "feedRunId": "2026-12-14-1200-kst",
  "headline": [
-  "검증 피드 133건 점검 · 최신 회차 2026-12-13-0000-kst (신규 4 · 갱신 71)",
-  "21일 이내 마감 공식 모집 42건 (7일 이내 23건)",
-  "상위 후보 44건 중 공식 접점 확인 필요 16건",
+  "검증 피드 135건 점검 · 최신 회차 2026-12-14-1200-kst (신규 3 · 갱신 82)",
+  "21일 이내 마감 공식 모집 46건 (7일 이내 26건)",
+  "상위 후보 44건 중 공식 접점 확인 필요 15건",
   "수출바우처 포털: 공지 12건 확인, 관련 11건"
  ],
  "status": {
@@ -48,7 +48,7 @@
    {
     "profile": "partner",
     "name": "중국·아시아 진출 기업",
-    "priority": 34,
+    "priority": 33,
     "topScore": 71,
     "regions": [
      "동남아",
@@ -70,7 +70,7 @@
    {
     "profile": "strategy",
     "name": "사업개발 컨설팅",
-    "priority": 60,
+    "priority": 62,
     "topScore": 78,
     "regions": [
      "동남아",
@@ -81,7 +81,7 @@
    {
     "profile": "export",
     "name": "수출 중소기업",
-    "priority": 34,
+    "priority": 35,
     "topScore": 77,
     "regions": [
      "동남아",
@@ -92,7 +92,7 @@
    {
     "profile": "institution",
     "name": "창업지원기관",
-    "priority": 53,
+    "priority": 55,
     "topScore": 78,
     "regions": [
      "동남아",
@@ -102,80 +102,80 @@
    }
   ],
   "signal": {
-   "runId": "2026-12-13-0000-kst",
-   "generatedAt": "2026-12-13T07:29:01.143502+09:00",
+   "runId": "2026-12-14-1200-kst",
+   "generatedAt": "2026-12-14T12:10:32.678064+09:00",
    "changes": {
-    "new": 4,
-    "updated": 71,
+    "new": 3,
+    "updated": 82,
     "held": 0,
     "closed": 0
    },
-   "active": 133,
+   "active": 135,
    "regions": {
-    "중국": 45,
-    "한국": 43,
-    "동남아": 29,
+    "중국": 47,
+    "한국": 42,
+    "동남아": 30,
     "일본": 14,
     "아시아": 1,
     "기타": 1
    },
    "stale": 0,
-   "feedAgeHours": 10.6,
+   "feedAgeHours": 6.3,
    "newest": [
     {
-     "id": "vanseok-suppliers-2027",
-     "company": "반석종합건설",
-     "title": "2027년 협력업체 등록 안내 공개",
+     "id": "samsung-electronics-supplier-proposals",
+     "company": "삼성전자",
+     "title": "신규 공급사 제안 상시 접수 경로",
      "region": "한국",
      "kind": "ongoing-program",
-     "url": "https://vanseok.com/partners",
+     "url": "https://www.samsung.com/us/sustainability/sustainable-supply-chain/",
      "deadline": null,
      "contact": "official-channel",
-     "firstQuestion": "현재 2027년 신규 협력업체 접수를 받고 있으며 마감일이 정해졌나요?"
+     "firstQuestion": "제안 품목의 사업부 검토 경로와 신규 공급사 사전평가 기준은 무엇인가요?"
     },
     {
-     "id": "naver-cloud-solution-partner",
-     "company": "네이버클라우드",
-     "title": "클라우드 사업·서비스 파트너 제안 접수",
+     "id": "lg-electronics-supplier-registration",
+     "company": "LG전자",
+     "title": "신규 공급사 등록·평가 절차 공개",
      "region": "한국",
      "kind": "ongoing-program",
-     "url": "https://www.ncloud.com/partner/program/",
+     "url": "https://www.lg.com/global/sustainability/decent-workplace/",
      "deadline": null,
      "contact": "official-channel",
-     "firstQuestion": "우리 제품은 솔루션 연계와 구축·운영 중 어떤 파트너 형태로 검토되나요?"
+     "firstQuestion": "우리 품목의 신규 거래 신청을 받는 조직과 사전평가 기준은 무엇인가요?"
     },
     {
-     "id": "haier-china-supplier-cooperation",
-     "company": "Haier",
-     "title": "하이얼 IT·물류·부품 공급사 공식 협력 문의 경로",
-     "region": "중국",
+     "id": "jeju-ongoing-open-innovation",
+     "company": "제주창조경제혁신센터",
+     "title": "기업–스타트업 상시 오픈이노베이션 매칭",
+     "region": "한국",
      "kind": "ongoing-program",
-     "url": "https://www.haier.com/contact-us/gyslx/",
+     "url": "https://jejuopeninnovation.kr/",
      "deadline": null,
      "contact": "official-channel",
-     "firstQuestion": "우리 품목은 어느 구매 플랫폼에서 등록하며 해외 공급사 등록 요건은 무엇입니까?"
+     "firstQuestion": "현재 제안 분야와 맞는 기업 수요가 있으며 실증비 지원 조건은 무엇인가요?"
     },
     {
-     "id": "sushitech-challenge-2027",
-     "company": "도쿄도 · SusHi Tech Tokyo",
-     "title": "SusHi Tech Challenge 2027 글로벌 피치 참가 모집",
-     "region": "일본",
-     "kind": "open-call",
-     "url": "https://sushitech-startup.metro.tokyo.lg.jp/en/recruiting-pitch/",
-     "deadline": "2026-12-18T17:00:00+09:00",
+     "id": "ipark-hub-supplier-pool",
+     "company": "아이파크현대산업개발",
+     "title": "신규 협력사 소싱 풀 등록 안내",
+     "region": "한국",
+     "kind": "ongoing-program",
+     "url": "https://prod-www.ipark-dvp.com/ko/sustainability/social/partner",
+     "deadline": null,
      "contact": "official-channel",
-     "firstQuestion": "현장 참가·전시 조건과 현재 팀의 신청 자격을 모두 충족하는가?"
+     "firstQuestion": "우리 공종의 소싱 풀 편입과 평가 자료 연계에 필요한 절차는 무엇인가요?"
     },
     {
-     "id": "sats-pallet-dollies-ct2612x103",
-     "company": "SATS",
-     "title": "항공화물용 10피트 팔레트 돌리 420대 공급 입찰",
-     "region": "동남아",
+     "id": "seoul-tech-trade-on-2026",
+     "company": "서울창업성장센터·키스트이노베이션",
+     "title": "서울 Tech trade-on 공공기술 이전 지원 접수",
+     "region": "한국",
      "kind": "open-call",
-     "url": "https://www.sats.com.sg/tenders/2026/12/ct2612x103-supply--delivery-and-commissioning-of-420-units-of-10",
-     "deadline": "2026-12-28T15:00:00+09:00",
+     "url": "https://rnbd.startup-plus.kr/project/PRJ006571",
+     "deadline": "2026-12-31T18:00:00+09:00",
      "contact": "official-channel",
-     "firstQuestion": "목록·상세 마감 중 어느 것이 유효하며 신규 Ariba 등록과 납품 일정은 무엇인가?"
+     "firstQuestion": "서울 본사·업력 요건에 해당하며 원하는 기술의 이전·매칭이 가능한가요?"
     }
    ]
   },
@@ -302,21 +302,6 @@
       "previousRank": 1
      },
      {
-      "id": "bmm-spill-control-0658-na",
-      "company": "Base Maintenance Malaysia",
-      "title": "플라스틱 유출방지 용품 공급",
-      "region": "동남아",
-      "kind": "open-call",
-      "url": "https://sesami.online/bizopps/businessOpportunities.jsp",
-      "deadline": "2026-12-14T13:00:00+09:00",
-      "contact": "official-channel",
-      "score": 62,
-      "rank": 2,
-      "firstQuestion": "요구 형태·내화학성·수량과 해외 업체 등록 및 인도 조건은 무엇인가?",
-      "change": "stable",
-      "previousRank": 2
-     },
-     {
       "id": "schneider-tuas-20260917",
       "company": "Schneider Electric Singapore",
       "title": "투아스 물류센터 2027년 추가 자동화 단계",
@@ -326,10 +311,25 @@
       "deadline": null,
       "contact": "official-channel",
       "score": 59,
-      "rank": 3,
+      "rank": 2,
       "firstQuestion": "2027년 후속 단계에서 미선정 과제와 공급사 제안 절차는 무엇인가?",
-      "change": "stable",
+      "change": "up",
       "previousRank": 3
+     },
+     {
+      "id": "miyoshi-johor-plant-20261201",
+      "company": "Miyoshi Oil & Fat",
+      "title": "조호르 첫 해외 제조시설 개소와 원료 공급망 검토",
+      "region": "동남아",
+      "kind": "announced-project",
+      "url": "https://www.mida.gov.my/media-release/miyoshi-oil-fat-co-ltd-launches-first-overseas-manufacturing-facility-in-johor-strengthening-malaysia-japan-oleochemical-partnership/",
+      "deadline": null,
+      "contact": "official-source-only",
+      "score": 55,
+      "rank": 3,
+      "firstQuestion": "말레이시아 생산 소재의 샘플·최소 주문·한국 공급 조건은 무엇인가?",
+      "change": "up",
+      "previousRank": 4
      }
     ]
    },
@@ -400,8 +400,8 @@
       "score": 78,
       "rank": 1,
       "firstQuestion": "도입기업 자격·민간부담금과 SI Pool 등록, 일반형 또는 AI형 비용 구분이 맞나요?",
-      "change": "new",
-      "previousRank": null
+      "change": "stable",
+      "previousRank": 1
      },
      {
       "id": "kaist-physical-ai-vlm-test-equipment-20261210",
@@ -415,8 +415,8 @@
       "score": 77,
       "rank": 2,
       "firstQuestion": "세부 규격과 30일 납기를 충족하며 해당 품명 등록 및 기업 확인서가 유효한가요?",
-      "change": "down",
-      "previousRank": 1
+      "change": "stable",
+      "previousRank": 2
      },
      {
       "id": "kdi-policy-idea-similarity-poc-20261210",
@@ -430,8 +430,8 @@
       "score": 77,
       "rank": 3,
       "firstQuestion": "세부 RFP의 성능·데이터 조건과 참가자격을 충족하나요?",
-      "change": "down",
-      "previousRank": 2
+      "change": "stable",
+      "previousRank": 3
      }
     ]
    },
@@ -502,22 +502,7 @@
       "score": 78,
       "rank": 1,
       "firstQuestion": "도입기업 자격·민간부담금과 SI Pool 등록, 일반형 또는 AI형 비용 구분이 맞나요?",
-      "change": "new",
-      "previousRank": null
-     },
-     {
-      "id": "toshiba-wingarc-delivery-slip-poc-20261204",
-      "company": "도시바 · WingArc1st",
-      "title": "물류 납품전표 디지털화 실증 참여기업 모집",
-      "region": "일본",
-      "kind": "open-call",
-      "url": "https://www.global.toshiba/jp/news/digitalsolution/2026/12/news-20261204-01.html",
-      "deadline": "2027-02-28",
-      "contact": "official-channel",
-      "score": 77,
-      "rank": 2,
-      "firstQuestion": "한국계 법인 및 거래처가 함께 참여할 수 있으며 어떤 데이터가 필요한가?",
-      "change": "down",
+      "change": "stable",
       "previousRank": 1
      },
      {
@@ -530,10 +515,25 @@
       "deadline": "2026-12-18T10:00:00+09:00",
       "contact": "official-channel",
       "score": 77,
-      "rank": 3,
+      "rank": 2,
       "firstQuestion": "세부 규격과 30일 납기를 충족하며 해당 품명 등록 및 기업 확인서가 유효한가요?",
-      "change": "down",
-      "previousRank": 2
+      "change": "up",
+      "previousRank": 3
+     },
+     {
+      "id": "kdi-policy-idea-similarity-poc-20261210",
+      "company": "한국개발연구원(KDI)",
+      "title": "정책아이디어 유사성 검토 POC·플랫폼 구축 입찰",
+      "region": "한국",
+      "kind": "open-call",
+      "url": "https://www.kdi.re.kr/share/noticeView?bd_no=53815",
+      "deadline": "2026-12-21T10:00:00+09:00",
+      "contact": "official-channel",
+      "score": 77,
+      "rank": 3,
+      "firstQuestion": "세부 RFP의 성능·데이터 조건과 참가자격을 충족하나요?",
+      "change": "up",
+      "previousRank": 4
      }
     ]
    }
@@ -542,18 +542,18 @@
    "regions": [
     {
      "region": "중국",
-     "active": 45,
-     "openCalls": 4
+     "active": 47,
+     "openCalls": 6
     },
     {
      "region": "한국",
-     "active": 43,
-     "openCalls": 22
+     "active": 42,
+     "openCalls": 21
     },
     {
      "region": "동남아",
-     "active": 29,
-     "openCalls": 22
+     "active": 30,
+     "openCalls": 23
     },
     {
      "region": "일본",
@@ -608,7 +608,7 @@
   "buyer": {
    "contact": {
     "official-source-only": 54,
-    "official-channel": 79
+    "official-channel": 81
    },
    "topCandidates": 44,
    "needCheck": [
@@ -637,18 +637,6 @@
      "score": 64
     },
     {
-     "id": "boe-shenyang-terminal-base-20261206",
-     "company": "BOE (京东方)",
-     "title": "선양 톄시 교육용 스마트 단말 생산기지 투자 협약",
-     "region": "중국",
-     "kind": "announced-project",
-     "url": "https://www.shenyang.gov.cn/zwgk/zwdt/qxdt/202612/t20261206_5128718.html",
-     "deadline": null,
-     "contact": "official-source-only",
-     "firstQuestion": "선양 생산기지의 설계·설비 선정 단계와 신규 공급사 심사 일정은 무엇입니까?",
-     "score": 63
-    },
-    {
      "id": "izumi-chouei-logistics-acquisition-20261202",
      "company": "다이세이그룹 · 이즈미물류",
      "title": "초에이운수 인수 후 간사이 식품배송망 통합",
@@ -658,6 +646,18 @@
      "deadline": null,
      "contact": "official-source-only",
      "firstQuestion": "통합 단계에서 외부 기술·운영 파트너를 검토하는 영역이 있는가?",
+     "score": 63
+    },
+    {
+     "id": "boe-shenyang-terminal-base-20261206",
+     "company": "BOE (京东方)",
+     "title": "선양 톄시 교육용 스마트 단말 생산기지 투자 협약",
+     "region": "중국",
+     "kind": "announced-project",
+     "url": "https://www.shenyang.gov.cn/zwgk/zwdt/qxdt/202612/t20261206_5128718.html",
+     "deadline": null,
+     "contact": "official-source-only",
+     "firstQuestion": "선양 생산기지의 설계·설비 선정 단계와 신규 공급사 심사 일정은 무엇입니까?",
      "score": 63
     },
     {
@@ -697,47 +697,21 @@
      "score": 61
     },
     {
-     "id": "miyoshi-johor-plant-20261201",
-     "company": "Miyoshi Oil & Fat",
-     "title": "조호르 첫 해외 제조시설 개소와 원료 공급망 검토",
-     "region": "동남아",
+     "id": "hengrong-fuzhou-biodegradable-materials-20261203",
+     "company": "恒榕科技 (헝룽과기)",
+     "title": "푸저우 생분해성 신소재 생산 프로젝트 투자 협약",
+     "region": "중국",
      "kind": "announced-project",
-     "url": "https://www.mida.gov.my/media-release/miyoshi-oil-fat-co-ltd-launches-first-overseas-manufacturing-facility-in-johor-strengthening-malaysia-japan-oleochemical-partnership/",
+     "url": "https://fdi.swt.fujian.gov.cn/show-32460.html",
      "deadline": null,
      "contact": "official-source-only",
-     "firstQuestion": "말레이시아 생산 소재의 샘플·최소 주문·한국 공급 조건은 무엇인가?",
+     "firstQuestion": "발표된 생산 디지털 관리·배기가스·폐수 처리의 설계와 공급사 선정 일정은 무엇입니까?",
      "score": 60
     }
    ]
   },
   "sales": {
    "due": [
-    {
-     "id": "bmm-spill-control-0658-na",
-     "company": "Base Maintenance Malaysia",
-     "title": "플라스틱 유출방지 용품 공급",
-     "region": "동남아",
-     "kind": "open-call",
-     "url": "https://sesami.online/bizopps/businessOpportunities.jsp",
-     "deadline": "2026-12-14T13:00:00+09:00",
-     "contact": "official-channel",
-     "firstQuestion": "요구 형태·내화학성·수량과 해외 업체 등록 및 인도 조건은 무엇인가?",
-     "dday": 1,
-     "nextAction": "원문 규격·제출 자격·선행 조건 확인"
-    },
-    {
-     "id": "hecto-open-innovation-meetup-2026",
-     "company": "헥토파이낸셜·씨엔티테크",
-     "title": "헥토파이낸셜 오픈이노베이션 밋업 참여기업 모집",
-     "region": "한국",
-     "kind": "open-call",
-     "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancSn=179911&schM=view",
-     "deadline": "2026-12-14T18:00:00+09:00",
-     "contact": "official-channel",
-     "firstQuestion": "초기창업패키지 참여 이력과 제안 기술이 이번 밋업 대상에 해당하나요?",
-     "dday": 1,
-     "nextAction": "2023~2026년 사업 선정·졸업 증빙을 확인한다"
-    },
     {
      "id": "samsung-welstory-interior-suppliers-2027",
      "company": "삼성웰스토리",
@@ -748,8 +722,21 @@
      "deadline": "2026-12-15",
      "contact": "official-channel",
      "firstQuestion": "해당 모집에서 설계와 시공 중 어떤 분야를 모집하며 필수 실적 기준은 무엇인가요?",
-     "dday": 2,
+     "dday": 1,
      "nextAction": "식음 시설 포트폴리오를 준비한다"
+    },
+    {
+     "id": "yunnan-baiyao-geo-supplier-reserve-20261204",
+     "company": "윈난바이야오 그룹",
+     "title": "GEO·AI 검색 최적화 예비 공급사 모집",
+     "region": "중국",
+     "kind": "open-call",
+     "url": "https://www.yunnanbaiyao.com.cn/view/ynbyPc/1/16/view/10073.html",
+     "deadline": "2026-12-15T00:00:00+08:00",
+     "contact": "official-channel",
+     "firstQuestion": "자격과 자체 플랫폼 요건을 충족하며 오늘 중국시간 24시 전 자료 제출이 가능한가?",
+     "dday": 1,
+     "nextAction": "설립연수·보험인원·자본금·3건의 실적과 자체 플랫폼을 확인한다"
     },
     {
      "id": "cauc-image-recognition-software-20261211",
@@ -761,7 +748,7 @@
      "deadline": "2026-12-15T18:00:00+08:00",
      "contact": "official-channel",
      "firstQuestion": "유효한 사전신청 이메일과 해외기업 또는 현지 협력사의 자격, 카메라 SDK·샘플 영상 접근 조건은 무엇인가?",
-     "dday": 2,
+     "dday": 1,
      "nextAction": "12월 15일 18시 중국시간 사전신청 전에 공식 담당 경로로 혼재된 이메일·법인 자격을 확인한다"
     },
     {
@@ -774,7 +761,7 @@
      "deadline": "2026-12-16T16:00:00+09:00",
      "contact": "official-channel",
      "firstQuestion": "요구 시험법·인정 범위·현지 실험실 조건과 참가 등록 기한은 무엇인가?",
-     "dday": 3,
+     "dday": 2,
      "nextAction": "공식 문서에서 시험법·납기 확인"
     },
     {
@@ -787,7 +774,7 @@
      "deadline": "2026-12-16T17:00:00+08:00",
      "contact": "official-channel",
      "firstQuestion": "해외법인 자격, 정확한 신청 수신처와 수행기간·검수기준은 무엇인가?",
-     "dday": 3,
+     "dday": 2,
      "nextAction": "12월 16일 17시 중국시간 전 자격과 신청 수신처를 확인한다"
     },
     {
@@ -800,7 +787,7 @@
      "deadline": "2026-12-16T17:00:00+08:00",
      "contact": "official-channel",
      "firstQuestion": "전체 기술요구서와 해외법인 자격, 데이터 접근·성과물 권리 및 검수 기준은 무엇인가?",
-     "dday": 3,
+     "dday": 2,
      "nextAction": "공식 경로에서 첨부 요구서와 해외법인 참가 자격을 확인한다"
     },
     {
@@ -813,7 +800,7 @@
      "deadline": "2026-12-16T18:00:00+09:00",
      "contact": "official-channel",
      "firstQuestion": "CRIB MSA의 업무 범위와 공급사 등록·보안 요건은 무엇인가?",
-     "dday": 3,
+     "dday": 2,
      "nextAction": "공식 조달 원문과 MOHT 보안 요구사항 확인"
     },
     {
@@ -826,7 +813,7 @@
      "deadline": "2026-12-18",
      "contact": "official-channel",
      "firstQuestion": "공식 포털에 제시된 모집 품목과 자격을 우리 회사가 충족하나요?",
-     "dday": 5,
+     "dday": 4,
      "nextAction": "공식 포털에서 첨부 모집 요건을 확인한다"
     },
     {
@@ -839,12 +826,25 @@
      "deadline": "2026-12-18",
      "contact": "official-channel",
      "firstQuestion": "수행 가능 지역과 공종이 모집 범위에 맞고 필수 제출서류가 무엇인가요?",
-     "dday": 5,
+     "dday": 4,
      "nextAction": "전국·지역 시공 가능 범위를 정리한다"
+    },
+    {
+     "id": "camtic-prototype-bm-open-lab-20261204",
+     "company": "캠틱종합기술원",
+     "title": "전북 시제품 제작·국내외 BM 고도화 참여기업 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128261",
+     "deadline": "2026-12-18",
+     "contact": "official-channel",
+     "firstQuestion": "전북 소재 요건과 2대 중점기술 분야에 해당하며 사업기간 안에 시제품을 완성할 수 있나요?",
+     "dday": 4,
+     "nextAction": "공고 첨부에서 중점기술 분야·소재지·기업규모 요건을 대조한다"
     }
    ],
-   "dueCount": 42,
-   "within7": 23
+   "dueCount": 46,
+   "within7": 26
   },
   "voucher": {
    "status": "ok",
