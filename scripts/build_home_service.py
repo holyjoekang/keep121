@@ -128,7 +128,7 @@ start().catch(()=>{
  document.querySelector('#studio-app').innerHTML='<p class="load-error">공간 구상 도구를 불러오지 못했습니다. 새로고침하거나 <a class="text-link" href="mailto:holyjoekang@gmail.com?subject=KeepHome%20제작%20상담">메일로 원하는 공간을 알려 주세요.</a></p>';
 });
 const stage=document.querySelector('[data-garden]');
-import('./assets/scene.js').then(({mountScene})=>mountScene(stage)).catch(()=>{stage.querySelector('[role=status]').textContent='공간 지도로 둘러보세요. 각 공간의 링크는 계속 사용할 수 있습니다.';});
+if (stage) import('./assets/scene.js').then(({mountScene})=>mountScene(stage)).catch(()=>{stage.querySelector('[role=status]').textContent='공간 지도로 둘러보세요. 각 공간의 링크는 계속 사용할 수 있습니다.';});
 ''')
 
 # Original code-drawn social card: no photography or altered third-party media.
@@ -174,3 +174,7 @@ write("assets/README.md", """# KeepHome assets
 - The home planner stores its composition only in the current browser. Its email links open the user's mail application; they do not submit a message automatically.
 """)
 print("Built /home/: personal-site content, interactive planner, garden, and social card")
+
+# Reapply the shared seasonal landing after the normal generator output.
+from holiday_theme import apply_file
+apply_file(OUT / 'index.html', 'home')

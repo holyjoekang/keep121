@@ -1,4 +1,4 @@
-import * as THREE from './vendor/three.module.min.js';
+import * as THREE from '../../assets/vendor/three.module.min.js';
 
 const wrapIndex = (i,n) => ((i % n) + n) % n;
 function element(tag, cls, value) {

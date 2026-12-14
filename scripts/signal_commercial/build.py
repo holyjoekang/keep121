@@ -149,3 +149,9 @@ s = s.replace('</body>', f'<script src="assets/signal-commercial.js?v=20261214-b
 s = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="중소기업의 AI 해외영업팀 KeepSignal. 해외 기업의 투자·증설·입찰 신호를 매일 찾아 지금 연락할 고객과 제안 방법을 정리합니다. 월 9.9만원 구독, 전문가 대행, 수출바우처 결제.">', s, count=1)
 P.write_text(s, encoding='utf-8')
 print('restructured signal/index.html:', ' → '.join(home), '| subs:', ', '.join(subs))
+
+# Keep the seasonal hero when regenerating commercial/home sections.
+import sys
+sys.path.insert(0, str(ROOT / 'scripts'))
+from holiday_theme import apply_file
+apply_file(P, 'signal')
