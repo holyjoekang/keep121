@@ -287,3 +287,134 @@
  body.cx-print #proposal{border:0;padding:0;opacity:1!important;transform:none!important}
  body.cx-print .cx-doc{box-shadow:none}
 }
+
+/* Customer briefs */
+.cx .bt-link{min-height:44px;display:inline-flex;align-items:center;padding:8px 16px;background:var(--gold);color:var(--ink);text-decoration:none;font-weight:800;border-radius:10px;margin-top:12px}
+.cx .cx-nav a{min-height:44px}
+#targets,#tDialog{word-break:keep-all;overflow-wrap:anywhere}
+#targets>.cx-eyebrow{color:#8e5310}
+#targets button,#tDialog button,#targets select{font-family:inherit;cursor:pointer}
+.bt-paths{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 12px}
+.bt-paths button{background:var(--soft);border:2px solid transparent;text-align:left;border-radius:14px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px;color:var(--navy);padding:12px;font:inherit;align-content:start}
+.bt-paths strong{font-size:24px;line-height:1.3}
+.bt-paths small{font-size:14px;margin-left:2px}
+.bt-paths span{grid-column:1/-1;font-size:14px;line-height:1.55;color:#415271}
+.bt-paths button:is(:hover,[aria-pressed=true]){border-color:var(--navy);background:#fff9ed}
+.bt-paths button[data-path=follow]{background:var(--navy);color:white}
+.bt-paths button[data-path=follow] span{color:#edefff}
+.bt-paths button[data-path=follow] strong{color:#ffca74}
+.bt-paths button[data-path=follow]:is(:hover,[aria-pressed=true]){border-color:var(--gold)}
+.bt-summary,.bt-tools,.bt-meta,.bt-cta,.bt-head,.bt-jump,.bt-end,.bt-sources{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.bt-summary{color:var(--navy);font-size:15px}
+.bt-summary>strong{background:#e2f6f1;color:#116c59;padding:3px 9px;border-radius:6px}
+.bt-method a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.bt-method{font-size:14px;color:#42516e;border-block:1px solid var(--line);padding:3px 0;margin:10px 0}
+.bt-method summary{font-weight:700;color:var(--navy);min-height:44px;line-height:1.5;padding:11px 0;cursor:pointer}
+.bt-method[open]{padding-bottom:12px}
+.bt-tools{font-size:14px;margin:4px 0 14px}
+.bt-tools .cx-count{margin-left:0;font-size:16px}
+.bt-tools label{margin-left:auto}
+.bt-tools select,.bt-tools button,.bt-head button,.bt-jump a,.bt-jump button,.bt-question button,.bt-end button,.bt-end a{background:#fff;color:var(--navy);border:1px solid #c5cfe0;border-radius:8px;font:inherit;font-size:14px;font-weight:700;padding:8px 12px;min-height:44px}
+.bt-jump a,.bt-end a{display:inline-flex;align-items:center;text-decoration:none}
+.bt-tools select{margin-left:4px}
+#tGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cx-target{display:flex;flex-direction:column;align-items:stretch;padding:19px;scroll-margin-top:88px}
+.bt-meta,.bt-cta{justify-content:space-between}
+.bt-meta{font-size:14px;color:var(--navy);font-weight:700}
+.bt-meta span{padding:4px 9px;background:var(--soft);border-radius:6px}
+[data-kind=follow] .bt-meta span{background:#def6ee;color:#095e4c}
+[data-kind=identify] .bt-meta span{background:#fff0d9;color:#784307}
+[data-kind=watch] .bt-meta span{background:#f0f0f7;color:#46496c}
+.cx-target h3{font-size:21px;color:var(--ink);margin:12px 0 0}
+.cx-target .cx-small{margin-top:2px}
+.cx .bt-angle{font-weight:800;color:var(--navy);font-size:17px;line-height:1.5;margin:8px 0 5px}
+.cx .bt-why{margin:0 0 14px;color:#404d65;font-size:15px}
+.cx .bt-next{background:#f6f8fc;border-radius:8px;padding:12px;font-size:15px;margin:auto 0 14px}
+.bt-next b{color:var(--navy);margin-right:5px}
+.bt-cta button,.bt-end button:first-child{font:inherit;font-size:15px;font-weight:700;padding:9px 13px;min-height:44px;color:white;background:var(--navy);border:none;border-radius:9px}
+.bt-cta button:hover,.bt-end button:first-child:hover{background:#344692}
+body.cx:has(#tDialog[open]){overflow:hidden}
+#tDialog{padding:0;border:0;border-radius:18px;background:white;width:min(860px,96vw);max-width:none;max-height:92dvh;overscroll-behavior:contain;color:var(--ink);box-shadow:0 22px 88px #14213d44}
+#tDialog::backdrop{background:rgba(12,22,51,.66)}
+.bt-head{position:sticky;top:0;background:var(--navy);color:#fff;z-index:2;justify-content:space-between;flex-wrap:nowrap;padding:14px 24px;gap:12px}
+.bt-head p{font-size:14px;margin:0;color:#ffcd80;font-weight:700}
+.bt-head h2{margin:2px 0;font-size:22px}
+.bt-head button{flex:none;background:#ffffff10;color:white;border-color:#ffffff55}
+#tDialog .bt-body{padding:20px 26px 26px}
+#tDialog .bt-site{color:var(--mut);font-size:14px;margin:0}
+#tDialog h3{font-size:21px;line-height:1.45;color:var(--navy);margin:5px 0 12px}
+.bt-jump{margin:0 0 18px}
+.bt-jump button{margin-left:auto}
+.bt-fact,.bt-gate,.bt-question{background:#eff4fb;border-radius:12px;padding:16px 18px}
+.bt-fact b,.bt-question b,.bt-gate b,.bt-pair b{font-size:14px;color:var(--navy)}
+.bt-sources{gap:2px 16px}
+.bt-sources a{min-height:44px;display:inline-flex;align-items:center;font-weight:700;font-size:14px;text-underline-offset:3px}
+.bt-fact small,.bt-roles small{display:block;color:#536580;font-size:14px}
+.bt-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0 10px}
+.bt-pair>div{border-left:3px solid var(--green);padding-left:14px}
+.bt-pair>div+div{border-color:var(--gold)}
+.bt-axis{display:grid;grid-template-columns:130px 70px 1fr;gap:6px 10px;padding:8px 0;border-top:1px solid var(--line)}
+#tDialog section{margin-top:22px;scroll-margin-top:108px}
+.bt-question{background:#fff7e9;margin:6px 0 12px}
+.bt-question blockquote{margin:6px 0 12px;word-break:normal;line-height:1.7}
+.bt-question button{margin-right:10px}
+.bt-steps label{display:grid;grid-template-columns:auto auto 1fr;align-items:baseline;gap:10px;padding:12px 6px;cursor:pointer;border-bottom:1px solid var(--line)}
+.bt-steps input{width:18px;height:18px;align-self:start;accent-color:var(--green);margin:4px 0}
+.bt-steps label:has(input:checked){color:#0f6959;background:#edf9f6}
+.bt-gate{background:#ecf8f5;margin:16px 0}
+.bt-gate b{color:#0b6653}
+.bt-roles{list-style:none;margin:14px 0;padding:0}
+.bt-roles li{display:grid;grid-template-columns:198px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.bt-roles span{color:#86500b;font-weight:800;font-size:14px;margin-right:9px}
+.bt-roles strong{color:var(--navy)}
+.bt-roles small{margin-top:5px}
+#tDialog :is(button,a,summary):focus-visible,.bt-method summary:focus-visible,.bt-tools select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:960px){
+ .bt-paths{grid-template-columns:repeat(2,1fr)}
+
+}
+@media(max-width:720px){
+ #tGrid,.bt-pair,.bt-roles li{grid-template-columns:1fr}
+ .bt-roles li{gap:6px}
+ #tDialog{width:100%;height:100dvh;max-height:100dvh;border-radius:0}
+ .bt-head{padding:12px 16px}
+ .bt-head h2{font-size:18px}
+ #tDialog .bt-body{padding:15px}
+ #tDialog h3{font-size:19px}
+ .bt-fact,.bt-gate,.bt-question{padding:14px}
+ .bt-axis{grid-template-columns:1fr auto}
+ .bt-axis span:last-child{grid-column:1/-1}
+ .bt-jump{gap:6px}
+ .bt-jump>*{padding:7px 9px!important}
+ .bt-jump button{margin-left:0}
+ .cx-target{padding:15px}
+ .bt-paths button{padding:10px;font-size:15px;display:flex;flex-wrap:wrap;justify-content:space-between}
+ .bt-paths strong{font-size:19px}
+ .bt-paths span{display:none}
+ #targets .cx-filter{gap:0}
+ #targets .cx-seg{margin:6px 0}
+ #targets .cx-seg button{padding:7px 10px}
+}
+@media(max-width:460px){
+ .bt-tools label{margin-left:auto}
+ .bt-tools{gap:5px}
+ .bt-summary{gap:5px}
+ .bt-summary>strong{display:none}
+ #targets>.cx-eyebrow{font-size:11px}
+ #targets>.cx-filter>.cx-small{display:none}
+ #targets>.cx-filter .cx-seg{gap:4px}
+ #targets>.cx-filter .cx-seg button{padding:5px 8px}
+ #targets>p:not(.cx-eyebrow){font-size:15px;line-height:1.55}
+ .bt-tools select{padding:6px}
+ .bt-tools:has(#tReset:not([hidden])) label{margin-left:0}
+ .bt-paths{gap:6px}
+ .bt-paths button{flex-direction:column;align-items:flex-start;padding:9px;gap:3px}
+ .bt-steps label{grid-template-columns:auto 1fr}
+ .bt-steps label span{grid-column:2}
+ .bt-cta button{font-size:14px}
+}
+@media(max-height:460px){
+ #tDialog{max-height:100dvh}
+ .bt-head{padding-block:7px}
+ .bt-head p{display:none}
+}

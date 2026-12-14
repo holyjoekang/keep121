@@ -101,3 +101,9 @@
 - signal/book/content/의 두 JSON 파일이 원본이다. 본문과 실습은 book.js와 workbook.js로 표시한다. 제목·요약·장 구성 또는 헤더를 고치면 `node scripts/build_signal_book.cjs`로 정적 페이지를 다시 만든다.
 - 워크북에서 회사 정보 불러오기는 브라우저의 keepSignal.v1을 읽고, 직접 저장할 때만 워크북 전용 키에 복사한다. 회사 정보·직접 등록한 기회는 URL로 전달하지 않는다. 6장은 공개 signals.json과 기존 signal-ops.js의 활성 판정을 사용한다.
 - 사진은 기존 media.json의 Unsplash 사진과 워크북용으로 생성한 항만 사무실 연출 이미지(sales-desk.webp)를 사용한다. 실제 등장인물의 사진이 아니다.
+
+## Smart BTU 고객별 영업 분석 (2026-12-14)
+- [후보 10곳](cases/smart-btu/#targets)은 고정 비교군이다. [AI 글로벌 영업팀](agents/)의 7개 역할과 산출물은 `agents/agents.json`에서 읽고 공통 `assets/signal-ops.js`의 score·rank로 이 사례 안에서만 평가한다. 초기 후보와 호텔·공항 묶음 제안 10건은 별도 관리한다.
+- 월·목 브리프 검토 시 `scripts/smart_btu.json`의 출처·시설 상태·협의 상대·영업 질문·판단 조건과 평가 근거를 확인한다. 전체 확인일은 전건 재검토 후에만 바꾼다. 항목별 평가 입력은 demand, timing, access, value, evidence 순이며 등급별 점수와 근거는 rubric에 둔다. 점수는 구매 확률과 무관하다. 실명·비공개 교신은 올리지 않는다.
+- `python3 scripts/build_cases.py` (Node.js 필요)로 사례와 목록을 재생성한다. `scripts/build_btu_targets.cjs`가 10곳·역할 순서·공식 링크 형식과 접점 상한을 검사한다. `scripts/qa_signal_gtm.cjs`가 동기화, 정렬, 10개 브리프의 7개 역할, 첫 질문과 3개 실행 항목을 검사한다.
+- `#target-gmr` 같은 링크는 해당 고객의 분석을 직접 연다. 브라우저별 체크와 텍스트 내보내기만 지원한다. 정기 실행 피드와 분리된 사례용 대응안이며 연락과 바우처 증빙 제출은 자동화하지 않는다.

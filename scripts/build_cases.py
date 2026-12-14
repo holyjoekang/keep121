@@ -9,11 +9,11 @@ Writes:
 Rendering lives in signal/cases/assets/cases.js + cases.css.
 Run: python3 scripts/build_cases.py
 """
-import json, pathlib, html
+import json, pathlib, html, subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'signal' / 'cases'
-VER = '20261210-cases5'
+VER = '20261214-btu7'
 
 # ---------------------------------------------------------------- directory
 CASES = {
@@ -23,7 +23,7 @@ CASES = {
     "flow": [
         {"k": "신호", "d": "공개 보도·입찰·투자 신호 수집"},
         {"k": "시장", "d": "국가·업종별 진입 순서 설계"},
-        {"k": "후보", "d": "계정별 접점·조직 가설"},
+        {"k": "후보", "d": "10곳의 선정 근거와 7개 Agent 대응"},
         {"k": "제안서", "d": "대표 고객별 맞춤 제안"},
         {"k": "실행", "d": "30일 캘린더·CRM·리드타임"},
     ],
@@ -31,12 +31,12 @@ CASES = {
         "id": "smart-btu", "no": "CASE 01", "href": "/signal/cases/smart-btu/",
         "sector": "스마트 계측 / 여행 인프라",
         "title": "CAS × Bluestone DXT — Smart BTU",
-        "summary": "공항에서 검증된 수하물 계측 솔루션의 해외 공항·호텔·인접 산업 진입 전략, 영업 후보와 4주 실행계획.",
-        "tags": ["글로벌 GTM", "주 2회 브리프", "공개자료 기반", "맞춤 제안서"],
+        "summary": "왜 이 공항과 호텔을 골랐을까? 후보 10곳의 현장 상황과 기존 설비를 살펴보고 7개 Agent의 대응안과 첫 주 영업 과제를 확인하세요.",
+        "tags": ["고객 10곳", "7개 Agent", "주 2회 브리프", "맞춤 제안서"],
         "nodes": ["공항", "호텔", "수하물·물류", "백화점·면세점"],
         "stats": [{"v": 7, "u": "개국", "l": "진입·후보 국가"}, {"v": 10, "u": "곳", "l": "초기 영업 후보"},
                   {"v": 10, "u": "건", "l": "맞춤 제안서"}, {"v": 7, "u": "개", "l": "적용 시장"}],
-        "updated": "2026-12-10",
+        "targetLink": "/signal/cases/smart-btu/#targets",
     }],
     "note": "공개자료 기반 분석이며 계약 고객 사례 또는 확정 구매 수요를 의미하지 않습니다. 개념도는 실제 제품 사진이 아닙니다.",
 }
@@ -46,20 +46,12 @@ COUNTRIES = {  # lon, lat for the 2D map
     "일본": [139.7, 35.7], "한국": [126.9, 37.5, "l"], "사우디": [46.7, 24.7], "베트남": [105.8, 21.0, "l"],
     "인도": [78.5, 17.4], "싱가포르": [103.8, 1.35], "네덜란드": [4.9, 52.3], "홍콩": [114.2, 22.3, "r"],
 }
-STATUS = {"후보": "#6b7fa8", "확장 가설": "#7a5cc7", "협의 보도": "#d9822b", "PoC 보도": "#1f8a70"}
+STATUS = {"운영 확인": "#6b7fa8", "추가 설치 보도": "#7a5cc7", "공항명 미공개": "#d9822b", "현장 시험 보도": "#1f8a70"}
 
-TARGETS = [
-    ["일본", "후보", "Narita International Airport", "국제선 체크인 전 사전 계측", "공항 여객 운영", "https://www.narita-airport.jp/"],
-    ["일본", "후보", "Kansai Airports", "터미널 실증", "공항 운영·조달", "https://www.kansai-airports.co.jp/"],
-    ["일본", "후보", "APA Hotels", "호텔형 렌털 PoC", "본사 운영·구매", "https://www.apahotel.com/"],
-    ["한국", "후보", "롯데호텔앤리조트", "외국인 다빈도 지점 2곳 실증", "본사 운영·구매", "https://www.lottehotel.com/"],
-    ["한국", "후보", "공항철도", "도심 사전 계측", "여객 서비스", "https://www.arex.or.kr/"],
-    ["사우디", "확장 가설", "Airports Holding", "리야드 레퍼런스 타 공항 확산", "공항 운영·조달", "https://www.airports.sa/"],
-    ["베트남", "협의 보도", "ACV", "신공항 구축 협의 확인", "신공항 프로젝트·조달", "https://www.vietnamairport.vn/"],
-    ["인도", "PoC 보도", "GMR Airports", "하이데라바드 PoC 후속 검증", "공항 운영·디지털", "https://www.gmrairports.com/"],
-    ["싱가포르", "후보", "Changi Airport Group", "무인 위탁 연동 실증", "혁신·여객 서비스", "https://www.changiairport.com/"],
-    ["네덜란드", "후보", "Schiphol Group", "유럽 인증 및 실증", "혁신·조달", "https://www.schiphol.nl/"],
-]
+# Same role registry, score and ranking as the main product. Separate case snapshot.
+BTU = json.loads(subprocess.check_output(['node', str(ROOT / 'scripts/build_btu_targets.cjs')]))
+AS_OF = BTU['review']['checkedAt']
+CASES['cases'][0]['updated'] = AS_OF
 
 # Sales Action Plan accounts + tailored proposal per representative customer.
 # Every number is an analysis hypothesis (단가 2,000만원, CMS 120, 유지보수 100 만원/대·년).
@@ -77,9 +69,9 @@ ACCOUNTS = [
      "hook": "여의도 인접 더현대 사례와 로비 동선 실측 결과를 함께 제시",
      "kpi": ["프런트 응대 시간", "일 이용 건수", "장비 가동률"], "weeks": 8},
     {"name": "롯데호텔·L7", "seg": "호텔 체인", "country": "한국", "org": "본사 운영·구매",
-     "next": "외국인 다빈도 2개 지점 선정 → 체인 제안", "url": "https://www.lottehotel.com/",
+     "next": "L7 명동 짐 인도 시 문의 집계 → 조건 충족 시 강남 비교", "url": "https://www.lottehotel.com/",
      "pain": ["지점별로 다른 수하물 응대 방식", "외국인 비중 높은 지점의 체크아웃 혼잡", "체인 단위 구매 기준 필요"],
-     "offer": "Hotel Stand Type + CMS Dashboard", "units": 2, "mode": "2개 지점 실증 → 체인 표준화",
+     "offer": "Hotel Stand Type + CMS Dashboard", "units": 2, "mode": "명동 1대부터 시작해 강남까지 최대 2대 비교",
      "hook": "2개 지점 데이터로 체인 확대 여부를 판단하는 단계형 제안",
      "kpi": ["지점별 이용률", "체크아웃 대기시간", "체인 확대 대상 지점 수"], "weeks": 12},
     {"name": "신라스테이", "seg": "호텔 체인", "country": "한국", "org": "본사 운영",
@@ -95,46 +87,46 @@ ACCOUNTS = [
      "hook": "운영사별 의사결정 경로를 먼저 정리하고 단일 지점으로 시작",
      "kpi": ["의사결정 경로 확인", "일 이용 건수", "추가 지점 의향"], "weeks": 10},
     {"name": "나리타·간사이", "seg": "공항", "country": "일본", "org": "여객운영·조달",
-     "next": "KOTRA 소개 → 조달 일정·규격 확인", "url": "https://www.narita-airport.jp/",
+     "next": "간사이 T2 위탁 중단과 나리타 T3 규격 재문의를 구분해 조사", "url": "https://www.narita-airport.jp/",
      "pain": ["국제선 체크인 카운터 재포장·초과 수하물 지연", "규격·인증 및 조달 절차", "일문 안내와 운영 지원"],
      "offer": "3D Camera Volume Type + CMS Dashboard", "units": 4, "mode": "KOTRA 연계 터미널 실증",
      "hook": "인천공항 244대 운영 레퍼런스와 일문 패키지로 실증 제안",
      "kpi": ["체크인 재포장 건수", "카운터 대기시간", "장비 가동률"], "weeks": 16},
     {"name": "APA·도요코인", "seg": "호텔 체인", "country": "일본", "org": "체인 운영·구매",
-     "next": "일문 호텔형 패키지 → 지점 실증", "url": "https://www.apahotel.com/",
+     "next": "APA 요코하마 1층 대여 현황 확인 후 본사 제안 검토", "url": "https://www.apahotel.com/",
      "pain": ["인바운드 관광객의 출국 전 수하물 확인", "소형 로비·무인 운영 지향", "체인 단위 표준 장비"],
      "offer": "Hotel Stand Type", "units": 2, "mode": "일문 패키지 지점 렌털",
      "hook": "4개 언어 지원 호텔형 패키지로 무인 셀프 서비스 실증",
      "kpi": ["지점별 이용률", "직원 응대 감소", "체인 확대 의향"], "weeks": 12},
-    {"name": "Airports Holding", "seg": "공항", "country": "사우디", "org": "공항 운영·조달",
-     "next": "리야드 설치 성과 자료 → 타 공항 소개", "url": "https://www.airports.sa/",
+    {"name": "Riyadh Airports Company", "seg": "공항", "country": "사우디", "org": "공항 운영·조달",
+     "next": "T2 포장 전 계측 안내 효과 확인 → 필요 구역 실사", "url": "https://www.riyadhairports.com/en/business-and-partnerships",
      "pain": ["여객 증가에 따른 체크인 혼잡", "공항 간 표준 장비 확산", "현지 유지보수 체계"],
      "offer": "3D Camera Volume Type + CMS Dashboard", "units": 4, "mode": "리야드 레퍼런스 기반 타 공항 확산",
-     "hook": "리야드 추가 설치(기업 발표 보도) 성과를 타 공항 운영 조직에 소개",
+     "hook": "운영 효과를 확인하고 공개 동의를 받은 뒤 다른 터미널과 비교",
      "kpi": ["공항별 이용률", "체크인 처리 시간", "현지 MRO 대응 시간"], "weeks": 16},
     {"name": "ACV", "seg": "공항", "country": "베트남", "org": "신공항 프로젝트·조달",
-     "next": "패키지 발주 일정 및 SI 파트너 확인", "url": "https://www.vietnamairport.vn/",
-     "pain": ["신공항 설계 단계의 수하물 장비 사양 확정", "SI·설계사와의 패키지 구성", "발주 일정 불확실"],
+     "next": "카스 협의 상대 확인 후 기존 발주 범위 대조", "url": "https://www.vietnamairport.vn/",
+     "pain": ["기존 수하물 설비 계약과의 중복 여부", "SI·설계사와의 패키지 구성", "발주 일정 불확실"],
      "offer": "3D Camera Volume Type + CMS Dashboard", "units": 4, "mode": "SI·설계사 공동 사양 제안",
-     "hook": "신공항 구축 협의(기업 발표 보도)를 설계 사양 반영 단계로 연결",
+     "hook": "ACV가 협의 대상인지 확인한 뒤 별도 설치 또는 통합사 협업 검토",
      "kpi": ["설계 사양 반영 여부", "SI 파트너 확정", "발주 일정 확인"], "weeks": 16},
     {"name": "GMR Airports", "seg": "공항", "country": "인도", "org": "운영·디지털",
      "next": "PoC 결과와 본사업 승인 조건 확인", "url": "https://www.gmrairports.com/",
      "pain": ["하이데라바드 PoC 이후 본사업 승인 기준", "디지털 여객 경험 지표", "현지 서비스 파트너"],
      "offer": "3D Camera Volume Type + CMS Dashboard", "units": 4, "mode": "PoC 결과 기반 본사업 전환",
-     "hook": "PoC 완료(기업 발표 보도) 결과를 승인 조건별로 정리해 전환 제안",
+     "hook": "현장 시험 결과와 인수 조건의 차이를 확인해 유상 전환을 검토",
      "kpi": ["PoC KPI 달성률", "승인 조건 충족", "확대 대수"], "weeks": 14},
 ]
 
 DATA = {
     "ver": VER,
-    "meta": {"badge": "공개자료 기반 실전 사례 · 2026-12-10 · 계약 고객 사례 아님",
+    "meta": {"badge": f"공개자료 기반 영업 분석 · 후보 재검토 {AS_OF}",
              "eyebrow": "CAS × Bluestone DXT", "title": "Smart BTU 글로벌 GTM",
-             "lead": "스마트 수하물 무게·크기 측정, 항공사 규정 판정 및 여객 안내를 공항·호텔·수하물 서비스로 확산하는 영업기회 분석."},
+             "lead": "수하물 무게와 크기를 미리 확인하면 어디서 대기와 재포장이 줄어들까? 공항·호텔·철도 10곳의 기존 서비스와 7개 Agent의 영업 대응안을 비교한다."},
     "kpis": [{"v": 244, "d": 0, "u": "대", "l": "인천공항 운영 장비"},
              {"v": 20, "d": 0, "u": "%", "p": "약 ", "l": "최근 3년 출발여객 이용률 · 회사 발표"},
              {"v": 103, "d": 0, "u": "억 명", "l": "2027년 세계 공항 여객 ACI 전망"}],
-    "nav": [["field", "더현대 사례"], ["market", "시장 지도"], ["targets", "영업 후보"], ["product", "제품"],
+    "nav": [["field", "더현대 사례"], ["market", "시장 지도"], ["targets", "후보 10곳 · 7개 Agent"], ["product", "제품"],
             ["gtm", "GTM"], ["proposal", "맞춤 제안서"], ["sales", "영업 실행"], ["lead", "리드타임"],
             ["sim", "수익 계산기"], ["plan", "4주 계획"], ["sources", "출처"]],
     "field": {"tag": "FIELD REFERENCE · 2026-12-10 · 제보 사진 기반",
@@ -151,18 +143,18 @@ DATA = {
                          {"src": "/signal/cases/assets/field/hyundai-desk.webp", "alt": "Tourist Desk 입구 옆에 설치된 Smart BTU와 안내판"},
                          {"src": "/signal/cases/assets/field/hyundai-hall.webp", "alt": "더현대 서울 1층 매장 홀과 Tourist Desk 방향 안내"}],
               "photoNote": "현장 사진: 2026-12-10 사용자 제공 · 독립 검증 전"},
-    "entry": {"lead": "일본 KOTRA 연계 공항·호텔, 한국 호텔 렌털 실증, 사우디 기존 공급 확대, 베트남 신규공항 협의, 인도 PoC 전환 순으로 검토한다.",
+    "entry": {"lead": "일본은 현지 진출 지원 경로, 한국은 호텔 실증을 검토한다. 해외 설치·시험 후속은 인도와 사우디에서 먼저 확인한다. 지도 숫자는 시장별 검토 경로이며 고객별 점수는 아래 후보 분석에서 확인할 수 있다.",
               "steps": [{"c": "일본", "k": "KOTRA 연계 공항·호텔"}, {"c": "한국", "k": "호텔 렌털 실증"},
-                        {"c": "사우디", "k": "기존 공급 확대"}, {"c": "베트남", "k": "신규공항 협의"},
+                        {"c": "사우디", "k": "기존 공급 확대"}, {"c": "베트남", "k": "협의 대상 확인"},
                         {"c": "인도", "k": "PoC 전환"}],
               "refs": [{"c": "홍콩", "k": "2026년 4월 대형 측정 시스템 설치"}, {"c": "사우디", "k": "리야드 추가 설치"},
-                       {"c": "인도", "k": "하이데라바드 PoC 완료"}],
-              "notes": ["홍콩 2026년 4월 대형 측정 시스템 설치, 리야드 추가 설치, 하이데라바드 PoC 완료는 기업 발표 보도 기준이다. 호텔 실제 설치 지점과 지분관계는 미확인이다.",
+                       {"c": "인도", "k": "하이데라바드 현장 시험 완료"}],
+              "notes": ["홍콩 2026년 4월 대형 측정 시스템 설치, 리야드 추가 설치, 하이데라바드 현장 시험 완료는 기업 발표 보도 기준이다. 호텔 실제 설치 지점과 지분관계는 미확인이다.",
                         "인접 시장: 도심공항터미널, 철도, 수하물 보관·배송, 크루즈, 면세점, 물류 DWS. 경쟁 및 OEM 파트너 후보: SITA, Amadeus, Vanderlande, BEUMER. 규격·인증·보안·현지 유지보수 검증 필요."],
               "partners": ["SITA", "Amadeus", "Vanderlande", "BEUMER"]},
     "countries": COUNTRIES, "status": STATUS,
-    "targets": [dict(zip(["country", "status", "name", "angle", "org", "url"], t)) | {"next": "담당 조직 및 조달 일정 확인"} for t in TARGETS],
-    "targetsNote": "공식 홈페이지는 접촉 경로 탐색 출발점이며 실제 담당자나 입찰은 미확인. 협의·PoC는 12월 8일 회사 발표 보도에 근거하며 별도 구매 확약이 아니다.",
+    **BTU,
+    "targetsNote": "7개국에서 수하물을 맡기기 전 무게·크기를 확인할 수 있는 장소를 골랐다. 설치·시험 이력, 짐을 맡기는 동선, 기존 계량 수단을 기준으로 원래 후보 10곳을 다시 검토했다. 구매 의사와 예산은 모두 미확인이다.",
     "products": [
         {"name": "Hotel Stand Type", "img": "https://smartbtu.ai/wp-content/uploads/2020/11/btu_main_con03s-4.png",
          "alt": "Smart BTU 공식 호텔형 제품 이미지", "desc": "공식 사양: 최대 200kg, 27인치 화면, 3D 카메라, 4개 언어.",
@@ -189,7 +181,7 @@ DATA = {
     "marketsNote": "항공사 직접 제안(B2A), 중소형 공항 PPP 컨소시엄, 광고·결제 연계 ROI, 국산화·ESG 및 전시회 레퍼런스, RTLS·대형수하물·안전 솔루션 크로스셀을 병행 검토한다. 구매 의사와 데이터 권한, 개인정보, 정산·인증 조건은 별도 검증한다.",
     "accounts": ACCOUNTS,
     "proposalNote": "맞춤 제안서는 공개자료와 영업 가설로 만든 초안이다. 고객의 과제·대수·비용·일정은 미팅과 현장 조사로 검증 전이며, 단가·CMS·유지보수 금액은 분석용 가정이다. 구매 의사나 계약을 의미하지 않는다.",
-    "salesNote": "아래는 제안 후보와 실행 목표이며 확정 수주·담당자 정보가 아니다. 체크 상태는 이 브라우저에만 저장된다.",
+    "salesNote": "아래는 호텔 확장과 공항 묶음 제안을 포함한 제안서별 접점 관리표다. 초기 후보별 첫 주 진행 상황은 위의 고객 분석에서 관리한다. 체크 상태는 이 브라우저에만 저장된다.",
     "days": [
         {"d": "D1–2", "k": "영업 준비", "t": "제품별 견적·인증·설치조건·영문/일문 소개서 확보. 더현대 사진 공개 권한 및 방문 시연 가능 시간 확인.", "s": 1, "e": 2},
         {"d": "D3–5", "k": "접점 발굴", "t": "호텔 대표번호/공식 문의에서 운영·구매 담당 연결 요청. LinkedIn 공개 직책 확인. 10개 계정 접촉 목표.", "s": 3, "e": 5},
@@ -222,7 +214,7 @@ DATA = {
                        "호텔 소형 장비와 공항 통합 솔루션의 현장 실증 조건 확인.",
                        "후보별 상담·PoC·보류 상태 평가 및 다음 영업 단계 결정."],
              "kpi": "검증 KPI: 이용률, 체크인 재포장·대기시간, 직원 응대 감소, 장비 가동률, 설치 비용 및 반복 구매 의향."},
-    "brief": "월·목 오전 한국시간 신규 입찰·공항 투자·호텔 개장·파트너 신호 조사. 원문과 사건일, 구매조직, 제안, 리스크, 다음 행동을 검증 후 갱신한다. 첫 판은 초기 후보이며 신규 확정 입찰은 확인되지 않았다.",
+    "brief": "월·목 오전에 조달 공고, 시설 변경, 협의 상대와 운영 결과를 확인한다. 원문과 사건일을 기록하고 구매 조직이나 진척 근거가 바뀐 고객만 재평가한다. 신규 후보는 초기 10곳과 구분한다.",
     "sources": [["Smart BTU 공식 제품", "https://smartbtu.ai/"], ["블루스톤디엑스티 공식", "https://blustone.co.kr/"],
                 ["2026-12-08 한국경제", "https://www.hankyung.com/article/202612074059O"],
                 ["2026-12-08 이데일리", "https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02027046645676552"],
@@ -238,6 +230,8 @@ def shell(title, desc, canon, page, src, noscript):
     return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{canon}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canon}">
+<meta property="og:image" content="https://keep121.co.kr/signal/cases/assets/signal-mark.png"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="KeepSignal 로고">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="https://keep121.co.kr/signal/cases/assets/signal-mark.png">
 <link rel="stylesheet" href="/assets/css/keep-family-ci.css"><link rel="stylesheet" href="/signal/cases/assets/cases.css?v={VER}"></head>
 <body class="cx">{HEADER}<main id="cx-app" class="cx-wrap" data-page="{page}" data-src="{src}?v={VER}" aria-busy="true">
 <noscript><h1>{e(title)}</h1><p>{e(noscript)}</p></noscript></main>
@@ -246,6 +240,9 @@ def shell(title, desc, canon, page, src, noscript):
 
 
 def main():
+    for t in DATA['targets']:
+        assert t['country'] in COUNTRIES and t['status'] in STATUS
+        assert not t.get('account') or any(a['name'] == t['account'] for a in ACCOUNTS)
     (OUT / 'smart-btu').mkdir(parents=True, exist_ok=True)
     (OUT / 'cases.json').write_text(json.dumps(CASES, ensure_ascii=False, indent=1) + '\n')
     (OUT / 'smart-btu' / 'data.json').write_text(json.dumps(DATA, ensure_ascii=False, indent=1) + '\n')
