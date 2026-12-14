@@ -7,6 +7,7 @@ site does not require an additional request before the form becomes usable.
 from pathlib import Path
 import re
 from sync_expert_share import sync
+from holiday_theme import apply_file
 
 EX = Path(__file__).resolve().parents[1] / 'expert'
 VER = '20261214'
@@ -59,6 +60,7 @@ def write(path, text):
 
 
 def build():
+    apply_file(EX / 'landing.html', 'expert')
     common = (f'<link rel="stylesheet" href="/expert/service-nav.css?v={VER}">'
               f'<script type="module" src="/expert/assets/home.js?v={VER}"></script>')
     sources = {'index': EX / 'landing.html', 'about': EX / 'partials/about.htm',
@@ -96,6 +98,7 @@ def build():
         body = body.replace('</head>', common + '</head>')
         body = re.sub(r'<header[^>]*>.*?</header>', header(key), body, count=1, flags=re.S)
         write(path, body)
+    apply_file(EX / 'index.html', 'expert')
     sync()
 
 

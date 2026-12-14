@@ -1,0 +1,61 @@
+# Keep Family Christmas landing theme
+
+The seasonal presentation is limited to service landing pages. News editions,
+business signals, profile information, quizzes, and their schedules are maintained
+by their existing content workflows.
+
+## Active pages
+
+- `https://keep121.co.kr/signal/`
+- `https://keep121.co.kr/expert/`
+- `https://keep121.co.kr/home/`
+- `https://keep121.co.kr/news/`
+- `https://keep121.co.kr/trend/`
+- `https://keep121.co.kr/trend/jokes/`
+
+The related KeepMentor and KeepTrip implementations use the same renderer and
+scene stylesheet, copied into their own public assets. They are released from
+their separate repositories. KeepGuide's attendance workflow is not a marketing
+landing page and does not load the decorative scene.
+
+## Shared implementation
+
+`assets/js/holiday-3d.js` exports `mountHolidayScene(element, {variant})` and
+`bootHolidayScenes(root)`. The mount function is idempotent and returns a disposer
+for React navigation. Static pages automatically mount `[data-holiday-scene]`.
+The existing local Three.js version and MIT license are retained in
+`assets/vendor/`; the Expert carousel imports this same copy.
+
+`assets/css/holiday-3d.css` owns the scene, compact controls, and static fallback.
+`assets/css/holiday-landings.css` scopes the seasonal layout and colors to the six
+landing heroes. Navigation and ordinary content keep the family design system.
+
+The model contains a Christmas tree, gold ornaments, a star, lights, gifts,
+a small house, and falling snow. Scene variants use each service's colors.
+Visitors can rotate with a horizontal drag or arrow keys, pause movement, and
+change lighting. Native vertical touch scrolling remains available.
+
+Motion stops offscreen and in hidden tabs. Reduced-motion preference starts
+with a static scene. The renderer caps pixel density and updates at 30fps.
+WebGL2 failure leaves the static illustration and all service actions usable;
+JavaScript failure also leaves the server-rendered illustration available.
+
+## Generators
+
+Run `python scripts/holiday_theme.py` to apply the decoration idempotently.
+The active Expert, Home, and Signal generators reapply the same function after
+writing their landing output. Expert's source remains `expert/landing.html`.
+Home's old garden is not initialized while the seasonal scene is present; its
+five destination links and homepage planner remain available.
+
+## Required validation
+
+The existing `Keep family UI QA` workflow remains the merge gate. Its seasonal
+step additionally runs `scripts/qa_holiday_ui.cjs`, renders actual WebGL2 with
+Chromium/SwiftShader, and uploads page/hero screenshots and `results.json`.
+
+Coverage includes all six routes at 390, 768, and 1440 CSS pixels; selected routes
+at 320 pixels; blocked-WebGL fallback; readable headings and touch targets;
+pause/resume, lighting, keyboard rotation, reduced motion; compact menus; and
+the existing service entry actions. Screenshots are CI review evidence, not
+public site assets.

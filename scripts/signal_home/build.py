@@ -65,3 +65,9 @@ assert all(s.count(f'id="{i}"') == 1 for i in IDS)
 P.write_text(s, encoding='utf-8')
 order = re.findall(r'<section id="([^"]+)"', s[s.index('<main>'):s.index('</main>')])
 print('signal home:', ' → '.join(order[:9]), '…')
+
+# Keep the seasonal hero when regenerating commercial/home sections.
+import sys
+sys.path.insert(0, str(ROOT / 'scripts'))
+from holiday_theme import apply_file
+apply_file(P, 'signal')
