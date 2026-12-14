@@ -7,7 +7,15 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "20261214"
+VERSION = "snowglobe-20261215"
+SCENE_LABELS = {
+    'signal': '기회를 연결하는 유리 스노우볼. 눈 내리는 트리 주위를 산타와 루돌프가 돌아갑니다.',
+    'expert': '전문가의 성장을 축하하는 유리 스노우볼. 눈 내리는 트리 주위를 산타와 루돌프가 돌아갑니다.',
+    'home': '작은 집과 트리를 담은 유리 스노우볼. 산타와 루돌프가 눈 속을 여행합니다.',
+    'news': '따뜻한 소식을 전하는 유리 스노우볼. 산타와 루돌프가 눈 속을 여행합니다.',
+    'trend': '호기심을 선물하는 유리 스노우볼. 눈 내리는 트리 주위를 산타와 루돌프가 돌아갑니다.',
+    'jokes': '웃음과 선물을 담은 유리 스노우볼. 산타와 루돌프가 눈 속을 여행합니다.',
+}
 ASSETS = (
     f'<link rel="stylesheet" href="/assets/css/holiday-3d.css?v={VERSION}">'
     f'<link rel="stylesheet" href="/assets/css/holiday-landings.css?v={VERSION}">'
@@ -16,6 +24,7 @@ ASSETS = (
 
 
 def scene(service, label):
+    label = SCENE_LABELS.get(service, label)
     return (f'<div class="kh-scene" data-holiday-scene="{service}" role="group" '
             f'aria-label="{label}">'
             '<div class="kh-fallback" aria-hidden="true">'
@@ -98,6 +107,14 @@ def decorate(html, service):
         raise ValueError(f'No landing hero found for {service}')
     if '</head>' in html and '/assets/css/holiday-landings.css' not in html:
         html = html.replace('</head>', ASSETS + '</head>', 1)
+    html = re.sub(
+        r'(/assets/(?:css/holiday-(?:3d|landings)\.css|js/holiday-3d\.js))(?:\?[^\"]*)?(?=\")',
+        lambda match: f'{match.group(1)}?v={VERSION}', html,
+    )
+    html = re.sub(
+        rf'(<div\b(?=[^>]*data-holiday-scene="{service}")[^>]*\baria-label=")[^"]*(")',
+        lambda match: match.group(1) + SCENE_LABELS[service] + match.group(2), html,
+    )
     return html
 
 

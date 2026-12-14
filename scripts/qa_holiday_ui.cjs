@@ -33,6 +33,68 @@ async function visibleBounds(locator, page, label) {
   return box;
 }
 
+async function sceneState(scene) {
+  const state = await scene.evaluate(el => window.KeepHoliday3D?.inspect?.(el));
+  assert(state, 'rendered snowglobe diagnostics are available');
+  return state;
+}
+
+function snowglobeModel(state) {
+  assert.equal(state.design, 'snowglobe-sleigh', 'new glass snowglobe is mounted');
+  assert.equal(state.ready, true);
+  for (const part of ['glass', 'santa', 'rudolph']) assert.equal(state[part], true, part + ' geometry is present');
+  assert(state.snowCount > 0 && state.frames > 0, 'snow particles and rendered frames exist');
+  for (const key of ['snow', 'santaPosition', 'rudolphPosition']) {
+    assert(Array.isArray(state[key]) && state[key].length === 3 && state[key].every(Number.isFinite), key + ' is a real 3D position');
+  }
+  assert(Number.isFinite(state.orbitAngle), 'orbit has a real angle');
+}
+
+async function movingSnowglobe(page, scene, canvas, service, width) {
+  const capturePixels = service.id === 'signal' && width === 390;
+  const pixelsBefore = capturePixels ? await canvas.screenshot({ path: path.join(output, 'signal-390-motion-a.png') }) : null;
+  const before = await sceneState(scene);
+  snowglobeModel(before);
+  await page.waitForFunction(({ id, before }) => {
+    const el = document.querySelector('[data-holiday-scene="' + id + '"]');
+    const state = window.KeepHoliday3D?.inspect?.(el);
+    const moved = (a, b) => a?.some((value, i) => Math.abs(value - b[i]) > .001);
+    return state?.frames >= before.frames + 3 && Math.abs(state.orbitAngle - before.orbitAngle) > .015 &&
+      Math.abs(state.snow[1] - before.snow[1]) > .005 && moved(state.santaPosition, before.santaPosition) && moved(state.rudolphPosition, before.rudolphPosition);
+  }, { id: service.id, before }, { timeout: 8000, polling: 100 });
+  const after = await sceneState(scene);
+  let pixelsChanged = null;
+  if (capturePixels) {
+    const pixelsAfter = await canvas.screenshot({ path: path.join(output, 'signal-390-motion-b.png') });
+    pixelsChanged = !pixelsBefore.equals(pixelsAfter);
+    assert(pixelsChanged, 'orbit and snowfall change actual WebGL pixels');
+  }
+  return { framesAdvanced: after.frames - before.frames, orbitDelta: after.orbitAngle - before.orbitAngle, snowBefore: before.snow, snowAfter: after.snow, pixelsChanged };
+}
+
+async function frozenSnowglobe(page, scene, label) {
+  const before = await sceneState(scene);
+  await page.waitForTimeout(260);
+  const after = await sceneState(scene);
+  assert.equal(after.motion, 'paused', label + ' remains paused');
+  for (const key of ['orbitAngle', 'snow', 'santaPosition', 'rudolphPosition']) {
+    assert.deepEqual(after[key], before[key], label + ' freezes ' + key);
+  }
+}
+
+async function shakeSnowglobe(scene, paused) {
+  const before = await sceneState(scene);
+  await scene.locator('.kh-shake').click();
+  const after = await sceneState(scene);
+  assert.equal(after.shakeCount, before.shakeCount + 1, 'shake control reaches the rendered snowglobe');
+  if (paused) {
+    assert.equal(after.motion, 'paused', 'one-shot shake respects paused motion');
+    assert.notDeepEqual(after.snow, before.snow, 'one-shot shake redistributes real snow particles');
+  } else {
+    assert(after.shakeEnergy > 0, 'playing shake energizes the snowfall');
+  }
+}
+
 async function compactMenu(page, width) {
   const toggle = page.locator('header button:is(.menu-toggle,.menu,.menu-button)[aria-controls]').first();
   if (!(await toggle.count()) || !(await toggle.isVisible())) return null;
@@ -134,9 +196,21 @@ async function checkPage(browser, service, width, fallback = false) {
     if (service.destination) assert.equal(await cta.getAttribute('href'), service.destination);
     await layout(page, suffix);
 
-    let canvasBox = null;
+    let canvasBox = null, animation = null, snowglobe = null, fallbackImage = null;
     if (fallback) {
       assert(await scene.locator('.kh-fallback').isVisible(), 'static Christmas fallback is visible');
+      fallbackImage = await scene.locator('.kh-fallback').evaluate(async el => {
+        const background = getComputedStyle(el).backgroundImage;
+        const match = background.match(/url\((?:"([^"]+)"|'([^']+)'|([^)]*))\)/);
+        const src = match && (match[1] || match[2] || match[3]);
+        if (!src) return null;
+        const image = new Image();
+        image.src = src;
+        await image.decode();
+        return { src, width: image.naturalWidth, height: image.naturalHeight };
+      });
+      assert(fallbackImage && fallbackImage.width > 0 && fallbackImage.height > 0, 'fallback illustration loads and decodes');
+      assert(new URL(fallbackImage.src).pathname.endsWith('/holiday-snowglobe.svg'), 'fallback uses the Santa and Rudolph snowglobe illustration');
       assert.equal(await scene.locator('canvas').count(), 0, 'failed WebGL canvas removed');
       assert.equal(await scene.locator('.kh-controls').count(), 0, 'unavailable WebGL controls removed');
     } else {
@@ -148,14 +222,27 @@ async function checkPage(browser, service, width, fallback = false) {
       await scene.scrollIntoViewIfNeeded();
       const motion = scene.locator('.kh-motion');
       const light = scene.locator('.kh-light');
+      const shake = scene.locator('.kh-shake');
+      const sceneBox = await visibleBounds(scene, page, 'snowglobe');
+      for (const control of [motion, light, shake]) {
+        const box = await visibleBounds(control, page, 'snowglobe control');
+        assert(box.width >= 43 && box.height >= 43, 'snowglobe control remains a 44px touch target');
+        assert(box.x >= sceneBox.x - 1 && box.x + box.width <= sceneBox.x + sceneBox.width + 1 && box.y >= sceneBox.y - 1 && box.y + box.height <= sceneBox.y + sceneBox.height + 1, 'three snowglobe controls fit inside their scene');
+        assert(await control.getAttribute('aria-label'), 'snowglobe control has an accessible label');
+      }
       await page.waitForFunction(id => document.querySelector('[data-holiday-scene="' + id + '"]')?.dataset.holidayMotion === 'playing', service.id);
       assert.equal(await motion.getAttribute('aria-pressed'), 'false');
+      animation = await movingSnowglobe(page, scene, canvas, service, width);
       await motion.click();
       assert.equal(await motion.getAttribute('aria-pressed'), 'true');
       assert.equal(await scene.getAttribute('data-holiday-motion'), 'paused');
+      await frozenSnowglobe(page, scene, 'pause button');
+      await shakeSnowglobe(scene, true);
+      await frozenSnowglobe(page, scene, 'one-shot shake');
       await motion.click();
       assert.equal(await motion.getAttribute('aria-pressed'), 'false');
       assert.equal(await scene.getAttribute('data-holiday-motion'), 'playing');
+      await shakeSnowglobe(scene, false);
       await light.click();
       assert.equal(await scene.getAttribute('data-holiday-light'), '1');
       assert.match(await light.getAttribute('aria-label'), /현재/);
@@ -167,6 +254,9 @@ async function checkPage(browser, service, width, fallback = false) {
       assert.equal(await scene.getAttribute('data-holiday-motion'), 'paused');
       assert.equal(await motion.getAttribute('aria-pressed'), 'true');
       assert(await light.isEnabled(), 'lighting remains available with reduced motion');
+      assert(await shake.isEnabled(), 'one-shot shake remains available with reduced motion');
+      if (service.id === 'signal' && width === 390) await shakeSnowglobe(scene, true);
+      await frozenSnowglobe(page, scene, 'reduced-motion preference');
       await page.emulateMedia({ reducedMotion: 'no-preference' });
       await page.waitForFunction(id => !document.querySelector('[data-holiday-scene="' + id + '"] .kh-motion')?.disabled, service.id);
       // Return the scene to its first view and lighting for comparable screenshots.
@@ -174,6 +264,10 @@ async function checkPage(browser, service, width, fallback = false) {
       await page.keyboard.press('Home');
       await light.click();
       await light.click();
+      snowglobe = await sceneState(scene);
+      snowglobeModel(snowglobe);
+      assert.equal(snowglobe.motion, 'paused', 'review screenshots keep the characters still');
+      assert(Math.abs(snowglobe.orbitAngle) < .00001, 'Home restores Santa and Rudolph to the front presentation');
     }
 
     const menu = await compactMenu(page, width);
@@ -184,8 +278,8 @@ async function checkPage(browser, service, width, fallback = false) {
     await preserveService(page, service);
     await layout(page, suffix + ' after service action');
     assert.deepEqual(errors, [], 'no JavaScript runtime errors');
-    results.pages.push({ service: service.id, route: service.route, width, mode: fallback ? 'webgl-unavailable' : 'webgl2', hero: heroBox, canvas: canvasBox, cta: ctaBox, menu, status: 'passed' });
-    console.log('PASS ' + suffix + ': real scene/fallback, CTA, layout, controls, motion preference, service action');
+    results.pages.push({ service: service.id, route: service.route, width, mode: fallback ? 'webgl-unavailable' : 'webgl2', hero: heroBox, canvas: canvasBox, cta: ctaBox, menu, animation, snowglobe, fallbackImage, status: 'passed' });
+    console.log('PASS ' + suffix + ': real snowglobe/fallback, orbit, snowfall, shake, CTA, layout, controls, motion preference, service action');
   } catch (error) {
     results.failures.push({ service: service.id, width, mode: fallback ? 'fallback' : 'webgl2', error: error.stack || String(error), pageErrors: errors });
     console.error('FAIL ' + suffix + ': ' + error.message);
