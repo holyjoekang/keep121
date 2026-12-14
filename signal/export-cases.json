@@ -3374,22 +3374,22 @@
    "industry": "식품·농업",
    "country": "미국",
    "type": "글로벌 전자상거래",
-   "product": "한국 전통 장류·가공식품",
+   "product": "스틱형 유기농 레몬즙(주력 성과 품목), 유기농 과채주스·코인육수",
    "profile": "2019년 설립 식품기업. 기업 공식 사이트 Changeui C&R Co., Ltd., 사업자번호 128-88-01488 확인. NICE 중소기업 분류.",
    "goal": "간접 수출에서 미국 아마존 직접 판매로 전환",
-   "process": "기존 소액 간접 수출 및 해외시장 조사 → aT 현지화지원사업으로 미국 라벨링·FSVP·미국 대리인 관련 대응 → 미국 아마존 직접 판매 출시 → 2025년 출시 상품 판매 후 품절",
-   "fact": "aT 2025 현지화지원사업·시험수출지원사업 우수사례집(공공 지식정보 등록 발행일 2025-12-22, 기업의 사례집 게시 2025-12-16): 미국 아마존 직접 판매 개시 후 제품이 빠르게 품절된 실제 판매성과 확인. 2024 직접수출 764달러와 2025 예상 직접수출 219,333달러가 별도로 제시됨. 2025 예상액을 실현 매출로 계산하지 않음. 판매금액·수량·정확한 주문일 미공개.",
+   "process": "기존 소액 간접 수출 → 아마존 측 입점 제안 및 미국 시장 조사에서 휴대용 스틱형 상품 공백 발견 → 스틱형 유기농 레몬즙 출시 결정 → aT 현지화지원사업으로 영문 라벨링·FSVP·미국 대리인 선임 및 FBA 준비 → 2025년 미국 아마존 판매 개시 후 빠르게 품절",
+   "fact": "aT 2025 현지화지원사업·시험수출지원사업 우수사례집(공공 지식정보 등록 발행일 2025-12-22, 기업의 사례집 게시 2025-12-16): 미국 아마존 직접 판매 개시 후 스틱형 유기농 레몬즙이 빠르게 품절된 실제 판매성과 확인. 2024 직접수출 764달러와 2025 예상 직접수출 219,333달러가 별도로 제시됨. 2025 예상액을 실현 매출로 계산하지 않음. 판매금액·수량·정확한 주문일 미공개.",
    "website": "https://www.cecnr.co.kr/",
    "websiteStatus": "공식 사이트 확인",
    "url": "https://www.cecnr.co.kr/post_file_download.cm?c=YTo1OntzOjEwOiJib2FyZF9jb2RlIjtzOjIyOiJiMjAyMzA2MDI5MWExM2I5YTEwMDIxIjtzOjk6InBvc3RfY29kZSI7czoyMjoicDIwMjUxMjE2YjE4NGY3MGNhMWMyNSI7czo5OiJmaWxlX2NvZGUiO3M6MjI6InAyMDI1MTIxNjJjNWU2YWM3ZjQ0Y2QiO3M6MTk6InBvc3RfZG93bmxvYWRfdG9rZW4iO3M6MTM6IjY5ZmVhODU5MDc3YzMiO3M6MTE6Im1lbWJlcl9jb2RlIjtOO30%3D#page=3",
    "date": "2025-12-22",
-   "agent": "미국 아마존 경쟁상품·수요·라벨·FSVP·판매비용을 검증하고 직접판매 후보 SKU 비교",
+   "agent": "미국 아마존 검색·경쟁 제품에서 용량·형태의 수요 공백을 검증하고 레몬즙 SKU·라벨·FSVP·FBA 판매비용 비교",
    "human": "미국 규제 대응비·가격·재고·판매수수료와 직접판매 손익 승인",
-   "output": "아마존 진출 SKU 검증표·규제 대응 목록·판매 및 재고 KPI",
+   "output": "경쟁 상품·포장 형태 비교표, 아마존 진출 SKU 검증표·규제 대응 목록·판매 및 재고 KPI",
    "sourceStatus": "공개 원문 확인",
    "checkedAt": "2026-12-14",
    "outcomeKind": "미국 플랫폼 실제 판매·품절(금액·수량 미공개)",
-   "successFactors": "현지화 지원으로 식품 규제·표시 대응, 플랫폼 직접 판매로 시장 검증(기관 사례 분석); 실제 수익성 미공개.",
+   "successFactors": "미국 아마존에서 스틱형 상품 공백 발견, 휴대성 차별화, aT 규제·표시 지원으로 신속 출시, FBA 활용 및 직접 판매(기관 사례 분석); 실제 수익성 미공개.",
    "research": {
     "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
     "authors": "Fabio Cassia & Francesca Magno",
@@ -3418,17 +3418,18 @@
    "selectionReason": "실명 법인 공식 사이트와 aT 기관 발행 원문(공식 기업 사이트 재게시본)에서 실제 미국 아마존 판매·품절 확인. 2025 예상액은 실제 실적으로 인정하지 않음.",
    "replacedCompany": "에브리봇",
    "steps": [
-    "기존 소액 간접 수출 및 해외시장 조사",
-    "aT 현지화지원사업으로 미국 라벨링·FSVP·미국 대리인 관련 대응",
-    "미국 아마존 직접 판매 출시",
-    "2025년 출시 상품 판매 후 품절"
+    "기존 소액 간접 수출",
+    "아마존 측 입점 제안 및 미국 시장 조사에서 휴대용 스틱형 상품 공백 발견",
+    "스틱형 유기농 레몬즙 출시 결정",
+    "aT 현지화지원사업으로 영문 라벨링·FSVP·미국 대리인 선임 및 FBA 준비",
+    "2025년 미국 아마존 판매 개시 후 빠르게 품절"
    ],
    "plan": [
     {
      "id": "diagnosis",
      "no": 1,
      "name": "수출진단 Agent",
-     "task": "한국 전통 장류·가공식품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "task": "스틱형 유기농 레몬즙(주력 성과 품목), 유기농 과채주스·코인육수 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
      "output": "수출역량 진단서 · 유망국 3개"
     },
     {
@@ -3442,7 +3443,7 @@
      "id": "matching",
      "no": 3,
      "name": "매칭 Agent",
-     "task": "미국 아마존 경쟁상품·수요·라벨·FSVP·판매비용을 검증하고 직접판매 후보 SKU 비교",
+     "task": "미국 아마존 검색·경쟁 제품에서 용량·형태의 수요 공백을 검증하고 레몬즙 SKU·라벨·FSVP·FBA 판매비용 비교",
      "output": "Top 10 브리프"
     },
     {
