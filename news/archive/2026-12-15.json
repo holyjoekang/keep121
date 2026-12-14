@@ -1,0 +1,334 @@
+{
+  "edition": "2026-12-15",
+  "updatedAt": "2026-12-15T06:04:13.008+09:00",
+  "windowStart": "2026-12-14T06:00:00+09:00",
+  "windowEnd": "2026-12-15T06:00:00+09:00",
+  "note": "정규판 · 일반 뉴스 20건, GoodNews 4건. Reuters·AP(CBS)·Guardian·Al Jazeera·ABC·연합뉴스·뉴스1·CNA 등 원문 및 관련 보도 조사. Guardian의 EST·GMT·CET와 CBS의 EST를 KST로 환산했으며 메타 복구 및 중국 지진 피해 수치는 명시된 갱신 시각 기준이다. BBC·Nikkei Asia 접근 제한, FT·네이버 랭킹·Google News 및 일부 전문 매체의 기사/인기도 직접 검증 부족으로 채택하지 못했다. 인기도는 모두 null로 두고 중요도·교차보도·최신성 중심으로 편집했다. GoodNews는 확인된 국내 사례만 수록하여 수량과 지역 다양성 목표에 미달했다.",
+  "articles": [
+    {
+      "id": "20261215-1",
+      "category": "world",
+      "title": "G20 첫날 트럼프, 러시아·우크라이나 추가 성탄절 휴전 발표",
+      "summary": "도널드 트럼프 미국 대통령은 14일 마이애미에서 열린 주요 20개국 정상회의 개막 발언에서 러시아와 우크라이나가 12월 24일부터 26일까지 사흘 동안 휴전하기로 했다고 밝혔다. 기존 연말과 정교회 성탄절 교전 중단 논의에 서방 성탄절 기간이 추가된 것으로, 발표 당시 우크라이나의 새로운 공식 확인과 실제 이행 여부는 남아 있었다.",
+      "why": "한시적 교전 중단이 민간인 보호와 장기 평화협상으로 이어질지 주목된다.",
+      "source": "뉴스1",
+      "url": "https://www.news1.kr/world/usa-canada/6386657",
+      "publishedAt": "2026-12-15T01:39:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+        },
+        {
+          "name": "Reuters 정상회의 보도",
+          "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/"
+        }
+      ]
+    },
+    {
+      "id": "20261215-2",
+      "category": "society",
+      "title": "중국 간쑤성 강진, 최소 62명 숨져…추위 속 구조",
+      "summary": "중국 서북부 간쑤성에서 14일 새벽 지진이 발생해 현지 당국이 인명 피해를 집계하고 구조에 나섰다. AP를 인용한 CBS의 미국 동부시간 오전 9시49분 갱신 보도에 따르면 최소 62명이 숨지고 116명이 다쳤으며, 주택 붕괴와 추운 날씨가 현장 대응을 어렵게 하고 있다. 피해 규모는 구조 상황과 추가 조사에 따라 달라질 수 있다.",
+      "why": "겨울철 지진 대응에는 건물 안전뿐 아니라 임시 주거와 난방, 의료 지원이 중요하다.",
+      "source": "CBS News (AP)",
+      "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
+      "publishedAt": "2026-12-14T23:49:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable"
+        }
+      ]
+    },
+    {
+      "id": "20261215-3",
+      "category": "korea",
+      "title": "이 대통령, G20서 반도체·AI 등 3대 프로젝트 투자 강조",
+      "summary": "이재명 대통령은 14일 현지시간 미국 마이애미 G20 정상회의 첫 세션에서 구조적 저성장 극복을 위해 미래 기술 투자와 규제 혁신이 필요하다고 말했다. 한국은 연구개발 투자를 늘리면서 반도체, AI 데이터센터, 피지컬 AI 분야에 과감히 투자할 계획이라고 설명했다. 이번 발언은 정책 방향을 제시한 것으로 개별 사업의 확정 예산을 발표한 것은 아니다.",
+      "why": "한국의 산업정책과 국제 기술협력 방향을 파악하는 데 의미가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214177700001",
+      "publishedAt": "2026-12-15T02:17:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-4",
+      "category": "world",
+      "title": "영국, 러시아의 에너지 기반시설 사이버 공격 시도 지목",
+      "summary": "영국 정부는 14일 자국 에너지 부문을 겨냥했던 지난 6월의 사이버 공격 시도에 러시아 정보기관 FSB 산하 조직이 관여했다고 밝혔다. 앤디 버넘 총리는 마이애미에서 대응 조치를 예고하고 동맹국과 협력하겠다고 강조했다. 러시아 크렘린궁은 영국의 주장이 근거 없다고 반박했으며, 이번 발표는 영국 정부의 공격 주체 판단에 해당한다.",
+      "why": "전력망 보안이 외교·안보와 연결되는 만큼 기반시설의 복원력과 공급망 보안 점검이 중요하다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+      "publishedAt": "2026-12-14T16:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-5",
+      "category": "tech",
+      "title": "마이크로소프트 서비스 장애, 인도 항공편과 유럽 업무에 영향",
+      "summary": "마이크로소프트 서비스 장애로 14일 인도 항공 운항과 유럽의 업무용 소프트웨어 이용에 차질이 발생했다고 가디언이 보도했다. 인도 최대 항공사는 287편을 취소했으며 유럽에서는 워드, 팀즈, 파워포인트와 아웃룩 이용에 문제가 보고됐다. 보도 시점의 취소 규모는 전체 항공업계의 최종 피해 집계와는 구분할 필요가 있다.",
+      "why": "클라우드 장애가 현장 운영에 전이될 수 있어 업무 연속성 계획과 대체 절차가 필요하다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+      "publishedAt": "2026-12-15T03:26:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-6",
+      "category": "industry",
+      "title": "BP, 최대 36억달러에 영국 북해 유전·가스전 매각 합의",
+      "summary": "영국 에너지 기업 BP가 북해에서 운영해 온 생산자산 네 곳을 세리카 에너지에 매각하기로 했다. 거래 규모는 최대 36억달러이며 BP는 내년 말까지 거래를 마무리한다는 목표를 제시했다. 60년 넘게 이어진 북해 생산사업에서 철수하는 계기가 되지만, 발표된 거래 조건과 실제 완료 시점은 관련 절차에 따라 달라질 수 있다.",
+      "why": "에너지 기업의 자산 재편과 북해 공급망에 참여하는 서비스 업체의 사업환경 변화에 주목할 필요가 있다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+      "publishedAt": "2026-12-14T16:31:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/bp-nearing-deal-sell-its-north-sea-operations-serica-energy-sky-news-reports-2026-12-13/"
+        }
+      ]
+    },
+    {
+      "id": "20261215-7",
+      "category": "tech",
+      "title": "메타, 인스타그램·페이스북·왓츠앱 접속 장애 복구 발표",
+      "summary": "메타는 14일 여러 소셜미디어 서비스에서 발생한 접속 장애를 복구했다고 밝혔다. 장애 추적 서비스 다운디텍터에는 인스타그램을 비롯한 서비스 이용에 어려움을 겪었다는 신고가 수만 건 접수됐고, 게시물 작성과 메시지 이용 등에도 문제가 제기됐다. 신고 건수는 실제 영향을 받은 전 세계 이용자 수와 동일한 지표는 아니다.",
+      "why": "기업이 고객 접점을 특정 플랫폼에 집중할 때 발생할 수 있는 운영 위험을 보여준다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "publishedAt": "2026-12-14T20:20:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/world/meta-facebook-instagram-whatsapp-service-outage-6714266"
+        }
+      ]
+    },
+    {
+      "id": "20261215-8",
+      "category": "world",
+      "title": "미중 정상회담 앞두고 중국, 미국 양자·반도체 수출통제 반발",
+      "summary": "중국은 14일 미국의 양자컴퓨팅 및 첨단 반도체 관련 수출통제 강화에 반발하며 조치의 영향을 평가하겠다고 밝혔다. 미국 상무부는 11일 일부 양자컴퓨팅 장비와 반도체 관련 기술을 허가 대상으로 지정했으며 국가안보를 이유로 제시했다. 중국은 미국에 조치 시정을 요구했지만 구체적인 대응 내용은 발표하지 않았다.",
+      "why": "첨단 기술 수출 규제는 장비·소프트웨어 기업의 중국 사업과 공급망 관리에 직접 영향을 줄 수 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261214177100083",
+      "publishedAt": "2026-12-14T23:13:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-9",
+      "category": "tech",
+      "title": "한국형 무료 AI 서비스 '모두의 AI', 15일 출시 예고",
+      "summary": "정부는 14일 통신사와 플랫폼 기업이 참여하는 무료 AI 서비스인 모두의 AI를 처음 공개하고 15일 오전 10시부터 제공한다고 밝혔다. SK텔레콤, KT, 카카오가 참여하는 세 종류의 서비스는 전화와 문자, TV 등 다양한 접점을 활용하도록 설계됐다. 예약이나 공공서비스 신청 지원도 소개됐으며 실제 이용 경험은 서비스 개시 이후 확인할 수 있다.",
+      "why": "스마트폰 앱 사용에 익숙하지 않은 이용자까지 AI 접근성을 확대할 수 있는지 관심이 모인다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214060351017",
+      "publishedAt": "2026-12-14T15:12:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-10",
+      "category": "economy",
+      "title": "인천 연간 수출 650억달러 전망…반도체·의약품 주도",
+      "summary": "인천지역의 2026년 수출액이 650억달러에 이를 것으로 전망됐다고 연합뉴스가 14일 보도했다. 반도체와 의약품이 수출 증가를 이끌면서 3년 연속 사상 최고치 경신이 예상되고, 이날 수출 기념행사에서는 148개 기업이 수출의 탑을 받았다. 연간 수출액은 아직 집계가 끝나지 않은 전망치다.",
+      "why": "항공·해상 물류와 바이오 공급망의 성장 가능성을 살펴볼 수 있는 지역 산업 지표다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214115200065",
+      "publishedAt": "2026-12-14T16:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-11",
+      "category": "economy",
+      "title": "한화증권, 내년 성장률 4.1% 전망의 반도체 의존도 경고",
+      "summary": "한화투자증권은 14일 한국의 내년 경제성장률이 4.1%에 이를 가능성을 검토하면서 반도체 수출이 둔화하면 달성이 어려울 수 있다고 분석했다. 반도체 수출물량 증가율이 1%포인트 낮아질 때 성장률이 0.14%포인트 내려갈 수 있다는 추정도 제시했다. 증시와 성과급을 전제로 한 내수 전망에도 하방 위험이 있다고 봤다.",
+      "why": "특정 산업에 대한 성장 의존도를 점검하고 수출 둔화 시나리오를 별도로 준비할 필요가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214025900008",
+      "publishedAt": "2026-12-14T08:59:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-12",
+      "category": "economy",
+      "title": "영국 투자 플랫폼 AJ Bell, 고객정보 접근 피해 공개",
+      "summary": "영국 투자 플랫폼 AJ Bell은 사이버 공격 과정에서 고객 데이터에 대한 접근이 있었다고 14일 밝혔다. 회사는 고객 자산과 투자상품이 안전하다고 설명했으며, 가디언은 앞서 다른 투자 플랫폼에서도 보안 사고가 발생했다고 전했다. 회사 발표에 따른 자산 안전 여부와 개인정보 피해의 구체적인 범위는 서로 다른 사안으로 봐야 한다.",
+      "why": "금융 서비스의 개인정보 보호와 사고 공지 체계가 고객 신뢰에 미치는 영향을 보여준다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
+      "publishedAt": "2026-12-14T21:33:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-13",
+      "category": "industry",
+      "title": "강원도, 1조원 규모 의료 피지컬 AI 산업화 거점 추진",
+      "summary": "강원도는 14일 춘천·원주를 중심으로 의료 피지컬 AI 산업화 거점을 조성하기 위해 국회와 관계기관 등 7곳이 참여하는 협약을 15일 맺을 예정이라고 밝혔다. 2028~2032년 국비·지방비·민간자본 등 1조원을 투입하는 구상으로 연구개발부터 실증과 인허가, 사업화를 연결하는 것이 핵심이다. 예비타당성조사 면제와 규제 개선 등은 추진 단계다.",
+      "why": "의료 AI 기업과 로봇 기업이 지역 실증사업 및 기관 협력 기회를 탐색할 수 있는 정책 신호다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261214137600062",
+      "publishedAt": "2026-12-14T16:16:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-14",
+      "category": "science",
+      "title": "UNIST, 사진 한 장으로 움직이는 3D 손 모델 만드는 AI 개발",
+      "summary": "울산과학기술원 연구진이 사진 한 장을 바탕으로 움직일 수 있는 3차원 손 아바타를 제작하는 인공지능 모델을 개발했다고 14일 밝혔다. 인스턴트핸드라는 모델은 제작에 3.3초가 걸렸으며 연구진은 기존 방식보다 약 400배 빠르다고 설명했다. 가상현실 등의 활용이 기대되지만 실제 서비스별 성능은 별도의 검증이 필요하다.",
+      "why": "3D 콘텐츠 제작 시간을 단축할 수 있는 연구로 디지털 교육과 가상환경 개발에 활용 가능성이 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214158700057",
+      "publishedAt": "2026-12-14T17:49:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-15",
+      "category": "science",
+      "title": "영국, 북해 석유·가스 생산기업에 탄소포집 비용 분담 검토",
+      "summary": "영국 정부가 북해에서 석유와 가스를 생산하는 기업에 탄소 포집·저장 사업 비용 일부를 부담시키는 방안을 검토한다고 가디언이 14일 보도했다. 화석연료 생산에서 발생하는 기후 부담과 정부가 추진하는 대규모 탄소 저장사업의 재원을 연결하려는 구상이다. 기업의 실제 분담 비율이나 시행 여부가 확정된 것은 아니다.",
+      "why": "탄소 감축 정책이 에너지 생산비용과 투자 의사결정에 미칠 영향을 살펴볼 필요가 있다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+      "publishedAt": "2026-12-14T16:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-16",
+      "category": "society",
+      "title": "교육부, 수시 대학별 고사 AI 부정행위 4건 적발",
+      "summary": "교육부는 14일 2027학년도 대학수학능력시험 이후 실시된 수시모집 대학별 고사에서 인공지능을 활용한 부정행위 사례 네 건을 확인했다고 밝혔다. 서울시립대에서 두 건, 연세대와 한양대에서 각각 한 건이 집계됐으며 관련 전자기기를 이용한 사례가 포함됐다. 추가 신고와 조사 결과에 따라 전체 적발 규모는 달라질 수 있다.",
+      "why": "평가의 공정성을 유지하기 위한 시험 관리 방식과 AI 활용 윤리 교육이 중요해지고 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261214114100530",
+      "publishedAt": "2026-12-14T14:49:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "아주경제",
+          "url": "https://www.ajunews.com/view/20261214165716788"
+        }
+      ]
+    },
+    {
+      "id": "20261215-17",
+      "category": "health",
+      "title": "국내 뇌졸중 환자 1년 치명률 19.9%…고령층 부담 커",
+      "summary": "2024년 국내 심근경색과 뇌졸중 발생 건수는 전년보다 소폭 줄었으나 뇌졸중 발병 후 1년 이내 사망 비율은 높아졌다고 연합뉴스가 14일 보도했다. 뇌졸중의 1년 치명률은 19.9%였고 80세 이상에서는 35.4%에 달했다. 고령 환자 비중의 증가가 전체 치명률 변화에 영향을 준 것으로 분석됐다.",
+      "why": "고령화에 대응한 조기 발견과 응급 이송, 퇴원 이후 재활 및 돌봄 체계가 중요하다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214076700530",
+      "publishedAt": "2026-12-14T12:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-18",
+      "category": "health",
+      "title": "미국 오하이오주, 1982년 이후 첫 홍역 사망 보고",
+      "summary": "미국 오하이오주 보건당국은 홍역에 감염된 미접종 청소년이 사망했다고 발표했다. 가디언의 14일 보도에 따르면 오하이오에서는 12월 10일까지 확진 495건과 입원 50건이 보고됐으며, 미국 전체에서도 홍역 확산이 이어지고 있다. 주 당국은 감염으로 인한 중증 피해를 막기 위해 예방접종의 중요성을 강조했다.",
+      "why": "예방 가능한 감염병에 대한 접종률과 감시체계의 중요성을 보여준다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/ohio-announces-first-measles-death-since-1982-outbreak",
+      "publishedAt": "2026-12-15T02:47:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-19",
+      "category": "culture",
+      "title": "콘텐츠 산업 생성형 AI 도입률 45.6%…인간 전문성 강조",
+      "summary": "한국콘텐츠진흥원은 국내 콘텐츠 산업에서 생성형 AI 활용이 늘어나고 있다고 14일 공개된 자료에서 분석했다. 조사에서 AI 도입률은 45.6%로 나타났으며 올해 산업 매출은 174조4천억원, 수출은 155억5천만달러에 이를 것으로 전망됐다. 진흥원은 기술이 고도화될수록 창작 과정에서 사람의 전문성이 중요하다는 점도 강조했다.",
+      "why": "콘텐츠 기업의 생산성 향상과 창작자 역량 개발, 저작권 관리가 함께 필요하다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214115700005",
+      "publishedAt": "2026-12-14T15:18:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-20",
+      "category": "korea",
+      "title": "충북 전략산업 성장, 지역 고용과 소득 연결 과제 제시",
+      "summary": "한국은행 충북본부 관련 포럼에서 14일 지역 전략산업에 대한 투자가 지역 일자리와 소득 증가로 이어져야 한다는 분석이 제시됐다. 반도체 산업의 부가가치가 크게 증가했음에도 종사자 수가 754명 감소한 사례가 소개됐으며 지역 경제의 선순환을 위한 다섯 가지 정책 과제가 제안됐다. 산업 투자 규모와 지역 고용 효과는 구분해 평가해야 한다.",
+      "why": "지역 산업정책의 성과를 투자액뿐 아니라 일자리와 소득 지표로 평가하는 관점이 중요하다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214080600064",
+      "publishedAt": "2026-12-14T11:32:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-good-01",
+      "category": "goodnews",
+      "title": "장기기증자 자녀 33명에게 생명나눔 장학금 전달",
+      "summary": "한국장기조직기증원은 뇌사 장기와 인체조직을 기증한 사람들의 자녀 33명에게 올해 생명나눔 가족 장학금을 전달했다고 14일 밝혔다. 이 사업은 2022년 20명을 지원하며 시작됐고 올해 재원은 HK이노엔의 후원과 기증원의 자체 기부금으로 조성됐다. 기증자의 뜻을 기리고 남은 가족의 학업을 돕는 지속적인 지원사업이다.",
+      "why": "생명을 나눈 사람들의 가족에게도 사회적 관심과 지원이 이어진다는 점에서 의미가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214057700530",
+      "publishedAt": "2026-12-14T10:20:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-good-02",
+      "category": "goodnews",
+      "title": "탈북 청소년 31명에게 학업 장학금 3100만원 지원",
+      "summary": "건설산업사회공헌재단은 14일 탈북 청소년 대안학교인 여명학교 학생 31명에게 장학금을 전달했다. 중등과정 12명과 고등과정 19명이 각각 100만원씩 받아 총 지원액은 3100만원이다. 재단은 경제적 어려움을 겪는 학생들이 학업을 지속하고 안정적으로 사회에 정착하도록 돕는 사업을 2023년부터 운영하고 있다.",
+      "why": "새로운 환경에서 공부하는 청소년에게 구체적인 학업 기회와 미래 설계의 여유를 제공한다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261214138800003",
+      "publishedAt": "2026-12-14T16:22:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-good-03",
+      "category": "goodnews",
+      "title": "GS그룹, 겨울 취약계층 지원 성금 40억원 기탁",
+      "summary": "GS그룹은 14일 사회복지공동모금회의 희망 2027 나눔 캠페인에 40억원을 기탁했다고 밝혔다. 2005년부터 이어 온 연말 성금 기탁의 누적 금액은 올해까지 총 840억원으로 집계됐다. 이번 성금은 경제적으로 어려운 이웃을 지원하는 데 쓰일 예정이며, 그룹은 성금 기탁과 별개로 계열사별 사회공헌 활동도 운영하고 있다.",
+      "why": "오랜 기간 지속된 재원 지원이 겨울철 도움이 필요한 이웃에게 연결되는 사례다.",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/industry/2026/12/14/2026121408223039665",
+      "publishedAt": "2026-12-14T09:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261215-good-04",
+      "category": "goodnews",
+      "title": "완주 청소년 20여명, 지역의 미래를 직접 설계하는 교육 참여",
+      "summary": "우석대학교와 완주군은 14일 지역 중·고등학생 20여명이 참여하는 지역정책 교육을 운영한다고 밝혔다. 학생들은 22일까지 완주의 문화와 산업, 사회적경제 등을 배우고 지역 발전을 위한 아이디어를 제안하는 활동에 참여한다. 농촌진흥청과 한국식품연구원, 현대자동차 전주공장 등 현장 방문도 교육 과정에 포함됐다.",
+      "why": "청소년이 자신이 사는 지역을 이해하고 정책 제안의 주체로 성장할 기회를 제공한다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261214135000055",
+      "publishedAt": "2026-12-14T16:23:00+09:00",
+      "popularity": null,
+      "related": []
+    }
+  ]
+}
