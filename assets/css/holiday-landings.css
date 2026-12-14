@@ -80,7 +80,7 @@ html.keep-product [data-holiday-hero="signal"].hero .hero-actions .btn.cm-ghost 
 [data-holiday-hero="expert"] .subtle { color: #65776a; }
 
 /* Home keeps all five space destinations with a winter miniature. */
-[data-holiday-hero="home"] { background: radial-gradient(ellipse at 80% 28%, #315d4a, transparent 60%), #173c35; }
+[data-holiday-hero="home"] { color: #fcf6e7; background: radial-gradient(ellipse at 80% 28%, #315d4a, transparent 60%), #173c35; }
 [data-holiday-hero="home"] .hero-grid { min-height: 0; gap: 35px; padding-block: 36px 28px; }
 [data-holiday-hero="home"] h1 { color: #fcf6e7; }
 [data-holiday-hero="home"] h1 em { color: #e3c58b; }
