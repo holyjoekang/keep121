@@ -55,12 +55,14 @@ fs.mkdirSync(out,{recursive:true});
   await page.locator('#companyTabs a').nth(1).click();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));await page.screenshot({path:path.join(out,'company-'+width+'.png'),fullPage:width===1440});
   await page.goto(base+'/signal/');await page.locator('#gtm-intro').waitFor({state:'attached'});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   // Export case library regression: dynamic cards, matching, source/research popup, responsive layout.
-  const exports=require('../signal/export-cases.json'), selected=exports.cases.find(c=>c.company==='광성계측기')||exports.cases[0];
+  const exports=require('../signal/export-cases.json'), verified=exports.cases.filter(c=>c.selectionStatus==='verified'), selected=verified[0];
+  assert.equal(exports.cases.length,100);assert.equal(new Set(exports.cases.map(c=>c.company)).size,100);assert(exports.types.every(t=>exports.cases.filter(c=>c.type===t.name).length===10));assert(verified.length>0);assert(verified.every((c,i)=>!i||verified[i-1].achievementSort>=c.achievementSort));
   // Commercial navigation hides this section on the default home view. Open its public deep link before asserting visibility.
   await page.goto(base+'/signal/#export-success');
   await page.locator('#export-success').waitFor({state:'visible'});
   await page.locator('#esResults .es-card').first().waitFor({state:'visible'});
-  assert.equal(await page.locator('#esResults .es-card').count(),exports.cases.length);
+  assert.equal(await page.locator('#esResults .es-card').count(),verified.length);
+  const pending=exports.cases.find(c=>c.selectionStatus!=='verified');if(pending){await page.fill('#esQuery',pending.company);assert.equal(await page.locator('#esResults .es-card').count(),0);await page.click('#esReset');}
   await page.fill('#esQuery',selected.company);
   assert.equal(await page.locator('#esResults .es-card').count(),1);
   await page.locator('#esResults [data-case]').first().click();
@@ -71,9 +73,9 @@ fs.mkdirSync(out,{recursive:true});
   assert(await page.locator('#esDlg').evaluate(e=>e.scrollWidth<=e.clientWidth+2),'export dialog overflow '+width);
   await page.keyboard.press('Escape');assert.equal(await page.locator('#esDlg[open]').count(),0);
   await page.click('#esReset');await page.selectOption('#esIndustry',selected.industry);await page.selectOption('#esCountry',selected.country);
-  assert.equal(await page.locator('#esResults .es-card').count(),exports.cases.filter(c=>c.industry===selected.industry&&c.country===selected.country).length);
+  assert.equal(await page.locator('#esResults .es-card').count(),verified.filter(c=>c.industry===selected.industry&&c.country===selected.country).length);
   await page.click('#esMode');
-  assert.equal(await page.locator('#esResults .es-card').count(),exports.cases.filter(c=>c.industry===selected.industry||c.country===selected.country).length);
+  assert.equal(await page.locator('#esResults .es-card').count(),verified.filter(c=>c.industry===selected.industry||c.country===selected.country).length);
   const ranks=await page.locator('#esResults .es-match').allTextContents();assert(ranks.every((x,i)=>i===0||Number(ranks[i-1].split('/')[0])>=Number(x.split('/')[0])));
   await page.click('#esReset');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'export page overflow '+width);
@@ -81,6 +83,29 @@ fs.mkdirSync(out,{recursive:true});
   await page.locator('#sxGtm [data-sx-gtm]').first().waitFor();assert(await page.locator('#sxGtm iframe[src*="google.com/maps"]').count()===1);assert(await page.locator('#sxGtm [data-sx-gtm]').count()>=4);
   await page.locator('#sxGtm [data-sx-gtm="CN"]').click();await page.locator('#gtm-intro a[href="gtm/"]').click();
   await page.locator('#focus').waitFor();layout.push({width,status:'passed'});
+ }
+ // Smart BTU keeps the initial prospects separate from grouped proposal examples.
+ const btu = require('../signal/cases/smart-btu/data.json');
+ const team = require('../signal/agents/agents.json').agents.map(a=>a.id);
+ const generated = JSON.parse(require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'build_btu_targets.cjs')],{encoding:'utf8'}));
+ assert.deepEqual(btu.targets,generated.targets);
+ assert.deepEqual(btu.review,generated.review);
+ await page.goto(base+'/signal/cases/smart-btu/#targets',{waitUntil:'domcontentloaded'});
+ await page.locator('#tGrid [data-brief]').first().waitFor();
+ assert.equal(await page.locator('#tGrid [data-brief]').count(),10);
+ await page.selectOption('#tSort','rank');
+ const actual = await page.locator('#tGrid [data-brief]').evaluateAll(els=>els.map(el=>el.dataset.brief));
+ assert.deepEqual(actual,[...btu.targets].sort((a,b)=>a.score.rank-b.score.rank).map(t=>t.id));
+ for(const t of btu.targets){
+   const button=page.locator('[data-brief="'+t.id+'"]');
+   await button.click();
+   const modal=page.locator('#tDialog[open]');
+   assert.deepEqual(await modal.locator('[data-agent]').evaluateAll(els=>els.map(el=>el.dataset.agent)),team);
+   assert.equal(await modal.locator('#tAsk').textContent(),t.question);
+   assert.equal(await modal.locator('[data-step]').count(),3);
+   assert(await modal.evaluate(d=>d.scrollWidth<=d.clientWidth+1));
+   await page.keyboard.press('Escape');
+   await modal.waitFor({state:'hidden'});
  }
  // A real file:// offline load with all network requests blocked.
  const offline=await browser.newPage();const external=[];offline.on('pageerror',e=>errors.push(e.message));await offline.route(/^https?:/,r=>{external.push(r.request().url());return r.abort();});
