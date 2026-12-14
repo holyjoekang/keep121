@@ -7,7 +7,7 @@
 출력: signal/export-cases.json (사례+유형+Agent 계획), signal/index.html 의 #export-success 섹션
 렌더: signal/assets/signal-export.js / .css
 """
-import json, re, pathlib, unicodedata
+import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
 V = '20261214-selection1'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
@@ -32,6 +32,15 @@ for c in D['cases']:
         assert c.get('websiteStatus') == '공식 사이트 확인' and c.get('sourceStatus') == '공개 원문 확인', c['company']
         assert all(c.get(k) for k in ('website', 'url', 'date', 'achievementDate', 'achievementSort', 'research', 'outcomeKind')), c['company']
         assert re.fullmatch(r'202[456]-\d{2}-\d{2}', c['achievementSort']), c['company']
+        # Never confuse the report publication date with the achievement period.
+        datetime.date.fromisoformat(c['achievementSort'])
+        required = ('profile', 'goal', 'process', 'fact', 'successFactors', 'reviewStatus',
+                    'selectionReason', 'agent', 'human', 'output', 'sourceLinks')
+        assert all(c.get(k) for k in required), f"missing verified evidence: {c['company']}"
+        assert re.search(r'202[456]-\d{2}-\d{2}', c['date']), f"missing dated source: {c['company']}"
+        assert str(c['research'].get('url', '')).startswith('https://doi.org/'), c['company']
+        assert all(s.get('label') and str(s.get('url', '')).startswith(('https://', 'http://'))
+                   for s in c['sourceLinks']), c['company']
     t = P['types'][c['type']]
     ctx = {'product': c['product'], 'country': c['country'] if c['country'] not in ('미확인', '다국가') else '목표국',
            'industry': c['industry'], 'agent': c['agent'],
