@@ -1043,12 +1043,12 @@
    "website": "https://drreju-all.kr/",
    "websiteStatus": "공식 사이트 확인",
    "url": "https://sell.amazon.co.kr/update/amazon-blog/seller-stories/seller-log-dr-rejuall",
-   "date": "2026년 셀러로그(정확한 게시일 미표기)",
+   "date": "기사 발행일 미표기 / 동일 공식 영상 2026-09-07",
    "agent": "미국 스킨케어 경쟁 가격·제품 리뷰·표시 규정·수요 국가 비교",
    "human": "가격 정책·규제 검토·재고 및 시장 확장 투자 승인",
    "output": "국가별 진입 순서와 SKU 손익표",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-14",
+   "checkedAt": "2026-12-15",
    "outcomeKind": "미국 플랫폼 판매매출",
    "successFactors": "약국 신뢰 기반 제품 검증, 리뷰 중심 직접판매, 수요 및 인증기간을 고려한 국가 확장(셀러 인터뷰 기반 분석).",
    "research": {
@@ -1070,9 +1070,13 @@
     {
      "label": "기업 규모 참고자료(법정 확인서 아님)",
      "url": "https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=RT1947"
+    },
+    {
+     "label": "아마존 글로벌셀링 공식 셀러로그 영상 공개일 2026-09-07 (첫 행사 당일 매출 30.2만 달러)",
+     "url": "https://www.youtube.com/watch?v=_aCUXnXln_Y"
     }
    ],
-   "reviewStatus": "2026-12-14 기업 공식 홈페이지 본문과 아마존 공식 사례 본문·기업 규모 공개자료 확인. 정확한 원문 게시일 및 통관 신고액·법정 중소기업 확인서 미확보. DOI 출판사 확인.",
+   "reviewStatus": "2026-12-14 기업 공식 홈페이지 본문과 아마존 공식 사례 본문·기업 규모 공개자료 확인. 정확한 원문 게시일 및 통관 신고액·법정 중소기업 확인서 미확보. DOI 출판사 확인. / 2026-12-15: 아마존 글로벌셀링 공식 채널의 동일 사례 영상 게시일 2026-09-07 확인. 기사 발행일 자체는 미표기. 영상 설명은 판매자 경험을 바탕으로 하며 독립 감사자료 아님. 성과기간 정렬 유지.",
    "achievementDate": "2025년 7월~2026년 6월 누적 매출",
    "achievementSort": "2026-06-30",
    "selectionStatus": "verified",
@@ -1154,12 +1158,12 @@
    "website": "https://drby.kr/shopinfo/company.html",
    "websiteStatus": "공식 사이트 확인",
    "url": "https://sell.amazon.co.kr/update/amazon-blog/seller-stories/seller-log-dr-by",
-   "date": "2026년 셀러로그(정확한 게시일 미표기)",
+   "date": "기사 발행일 미표기 / 동일 공식 영상 2026-08-10",
    "agent": "미국 반려동물 카테고리 검색 수요·리뷰·제형·가격 분석",
    "human": "수출 규제·제형 개발비·상품별 가격 및 재고 승인",
    "output": "미충족 수요 비교표 및 제품 출시 계획",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-14",
+   "checkedAt": "2026-12-15",
    "outcomeKind": "미국 플랫폼 판매매출 성장률",
    "successFactors": "수요 데이터로 상품 가설을 검증하고 액상형 해외 전용 제품으로 차별화(셀러 인터뷰 기반 분석).",
    "research": {
@@ -1181,9 +1185,13 @@
     {
      "label": "기업 규모 참고자료(법정 확인서 아님)",
      "url": "https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=JI5003"
+    },
+    {
+     "label": "아마존 글로벌셀링 공식 셀러로그 영상 공개일 2026-08-10 (미국 시장 매출 7배 성장)",
+     "url": "https://www.youtube.com/watch?v=4P1ipdECzEo"
     }
    ],
-   "reviewStatus": "2026-12-14 기업 공식 홈페이지 본문과 아마존 공식 사례 본문·기업 규모 공개자료 확인. 정확한 원문 게시일 및 통관 신고액·법정 중소기업 확인서 미확보. DOI 출판사 확인.",
+   "reviewStatus": "2026-12-14 기업 공식 홈페이지 본문과 아마존 공식 사례 본문·기업 규모 공개자료 확인. 정확한 원문 게시일 및 통관 신고액·법정 중소기업 확인서 미확보. DOI 출판사 확인. / 2026-12-15: 아마존 글로벌셀링 공식 채널의 동일 사례 영상 게시일 2026-08-10 확인. 기사 발행일 자체는 미표기. 영상 설명은 판매자 경험을 바탕으로 하며 독립 감사자료 아님. 성과기간 정렬 유지.",
    "achievementDate": "2026년 1~5월 성장; 2025년 연간 성장",
    "achievementSort": "2026-05-31",
    "selectionStatus": "verified",
@@ -1265,12 +1273,12 @@
    "website": "https://www.suisports.com/index.html",
    "websiteStatus": "공식 사이트 확인",
    "url": "https://sell.amazon.co.kr/update/amazon-blog/seller-stories/seller-log-sui-golf",
-   "date": "2026년 셀러로그(정확한 게시일 미표기)",
+   "date": "기사 발행일 미표기 / 동일 공식 영상 2026-07-13",
    "agent": "미국 지역별 UV 차단 스포츠용품 수요·키워드·가격 및 FBA 비용 분석",
    "human": "테스트 수량·가격·재고·광고비 승인, 상품 표시 및 후기 정책 검토",
    "output": "미국 판매 테스트 계획·SKU 손익표·분기별 판매량 추적",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-14",
+   "checkedAt": "2026-12-15",
    "outcomeKind": "미국 플랫폼 실제 판매량",
    "successFactors": "소량 테스트에서 제품 확장, FBA와 리뷰 및 콘텐츠 운영(셀러 인터뷰 기반 분석); 개별 효과 미확인.",
    "research": {
@@ -1292,9 +1300,13 @@
     {
      "label": "사람인 기업정보 및 기업 직접 입력 소개",
      "url": "https://m.saramin.co.kr/job-search/company-info-view?csn=cW9Pei8vNkRHYVd2dkhSUm43VnoxQT09"
+    },
+    {
+     "label": "아마존 글로벌셀링 공식 셀러로그 영상 공개일 2026-07-13 (해외 판매 성장 사례(상세 수량은 기사 본문))",
+     "url": "https://www.youtube.com/watch?v=hzXbTDfel2c"
     }
    ],
-   "reviewStatus": "2026-12-14 공식몰·아마존 본문·기업정보 확인. 정확한 공식 원문 게시일 및 통관 수출액·법정 중소기업 확인서 미확인. DOI Emerald 초록 확인.",
+   "reviewStatus": "2026-12-14 공식몰·아마존 본문·기업정보 확인. 정확한 공식 원문 게시일 및 통관 수출액·법정 중소기업 확인서 미확인. DOI Emerald 초록 확인. / 2026-12-15: 아마존 글로벌셀링 공식 채널의 동일 사례 영상 게시일 2026-07-13 확인. 기사 발행일 자체는 미표기. 영상 설명은 판매자 경험을 바탕으로 하며 독립 감사자료 아님. 성과기간 정렬 유지.",
    "achievementDate": "2026년 1분기 판매량",
    "achievementSort": "2026-03-31",
    "selectionStatus": "verified",
@@ -1483,12 +1495,12 @@
    "website": "https://hetras.co.kr/shopinfo/company.html",
    "websiteStatus": "공식 사이트 확인",
    "url": "https://sell.amazon.co.kr/update/amazon-blog/seller-stories/seller-log-hetras",
-   "date": "2026년 셀러로그(정확한 게시일 미표기)",
+   "date": "기사 발행일 미표기 / 동일 공식 영상 2026-05-18",
    "agent": "미국·일본 향기 제품 수요·배송비·재고회전 및 가격대 비교",
    "human": "현지 배송·재고 투자·상품별 가격·규정 검토 승인",
    "output": "국가별 채널·FBA 운영계획 및 손익표",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-14",
+   "checkedAt": "2026-12-15",
    "outcomeKind": "미국·일본 플랫폼 판매매출 성장률",
    "successFactors": "플랫폼 검색 노출과 현지 물류 대행을 활용한 빠른 배송(셀러 인터뷰 기반 분석).",
    "research": {
@@ -1510,9 +1522,13 @@
     {
      "label": "기업 규모 참고자료(법정 확인서 아님)",
      "url": "https://www.saramin.co.kr/zf_user/company-info/view/csn/V3hrMmFGMExPUVdkY2dYbGhic21Ndz09/company_nm/%28%EC%A3%BC%29%EC%91%A5%EC%91%A5%EC%BB%B4%ED%8D%BC%EB%8B%88"
+    },
+    {
+     "label": "아마존 글로벌셀링 공식 셀러로그 영상 공개일 2026-05-18 (미국 매출 3배 성장)",
+     "url": "https://www.youtube.com/watch?v=dNAZChxMywM"
     }
    ],
-   "reviewStatus": "2026-12-14 기업 공식 홈페이지 본문과 아마존 공식 사례 본문·기업 규모 공개자료 확인. 정확한 원문 게시일 및 통관 신고액·법정 중소기업 확인서 미확보. DOI 출판사 확인.",
+   "reviewStatus": "2026-12-14 기업 공식 홈페이지 본문과 아마존 공식 사례 본문·기업 규모 공개자료 확인. 정확한 원문 게시일 및 통관 신고액·법정 중소기업 확인서 미확보. DOI 출판사 확인. / 2026-12-15: 아마존 글로벌셀링 공식 채널의 동일 사례 영상 게시일 2026-05-18 확인. 기사 발행일 자체는 미표기. 영상 설명은 판매자 경험을 바탕으로 하며 독립 감사자료 아님. 성과기간 정렬 유지.",
    "achievementDate": "2026년 1분기 매출 성장",
    "achievementSort": "2026-03-31",
    "selectionStatus": "verified",
@@ -1926,12 +1942,12 @@
    "website": "https://piccasso.co.kr/",
    "websiteStatus": "공식 사이트 확인",
    "url": "https://sell.amazon.co.kr/update/amazon-blog/seller-stories/seller-log-piccasso-brush",
-   "date": "2026년 셀러로그(정확한 게시일 미표기)",
+   "date": "기사 발행일 미표기 / 동일 공식 영상 2026-04-20",
    "agent": "미국 메이크업 도구 키워드·경쟁 SKU·리뷰·가격대 비교 및 상세페이지 가설",
    "human": "브랜드 등록·SKU별 가격·재고·광고 예산 결정, 실제 매출과 마진 검토",
    "output": "미국 채널 진입 계획·SKU별 손익 및 검색어 분석표",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-14",
+   "checkedAt": "2026-12-15",
    "outcomeKind": "미국 플랫폼 실현 판매매출·성장률",
    "successFactors": "고객 문제 중심 검색 최적화, 상품 확대 및 리뷰 축적(셀러 인터뷰 기반 분석); 개별 효과 미확인.",
    "research": {
@@ -1953,9 +1969,13 @@
     {
      "label": "중소기업 채용·기업정보",
      "url": "https://www.jobkorea.co.kr/Recruit/Co_Read/C/sosanpacific"
+    },
+    {
+     "label": "아마존 글로벌셀링 공식 셀러로그 영상 공개일 2026-04-20 (매출 10억원·1,200% 성장)",
+     "url": "https://www.youtube.com/watch?v=8RIew7RUqOM"
     }
    ],
-   "reviewStatus": "2026-12-14 공식몰·아마존 본문·기업정보 확인. 정확한 공식 원문 게시일 및 통관·수금·법정 중소기업 확인서 미확인. DOI Emerald 초록 확인.",
+   "reviewStatus": "2026-12-14 공식몰·아마존 본문·기업정보 확인. 정확한 공식 원문 게시일 및 통관·수금·법정 중소기업 확인서 미확인. DOI Emerald 초록 확인. / 2026-12-15: 아마존 글로벌셀링 공식 채널의 동일 사례 영상 게시일 2026-04-20 확인. 기사 발행일 자체는 미표기. 영상 설명은 판매자 경험을 바탕으로 하며 독립 감사자료 아님. 성과기간 정렬 유지.",
    "achievementDate": "2026년 1~2월 매출 성장; 2025년 연간 매출",
    "achievementSort": "2026-02-28",
    "selectionStatus": "verified",
@@ -3733,12 +3753,12 @@
    "website": "https://www.adaptkorea.com/",
    "websiteStatus": "공식 사이트 확인",
    "url": "https://sell.amazon.co.kr/update/amazon-blog/seller-stories/seller-log-adapt",
-   "date": "2026년 셀러로그(정확한 게시일 미표기)",
+   "date": "기사 발행일 미표기 / 동일 공식 영상 2026-03-24",
    "agent": "미국 건강식품·일본 남성뷰티 리뷰·검색어·경쟁가격 및 재구매 분석",
    "human": "제품 개선·현지 표시 규정·광고 예산·채널 가격 승인",
    "output": "리뷰 기반 제품 개선안 및 국가별 판매 전략",
    "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-14",
+   "checkedAt": "2026-12-15",
    "outcomeKind": "미국 플랫폼 판매매출 성장률·재구매율",
    "successFactors": "리뷰를 제품 개선에 활용하고 플랫폼 판매지표를 바이어 신뢰 자료로 활용(셀러 인터뷰 기반 분석).",
    "research": {
@@ -3760,9 +3780,13 @@
     {
      "label": "기업 규모 참고자료(법정 확인서 아님)",
      "url": "https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=IP0955"
+    },
+    {
+     "label": "아마존 글로벌셀링 공식 셀러로그 영상 공개일 2026-03-24 (블랙프라이데이 매출 176% 성장)",
+     "url": "https://www.youtube.com/watch?v=pvbty1FbYNA"
     }
    ],
-   "reviewStatus": "2026-12-14 기업 공식 홈페이지 본문과 아마존 공식 사례 본문·기업 규모 공개자료 확인. 정확한 원문 게시일 및 통관 신고액·법정 중소기업 확인서 미확보. DOI 출판사 확인.",
+   "reviewStatus": "2026-12-14 기업 공식 홈페이지 본문과 아마존 공식 사례 본문·기업 규모 공개자료 확인. 정확한 원문 게시일 및 통관 신고액·법정 중소기업 확인서 미확보. DOI 출판사 확인. / 2026-12-15: 아마존 글로벌셀링 공식 채널의 동일 사례 영상 게시일 2026-03-24 확인. 기사 발행일 자체는 미표기. 영상 설명은 판매자 경험을 바탕으로 하며 독립 감사자료 아님. 성과기간 정렬 유지.",
    "achievementDate": "2025년 블랙프라이데이 판매 성과; 2025년 1월 재구매율",
    "achievementSort": "2025-11-30",
    "selectionStatus": "verified",
