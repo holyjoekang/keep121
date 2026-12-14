@@ -82,6 +82,29 @@ fs.mkdirSync(out,{recursive:true});
   await page.locator('#sxGtm [data-sx-gtm="CN"]').click();await page.locator('#gtm-intro a[href="gtm/"]').click();
   await page.locator('#focus').waitFor();layout.push({width,status:'passed'});
  }
+ // Smart BTU keeps the initial prospects separate from grouped proposal examples.
+ const btu = require('../signal/cases/smart-btu/data.json');
+ const team = require('../signal/agents/agents.json').agents.map(a=>a.id);
+ const generated = JSON.parse(require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'build_btu_targets.cjs')],{encoding:'utf8'}));
+ assert.deepEqual(btu.targets,generated.targets);
+ assert.deepEqual(btu.review,generated.review);
+ await page.goto(base+'/signal/cases/smart-btu/#targets',{waitUntil:'domcontentloaded'});
+ await page.locator('#tGrid [data-brief]').first().waitFor();
+ assert.equal(await page.locator('#tGrid [data-brief]').count(),10);
+ await page.selectOption('#tSort','rank');
+ const actual = await page.locator('#tGrid [data-brief]').evaluateAll(els=>els.map(el=>el.dataset.brief));
+ assert.deepEqual(actual,[...btu.targets].sort((a,b)=>a.score.rank-b.score.rank).map(t=>t.id));
+ for(const t of btu.targets){
+   const button=page.locator('[data-brief="'+t.id+'"]');
+   await button.click();
+   const modal=page.locator('#tDialog[open]');
+   assert.deepEqual(await modal.locator('[data-agent]').evaluateAll(els=>els.map(el=>el.dataset.agent)),team);
+   assert.equal(await modal.locator('#tAsk').textContent(),t.question);
+   assert.equal(await modal.locator('[data-step]').count(),3);
+   assert(await modal.evaluate(d=>d.scrollWidth<=d.clientWidth+1));
+   await page.keyboard.press('Escape');
+   await modal.waitFor({state:'hidden'});
+ }
  // A real file:// offline load with all network requests blocked.
  const offline=await browser.newPage();const external=[];offline.on('pageerror',e=>errors.push(e.message));await offline.route(/^https?:/,r=>{external.push(r.request().url());return r.abort();});
  await offline.goto(require('node:url').pathToFileURL(path.join(root,'signal/gtm/china-top10-brief.html')).href);await offline.locator('#focus').waitFor();await offline.locator('#companyTabs a').nth(1).click();await offline.click('#language');await offline.locator('#s-people').waitFor();assert.deepEqual(external,[]);
