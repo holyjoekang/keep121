@@ -4600,6 +4600,230 @@
    ]
   },
   {
+   "company": "피에스비바이오",
+   "industry": "뷰티·소비재",
+   "country": "멕시코",
+   "type": "전시회·상담회",
+   "product": "두피케어 샴푸",
+   "profile": "피에스비바이오(주), 2004년 설립, 전북 정읍 화장품 제조기업(공식 본사 정보). NICE 2026년 기업정보상 중소기업.",
+   "goal": "멕시코 유통 경로 확보",
+   "process": "전북도·재외동포청의 기업 및 제품 사전 발굴과 해외 한인 바이어 매칭 → 전시관 수출계약식에서 멕시코 기업과 계약 체결",
+   "fact": "2024-10-22 제22차 세계한인비즈니스대회에서 TAEYANG DE MEXICO SA DE CV와 3년간 100만 달러 수출계약 체결(전북도 10월 22일 발표 및 재외동포청 10월 24일 발표 교차 확인). 납품·실현 매출·수금 미확인.",
+   "website": "https://psbbio.imweb.me/head-office",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.jeonbuk.go.kr/newsroom/board/view.jeonbuk?boardId=BBS_0000090&dataSid=580160&menuCd=DOM_000001101000000000&orderBy=REGISTER_DATE%3ADESC&paging=ok&searchEndDt=2024-10-31&searchStartDt=2024-10-01&searchType=DATA_TITLE&startPage=7",
+   "date": "2024-10-22",
+   "agent": "멕시코 두피케어 제품 유통사·수입 요건 검증 및 전시회 사전 매칭",
+   "human": "제품 표시·현지 수입규정·3년간 공급조건 및 결제조건 승인",
+   "output": "검증 바이어 목록·상담 자료·계약 및 후속 이행 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "수출계약 100만 달러(3년 계약액, 실현 매출 아님)",
+   "successFactors": "해외 한인 네트워크를 활용한 사전 매칭 및 두피케어 제품 제안(공개 사례 기반 분석).",
+   "research": {
+    "title": "Trade Shows and SME Internationalisation: Networking for Performance",
+    "authors": "Stephan Gerschewski, Natasha Evers, Anh Tuan Nguyen & Fabian Jintae Froese",
+    "year": 2020,
+    "url": "https://doi.org/10.1007/s11575-020-00421-y",
+    "scope": "일반 전략 연구(호주·뉴질랜드 중소기업 229개 설문; 전시회 네트워크와 운영 성과의 관계, 재무 성과 효과는 확인되지 않음). 개별 기업의 성과 증거 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "재외동포청 행사 결과",
+     "url": "https://www.oka.go.kr/attach/cms/board/2025/01/result/202504/e5906af02ce2fa0faec9f65684315926.files/1.html"
+    },
+    {
+     "label": "NICE 중소기업 정보",
+     "url": "https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=I48186"
+    }
+   ],
+   "reviewStatus": "2026-12-14 공식 기업 본사 본문·NICE 기업 분류·재외동포청 공식 결과 본문 확인. 전북도 원문은 검색 색인 본문 확보, 직접 열람 실패. 법정 확인서·계약서 원본·이행 미확인. Springer DOI 및 초록 확인.",
+   "achievementDate": "2024-10-22",
+   "achievementSort": "2024-10-22",
+   "selectionStatus": "verified",
+   "selectionReason": "2024년 성과 보완: 전북도 공식 색인에 개별 계약 상대·금액 명시, 재외동포청 공식 발표 본문에서 계약 확인, 공식 기업 본사와 NICE 법인 정보 일치.",
+   "steps": [
+    "전북도·재외동포청의 기업 및 제품 사전 발굴과 해외 한인 바이어 매칭",
+    "전시관 수출계약식에서 멕시코 기업과 계약 체결"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "두피케어 샴푸 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "멕시코 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "멕시코 두피케어 제품 유통사·수입 요건 검증 및 전시회 사전 매칭",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "멕시코 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "제품 표시·현지 수입규정·3년간 공급조건 및 결제조건 승인",
+    "참가 예산 승인",
+    "현장 가격·물량 결정, 계약 이행"
+   ]
+  },
+  {
+   "company": "푸드웨어",
+   "industry": "식품·농업",
+   "country": "네덜란드",
+   "type": "현지 파트너 발굴",
+   "product": "냉동 만두",
+   "profile": "김제 소재 (주)푸드웨어, 만두 등 간편식 제조사. 공식 헤이밀 사이트는 중견기업으로 소개하며 잡코리아 2025년 재무 기반 기업정보에는 중소기업으로 분류(법정 규모 구분 미확인).",
+   "goal": "유럽 식품 유통 파트너 확보",
+   "process": "전북도·재외동포청 사전 제품 소개 및 일대일 바이어 매칭 → 세계한인비즈니스대회에서 네덜란드 유통기업과 공급계약 체결",
+   "fact": "2024-10-22 세계한인비즈니스대회에서 네덜란드 KAICO B.V.와 3년간 100만 달러 수출계약 체결(전북도 10월 22일 공식 발표). 실제 선적·매출·수금 미확인.",
+   "website": "https://www.heymeal.co.kr/shopinfo/company.html",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.jeonbuk.go.kr/newsroom/board/view.jeonbuk?boardId=BBS_0000090&dataSid=580160&menuCd=DOM_000001101000000000&orderBy=REGISTER_DATE%3ADESC&paging=ok&searchEndDt=2024-10-31&searchStartDt=2024-10-01&searchType=DATA_TITLE&startPage=7",
+   "date": "2024-10-22",
+   "agent": "네덜란드 냉동 간편식 수입·유통사와 콜드체인 및 EU 식품 요건 검증",
+   "human": "현지 식품 규정·유통기한·냉동물류·공급가격 및 계약조건 승인",
+   "output": "네덜란드 유통사 목록·냉동물류 견적·공급계약 이행표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "수출계약 100만 달러(3년 계약액, 실현 매출 아님)",
+   "successFactors": "대량 제조와 품질관리 기반, 해외 한인기업 사전 매칭(공개 자료에 근거한 분석).",
+   "research": {
+    "title": "The Uppsala internationalization process model revisited: From liability of foreignness to liability of outsidership",
+    "authors": "Jan Johanson & Jan-Erik Vahlne",
+    "year": 2009,
+    "url": "https://doi.org/10.1057/jibs.2009.24",
+    "scope": "일반 국제화 이론 연구(네트워크 참여, 신뢰 형성 및 지식 축적); 개별 기업의 성과 증거 아님"
+   },
+   "sourceLinks": [
+    {
+     "label": "aT 수출 플랫폼 기업 소개",
+     "url": "https://www.k-foodtrade.or.kr/my/m_9/miniHome.do"
+    },
+    {
+     "label": "재외동포청 공식 결과",
+     "url": "https://www.oka.go.kr/attach/cms/board/2025/01/result/202504/e5906af02ce2fa0faec9f65684315926.files/1.html"
+    },
+    {
+     "label": "고용24 냉동만두 생산 공고(제품·기업 확인)",
+     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=KJ21652612100003"
+    },
+    {
+     "label": "전북 일자리센터 · 기업 및 고용 정보",
+     "url": "https://www.1577-0365.or.kr/pro/workview/KJ21652612100003?wantedInfoUrl=https%3A%2F%2Fwww.work24.go.kr%2Fwk%2Fa%2Fb%2F1500%2FempDetailAuthView.do%3FwantedAuthNo%3DKJ21652612100003%26infoTypeCd%3DVALIDATION%26infoTypeGroup%3Dtb_workinfoworknet"
+    },
+    {
+     "label": "기업 공식 브랜드 및 법인 정보",
+     "url": "https://www.heymeal.co.kr/shopinfo/company.html"
+    },
+    {
+     "label": "기업정보(중소기업 분류)",
+     "url": "https://www.jobkorea.co.kr/recruit/co_read/c/food9861"
+    }
+   ],
+   "reviewStatus": "2026-12-14 공식몰 본문과 기업 분류 자료 확인, 전북도 공식 원문은 검색 색인 본문 확보(직접 접속 실패), 재외동포청 공식 결과 본문 접근 성공. 계약 이행 및 법정 중소·중견 확인서 미확인. 학술 DOI 출판사 초록 확인.",
+   "achievementDate": "2024-10-22",
+   "achievementSort": "2024-10-22",
+   "selectionStatus": "verified",
+   "selectionReason": "2024년 보완 사례: 전북도 공식 색인 본문에서 국가·거래처·계약액 확인, 기업 공식몰 법인 및 제품 확인, 재외동포청 공식 결과에서 행사 계약 성과 재확인.",
+   "steps": [
+    "전북도·재외동포청 사전 제품 소개 및 일대일 바이어 매칭",
+    "세계한인비즈니스대회에서 네덜란드 유통기업과 공급계약 체결"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "냉동 만두 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "네덜란드 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "네덜란드 냉동 간편식 수입·유통사와 콜드체인 및 EU 식품 요건 검증",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "네덜란드 유통 채널 구조와 마진 구조 분석, 채널별 진입 전략",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "네덜란드 수입·유통·대리점 후보의 취급 품목·거래처·신용 정보 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "파트너 제안서·조건표 초안, 협상 질문 목록과 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "현지 파트너 발굴·신용조사·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지 식품 규정·유통기한·냉동물류·공급가격 및 계약조건 승인",
+    "파트너 선정·독점 범위 결정",
+    "가격·마진·목표 물량 협상"
+   ]
+  },
+  {
    "company": "웰마크",
    "industry": "소재·부품",
    "country": "베트남",
@@ -8570,104 +8794,6 @@
    ]
   },
   {
-   "company": "피에스비바이오",
-   "industry": "뷰티·소비재",
-   "country": "멕시코",
-   "type": "전시회·상담회",
-   "product": "두피케어 샴푸",
-   "profile": "2004년 설립 정읍 소재 미용제품·생물학적제제 기업; 법정 규모 확인서 미확인",
-   "goal": "멕시코 유통 경로 확보",
-   "process": "전북도·재외동포청 사전 매칭 지원; 2024년 10월 제22차 세계한인비즈니스대회에서 TAEYANG DE MEXICO와 계약",
-   "fact": "3년간 100만 달러 수출계약; 실현 매출·납품 미공개",
-   "website": "https://psbbio.imweb.me/head-office",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.jeonbuk.go.kr/newsroom/board/view.jeonbuk?boardId=BBS_0000090&dataSid=580160&menuCd=DOM_000001101000000000&orderBy=REGISTER_DATE%3ADESC&paging=ok&searchEndDt=2024-10-31&searchStartDt=2024-10-01&searchType=DATA_TITLE&startPage=7",
-   "date": "2024-10-22",
-   "agent": "멕시코 화장품 수입사·미용 유통채널·등록 규정 조사",
-   "human": "제품 효능 표현·현지 규제·샘플·계약 이행 승인",
-   "output": "멕시코 유통 파트너 평가표",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
-   "outcomeKind": "수출계약",
-   "successFactors": "재외동포 기업 연결과 사전 상담 지원(분석)",
-   "research": {
-    "title": "Trade Shows and SME Internationalisation: Networking for Performance",
-    "authors": "Stephan Gerschewski, Natasha Evers, Anh Tuan Nguyen & Fabian Jintae Froese",
-    "year": 2020,
-    "url": "https://doi.org/10.1007/s11575-020-00421-y",
-    "scope": "일반 전략 연구(호주·뉴질랜드 중소기업 229개 설문; 전시회 네트워크와 운영 성과의 관계, 재무 성과 효과는 확인되지 않음). 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "재외동포청 행사 결과",
-     "url": "https://www.oka.go.kr/attach/cms/board/2025/01/result/202504/e5906af02ce2fa0faec9f65684315926.files/1.html"
-    }
-   ],
-   "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시",
-   "selectionStatus": "pending",
-   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
-   "steps": [
-    "전북도·재외동포청 사전 매칭 지원",
-    "2024년 10월 제22차 세계한인비즈니스대회에서 TAEYANG DE MEXICO와 계약"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "두피케어 샴푸 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "멕시코 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "멕시코 화장품 수입사·미용 유통채널·등록 규정 조사",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "멕시코 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "제품 효능 표현·현지 규제·샘플·계약 이행 승인",
-    "참가 예산 승인",
-    "현장 가격·물량 결정, 계약 이행"
-   ]
-  },
-  {
    "company": "케이에스아이",
    "industry": "소재·부품",
    "country": "남아프리카공화국",
@@ -8815,120 +8941,6 @@
     "충돌안전 규격·설치·보증·계약 이행 검토",
     "참가 예산 승인",
     "현장 가격·물량 결정, 계약 이행"
-   ]
-  },
-  {
-   "company": "푸드웨어",
-   "industry": "식품·농업",
-   "country": "네덜란드",
-   "type": "현지 파트너 발굴",
-   "product": "냉동 만두",
-   "profile": "1990년 사업 시작 김제 소재 냉동만두 제조사; OEM·ODM 및 자체 브랜드 헤이밀. 회사 운영 브랜드몰에서 사업자명·주소 및 자체 중견기업 소개 확인. 법정 중견기업 확인서 미확인.",
-   "goal": "유럽 식품 유통 파트너 확보",
-   "process": "품질관리·생산시설 투자 및 2014년 일본 수출용 열처리 시설 지정; 2024년 세계한인비즈니스대회 사전 매칭으로 KAICO B.V.와 계약",
-   "fact": "2024년 10월 3년간 100만 달러 수출계약(이행 미공개); 별도 aT 플랫폼 기업 소개의 2021년 6개국 수출 약 140억원은 기업 제공 자료 기준",
-   "website": "https://www.heymeal.co.kr/shopinfo/company.html",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.jeonbuk.go.kr/newsroom/board/view.jeonbuk?boardId=BBS_0000090&dataSid=580160&menuCd=DOM_000001101000000000&orderBy=REGISTER_DATE%3ADESC&paging=ok&searchEndDt=2024-10-31&searchStartDt=2024-10-01&searchType=DATA_TITLE&startPage=7",
-   "date": "2024-10-22",
-   "agent": "유럽 냉동식품 유통사·한식 채널·원재료 규정 조사",
-   "human": "냉동 콜드체인·식품 규정·가격·공급량 승인",
-   "output": "유럽 수입사 및 냉동물류 검토표",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "수출계약 및 과거 수출 실적",
-   "successFactors": "품질관리·제조역량과 현지 유통사 연계(분석)",
-   "research": {
-    "title": "The Uppsala internationalization process model revisited: From liability of foreignness to liability of outsidership",
-    "authors": "Jan Johanson & Jan-Erik Vahlne",
-    "year": 2009,
-    "url": "https://doi.org/10.1057/jibs.2009.24",
-    "scope": "일반 국제화 이론 연구(네트워크 참여, 신뢰 형성 및 지식 축적); 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "aT 수출 플랫폼 기업 소개",
-     "url": "https://www.k-foodtrade.or.kr/my/m_9/miniHome.do"
-    },
-    {
-     "label": "재외동포청 행사 결과",
-     "url": "https://www.oka.go.kr/attach/cms/board/2025/01/result/202504/e5906af02ce2fa0faec9f65684315926.files/1.html"
-    },
-    {
-     "label": "고용24 냉동만두 생산 공고(제품·기업 확인)",
-     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=KJ21652612100003"
-    },
-    {
-     "label": "전북 일자리센터 · 기업 및 고용 정보",
-     "url": "https://www.1577-0365.or.kr/pro/workview/KJ21652612100003?wantedInfoUrl=https%3A%2F%2Fwww.work24.go.kr%2Fwk%2Fa%2Fb%2F1500%2FempDetailAuthView.do%3FwantedAuthNo%3DKJ21652612100003%26infoTypeCd%3DVALIDATION%26infoTypeGroup%3Dtb_workinfoworknet"
-    },
-    {
-     "label": "푸드웨어 직접 운영 헤이밀 공식 기업·브랜드 소개(게시일 미표기)",
-     "url": "https://www.heymeal.co.kr/shopinfo/company.html"
-    }
-   ],
-   "reviewStatus": "이번 회차 성과 발표 및 기업 정보 검토; 해외 고객 직접 확인 미실시 / 2026-12-13: 고용24 2026-12-10 채용공고에서 회사명·김제 소재 냉동만두 생산 확인; 기업 홈페이지 HTTP/HTTPS 모두 접근 403. 네덜란드 계약 이행·법정 기업 규모는 미확인. / 2026-12-13: 전북 일자리센터 2026년 12월 채용정보에서 김제 냉동만두 제조 및 근로자 461명 표기 확인. 법정 중소·중견기업 확인서 또는 네덜란드 계약 이행 근거는 아님. / 2026-12-13: 헤이밀 공식몰 회사소개 본문 및 하단 운영 법인·주소를 대조해 푸드웨어 자체 운영 사이트로 확인. 2014~2021년 식약처 신고 기준 연평균 생산 25,000톤은 생산량이며 수출량 아님. 회사가 중견기업이라고 소개하나 법정 확인서 및 네덜란드 계약 이행은 미확인. 기존 본사 도메인은 직접 접근 실패.",
-   "selectionStatus": "pending",
-   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
-   "steps": [
-    "품질관리·생산시설 투자 및 2014년 일본 수출용 열처리 시설 지정",
-    "2024년 세계한인비즈니스대회 사전 매칭으로 KAICO B.V.와 계약"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "냉동 만두 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "네덜란드 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "유럽 냉동식품 유통사·한식 채널·원재료 규정 조사",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "네덜란드 유통 채널 구조와 마진 구조 분석, 채널별 진입 전략",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "네덜란드 수입·유통·대리점 후보의 취급 품목·거래처·신용 정보 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "파트너 제안서·조건표 초안, 협상 질문 목록과 후속 일정 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "현지 파트너 발굴·신용조사·번역 비용의 바우처 활용 가능성 확인",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "냉동 콜드체인·식품 규정·가격·공급량 승인",
-    "파트너 선정·독점 범위 결정",
-    "가격·마진·목표 물량 협상"
    ]
   },
   {
@@ -9411,11 +9423,19 @@
     {
      "label": "테스트 수출 및 중문 포장 보도",
      "url": "https://www.dailian.co.kr/news/view/1595843/"
+    },
+    {
+     "label": "2026-12-14 대표 인터뷰(2024년 중국 첫 진출 언급)",
+     "url": "https://magazine.hankyung.com/job-joy/article/202612147032d"
+    },
+    {
+     "label": "춘천시 2026-11-11 수출협약 발표",
+     "url": "https://www.chuncheon.go.kr/mayor/newsroom/press-release/?bbsId=BBSMSTR_000000000335&flag=view&nttId=531554"
     }
    ],
-   "reviewStatus": "이번 회차 기업 공식 사이트 및 성과 원문 검토; 해외 구매자 독립 확인 미실시",
+   "reviewStatus": "이번 회차 기업 공식 사이트 및 성과 원문 검토; 해외 구매자 독립 확인 미실시 / 2026-12-14 수출 발생연도 상충 확인; 11월 협약액은 실제 실적 제외.",
    "selectionStatus": "pending",
-   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
+   "selectionReason": "보류: 2026-01-08 보도와 2026-12-14 대표 인터뷰의 테스트 수출 발생연도(2025년 vs 2024년) 불일치. 2026년 3월 판매계약은 공식 홈페이지에 재게시된 언론 기사 확인, 11월 100만 달러 수출협약은 확정 발주·선적 미확인. 최신 실제 성과 원문 추가 필요.",
    "steps": [
     "2025년 10월 충칭 특판전에서 테스트 수출",
     "12월 중국 총판매 협력 계약",
