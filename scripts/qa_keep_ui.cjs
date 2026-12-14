@@ -253,7 +253,9 @@ async function run() {
           const cards=page.locator('#esResults .es-card');
           const query=page.locator('#esQuery');
           assert.equal(exportData.cases.length,100,'export library target');
-          assert.equal(new Set(exportData.cases.map(c=>c.company)).size,100,'export unique companies');
+          const companyKey=name=>name.normalize('NFKC').toLowerCase().replace(/주식회사|농업회사법인|유한회사|\(주\)|\(유\)/g,'').replace(/[\s\p{P}]/gu,'');
+          assert.equal(companyKey('섬진강의 봄'),companyKey('섬진강의봄'),'export normalized duplicate regression');
+          assert.equal(new Set(exportData.cases.map(c=>companyKey(c.company))).size,100,'export unique normalized companies');
           const visibleCases=exportData.cases.filter(c=>c.selectionStatus==='verified');
           assert(exportData.types.every(t=>t.count===10),'export ten per type');
           assert(visibleCases.length>0,'export verified subset');
