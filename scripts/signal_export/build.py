@@ -7,7 +7,7 @@
 출력: signal/export-cases.json (사례+유형+Agent 계획), signal/index.html 의 #export-success 섹션
 렌더: signal/assets/signal-export.js / .css
 """
-import json, re, pathlib
+import json, re, pathlib, unicodedata
 R = pathlib.Path(__file__).resolve().parents[2]
 V = '20261214-selection1'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
@@ -47,7 +47,19 @@ for c in D['cases']:
 
 cases.sort(key=lambda c: c.get('achievementSort', ''), reverse=True)
 assert len(cases) == D.get('target', 100) == 100
-assert len({c['company'] for c in cases}) == 100
+# A legal entity may be entered with different whitespace/punctuation or legal suffixes.
+# Keep the original display name, but reject normalized collisions across ALL slots.
+def company_key(name):
+    name = unicodedata.normalize('NFKC', name).casefold()
+    name = re.sub(r'주식회사|농업회사법인|유한회사|\(주\)|\(유\)', '', name)
+    return ''.join(ch for ch in name if not ch.isspace() and not unicodedata.category(ch).startswith('P'))
+
+seen = {}
+for c in cases:
+    key = company_key(c['company'])
+    assert key and key not in seen, f"duplicate company: {c['company']} / {seen.get(key)}"
+    seen[key] = c['company']
+assert len(seen) == 100
 assert all(sum(c['type'] == name for c in cases) == 10 for name in P['types'])
 
 types = []
