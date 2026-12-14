@@ -795,6 +795,228 @@
    ]
   },
   {
+   "company": "네오심플릭스(닥터리쥬올)",
+   "industry": "소비재·뷰티",
+   "country": "미국",
+   "type": "글로벌 전자상거래",
+   "product": "약국 스킨케어·PDRN 크림",
+   "profile": "2025년 4월 설립, 서울 강남구 소재 주식회사 네오심플릭스(정준호 대표). 공식몰 법인명·NICE 중소기업 분류 일치; 법정 확인서 미확보.",
+   "goal": "국내 약국에서 검증한 스킨케어를 미국 직접판매 채널로 확대",
+   "process": "국내 약국 채널에서 제품 검증 → 2025년 7월부터 미국 아마존 판매 → 브랜드·리뷰 중심 직접판매와 프리미엄 가격 운영 → 수요 확인 후 호주·캐나다 등으로 채널 확장",
+   "fact": "아마존 공식 셀러로그 본문 및 각주: 2025년 7월~2026년 6월 미국 아마존닷컴 누적 매출 약 165억원. 2025년 4분기 전분기 대비 219% 성장. 브랜드 전체 매출과 통관 수출액·순이익은 별도이며 리스트의 158억원 요약과 본문 수치가 달라 본문과 기간 각주를 우선 적용.",
+   "website": "https://drreju-all.kr/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://sell.amazon.co.kr/update/amazon-blog/seller-stories/seller-log-dr-rejuall",
+   "date": "2026년 셀러로그(정확한 게시일 미표기)",
+   "agent": "미국 스킨케어 경쟁 가격·제품 리뷰·표시 규정·수요 국가 비교",
+   "human": "가격 정책·규제 검토·재고 및 시장 확장 투자 승인",
+   "output": "국가별 진입 순서와 SKU 손익표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "미국 플랫폼 판매매출",
+   "successFactors": "약국 신뢰 기반 제품 검증, 리뷰 중심 직접판매, 수요 및 인증기간을 고려한 국가 확장(셀러 인터뷰 기반 분석).",
+   "research": {
+    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
+    "authors": "Fabio Cassia & Francesca Magno",
+    "year": 2022,
+    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
+    "scope": "일반 전략 연구: 이탈리아 식음료 수출기업 대상, 전자상거래 역량과 성과 관계. Emerald 출판사 초록 확인. 사례 기업 직접 증거 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 홈페이지",
+     "url": "https://drreju-all.kr/"
+    },
+    {
+     "label": "아마존 셀러로그 2026",
+     "url": "https://sell.amazon.co.kr/seller-log-2026"
+    },
+    {
+     "label": "기업 규모 참고자료(법정 확인서 아님)",
+     "url": "https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=RT1947"
+    }
+   ],
+   "reviewStatus": "2026-12-14 기업 공식 홈페이지 본문과 아마존 공식 사례 본문·기업 규모 공개자료 확인. 정확한 원문 게시일 및 통관 신고액·법정 중소기업 확인서 미확보. DOI 출판사 확인.",
+   "achievementDate": "2025년 7월~2026년 6월 누적 매출",
+   "achievementSort": "2026-06-30",
+   "selectionStatus": "verified",
+   "selectionReason": "2025~2026년 실제 플랫폼 판매성과와 회사 실명 확인. 과거 전자상거래 사례 1:1 교체.",
+   "replacedCompany": "스피드랙",
+   "steps": [
+    "국내 약국 채널에서 제품 검증",
+    "2025년 7월부터 미국 아마존 판매",
+    "브랜드·리뷰 중심 직접판매와 프리미엄 가격 운영",
+    "수요 확인 후 호주·캐나다 등으로 채널 확장"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "약국 스킨케어·PDRN 크림 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국 소비재·뷰티 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "미국 스킨케어 경쟁 가격·제품 리뷰·표시 규정·수요 국가 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "가격 정책·규제 검토·재고 및 시장 확장 투자 승인",
+    "판매 조건·가격 정책 결정",
+    "대금 회수 방식 승인"
+   ]
+  },
+  {
+   "company": "에이앤바이오(닥터바이)",
+   "industry": "소비재·반려동물",
+   "country": "미국",
+   "type": "글로벌 전자상거래",
+   "product": "고양이 액상형 유산균 캣바이옴",
+   "profile": "2018년 설립 경기 수원 소재 주식회사 에이앤바이오(박민기 대표). 공식 브랜드몰 법인명과 NICE 중소기업 분류 확인; 법정 확인서 미확보.",
+   "goal": "미국 반려동물 영양제품 시장에서 미충족 수요에 맞는 상품 판매",
+   "process": "아마존 상품기회 탐색기 및 검색 분석 활용 → 미국 고양이 제품 수요와 액상형 차별점 확인 → 해외 전용 캣바이옴 출시 → 실제 매출 성장",
+   "fact": "아마존 공식 셀러로그: 2025년 전년 대비 매출 약 7배 이상, 2026년 5월까지 전년 동기 대비 3배 이상 성장. 절대 판매액·통관 수출액·순이익은 미공개.",
+   "website": "https://drby.kr/shopinfo/company.html",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://sell.amazon.co.kr/update/amazon-blog/seller-stories/seller-log-dr-by",
+   "date": "2026년 셀러로그(정확한 게시일 미표기)",
+   "agent": "미국 반려동물 카테고리 검색 수요·리뷰·제형·가격 분석",
+   "human": "수출 규제·제형 개발비·상품별 가격 및 재고 승인",
+   "output": "미충족 수요 비교표 및 제품 출시 계획",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "미국 플랫폼 판매매출 성장률",
+   "successFactors": "수요 데이터로 상품 가설을 검증하고 액상형 해외 전용 제품으로 차별화(셀러 인터뷰 기반 분석).",
+   "research": {
+    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
+    "authors": "Fabio Cassia & Francesca Magno",
+    "year": 2022,
+    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
+    "scope": "일반 전략 연구: 이탈리아 식음료 수출기업 대상, 전자상거래 역량과 성과 관계. Emerald 출판사 초록 확인. 사례 기업 직접 증거 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 홈페이지",
+     "url": "https://drby.kr/shopinfo/company.html"
+    },
+    {
+     "label": "아마존 셀러로그 2026",
+     "url": "https://sell.amazon.co.kr/seller-log-2026"
+    },
+    {
+     "label": "기업 규모 참고자료(법정 확인서 아님)",
+     "url": "https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=JI5003"
+    }
+   ],
+   "reviewStatus": "2026-12-14 기업 공식 홈페이지 본문과 아마존 공식 사례 본문·기업 규모 공개자료 확인. 정확한 원문 게시일 및 통관 신고액·법정 중소기업 확인서 미확보. DOI 출판사 확인.",
+   "achievementDate": "2026년 1~5월 성장; 2025년 연간 성장",
+   "achievementSort": "2026-05-31",
+   "selectionStatus": "verified",
+   "selectionReason": "2025~2026년 실제 플랫폼 판매성과와 회사 실명 확인. 과거 전자상거래 사례 1:1 교체.",
+   "replacedCompany": "파이네트웍스",
+   "steps": [
+    "아마존 상품기회 탐색기 및 검색 분석 활용",
+    "미국 고양이 제품 수요와 액상형 차별점 확인",
+    "해외 전용 캣바이옴 출시",
+    "실제 매출 성장"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "고양이 액상형 유산균 캣바이옴 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국 소비재·반려동물 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "미국 반려동물 카테고리 검색 수요·리뷰·제형·가격 분석",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "수출 규제·제형 개발비·상품별 가격 및 재고 승인",
+    "판매 조건·가격 정책 결정",
+    "대금 회수 방식 승인"
+   ]
+  },
+  {
    "company": "수이스포츠(수이골프)",
    "industry": "소비재·스포츠",
    "country": "미국",
@@ -1010,6 +1232,117 @@
     "인허가 대상 모델·시험 예산·품질 책임 및 생산설비 투자 승인",
     "인증 투자·일정 승인",
     "판로 파트너 선정·계약"
+   ]
+  },
+  {
+   "company": "쑥쑥컴퍼니(헤트라스)",
+   "industry": "소비재·생활용품",
+   "country": "미국·일본",
+   "type": "글로벌 전자상거래",
+   "product": "디퓨저·생활 향기 제품",
+   "profile": "2022년 설립 서울 서초구 소재 주식회사 쑥쑥컴퍼니(김종규·박서진 대표). 공식몰 법인명 및 사람인 기업정보 중소기업 표기 확인; 법정 확인서 미확보.",
+   "goal": "미국 아마존 판매 확대 및 일본 온라인 시장 진입",
+   "process": "2022년 말 미국 아마존 입점 → 2025년 말 일본 아마존 입점 → FBA 물류 대행으로 운영 부담과 배송기간 단축 → 2026년 1분기 미국·일본 매출 성장",
+   "fact": "아마존 공식 셀러로그 각주: 미국 2026년 1분기 매출 전년 동기 대비 3배 이상, 일본 2026년 1분기 매출 전분기 대비 2.5배 이상. 절대 매출·통관 수출액·순이익 미공개. 2026년 4월 8일 일본 카테고리 1위는 별도 순위 지표.",
+   "website": "https://hetras.co.kr/shopinfo/company.html",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://sell.amazon.co.kr/update/amazon-blog/seller-stories/seller-log-hetras",
+   "date": "2026년 셀러로그(정확한 게시일 미표기)",
+   "agent": "미국·일본 향기 제품 수요·배송비·재고회전 및 가격대 비교",
+   "human": "현지 배송·재고 투자·상품별 가격·규정 검토 승인",
+   "output": "국가별 채널·FBA 운영계획 및 손익표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "미국·일본 플랫폼 판매매출 성장률",
+   "successFactors": "플랫폼 검색 노출과 현지 물류 대행을 활용한 빠른 배송(셀러 인터뷰 기반 분석).",
+   "research": {
+    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
+    "authors": "Fabio Cassia & Francesca Magno",
+    "year": 2022,
+    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
+    "scope": "일반 전략 연구: 이탈리아 식음료 수출기업 대상, 전자상거래 역량과 성과 관계. Emerald 출판사 초록 확인. 사례 기업 직접 증거 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 홈페이지",
+     "url": "https://hetras.co.kr/shopinfo/company.html"
+    },
+    {
+     "label": "아마존 셀러로그 2026",
+     "url": "https://sell.amazon.co.kr/seller-log-2026"
+    },
+    {
+     "label": "기업 규모 참고자료(법정 확인서 아님)",
+     "url": "https://www.saramin.co.kr/zf_user/company-info/view/csn/V3hrMmFGMExPUVdkY2dYbGhic21Ndz09/company_nm/%28%EC%A3%BC%29%EC%91%A5%EC%91%A5%EC%BB%B4%ED%8D%BC%EB%8B%88"
+    }
+   ],
+   "reviewStatus": "2026-12-14 기업 공식 홈페이지 본문과 아마존 공식 사례 본문·기업 규모 공개자료 확인. 정확한 원문 게시일 및 통관 신고액·법정 중소기업 확인서 미확보. DOI 출판사 확인.",
+   "achievementDate": "2026년 1분기 매출 성장",
+   "achievementSort": "2026-03-31",
+   "selectionStatus": "verified",
+   "selectionReason": "2025~2026년 실제 플랫폼 판매성과와 회사 실명 확인. 과거 전자상거래 사례 1:1 교체.",
+   "replacedCompany": "코코도르",
+   "steps": [
+    "2022년 말 미국 아마존 입점",
+    "2025년 말 일본 아마존 입점",
+    "FBA 물류 대행으로 운영 부담과 배송기간 단축",
+    "2026년 1분기 미국·일본 매출 성장"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "디퓨저·생활 향기 제품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국·일본 소비재·생활용품 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "미국·일본 향기 제품 수요·배송비·재고회전 및 가격대 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지 배송·재고 투자·상품별 가격·규정 검토 승인",
+    "판매 조건·가격 정책 결정",
+    "대금 회수 방식 승인"
    ]
   },
   {
@@ -2049,6 +2382,117 @@
     "판매법인 투자·재고·서비스 수준 및 내부거래 가격 검토",
     "거점 투자 승인",
     "현지 책임자 선임"
+   ]
+  },
+  {
+   "company": "어댑트",
+   "industry": "소비재·뷰티",
+   "country": "미국·일본",
+   "type": "글로벌 전자상거래",
+   "product": "푸드올로지 건강기능식품·오브제 남성 화장품",
+   "profile": "2017년 설립 서울 강남구 소재 주식회사 어댑트(박정하 대표). 공식 회사 사이트 브랜드와 NICE 중소기업 분류 확인; 법정 확인서 미확보.",
+   "goal": "미국 웰니스와 일본 남성 뷰티의 직접판매 및 재구매 확대",
+   "process": "미국 아마존 리뷰로 소비자 요구사항 분석 → 제품 개선과 브랜드 콘텐츠·광고 운영 → 2025년 1월 일본 아마존 판매 본격화 → 미국 판매·재구매 및 일본 베스트셀러 성과",
+   "fact": "아마존 공식 셀러로그: 미국 푸드올로지 2025년 1월 재구매율 약 40%, 2025년 블랙프라이데이 매출 7월 프라임데이 대비 176% 성장(원문 각주 기준). 일본 오브제 2025년 1월 판매 본격화 후 7개월 만에 선스틱 베스트셀러 달성. 절대 매출·통관 수출액·순이익 미공개.",
+   "website": "https://www.adaptkorea.com/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://sell.amazon.co.kr/update/amazon-blog/seller-stories/seller-log-adapt",
+   "date": "2026년 셀러로그(정확한 게시일 미표기)",
+   "agent": "미국 건강식품·일본 남성뷰티 리뷰·검색어·경쟁가격 및 재구매 분석",
+   "human": "제품 개선·현지 표시 규정·광고 예산·채널 가격 승인",
+   "output": "리뷰 기반 제품 개선안 및 국가별 판매 전략",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-14",
+   "outcomeKind": "미국 플랫폼 판매매출 성장률·재구매율",
+   "successFactors": "리뷰를 제품 개선에 활용하고 플랫폼 판매지표를 바이어 신뢰 자료로 활용(셀러 인터뷰 기반 분석).",
+   "research": {
+    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
+    "authors": "Fabio Cassia & Francesca Magno",
+    "year": 2022,
+    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
+    "scope": "일반 전략 연구: 이탈리아 식음료 수출기업 대상, 전자상거래 역량과 성과 관계. Emerald 출판사 초록 확인. 사례 기업 직접 증거 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 홈페이지",
+     "url": "https://www.adaptkorea.com/"
+    },
+    {
+     "label": "아마존 셀러로그 2026",
+     "url": "https://sell.amazon.co.kr/seller-log-2026"
+    },
+    {
+     "label": "기업 규모 참고자료(법정 확인서 아님)",
+     "url": "https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=IP0955"
+    }
+   ],
+   "reviewStatus": "2026-12-14 기업 공식 홈페이지 본문과 아마존 공식 사례 본문·기업 규모 공개자료 확인. 정확한 원문 게시일 및 통관 신고액·법정 중소기업 확인서 미확보. DOI 출판사 확인.",
+   "achievementDate": "2025년 블랙프라이데이 판매 성과; 2025년 1월 재구매율",
+   "achievementSort": "2025-11-30",
+   "selectionStatus": "verified",
+   "selectionReason": "2025~2026년 실제 플랫폼 판매성과와 회사 실명 확인. 과거 전자상거래 사례 1:1 교체.",
+   "replacedCompany": "망고슬래브",
+   "steps": [
+    "미국 아마존 리뷰로 소비자 요구사항 분석",
+    "제품 개선과 브랜드 콘텐츠·광고 운영",
+    "2025년 1월 일본 아마존 판매 본격화",
+    "미국 판매·재구매 및 일본 베스트셀러 성과"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "푸드올로지 건강기능식품·오브제 남성 화장품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국·일본 소비재·뷰티 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "미국 건강식품·일본 남성뷰티 리뷰·검색어·경쟁가격 및 재구매 분석",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "제품 개선·현지 표시 규정·광고 예산·채널 가격 승인",
+    "판매 조건·가격 정책 결정",
+    "대금 회수 방식 승인"
    ]
   },
   {
@@ -6006,336 +6450,6 @@
    ]
   },
   {
-   "company": "스피드랙",
-   "industry": "기계·장비",
-   "country": "다국가",
-   "type": "글로벌 전자상거래",
-   "product": "조립식 철제 선반",
-   "profile": "1979년 설립된 철제 수납 가구 제조사. 공식 회사소개에서 제조 역량 확인.",
-   "goal": "온라인 수출 전문기업으로 성장; 구체적 첫 타깃 국가는 중기부 자료에 미공개.",
-   "process": "2021년 아마존 판매를 시작한 뒤 해외 마케팅 전담조직을 만들고 현지 시장과 소비자 수요를 분석했다.",
-   "fact": "2022년 온라인 수출 실적 896만 달러(중기부 발표). 국가별 금액 미공개.",
-   "website": "https://speedrack.co.kr/shopinfo/company.html",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1040881&cbIdx=86&parentSeq=1040881",
-   "date": "2023-04-13",
-   "agent": "플랫폼 수요·경쟁 제품·리뷰와 배송비 비교",
-   "human": "규격·안전성·포장·광고 예산 및 물류재고 승인",
-   "output": "SKU별 채널 수익성 및 시장 테스트 표",
-   "sourceStatus": "기관 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "실현 수출액",
-   "successFactors": "전담 마케팅 인력과 소비자 분석을 결합한 플랫폼 운영이 시사점이다.",
-   "research": {
-    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
-    "authors": "Cassia & Magno",
-    "year": 2022,
-    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
-    "scope": "일반 전략 연구(이탈리아 식음료 수출기업), 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "스피드랙 공식 연혁(게시일 미표기)",
-     "url": "https://www.speedrack.co.kr/shopinfo/company.html?page=1"
-    },
-    {
-     "label": "스피드랙 최근 공식 연혁(게시일 미표기)",
-     "url": "https://speedrack.kr/shopinfo/company.html?page=1"
-    }
-   ],
-   "reviewStatus": "이번 회차 기관 성과 원문 재확인; 공식 홈페이지는 직전 회차 상태 유지 / 2026-12-13: 공식 연혁에서 2021년 미국 아마존 입점 및 수출 전용라인, 2022년 500만불·2023년 1천만불 수출탑, 2024년 일본 아마존 입점, 2025년 7월 미국 조지아 물류센터 입고 개시 확인. 수출탑·물류거점 지표를 2022년 온라인 수출액과 합산하지 않음.",
-   "agentRoles": {
-    "diagnosis": "제품별 해외 판매 준비도 및 원가 구조 확인",
-    "signal": "플랫폼의 공개 수요·경쟁 신호 조사",
-    "matching": "제품과 국가·채널 조건 매칭",
-    "gtm": "플랫폼 수요·경쟁 제품·리뷰와 배송비 비교",
-    "buyer": "공식 유통·물류 파트너 확인",
-    "sales": "SKU별 채널 수익성 및 시장 테스트 표 초안",
-    "voucher": "현행 온라인수출 지원 및 증빙 검토"
-   },
-   "selectionStatus": "pending",
-   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
-   "steps": [
-    "2021년 아마존 판매를 시작한 뒤 해외 마케팅 전담조직을 만들고 현지 시장과 소비자 수요를 분석했다."
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "조립식 철제 선반 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "목표국 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "플랫폼 수요·경쟁 제품·리뷰와 배송비 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "규격·안전성·포장·광고 예산 및 물류재고 승인",
-    "판매 조건·가격 정책 결정",
-    "대금 회수 방식 승인"
-   ]
-  },
-  {
-   "company": "파이네트웍스",
-   "industry": "IT·AI",
-   "country": "미국",
-   "type": "글로벌 전자상거래",
-   "product": "Phigolf 스윙센서·모바일 골프 시뮬레이터",
-   "profile": "스마트 스포츠·레저 솔루션 개발사. 기업 사이트에서 센서와 앱 연동 제품 확인.",
-   "goal": "미국과 일본의 골프 소비자 확보 및 수출국 다변화.",
-   "process": "가정용 스윙센서와 앱을 개발하고 아마존·라쿠텐 등으로 판매했다. 미국 TV 프로그램 소개 이력은 중기부 자료에 명시.",
-   "fact": "2022년 온라인 수출 실적 351만 달러. 미국·일본별 금액 미공개.",
-   "website": "https://phigolf.wixsite.com/phinetworks/enbusiness",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1040881&cbIdx=86&parentSeq=1040881",
-   "date": "2023-04-13",
-   "agent": "국가별 골프 수요·앱 리뷰·경쟁품 조사 및 채널 비교",
-   "human": "센서 성능·앱 현지화·고객지원·플랫폼 가격정책 승인",
-   "output": "미국·일본 채널 및 제품 요구사항 표",
-   "sourceStatus": "기관 원문 확인",
-   "checkedAt": "2026-12-12",
-   "outcomeKind": "실현 수출액",
-   "successFactors": "하드웨어와 소프트웨어 결합 및 골프 수요가 큰 시장을 선정한 점이 시사점이다.",
-   "research": {
-    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
-    "authors": "Cassia & Magno",
-    "year": 2022,
-    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
-    "scope": "일반 전략 연구(이탈리아 식음료 수출기업), 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "Phigolf 공식 FAQ · E6 Connect 연동",
-     "url": "https://phigolf.com/pages/faq"
-    },
-    {
-     "label": "공식몰 게시 2023-09-27 · 과거 수출 기사",
-     "url": "https://phigolfstore.com/it/n-notice/?mod=document&pageid=5&uid=15&v=f24485ae434a"
-    }
-   ],
-   "reviewStatus": "이번 회차 기관 성과 원문 재확인; 공식 홈페이지는 직전 회차 상태 유지 / 2026-12-13: 공식 브랜드 FAQ에서 TruGolf E6 Connect와 센서 연동 확인. 공식몰 2023-09-27 게시물의 과거 수출실적 인용은 2022년 온라인 수출 351만 달러와 다른 기간·범위이므로 합산하지 않음. 해외 파트너 독립 발표 미확인.",
-   "agentRoles": {
-    "diagnosis": "제품별 해외 판매 준비도 및 원가 구조 확인",
-    "signal": "플랫폼의 공개 수요·경쟁 신호 조사",
-    "matching": "제품과 국가·채널 조건 매칭",
-    "gtm": "국가별 골프 수요·앱 리뷰·경쟁품 조사 및 채널 비교",
-    "buyer": "공식 유통·물류 파트너 확인",
-    "sales": "미국·일본 채널 및 제품 요구사항 표 초안",
-    "voucher": "현행 온라인수출 지원 및 증빙 검토"
-   },
-   "selectionStatus": "pending",
-   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
-   "steps": [
-    "가정용 스윙센서와 앱을 개발하고 아마존·라쿠텐 등으로 판매했다. 미국 TV 프로그램 소개 이력은 중기부 자료에 명시."
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "Phigolf 스윙센서·모바일 골프 시뮬레이터 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "미국 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "국가별 골프 수요·앱 리뷰·경쟁품 조사 및 채널 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "센서 성능·앱 현지화·고객지원·플랫폼 가격정책 승인",
-    "판매 조건·가격 정책 결정",
-    "대금 회수 방식 승인"
-   ]
-  },
-  {
-   "company": "코코도르",
-   "industry": "뷰티·소비재",
-   "country": "다국가",
-   "type": "글로벌 전자상거래",
-   "product": "가정·차량용 디퓨저",
-   "profile": "2002년부터 향기 제품을 제조·판매해 온 기업(공식 글로벌 회사소개).",
-   "goal": "미국·일본·중국 등 온라인 해외 시장 확보, 이후 동남아 확대.",
-   "process": "자사 온라인몰을 여러 국가에서 운영하고 2022년 브랜드K 인증을 획득했다. 2023년 온라인수출 지원 프로그램 선정.",
-   "fact": "2022년 온라인 수출 134만 달러; 2023년 발표 당시 5개국 자사몰 운영.",
-   "website": "https://cocodorkorea.com/pages/company",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1040881&cbIdx=86&parentSeq=1040881",
-   "date": "2023-04-13",
-   "agent": "국가별 향기 선호·상품 리뷰·현지 채널·경쟁품 비교",
-   "human": "향료 안전·표시·상표·배송 제한·재고 승인",
-   "output": "시장별 자사몰 운영 및 현지화 계획",
-   "sourceStatus": "기관 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "실현 수출액",
-   "successFactors": "현지 직접 판매 채널과 제품 브랜드를 결합한 점이 참고할 전략이다.",
-   "research": {
-    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
-    "authors": "Cassia & Magno",
-    "year": 2022,
-    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
-    "scope": "일반 전략 연구(이탈리아 식음료 수출기업), 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "코코도르 공식몰 기업 인터뷰(2024-05-09)",
-     "url": "https://cocodor.co.kr/article/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/1/44214/"
-    },
-    {
-     "label": "중진공 GobizKorea 기업 제공 프로필(게시일 미표기)",
-     "url": "https://healthto.gobizkorea.com/mini/site/companyProfile.do"
-    }
-   ],
-   "reviewStatus": "이번 회차 기관 성과 원문 재확인; 공식 홈페이지는 직전 회차 상태 유지 / 2026-12-13: 공식몰 게시 인터뷰에서 2021년 500만불 수출탑 수상 및 미국 아마존 유통을 확인. GobizKorea 기업 제공 프로필은 2019년 미국·대만·중국, 2021년 이탈리아·일본 해외거점 연혁 기재. 수출탑은 2022년 온라인 수출액과 다른 범위이며 플랫폼 판매순위·매출 독립 확인은 미실시.",
-   "agentRoles": {
-    "diagnosis": "제품별 해외 판매 준비도 및 원가 구조 확인",
-    "signal": "플랫폼의 공개 수요·경쟁 신호 조사",
-    "matching": "제품과 국가·채널 조건 매칭",
-    "gtm": "국가별 향기 선호·상품 리뷰·현지 채널·경쟁품 비교",
-    "buyer": "공식 유통·물류 파트너 확인",
-    "sales": "시장별 자사몰 운영 및 현지화 계획 초안",
-    "voucher": "현행 온라인수출 지원 및 증빙 검토"
-   },
-   "selectionStatus": "pending",
-   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
-   "steps": [
-    "자사 온라인몰을 여러 국가에서 운영하고 2022년 브랜드K 인증을 획득했다. 2023년 온라인수출 지원 프로그램 선정."
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "가정·차량용 디퓨저 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "목표국 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "국가별 향기 선호·상품 리뷰·현지 채널·경쟁품 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "향료 안전·표시·상표·배송 제한·재고 승인",
-    "판매 조건·가격 정책 결정",
-    "대금 회수 방식 승인"
-   ]
-  },
-  {
    "company": "쌤시크코스메틱",
    "industry": "뷰티·소비재",
    "country": "일본",
@@ -8622,104 +8736,6 @@
     "원료·알레르기·포장 검토 및 계약 조건 승인",
     "파트너 선정·독점 범위 결정",
     "가격·마진·목표 물량 협상"
-   ]
-  },
-  {
-   "company": "망고슬래브",
-   "industry": "IT·AI",
-   "country": "미국 등 8개국",
-   "type": "글로벌 전자상거래",
-   "product": "네모닉 라벨 프린터",
-   "profile": "성남 소재 스마트 프린터·소프트웨어 개발사; 당시 브랜드K 중소기업 선정",
-   "goal": "온라인으로 다국가 수출 확대",
-   "process": "브랜드K 선정 이후 해외 바이어 상담 및 미국 온라인 판촉에 공동상표 사용; 2021년 아마존으로 미국·독일·일본·영국·캐나다 등 8개국 수출 확대",
-   "fact": "중기부 발표: 2020년 11월 수출액 18.4만 달러 → 2021년 11월 96.3만 달러(+423.8%); 집계 기간 세부 기준은 발표 표기 그대로",
-   "website": "https://www.kr.nemonic.me/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.bizinfo.go.kr/biz/biza/selectBIZA200Detail.do?condition=&cpage=25&keyword=&policyNewsId=61236&rows=15",
-   "date": "2022-01-17",
-   "agent": "국가별 프린터·소모품 경쟁 SKU 및 아마존 판매조건 비교",
-   "human": "상표 사용조건, 현지 전자제품 인증, 광고비·재고·AS 승인",
-   "output": "국가별 상품·채널 손익표",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
-   "outcomeKind": "실현 수출액 증가",
-   "successFactors": "자사 제품의 차별화와 공동상표를 활용한 온라인 신뢰 확보(분석)",
-   "research": {
-    "title": "Cross-border e-commerce as a foreign market entry mode among SMEs: the relationship between export capabilities and performance",
-    "authors": "Fabio Cassia, Francesca Magno",
-    "year": 2022,
-    "url": "https://doi.org/10.1108/RIBS-02-2021-0027",
-    "scope": "일반 전략 연구: 이탈리아 식음료 수출기업의 전자상거래 역량과 성과 분석; 개별 기업 성과 근거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "회사 제공 창업 배경 및 제품 소개",
-     "url": "https://www.newswire.co.kr/newsRead.php?no=991515"
-    }
-   ],
-   "reviewStatus": "이번 회차 기업 공식 사이트 및 성과 원문 검토; 해외 구매자 독립 확인 미실시",
-   "selectionStatus": "pending",
-   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
-   "steps": [
-    "브랜드K 선정 이후 해외 바이어 상담 및 미국 온라인 판촉에 공동상표 사용",
-    "2021년 아마존으로 미국·독일·일본·영국·캐나다 등 8개국 수출 확대"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "네모닉 라벨 프린터 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "미국 등 8개국 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "국가별 프린터·소모품 경쟁 SKU 및 아마존 판매조건 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "플랫폼별 수요 국가·경쟁 상품·가격대 비교와 채널 우선순위",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "들어온 문의 기업의 실체·거래 이력 확인, 사기 위험 표시",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "다국어 상품 설명·응대 템플릿 초안, 문의별 후속 일정 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "온라인 플랫폼 입점·홍보·번역 비용의 바우처 활용 가능성 확인",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "상표 사용조건, 현지 전자제품 인증, 광고비·재고·AS 승인",
-    "판매 조건·가격 정책 결정",
-    "대금 회수 방식 승인"
    ]
   },
   {
