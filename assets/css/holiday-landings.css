@@ -84,6 +84,7 @@ html.keep-product [data-holiday-hero="signal"].hero .hero-actions .btn.cm-ghost 
 [data-holiday-hero="home"] .hero-grid { min-height: 0; gap: 35px; padding-block: 36px 28px; }
 [data-holiday-hero="home"] h1 { color: #fcf6e7; }
 [data-holiday-hero="home"] h1 em { color: #e3c58b; }
+[data-holiday-hero="home"] .kh-scene .kh-hint { color: #d2e0d4; }
 [data-holiday-hero="home"] .kh-kicker { color: #e3c58b; }
 [data-holiday-hero="home"] .kh-kicker > span[aria-hidden] { color: #e9bb8b; }
 [data-holiday-hero="home"] .kh-greeting { color: #cbd8c7; }
