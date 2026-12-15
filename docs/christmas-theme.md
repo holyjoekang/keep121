@@ -30,15 +30,21 @@ The existing local Three.js version and MIT license are retained in
 `assets/css/holiday-landings.css` scopes the seasonal layout and colors to the six
 landing heroes. Navigation and ordinary content keep the family design system.
 
-The model contains a Christmas tree, gold ornaments, a star, lights, gifts,
-a small house, and falling snow. Scene variants use each service's colors.
-Visitors can rotate with a horizontal drag or arrow keys, pause movement, and
-change lighting. Native vertical touch scrolling remains available.
+The December 15 snow-globe edition adds a visible glass vessel, a crimson and
+gold pedestal, a decorated tree, illuminated ornaments, gifts, a miniature house,
+and continuous snow inside the glass. A white-bearded Santa in a red sleigh and
+an antlered, red-nosed Rudolph orbit the tree independently of the glass vessel.
+Both characters start at the front so they remain recognizable in compact views.
+Scene variants retain each service's colors. Visitors can rotate with a horizontal
+drag or arrow keys, pause movement, change lighting, or shake the globe to stir
+the snow. Native vertical touch scrolling remains available.
 
 Motion stops offscreen and in hidden tabs. Reduced-motion preference starts
 with a static scene. The renderer caps pixel density and updates at 30fps.
-WebGL2 failure leaves the static illustration and all service actions usable;
-JavaScript failure also leaves the server-rendered illustration available.
+WebGL2 failure leaves the detailed glass/Santa/Rudolph illustration in
+`assets/pics/holiday-snowglobe.svg` and all service actions usable; JavaScript
+failure also leaves this CSS-backed illustration available. Asset URLs use the
+`snowglobe-20261215` version so repeat visitors receive the new presentation.
 
 ## Generators
 
@@ -57,5 +63,8 @@ Chromium/SwiftShader, and uploads page/hero screenshots and `results.json`.
 Coverage includes all six routes at 390, 768, and 1440 CSS pixels; selected routes
 at 320 pixels; blocked-WebGL fallback; readable headings and touch targets;
 pause/resume, lighting, keyboard rotation, reduced motion; compact menus; and
-the existing service entry actions. Screenshots are CI review evidence, not
+the existing service entry actions. The snow-globe checks observe rendered
+frames, actual character positions and snow-particle movement, verify that
+pausing freezes the scene, and verify shake behavior. Review screenshots use
+the front-facing character position. Screenshots are CI review evidence, not
 public site assets.
