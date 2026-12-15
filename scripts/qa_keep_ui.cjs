@@ -264,8 +264,10 @@ async function run() {
           assert.deepEqual(await cards.locator('.es-source-date').allTextContents(),visibleCases.map(c=>'발행일: '+c.date),'export publication dates separately visible');
           assert.deepEqual(await cards.locator('h4').allTextContents(),visibleCases.map(c=>c.company),'export default newest outcome first');
           assert(visibleCases.every((c,i)=>!i||visibleCases[i-1].achievementSort>=c.achievementSort),'export outcome date order');
-          const pending=exportData.cases.find(c=>c.selectionStatus==='pending');
-          if(pending){await query.fill(pending.company);assert(!(await cards.locator('h4').allTextContents()).includes(pending.company),'pending company excluded');await page.locator('#esReset').click();}
+          const pendingCases=exportData.cases.filter(c=>c.selectionStatus==='pending');
+          for(const pending of pendingCases){await query.fill(pending.company);assert(!(await cards.locator('h4').allTextContents()).includes(pending.company),'pending company excluded: '+pending.company);}
+          await page.locator('#esReset').click();
+          assert((await page.locator('#export-success .es-kpi').textContent()).includes('실제 이용 기록 아닌 제안'),'Agent plans are not historical execution');
           assert.equal(await page.locator('#export-success [data-type]').count(),10,'export ten playbooks');
           assert.deepEqual(await page.locator('#export-success [data-type] em').allTextContents(),exportData.types.map(t=>`${visibleCases.filter(c=>c.type===t.name).length}/10건`),'export type verified counters');
           const sample=visibleCases[0];
