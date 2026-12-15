@@ -11,7 +11,23 @@
   },
   "count": 145,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "status": "verified",
+    "verifiedAt": "2026-12-16T05:27:08.916+09:00",
+    "commit": "23225172b467fea20ce34c403537ecfd1ccf22fb",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/212",
+    "workflow": "https://github.com/holyjoekang/keep121/actions/runs/49639299442",
+    "url": "https://keep121.co.kr/signal/",
+    "feedRunId": "2026-12-16-0000-kst",
+    "count": 145,
+    "activeCount": 139,
+    "desktop": true,
+    "mobile": true,
+    "brief": true,
+    "newSearch": true,
+    "inactiveHidden": true,
+    "errors": []
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
@@ -8802,7 +8818,11 @@
       "china": 44,
       "asia": 43
     },
-    "notes": "상위·임박·순환 재검증 및 신규 독립 검토. 웰스토리 마감, CAUC 영상SW 목적 정정과 사전신청 경과 보류 유지. 공정자동화 수정공고를 기존 ID에 반영. PSA 두 원문 접근 복구. 실패·미열람 보조 출처 시각 보존. 자정 호출 지연 기록."
+    "notes": "상위·임박·순환 재검증 및 신규 독립 검토. 웰스토리 마감, CAUC 영상SW 목적 정정과 사전신청 경과 보류 유지. 공정자동화 수정공고를 기존 ID에 반영. PSA 두 원문 접근 복구. 실패·미열람 보조 출처 시각 보존. 자정 호출 지연 기록.",
+    "postRankingReview": {
+      "source": "https://kotra.or.kr/subList/20000020753/subhome/bizAply/selectBizMntInfoDetail.do?cpbizYn=N&dtlBizMntNo=26TF03K",
+      "notes": "물류형5위 KOTRA 공식본문을 총괄이 랭킹 생성 후 추가 독립 열람했다. 12/20 접수·기업소속 일반회원·창고공동이용 지원을 확인, 공급사 발주와 구분. PDF는 이번 총괄 재열람하지 않았다. 피드 확인시각은 지역 조사시각 유지."
+    }
   },
   "checks": {
     "data": "passed",
@@ -8816,6 +8836,10 @@
       ],
       "result": "passed"
     },
-    "ci": "pending"
+    "ci": {
+      "data": "passed",
+      "familyUI": "passed",
+      "head": "30e23c6f6f9fd64fd2762bda63b0a27b62288d84"
+    }
   }
 }
