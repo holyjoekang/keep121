@@ -4,13 +4,13 @@
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const uniq=a=>[...new Set(a)].filter(Boolean);
   let D,T={},st={type:'',q:'',ind:'전체',cty:'전체',fit:false};
-  fetch('export-cases.json?v=20261215-selection13',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
+  fetch('export-cases.json?v=20261215-selection14',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
 
   function render(){
     const h=D.head,cs=D.cases.filter(c=>c.selectionStatus==='verified'),countries=uniq(cs.map(c=>c.country));
     root.innerHTML=`<div class="es-head"><span class="kicker light">${esc(h.kicker)}</span><h2>${h.title}</h2><p class="section-lead">${esc(h.lead)}</p>
       <div class="es-kpi"><div><b>${cs.length}</b><span>선별 완료 사례<small>목표 ${D.target}건 · 공개 제외 ${D.target-cs.length}건 · 미검증 사례는 검색·추천 제외 · 납품 완료는 수금 완료와 구분 · 첫 수출은 법인 최초 수출 기준</small></span></div><div><b>${D.types.length}</b><span>성공 유형<small>유형별 플레이북</small></span></div><div><b>${countries.filter(c=>c!=='미확인').length}</b><span>국가·지역 조합<small>사례에 기재된 지역 묶음</small></span></div><div><b>7</b><span>AI Agent 적용안<small>실제 이용 기록 아닌 제안</small></span></div></div>
-      <p class="es-note">성과는 계약·발주·선적·유상 도입·실현 매출을 구분합니다. 선적은 매출·수금이나 현지 실증 성공을 보장하지 않습니다. 계약액은 실현 매출이 아니며, 성과일이 기간으로만 확인되면 기간 종료일로 정렬합니다.</p><ol class="es-how">${h.how.map((x,i)=>`<li><b>${i+1}</b><div><strong>${esc(x[0])}</strong><span>${esc(x[1])}</span></div></li>`).join('')}</ol></div>
+      <p class="es-note">성과는 계약·발주·선적·유상 도입·실현 매출을 구분합니다. 선적은 매출·수금이나 현지 실증 성공을 보장하지 않습니다. 계약액은 실현 매출이 아닙니다. 인증·MOU만으로는 선정하지 않습니다. 성과일이 기간으로만 확인되면 기간 종료일로 정렬합니다.</p><ol class="es-how">${h.how.map((x,i)=>`<li><b>${i+1}</b><div><strong>${esc(x[0])}</strong><span>${esc(x[1])}</span></div></li>`).join('')}</ol></div>
       <div class="es-block"><div class="es-bh"><h3>① 10개 성공 유형 플레이북</h3><p>유형을 누르면 성공 조건과 단계가 열리고, 아래 사례가 그 유형으로 걸러집니다.</p></div>
       <div class="es-types" role="tablist">${D.types.map(t=>`<button type="button" role="tab" data-type="${esc(t.name)}" style="--c:${t.color}" aria-selected="false"><i>${esc(t.code)}<em>${cs.filter(c=>c.type===t.name).length}/${t.count}건</em></i>${esc(t.name)}</button>`).join('')}</div>
       <div id="esPlay" class="es-play"></div></div>
