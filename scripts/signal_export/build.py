@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261215-selection5'
+V = '20261215-selection6'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -35,7 +35,7 @@ for c in D['cases']:
         assert all(c.get(k) for k in ('website', 'url', 'date', 'achievementDate', 'achievementSort', 'research', 'outcomeKind')), c['company']
         assert re.fullmatch(r'202[456]-\d{2}-\d{2}', c['achievementSort']), c['company']
         # Never confuse the report publication date with the achievement period.
-        datetime.date.fromisoformat(c['achievementSort'])
+        assert datetime.date.fromisoformat(c['achievementSort']) <= datetime.date.fromisoformat(c['checkedAt']), f"achievement after verification: {c['company']}"
         required = ('profile', 'goal', 'process', 'fact', 'successFactors', 'reviewStatus',
                     'selectionReason', 'agent', 'human', 'output', 'sourceLinks')
         assert all(c.get(k) for k in required), f"missing verified evidence: {c['company']}"
