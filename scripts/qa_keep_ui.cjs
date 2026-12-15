@@ -290,11 +290,15 @@ async function run() {
           await query.fill('QA_NO_MATCH_20261213');
           assert.equal(await cards.count(),0,'export no match');
           await page.locator('#esReset').click();
-          const tab=page.locator('#export-success [data-type]').first();
-          const type=await tab.getAttribute('data-type');
-          await tab.click();
-          assert.equal(await cards.count(),visibleCases.filter(c=>c.type===type).length,'export type filter');
-          await page.locator('#esReset').click();
+          assert((await page.locator('#export-success .es-kpi').textContent()).includes('미검증 사례는 검색·추천 제외'),'pending visibility notice');
+          const tabs=page.locator('#export-success [data-type]');
+          assert.equal(await tabs.count(),10,'all export type filters');
+          for(let i=0;i<await tabs.count();i++){
+            const tab=tabs.nth(i), type=await tab.getAttribute('data-type');
+            await tab.click();
+            assert.equal(await cards.count(),visibleCases.filter(c=>c.type===type).length,'export type filter '+type);
+            await page.locator('#esReset').click();
+          }
           await page.locator('#esIndustry').selectOption(sample.industry);
           await page.locator('#esCountry').selectOption(sample.country);
           assert.equal(await cards.count(),visibleCases.filter(c=>c.industry===sample.industry && c.country===sample.country).length,'export exact profile matches');
