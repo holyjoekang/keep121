@@ -923,6 +923,118 @@
    ]
   },
   {
+   "company": "누보",
+   "industry": "식품·농업",
+   "country": "베트남",
+   "type": "제품 현지화",
+   "product": "수도작 전용 생분해 코팅 완효성 비료(CRF)",
+   "profile": "2007년 사업 설립, 수원시 권선구 서호로 89 소재 주식회사 누보. 2022년 스팩 합병 상장, 2026년 1분기 KRX 공시상 중소기업·벤처기업 해당.",
+   "goal": "베트남 벼 재배환경에 적합한 비료로 메콩델타 저탄소 쌀 시장 진입 및 현장 적용 검증(기업 발표).",
+   "process": "2024년 SK리비오와 생분해 코팅비료 공동개발 협약 → PBAT 기반 코팅비료 국내 상용화 → 2026-06-02 해외 확장 협력 → 베트남의 재배조건과 벼 생육 특성에 맞춘 전용 제품 개발 → 2026-10-01 베트남 쌀 생산·수출기업 대상 초도 40톤 선적(기업 발표)",
+   "fact": "2026-10-01 베트남 수도작 전용 생분해 코팅비료 40톤 초도 선적을 10월 2일 기업 공식 본문과 선적 기념 사진 설명에서 확인. 현지 실증용 물량이며 유상 여부·금액·도착·수금·실증 성과·후속 주문은 미공개. 기업 전체 최초 수출이 아님. 별도로 11월 13일 기업은 인도네시아 연간 현지 매출 약 86만 달러(전년 대비 2배 이상)를 발표했으나 베트남 성과와 합산하지 않음.",
+   "website": "https://info.nousbo.com/ko/articles/%ED%9A%8C%EC%82%AC-%EC%86%8C%EA%B0%9C-0e5c652c",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://global.nousbo.com/nousbo-and-sk-leaveo-make-first-export-of-biodegradable-crf-to-vietnam-expanding-into-the-mekong-delta-low-carbon-rice-market/",
+   "date": "2026-10-02",
+   "agent": "베트남 쌀 생산기업별 재배 주기·토양·기후·비료 규격과 기존 제품 사양 비교, 현지 실증 및 유상 주문 전환 가설 분리",
+   "human": "현지화 개발비·원료 파트너 조건·40톤 실증의 비용 및 재주문 기준 승인. 실제 공동개발과 초도 선적은 확인, 내부 투자 결정 내역은 미공개.",
+   "output": "작물별 현지화 사양 비교표, 실증 설계·합격 기준, 구매 후보와 후속 유상 공급 협상표(KeepSignal 제안)",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-15",
+   "outcomeKind": "실제 초도 선적(현지 실증용, 유상 여부 미공개)",
+   "successFactors": "현지 재배환경과 생육주기에 맞춘 제품 설계 및 소재기업 기술 협력이 관찰된 요소. 현지 실증 성공과 수익성은 아직 확인되지 않음.",
+   "research": {
+    "title": "International product adaptation and performance: A systematic analysis of the literature and agenda for future research",
+    "authors": "Eleni Tsougkou 외 7명",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.jwb.2024.101597",
+    "scope": "일반 제품 현지화·성과 관계에 관한 체계적 문헌분석. 누보의 성과를 직접 입증하지 않음."
+   },
+   "sourceLinks": [
+    {
+     "label": "법인·중소기업 해당 여부 KRX 분기보고서(2026-05-14)",
+     "url": "https://kind.krx.co.kr/external/2026/05/14/000200/20260514000348/11013.htm"
+    },
+    {
+     "label": "기업 공식 회사소개(2024-12-18, 법인명·주소)",
+     "url": "https://info.nousbo.com/ko/articles/%ED%9A%8C%EC%82%AC-%EC%86%8C%EA%B0%9C-0e5c652c"
+    },
+    {
+     "label": "인도네시아 별도 현지 판매 성과(2026-11-13)",
+     "url": "https://global.nousbo.com/nousbo-accelerates-controlled-release-fertilizer-crf-adoption-in-indonesian-palm-oil-plantations-and-expands-into-diverse-tropical-crop-markets/"
+    }
+   ],
+   "reviewStatus": "2026-12-15 기업 공식 회사소개 본문과 KRX 법인·주소·중소기업 여부 직접 대조. 기업 원문의 제목·요약·본문·선적 기념 사진 설명에서 10월 1일 40톤 확인. 본문 일부 미래형 표현은 발표일보다 앞선 선적일 및 요약의 완료 표현과 구분. 원문 작성일 10월 2일(목록 10월 1일). 구매자 실명·통관 증빙·유상 여부 미공개. 브라질 공동연구계약은 수출성과에 포함하지 않음.",
+   "achievementDate": "2026-10-01",
+   "achievementSort": "2026-10-01",
+   "selectionStatus": "verified",
+   "selectionReason": "공식 법인·기업 규모 및 베트남 현지 맞춤 제품의 실제 초도 선적 확인. 실증용 선적까지만 인정, 매출이나 최초 수출로 과장하지 않음.",
+   "replacedCompany": "웰마크",
+   "steps": [
+    "2024년 SK리비오와 생분해 코팅비료 공동개발 협약",
+    "PBAT 기반 코팅비료 국내 상용화",
+    "2026-06-02 해외 확장 협력",
+    "베트남의 재배조건과 벼 생육 특성에 맞춘 전용 제품 개발",
+    "2026-10-01 베트남 쌀 생산·수출기업 대상 초도 40톤 선적(기업 발표)"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "수도작 전용 생분해 코팅 완효성 비료(CRF) 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "베트남 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "베트남 쌀 생산기업별 재배 주기·토양·기후·비료 규격과 기존 제품 사양 비교, 현지 실증 및 유상 주문 전환 가설 분리",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "베트남 사용 환경·규격·소비자 선호를 반영한 제품 포지셔닝",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "베트남에서 사양 테스트에 참여할 구매사·유통사 후보 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "현지화 사양서·샘플 제안서 초안, 테스트 피드백 기록",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "현지 인증·디자인 개선·시험 비용의 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지화 개발비·원료 파트너 조건·40톤 실증의 비용 및 재주문 기준 승인. 실제 공동개발과 초도 선적은 확인, 내부 투자 결정 내역은 미공개.",
+    "개선 투자 규모 승인",
+    "샘플 시험·양산 결정"
+   ]
+  },
+  {
    "company": "코어라인소프트",
    "industry": "바이오·의료",
    "country": "독일",
@@ -7361,113 +7473,6 @@
     "수의약품 허가·품질관리·냉장 운송·책임과 공급계약 승인",
     "진출국 1곳 최종 선택",
     "샘플·첫 주문 가격과 결제조건 승인"
-   ]
-  },
-  {
-   "company": "웰마크",
-   "industry": "소재·부품",
-   "country": "베트남",
-   "type": "제품 현지화",
-   "product": "인조피혁",
-   "profile": "충북 청주 본사, 중국 생산거점을 둔 PVC·PU 인조피혁 및 바닥재 기업. KITA 전문무역상사 디렉토리 등재; 별도 법정 중소기업 확인서 미확인.",
-   "goal": "고온다습한 베트남 시장에 맞는 소재로 신규 수출 시장 확보",
-   "process": "베트남의 고온다습한 기후를 시장 조건으로 파악 → 현지 환경에 맞춘 맞춤형 인조피혁 개발 → 베트남 수출",
-   "fact": "한국무역협회 보고서(2017)에서 ‘이미 시장이 포화상태다’라는 고정관념을 깬 사례로 소개: 고온다습한 베트남 시장에 맞춤형 인조피혁으로 수출 성공.",
-   "website": "https://www.wellmark.co.kr/home/sub.php?menukey=391",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.kita.net/researchTrade/report/tradeFocus/tradeFocusDetail.do?no=1606",
-   "date": "2017-01-04",
-   "agent": "현지 요구 사양·잠재 구매사 조사, 샘플 제안 초안",
-   "human": "제품 개선비와 생산 가능성 검토, 샘플 시험 승인",
-   "output": "현지 구매사 후보 및 시험 계획",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "수출 성공(금액 미공개)",
-   "successFactors": "공개 요약 사례를 기반으로 한 제품 현지화 전략의 시사점(분석); 상세 인과관계 미확인",
-   "research": {
-    "title": "Product Adaptation and Export Performance: the Moderating Roles of International Experience and Competitive Intensity",
-    "authors": "조효은",
-    "year": 2024,
-    "url": "https://doi.org/10.29331/JKRAIC.2024.4.24.2.19",
-    "scope": "일반 전략 연구(한국 수출기업 147개 설문; 현지화와 수출 성과의 관계). DBpia 학술 메타데이터·초록 확인, DOI 리디렉션 접근 실패. 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "웰마크 공식 기업소개",
-     "url": "https://www.wellmark.co.kr/home/sub.php?menukey=391"
-    },
-    {
-     "label": "웰마크 공식 소재지",
-     "url": "https://www.wellmark.co.kr/home/sub.php?menukey=393"
-    },
-    {
-     "label": "KITA 2024 전문무역상사 디렉토리(2024-10-11)",
-     "url": "https://fliphtml5.com/phwzi/evly/2024%EB%85%84_%EC%A0%84%EB%AC%B8%EB%AC%B4%EC%97%AD%EC%83%81%EC%82%AC_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%B6%81/238/"
-    }
-   ],
-   "reviewStatus": "2026-12-12 KITA 2017-01-04 보고서 공개 요약표 재확인; 전체 보고서·개별 기업 공식 사이트·거래 세부 내역 별도 미확인 / 2026-12-13: KITA 2017-01-04 공개 요약표에서 베트남 기후 맞춤형 인조피혁 수출 재확인. 기업 공식 홈페이지, 구체적 개발 단계·금액은 미확인. / 2026-12-13: 공식 기업소개 및 소재지 본문에서 PVC·PU 인조피혁, 청주 본사와 중국 공장 확인. 그룹의 50개국 이상 수출은 회사 자체 소개이며 베트남 개별 거래금액·법정 중소기업 확인서는 미확인.",
-   "selectionStatus": "pending",
-   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
-   "steps": [
-    "베트남의 고온다습한 기후를 시장 조건으로 파악",
-    "현지 환경에 맞춘 맞춤형 인조피혁 개발",
-    "베트남 수출"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "인조피혁 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "베트남 소재·부품 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "현지 요구 사양·잠재 구매사 조사, 샘플 제안 초안",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "베트남 사용 환경·규격·소비자 선호를 반영한 제품 포지셔닝",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "베트남에서 사양 테스트에 참여할 구매사·유통사 후보 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "현지화 사양서·샘플 제안서 초안, 테스트 피드백 기록",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "현지 인증·디자인 개선·시험 비용의 바우처 활용 가능성 확인",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "제품 개선비와 생산 가능성 검토, 샘플 시험 승인",
-    "개선 투자 규모 승인",
-    "샘플 시험·양산 결정"
    ]
   },
   {
