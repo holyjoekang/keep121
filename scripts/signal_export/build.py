@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261216-selection17'
+V = '20261216-selection18'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -56,6 +56,7 @@ for c in D['cases']:
         assert all(c.get(k) for k in ('country', 'industry', 'product')), f"incomplete market profile: {c['company']}"
         assert all(s.get('label') and str(s.get('url', '')).startswith(('https://', 'http://'))
                    for s in c['sourceLinks']), c['company']
+        assert len({s['url'] for s in c['sourceLinks']}) == len(c['sourceLinks']), f"duplicate supplemental source: {c['company']}"
     t = P['types'][c['type']]
     ctx = {'product': c['product'], 'country': c['country'] if c['country'] not in ('미확인', '다국가') else '목표국',
            'industry': c['industry'], 'agent': c['agent'],
