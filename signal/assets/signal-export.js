@@ -4,17 +4,17 @@
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const uniq=a=>[...new Set(a)].filter(Boolean);
   let D,T={},st={type:'',q:'',ind:'전체',cty:'전체',fit:false};
-  fetch('export-cases.json?v=20261215-selection4',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
+  fetch('export-cases.json?v=20261215-selection5',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
 
   function render(){
     const h=D.head,cs=D.cases.filter(c=>c.selectionStatus==='verified'),countries=uniq(cs.map(c=>c.country));
     root.innerHTML=`<div class="es-head"><span class="kicker light">${esc(h.kicker)}</span><h2>${h.title}</h2><p class="section-lead">${esc(h.lead)}</p>
-      <div class="es-kpi"><div><b>${cs.length}</b><span>선별 완료 사례<small>목표 ${D.target}건 · 공개 제외 ${D.target-cs.length}건</small></span></div><div><b>${D.types.length}</b><span>성공 유형<small>유형별 플레이북</small></span></div><div><b>${countries.filter(c=>c!=='미확인').length}</b><span>진출 국가·지역</span></div><div><b>7</b><span>AI Agent 적용안<small>사례마다 제시</small></span></div></div>
+      <div class="es-kpi"><div><b>${cs.length}</b><span>선별 완료 사례<small>목표 ${D.target}건 · 공개 제외 ${D.target-cs.length}건</small></span></div><div><b>${D.types.length}</b><span>성공 유형<small>유형별 플레이북</small></span></div><div><b>${countries.filter(c=>c!=='미확인').length}</b><span>국가·지역 조합<small>사례에 기재된 지역 묶음</small></span></div><div><b>7</b><span>AI Agent 적용안<small>사례마다 제시</small></span></div></div>
       <p class="es-note">성과는 계약·발주·선적·유상 도입·실현 매출을 구분합니다. 선적은 매출·수금이나 현지 실증 성공을 보장하지 않습니다. 계약액은 실현 매출이 아니며, 성과일이 기간으로만 확인되면 기간 종료일로 정렬합니다.</p><ol class="es-how">${h.how.map((x,i)=>`<li><b>${i+1}</b><div><strong>${esc(x[0])}</strong><span>${esc(x[1])}</span></div></li>`).join('')}</ol></div>
       <div class="es-block"><div class="es-bh"><h3>① 10개 성공 유형 플레이북</h3><p>유형을 누르면 성공 조건과 단계가 열리고, 아래 사례가 그 유형으로 걸러집니다.</p></div>
       <div class="es-types" role="tablist">${D.types.map(t=>`<button type="button" role="tab" data-type="${esc(t.name)}" style="--c:${t.color}" aria-selected="false"><i>${esc(t.code)}<em>${cs.filter(c=>c.type===t.name).length}/${t.count}건</em></i>${esc(t.name)}</button>`).join('')}</div>
       <div id="esPlay" class="es-play"></div></div>
-      <div class="es-block"><div class="es-bh"><h3>② 우리 회사와 닮은 기업 찾기</h3><p>실제 성과 발생일 최신순으로 보여 줍니다. 업종·국가를 고르면 일치하는 사례가 표시됩니다. ‘닮은 순 정렬’은 조건이 하나라도 맞는 사례를 일치 개수 순으로 보여 줍니다.</p></div>
+      <div class="es-block"><div class="es-bh"><h3>② 우리 회사와 닮은 기업 찾기</h3><p>실제 성과 발생일 최신순으로 보여 줍니다. 업종·국가(지역 묶음)를 고르면 일치하는 사례가 표시됩니다. ‘닮은 순 정렬’은 조건이 하나라도 맞는 사례를 일치 개수 순으로 보여 줍니다.</p></div>
       <div class="es-find"><label class="es-q"><span>기업·제품·국가 검색</span><input id="esQuery" type="search" placeholder="예: 김, 베트남, 임플란트"></label>
       <label><span>업종</span><select id="esIndustry"><option>전체</option>${uniq(cs.map(c=>c.industry)).map(x=>`<option>${esc(x)}</option>`).join('')}</select></label>
       <label><span>국가</span><select id="esCountry"><option>전체</option>${countries.map(x=>`<option>${esc(x)}</option>`).join('')}</select></label>
