@@ -2319,6 +2319,123 @@
    ]
   },
   {
+   "company": "시노펙스",
+   "industry": "의료·바이오",
+   "country": "모로코",
+   "type": "기술·인증 기반",
+   "product": "인공신장기용 혈액여과기(혈액투석필터)",
+   "profile": "주식회사 시노펙스(Synopex Inc.), 1985년 설립, 코스닥 025320, 전자부품·멤브레인·의료기기 사업. 2026-03-18 KRX 사업보고서상 중견기업 해당, 중소기업 미해당. 본점 포항, 혈액투석 사업장 화성 방교동.",
+   "goal": "국내 개발 혈액여과기의 해외 정식 판매 허가 및 모로코 장기 공급 확보",
+   "process": "2022년 혈액투석 사업용 방교동 사업장 인수 → 2023년 8월 혈액여과기 GMP 인증 → 2024년 3월 국내 품목허가 → 2025년 6월 모로코 프리메딕의 생산라인·R&D 현장 점검 → 모로코 보건부 수입판매 허가와 5년 공급계약 확보(정확한 일자 미공개) → 2026년 4월 28일 계약 1차분 1만 2천 개 수출 출하",
+   "fact": "2026-04-28 기업 공식 발표: 모로코 프리메딕(PRIMEDIC)과 5년 공급계약 중 첫 출하분 12,000개. 국내 식약처 허가를 바탕으로 모로코 의약보건청 수입판매 허가를 받았다고 회사가 발표. 계약 총액·현지 통관·수금·재주문 미공개. 한국경제 동일일 보도에서 선적 확인. 기존 전자부품 수출기업이므로 법인 최초 수출로 분류하지 않음.",
+   "website": "https://www.synopex.com/company/about",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.synopex.com/boad/bd_boad/egoread?Txt_bcode=&Txt_chocode=&Txt_unicode=&bd=5&itm=&itm_cate=&itm_scate=&pg=1&seq=544&txt=",
+   "date": "2026-04-28",
+   "agent": "모로코 혈액투석필터 수요·규격·등록 경로, 병원 및 의료기기 수입사 적합성 비교",
+   "human": "인허가 자료 제출·현지 품질보증·계약 물량·가격·납기·결제조건 승인 및 후속 선적 관리",
+   "output": "국가별 인허가 비교표·현지 유통사 실사표·출하 및 수금 추적표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-15",
+   "outcomeKind": "5년 공급계약 및 1차분 12,000개 수출 출하(실현 매출 미공개)",
+   "successFactors": "국내 생산 및 품목허가, 구매사 현장 품질 점검, 모로코 등록과 장기 계약의 결합. 국내 허가의 현지 인정은 회사 발표에 근거하며 모든 국가에서 같은 규칙이 적용된다는 뜻은 아님.",
+   "research": {
+    "title": "The Uppsala internationalization process model revisited: From liability of foreignness to liability of outsidership",
+    "authors": "Jan Johanson, Jan-Erik Vahlne",
+    "year": 2009,
+    "url": "https://doi.org/10.1057/jibs.2009.24",
+    "scope": "일반 국제화 네트워크 이론: 거래 관계·신뢰·지식 축적; 시노펙스의 인허가 또는 성과를 직접 입증하지 않음"
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 개요",
+     "url": "https://www.synopex.com/company/about"
+    },
+    {
+     "label": "2026-03-18 KRX 사업보고서(중견기업 및 인허가 연혁)",
+     "url": "https://kind.krx.co.kr/external/2026/03/18/002295/20260318010711/11011.htm"
+    },
+    {
+     "label": "2026-04-28 기업 공식 수출 출하 발표",
+     "url": "https://www.synopex.com/boad/bd_boad/egoread?Txt_bcode=&Txt_chocode=&Txt_unicode=&bd=5&itm=&itm_cate=&itm_scate=&pg=1&seq=544&txt="
+    },
+    {
+     "label": "2026-04-28 한국경제 선적 보도(보조)",
+     "url": "https://www.hankyung.com/article/202604281908i"
+    }
+   ],
+   "reviewStatus": "2026-12-15 회사 개요·KRX 실명 법인과 공식 도메인·중견기업 해당 및 인허가 연혁·회사 성과 발표 본문 직접 조회. Springer DOI 및 초록 확인. 모로코 규제기관 허가 문서와 바이어 독립 발표, 선적 증빙 원장 및 매출·수금은 별도 미확인. 최신 후속 성과 공식 원문 미확보.",
+   "achievementDate": "2026-04-28 (첫 계약 물량 출하)",
+   "achievementSort": "2026-04-28",
+   "selectionStatus": "verified",
+   "selectionReason": "최근 실제 제품 수출 출하 및 5년 계약을 회사 공식 발표에서 확인하고 중견기업 공시·기업 홈페이지를 대조. 기술·인증 기반 유형 적합.",
+   "replacedCompany": "엑스바디",
+   "steps": [
+    "2022년 혈액투석 사업용 방교동 사업장 인수",
+    "2023년 8월 혈액여과기 GMP 인증",
+    "2024년 3월 국내 품목허가",
+    "2025년 6월 모로코 프리메딕의 생산라인·R&D 현장 점검",
+    "모로코 보건부 수입판매 허가와 5년 공급계약 확보(정확한 일자 미공개)",
+    "2026년 4월 28일 계약 1차분 1만 2천 개 수출 출하"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "인공신장기용 혈액여과기(혈액투석필터) 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "모로코 의료·바이오 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "모로코 혈액투석필터 수요·규격·등록 경로, 병원 및 의료기기 수입사 적합성 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "모로코 인증 경로·소요 기간·비용과 인증 후 판로 전략 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "모로코 인증 제품을 다루는 유통사·병원·기관 구매 담당 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "기술 비교자료·임상/성능 근거 요약, 기관 제안서 초안",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "해외 인증 취득 비용의 바우처 활용 가능성과 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "인허가 자료 제출·현지 품질보증·계약 물량·가격·납기·결제조건 승인 및 후속 선적 관리",
+    "인증 투자·일정 승인",
+    "판로 파트너 선정·계약"
+   ]
+  },
+  {
    "company": "수이스포츠(수이골프)",
    "industry": "소비재·스포츠",
    "country": "미국",
@@ -10572,106 +10689,6 @@
     "수입 허가·현지 표시·품질·거래조건 및 책임 있는 유통 준수 확인",
     "개선 투자 규모 승인",
     "샘플 시험·양산 결정"
-   ]
-  },
-  {
-   "company": "엑스바디",
-   "industry": "바이오·의료",
-   "country": "UAE",
-   "type": "기술·인증 기반",
-   "product": "근골격 검진·체형분석 장비",
-   "profile": "중기부 GBC 중소기업 사례에 소개된 의료제품 제조사",
-   "goal": "UAE 인증 및 의료 유통망 확보",
-   "process": "2022년 KOTRA UAE 지사화 지원 → 2023년 1월 한-UAE 경제사절단 참가 → 두바이 GBC 입주 및 제품개선·인증 프로그램 참여 → 현지 계약대행사와 판로 개척",
-   "fact": "2024-03-26 중기부 발표 기준 UAE 인증 취득 및 100만 달러 이상 수출계약 체결. 납품·실현 매출 미공개.",
-   "website": "https://exbody.kr/corporation/exbody-c9100",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1049178&cbIdx=86",
-   "date": "2024-03-26",
-   "agent": "UAE 의료기기 등록 경로·유통사·병원 검진센터 비교",
-   "human": "인허가 유효성·임상 근거·보증·수입계약 승인",
-   "output": "인증 및 유통사 검토표",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-13",
-   "outcomeKind": "수출계약",
-   "successFactors": "인증 요건을 먼저 해결하고 현지 판매 파트너와 연계(분석)",
-   "research": {
-    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
-    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
-    "year": 2022,
-    "url": "https://doi.org/10.1080/10696679.2020.1809461",
-    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업 성과의 직접 증거가 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "KOTRA 경제외교 성과사례집 23-054, 69쪽(2023년)",
-     "url": "https://dl.kotra.or.kr/pyxis-api/2/digital-files/1d9d8229-d9bf-402b-a4cd-8ba235782ff0#page=70"
-    }
-   ],
-   "reviewStatus": "이번 회차 공개 성과 원문 검토; 해외 고객 직접 확인 및 계약 이행 추가 확인 필요. 법정 기업 규모는 별도 확인 자료가 없는 경우 미확인. / 2026-12-13: KOTRA 2023년 사례집 본문에서 2022년 UAE 지사화 지원과 2023년 1월 경제사절단 참가 및 당시 해외 8개국 진출 확인. PDF 화면 재확인 시도는 접근 실패. 2024년 계약 이행·현지 인증 번호와 구매자 공식 자료는 미확인.",
-   "selectionStatus": "pending",
-   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
-   "steps": [
-    "2022년 KOTRA UAE 지사화 지원",
-    "2023년 1월 한-UAE 경제사절단 참가",
-    "두바이 GBC 입주 및 제품개선·인증 프로그램 참여",
-    "현지 계약대행사와 판로 개척"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "근골격 검진·체형분석 장비 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "UAE 바이오·의료 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "UAE 의료기기 등록 경로·유통사·병원 검진센터 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "UAE 인증 경로·소요 기간·비용과 인증 후 판로 전략 정리",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "UAE 인증 제품을 다루는 유통사·병원·기관 구매 담당 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "기술 비교자료·임상/성능 근거 요약, 기관 제안서 초안",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "해외 인증 취득 비용의 바우처 활용 가능성과 증빙 관리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "인허가 유효성·임상 근거·보증·수입계약 승인",
-    "인증 투자·일정 승인",
-    "판로 파트너 선정·계약"
    ]
   },
   {
