@@ -4,7 +4,7 @@
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const uniq=a=>[...new Set(a)].filter(Boolean);
   let D,T={},st={type:'',q:'',ind:'전체',cty:'전체',fit:false};
-  fetch('export-cases.json?v=20261215-selection5',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
+  fetch('export-cases.json?v=20261215-selection6',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
 
   function render(){
     const h=D.head,cs=D.cases.filter(c=>c.selectionStatus==='verified'),countries=uniq(cs.map(c=>c.country));
@@ -56,7 +56,7 @@
     document.getElementById('esCount').textContent=`${rows.length}개 사례${st.type?' · '+st.type:''}${st.fit?' · 닮은 순':''}`;
     document.getElementById('esResults').innerHTML=rows.length?rows.map(({c,i,s})=>{const t=T[c.type];return `<article class="es-card" style="--c:${t.color}">
       <div class="es-card-top"><span class="es-chip">${esc(c.type)}</span><span class="es-cty">${esc(c.country)}</span>${st.fit&&max?`<span class="es-match">${s}/${max} 일치</span>`:''}</div>
-      <h4>${esc(c.company)}</h4><p class="es-prod">${esc(c.industry)} · ${esc(c.product)}</p><p class="es-prod es-outcome-kind"><b>성과 유형:</b> ${esc(c.outcomeKind)}</p><p class="es-res">${esc(c.fact)}</p>
+      <h4>${esc(c.company)}</h4><p class="es-prod">${esc(c.industry)} · ${esc(c.product)}</p><p class="es-prod es-outcome-kind"><b>성과 유형:</b> ${esc(c.outcomeKind)}</p><p class="es-prod es-source-date">발행일: ${esc(c.date)}</p><p class="es-res">${esc(c.fact)}</p>
       <div class="es-card-ft"><span class="es-src${c.sourceStatus?'':' off'}">성과 ${esc(c.achievementDate)}</span><button type="button" data-case="${i}">과정·AI 적용 보기 →</button></div></article>`}).join(''):`<p class="es-empty">조건에 맞는 사례가 아직 없습니다. ${st.type&&!D.cases.some(c=>c.type===st.type&&c.selectionStatus==='verified')?'이 유형은 공개 사례를 재선별 중입니다. ':''}<button type="button" onclick="document.getElementById('esReset').click()">조건 초기화</button></p>`;
   }
 
