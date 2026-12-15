@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261216-selection22'
+V = '20261216-selection23'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -45,6 +45,8 @@ for c in D['cases']:
         assert all(c.get(k) for k in required), f"missing verified evidence: {c['company']}"
         # Structural safeguard: a verified outcome must name a commercial outcome, not only certification or a plan.
         assert re.search(r'계약|발주|선적|출하|공급|매출|수출액|판매량|판매·|수출실적|수출 재개|실제 수출|주문', c['outcomeKind']), f"missing commercial outcome label: {c['company']}"
+        if '전시회 후' in c['outcomeKind'] and '출고' in c['outcomeKind']:
+            assert all(w in c['fact'] for w in ('전체 판매량', '수출량', '수금')), f"missing exhibition shipment attribution: {c['company']}"
         if '독점 총판 공급 계약' in c['outcomeKind']:
             assert all(w in c['fact'] for w in ('총판 계약액', '개별 발주', '실현 매출', '수금')), f"missing distribution contract attribution: {c['company']}"
         if '수출탑 집계' in c['outcomeKind']:
