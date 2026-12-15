@@ -64,6 +64,7 @@ fs.mkdirSync(out,{recursive:true});
   assert.equal(await page.locator('#esResults .es-card').count(),verified.length);
   assert((await page.locator('.es-kpi').textContent()).includes(`공개 제외 ${exports.target-verified.length}건`));
   assert((await page.locator('#export-success .es-note').first().textContent()).includes('선적은 매출·수금'));
+  assert((await page.locator('#export-success .es-note').first().textContent()).includes('기간 종료일로 정렬'));
   const pending=exports.cases.find(c=>c.selectionStatus!=='verified');if(pending){await page.fill('#esQuery',pending.company);assert.equal(await page.locator('#esResults .es-card').count(),0);await page.click('#esReset');}
   await page.fill('#esQuery',selected.company);
   assert.equal(await page.locator('#esResults .es-card').count(),1);
