@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261215-selection14'
+V = '20261215-selection15'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -43,6 +43,8 @@ for c in D['cases']:
                     'selectionReason', 'agent', 'human', 'output', 'sourceLinks')
         assert re.fullmatch(r'\d{4}-\d{2}-\d{2}', c['checkedAt']), f"invalid verification date: {c['company']}"
         assert all(c.get(k) for k in required), f"missing verified evidence: {c['company']}"
+        if '컨소시엄' in c['outcomeKind']:
+            assert all(word in c['fact'] for word in ('전체', '개별')), f"missing consortium amount attribution: {c['company']}"
         assert re.search(r'202[456]-\d{2}-\d{2}', c['date']), f"missing dated source: {c['company']}"
         assert str(c['research'].get('url', '')).startswith('https://doi.org/'), c['company']
         assert all(c['research'].get(k) for k in ('title', 'authors', 'year', 'scope')), f"incomplete research attribution: {c['company']}"
