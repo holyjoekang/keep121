@@ -266,6 +266,7 @@ async function run() {
           const pending=exportData.cases.find(c=>c.selectionStatus==='pending');
           if(pending){await query.fill(pending.company);assert(!(await cards.locator('h4').allTextContents()).includes(pending.company),'pending company excluded');await page.locator('#esReset').click();}
           assert.equal(await page.locator('#export-success [data-type]').count(),10,'export ten playbooks');
+          assert.deepEqual(await page.locator('#export-success [data-type] em').allTextContents(),exportData.types.map(t=>`${visibleCases.filter(c=>c.type===t.name).length}/10건`),'export type verified counters');
           const sample=visibleCases[0];
           await query.fill(sample.company);
           assert.equal(await cards.count(),1,'export company search');

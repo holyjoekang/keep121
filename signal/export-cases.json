@@ -3444,6 +3444,128 @@
    ]
   },
   {
+   "company": "기가비스",
+   "industry": "반도체·장비",
+   "country": "대만",
+   "type": "글로벌 B2B 영업",
+   "product": "반도체 기판 자동광학 검사·수리 장비",
+   "profile": "기가비스 주식회사(2004년 설립, 코스닥 420770, 대표 강해철). 회사소개 본문과 2025년 사업보고서의 법인명·제품 일치. 2026-03-19 사업보고서상 중소기업 해당. 2026년 본사 동탄 이전.",
+   "goal": "대만 기판 제조사의 품질 검사·수율 개선 장비 반복 공급(공시 및 사업내용 기반 목표 해석).",
+   "process": "광학 검사·수리 기술 연구개발 및 글로벌 기판 제조사와 기술 교류 → 대만 거래처와 최근 3년 동종계약 이행 이력 확인 → 2026-02-27 발주서 서명 완료 및 수출계약 확정",
+   "fact": "2026-03-03 KRX 공시: 2026-02-27 대만 반도체 기판 제조사와 USD 7,660,000(109.1167억원) 확정 수출계약, 공시 기준 매출액 대비 41.75%. 대금 조건 PO 30%, 장비 반입 60%, 검수 10%. 구매사 실명 비공개, 납품·수금·실현 매출 미확인. 12월 2일 납기 연장 정정 재게시 확인, 공식 정정 원문 직접 접근 실패로 최신 이행 상태 미확정.",
+   "website": "https://www.gigavis.com/kr/company/gigavis-intro/contents",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://kind.krx.co.kr/external/2026/03/03/000146/20260128000743/70370.htm",
+   "date": "2026-03-03",
+   "agent": "대만 기판 제조사의 설비 증설·수율 개선 투자 신호, AOI/AOR 사양 및 검수 조건·기존 공급 레퍼런스 비교",
+   "human": "구매자 신용·실증 기준·납기·검수 조건 및 단계별 대금회수 조건 승인",
+   "output": "기판 제조사 타깃 목록·기술 적합성 매트릭스·PO 및 검수/대금회수 추적표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-15",
+   "outcomeKind": "확정 수출계약·발주서 서명(실현 매출 아님)",
+   "successFactors": "검사와 수리를 결합한 장비 역량, 기존 동종계약 이행 및 기술 교류를 통한 반복 영업 기반(공개 사실에 따른 분석; 개별 계약의 수주 인과관계는 미공개).",
+   "research": {
+    "title": "The Uppsala internationalization process model revisited: From liability of foreignness to liability of outsidership",
+    "authors": "Jan Johanson, Jan-Erik Vahlne",
+    "year": 2009,
+    "url": "https://doi.org/10.1057/jibs.2009.24",
+    "scope": "일반 전략 연구: 국제화에서 거래 네트워크, 신뢰와 지식 형성의 역할. 기가비스 개별 성과 증거가 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 회사소개",
+     "url": "https://www.gigavis.com/kr/company/gigavis-intro/contents"
+    },
+    {
+     "label": "2026-03-19 KRX 사업보고서 법인·중소기업 확인",
+     "url": "https://kind.krx.co.kr/external/2026/03/19/000906/20260319003938/11011.htm"
+    },
+    {
+     "label": "2026-05-15 KRX 분기보고서 제품·기술 교류",
+     "url": "https://kind.krx.co.kr/external/2026/05/15/001382/20260515003007/11013.htm"
+    },
+    {
+     "label": "2026-03-03 KRX 대만 수출계약",
+     "url": "https://kind.krx.co.kr/external/2026/03/03/000146/20260128000743/70370.htm"
+    },
+    {
+     "label": "기업 공식 메인(중국 신규 수주 보도 제목)",
+     "url": "https://www.gigavis.com/kr/main"
+    },
+    {
+     "label": "2026-12-02 정정공시 재게시(보조 자료, 공식 원문 직접 열람 실패)",
+     "url": "https://samara.kr/disclosure/20261202900596"
+    }
+   ],
+   "reviewStatus": "2026-12-15 회사소개, KRX 사업보고서·분기보고서와 대만 수출계약 원문, Springer 초록 직접 열람. 2026-10-27 중국 계약은 회사 공식 메인 뉴스 제목 및 보도에서 확인했으나 세부 DART 원문 미확보, 12월 정정 원문도 미확보. 대만 계약의 확정 발주만 선정 근거로 사용하며 납기 연장 보도는 위험 요인으로 분리. 계약 체결일과 공시일 구분.",
+   "achievementDate": "2026-02-27 발주서 서명 완료",
+   "achievementSort": "2026-02-27",
+   "selectionStatus": "verified",
+   "selectionReason": "공식 법인 소개 및 중소기업 공시, 대만 확정 수출계약의 KRX 원문 확인; 기존 동종계약 이행 기록이 있어 B2B 반복수주 벤치마킹에 적합.",
+   "replacedCompany": "리셋컴퍼니",
+   "steps": [
+    "광학 검사·수리 기술 연구개발 및 글로벌 기판 제조사와 기술 교류",
+    "대만 거래처와 최근 3년 동종계약 이행 이력 확인",
+    "2026-02-27 발주서 서명 완료 및 수출계약 확정"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "반도체 기판 자동광학 검사·수리 장비 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "대만 반도체·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "대만 기판 제조사의 설비 증설·수율 개선 투자 신호, AOI/AOR 사양 및 검수 조건·기존 공급 레퍼런스 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "대만 고객군별 우선순위와 가치 제안(ROI·규격·레퍼런스) 정리",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "대만 수요 기업의 구매·기술 담당 조직과 공식 접점 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "산업별 제안서·기술자료 초안, 단계별 파이프라인과 다음 행동 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출성장패키지 연계 가능성, 시장조사·전시·인증 비용 증빙 관리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "구매자 신용·실증 기준·납기·검수 조건 및 단계별 대금회수 조건 승인",
+    "실증 범위·보증 조건 승인",
+    "가격·납기·계약 협상"
+   ]
+  },
+  {
    "company": "넥스트(NEXT CARA)",
    "industry": "뷰티·소비재",
    "country": "우즈베키스탄·베트남",
@@ -9142,135 +9264,6 @@
     "출장 및 생산·가격·납기 조건 승인",
     "신청 사업 선택·자부담 승인",
     "출장·상담 참여와 계약 판단"
-   ]
-  },
-  {
-   "company": "리셋컴퍼니",
-   "industry": "기계·장비",
-   "country": "일본",
-   "type": "글로벌 B2B 영업",
-   "product": "태양광 패널 무인 청소 로봇",
-   "profile": "태양광 발전 유지관리 로봇 개발 벤처",
-   "goal": "일본 태양광 발전시설 유지관리 시장 진출",
-   "process": "한국·일본 실증으로 패널 청소에 따른 발전 성능 개선을 확인한 뒤 일본에 제품 공급",
-   "fact": "넥스트라운드 기업 소개에 일본 수출 명시; 실증 성능 개선 12~18%는 기업 설명 기준. 2024-11-26 보도에 일본 현지 실증의 발전효율 7% 이상 개선 및 실증 장비 통관이 별도로 소개됨. 실증 조건이 다른 기존 12~18% 수치와 합산하지 않으며, 유상 공급액 미확인. 기업 공식 뉴스 기준 2023-04-06 오사카 한일에너지페어 참가, 2025-04-23~25 도쿄 상담회에서 바이어 미팅 8건 및 후속 미팅 준비. 상담 건수는 계약·실현 수출액이 아님.",
-   "website": "https://resetsnow.com/ko/board/view?bd_id=news01&wr_id=571",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://nextround.kr/startup/detail/2049",
-   "date": "미공개",
-   "agent": "일본 발전소 운영사·O&M 기업·설비규격 조사",
-   "human": "현장 실증·안전성·보증·유지관리 계약 승인",
-   "output": "발전소별 실증 및 ROI 계획",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-15",
-   "outcomeKind": "해외 수출(금액 미공개)",
-   "successFactors": "기업 공식 소개와 넥스트라운드 기업 제공 프로필에서 무인 태양광 청소 기술 R&D, 국내외 특허, 한국·일본 실증을 강조. 각각의 수출 성과 기여도는 미확인.",
-   "research": {
-    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
-    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
-    "year": 2022,
-    "url": "https://doi.org/10.1080/10696679.2020.1809461",
-    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "기업 공식 뉴스 및 현황",
-     "url": "https://resetsnow.com/ko/board/view?bd_id=news01&wr_id=571"
-    },
-    {
-     "label": "리셋컴퍼니 공식 기업소개(게시일 미표기)",
-     "url": "https://resetsnow.com/ko/page/com01"
-    },
-    {
-     "label": "환경부·한국환경산업기술원 우수환경산업체 선정(2024-09-25)",
-     "url": "https://www.keiti.re.kr/site/keiti/ex/board/View.do?bcIdx=37753&cbIdx=237"
-    },
-    {
-     "label": "일본 현지실증 및 통관 보도(2024-11-26)",
-     "url": "https://www.ajunews.com/view/20241126155031990"
-    },
-    {
-     "label": "리셋컴퍼니 공식 오사카 한일에너지페어 참가(2023-04-14)",
-     "url": "https://resetsnow.com/ko/board/view?bd_id=news01&wr_id=319"
-    },
-    {
-     "label": "리셋컴퍼니 공식 도쿄 수출상담회 8건 미팅(2025-05-16)",
-     "url": "https://www.resetsnow.com/ko/board/view?bd_id=news01&wr_id=457"
-    },
-    {
-     "label": "기업 공식 법인 소개 직접 열람",
-     "url": "https://www.resetsnow.com/ko/page/com01"
-    },
-    {
-     "label": "2025-12-24 공식 사이트 재게시: 유럽 수출 성과 언급",
-     "url": "https://www.resetsnow.com/ko/board/view?bd_id=news01&wr_id=515"
-    },
-    {
-     "label": "기업 공식 국내외 설치 사례 목록",
-     "url": "https://www.resetsnow.com/ko/board/list?bd_id=pd04"
-    }
-   ],
-   "reviewStatus": "이번 회차 넥스트라운드 기업 소개의 일본 수출 및 공식 뉴스 재검토; 금액 미공개 / 2026-12-13: 넥스트라운드의 www 주소 검색 본문과 기업 공식 소개를 대조. 원 주소 직접 접근은 서비스 점검 페이지로 전환; 일본 수출 금액 미확인. / 2026-12-13: 환경부의 2024-09-25 우수환경산업체 선정 발표로 기업 기술·사업 역량 확인. 2024-11-26 보도에서 일본 실증 장비 통관 및 7% 이상 효율 개선 확인(언론 보도). 원래 NextRound 소개 게시일은 미공개로 유지. / 2026-12-13: 공식 홈페이지의 날짜가 있는 일본 영업 활동 2건 추가 확인. 기존 NextRound 원문 게시일은 미공개 유지; 미팅 성과를 수출 계약으로 계산하지 않음. / 2026-12-15 공식 회사소개 법인명 및 설치 사례 본문 직접 확인. 일본·폴란드 설치 게시일 2025-12-17과 설치 실제 발생일 구분. 2025-12-24 기업 뉴스 재게시의 유럽 수출 실적 언급은 금액·성과기간 불명확. 설치 유상 여부 및 일본의 실제 공급계약일/실현매출 추가 확인 전 보류.",
-   "selectionStatus": "pending",
-   "selectionReason": "일본·폴란드 설치 소개와 유럽 수출 언급은 확보했으나 설치 발생일 및 유상 공급·국가별 실현 성과 공식 원문 미충족.",
-   "steps": [
-    "한국·일본 실증으로 패널 청소에 따른 발전 성능 개선을 확인한 뒤 일본에 제품 공급"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "태양광 패널 무인 청소 로봇 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "일본 기계·장비 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "일본 발전소 운영사·O&M 기업·설비규격 조사",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "일본 고객군별 우선순위와 가치 제안(ROI·규격·레퍼런스) 정리",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "일본 수요 기업의 구매·기술 담당 조직과 공식 접점 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "산업별 제안서·기술자료 초안, 단계별 파이프라인과 다음 행동 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "수출성장패키지 연계 가능성, 시장조사·전시·인증 비용 증빙 관리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "현장 실증·안전성·보증·유지관리 계약 승인",
-    "실증 범위·보증 조건 승인",
-    "가격·납기·계약 협상"
    ]
   },
   {
