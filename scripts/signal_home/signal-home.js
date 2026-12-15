@@ -10,7 +10,7 @@ const cut=(s,n)=>{s=String(s||'');return s.length>n?s.slice(0,n-1)+'…':s};
 const J=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
 Promise.all([J('home.json'),J('signals.json'),J('media.json'),J('commercial.json')]).then(([H,S,M,C])=>{
  if(!H.trust)return;
- const sig=(S.signals||[]).filter(s=>s.status!=='archived'&&s.status!=='hold');
+ const sig=(S.signals||[]).filter(s=>KeepSignalOps.active(s,new Date().toISOString()));
  const co=M.companies||{};
  const org=s=>((co[s.id]||{}).orgs||[])[0]||null;
  const day=s=>s.dateKind==='published'?(s.publishedAt||s.date||''):'';

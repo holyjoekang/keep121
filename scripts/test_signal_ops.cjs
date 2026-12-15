@@ -35,3 +35,5 @@ r=execute('regression-a',[{...changed,title:'different'}]);assert.notEqual(r.sta
 r=execute('regression-bad-date',[{...sample,date:'2026-00-99'}]);assert.notEqual(r.status,0,'invalid date must fail');
 r=execute('regression-bad-state',[{...sample,status:'expired'}]);assert.notEqual(r.status,0,'unknown state must fail');
 console.log(JSON.stringify({passed:true,count:data.signals.length,checks:['scores and all 7 rankings','expiry with timezone','closed states','ongoing score caps','delta retention','closed publication','past-run idempotence','run conflict','invalid date','invalid status']}));
+
+require('./test_solutions.cjs');

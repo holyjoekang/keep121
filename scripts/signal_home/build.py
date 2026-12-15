@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 SIG = ROOT / 'signal'
 P = SIG / 'index.html'
-V = '20261212-home1'
+V = '20261216-solutions1'
 
 # 1) 자산 복사
 shutil.copyfile(HERE / 'signal-home.js', SIG / 'assets' / 'signal-home.js')

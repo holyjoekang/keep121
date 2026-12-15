@@ -11,14 +11,22 @@ import argparse, copy, hashlib, json, os, subprocess
 ROOT=Path(__file__).resolve().parents[1]
 SIGNAL=ROOT/'signal'
 KST=timezone(timedelta(hours=9))
-REGIONS={'한국','중국','일본','동남아','아시아','기타'}
+REGIONS={'한국','중국','일본','동남아','아시아','중동','아프리카','유럽','미주','오세아니아','기타'}
 TYPES={'거점·설비','시장 확장','채용','파트너십','입찰·RFP','제품 출시','기타'}
 CAPS={'demand':20,'timing':15,'access':15,'value':10,'evidence':10}
 def read(p,default=None):
     return json.loads(p.read_text(encoding='utf-8')) if p.exists() else default
 def write(p,v):
     p.parent.mkdir(parents=True,exist_ok=True)
-    tmp=p.with_suffix(p.suffix+'.tmp');tmp.write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');os.replace(tmp,p)
+    data=json.dumps(v,ensure_ascii=False,indent=2)
+    if p.name=='signals.json':
+        # Keep each profile rank on one line as the public feed grows.
+        import re
+        def compact(m):
+            rank=json.loads(m[1])
+            return json.dumps(rank,ensure_ascii=False,separators=(',',':'))
+        data=re.sub(r'(\{\n          "rank": [^{}]+?\n        \})',compact,data)
+    tmp=p.with_suffix(p.suffix+'.tmp');tmp.write_text(data+'\n',encoding='utf-8');os.replace(tmp,p)
 def timestamp(v):
     d=datetime.fromisoformat(v.replace('Z','+00:00'))
     if d.tzinfo is None:raise ValueError('Timestamp must have timezone: '+v)
@@ -41,6 +49,9 @@ def verify(items,at,fresh=False):
         else:assert s.get('publishedAt') is None,(ident,'undated source mislabeled')
         if s.get('deadline'):
             expiry=timestamp(s['deadline'] if len(s['deadline'])>10 else s['deadline']+'T23:59:59+09:00')
+            if s.get('entryUntil'):
+                assert timestamp(s['entryUntil'])<=expiry or len(s['deadline'])==10,(ident,'entry date after deadline')
+                expiry=min(expiry,timestamp(s['entryUntil']))
             assert expiry>=at or s.get('status')!='active',(ident,'expired active call')
         assert s.get('verification',{}).get('method')=='official-page-read',(ident,'source reading required')
         assert s['verification'].get('notes'),(ident,'verification notes required')
@@ -100,12 +111,19 @@ def run(args):
         incoming=items
         if not args.full_snapshot:
             merged={s['id']:copy.deepcopy(s) for s in old['signals']}
-            merged.update({s['id']:s for s in items});items=list(merged.values())
+            for s in items:
+                prior=merged.get(s['id'],{})
+                if prior.get('solution') and not s.get('solution'):
+                    assert prior.get('deadline')==s.get('deadline'),(s['id'],'recheck solution entry cutoffs when amending deadlines')
+                    for k in ('solution','entryUntil','industry'):
+                        if k in prior:s[k]=prior[k]
+                merged[s['id']]=s;items=list(merged.values())
         elif old.get('schemaVersion')==2:
             assert len(items)>=len(old['signals'])*0.5,'Full snapshot dropped >50%; use explicit status updates for removals'
         for s in items:
             if s.get('deadline') and s.get('status')=='active':
                 expiry=timestamp(s['deadline'] if len(s['deadline'])>10 else s['deadline']+'T23:59:59+09:00')
+                if s.get('entryUntil'):expiry=min(expiry,timestamp(s['entryUntil']))
                 if expiry<at:s['status']='closed'
             if s.get('verifiedAt') and (at-timestamp(s['verifiedAt'])).total_seconds()>30*86400 and s.get('status')=='active':
                 s['status']='on-hold';s['holdReason']='30일 이상 원문 재확인되지 않음'

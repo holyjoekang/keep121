@@ -137,6 +137,7 @@ async function run() {
           await page.waitForFunction(() => document.querySelector('#cards .card[data-sx]') && document.querySelector('#sxStats b') && document.querySelector('#sxCases .sx-case'));
           assert(!(await page.locator('#dashboard').isVisible()), 'Signal main hides full radar');
           await page.waitForFunction(() => document.querySelector('#pricing .cm-plans article') && document.querySelector('#contact #cmForm') && document.documentElement.dataset.cmReady === '1');
+          await require('./qa_solutions.cjs')(page,width);
           assert.equal(await page.locator('#why .cm-qa article').count(),5,'Signal buyer questions');
           assert.equal(await page.locator('#why .cm-table tbody tr').count(),6,'Signal global comparison');
           assert.equal(await page.locator('#services .cm-layers article').count(),3,'Signal service layers');

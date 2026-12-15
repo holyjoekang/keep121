@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "cybersecurity",
+      "name": "사이버보안",
+      "description": "한국 보안 기업을 위한 해외 입찰과 현지 협력 기회입니다. 보유 제품과 고객 업종을 선택해 먼저 확인할 자격과 제안할 내용을 좁혀 보세요.",
+      "markets": [
+        "사우디아라비아",
+        "UAE",
+        "바레인",
+        "카타르",
+        "오만",
+        "홍콩",
+        "싱가포르",
+        "일본",
+        "필리핀",
+        "말레이시아",
+        "인도네시아",
+        "남아프리카공화국"
+      ],
+      "sources": [
+        "https://www.geosa.gov.sa/ar/Pages/Tenders.aspx",
+        "https://tenders.etimad.sa/",
+        "https://www.tenderboard.gov.bh/",
+        "https://www.wam.ae/",
+        "https://www.jetro.go.jp/gov_procurement/",
+        "https://www.p-portal.go.jp/",
+        "https://www.digitalpolicy.gov.hk/",
+        "https://www.gebiz.gov.sg/",
+        "https://sesami.online/mandai/businessOpportunities.jsp",
+        "https://www.etenders.gov.za/",
+        "https://www.kisa.or.kr/",
+        "https://company.ahnlab.com/"
+      ],
+      "products": {
+        "단말·네트워크": [
+          "EDR",
+          "XDR",
+          "NGFW",
+          "안티바이러스",
+          "단말 보안",
+          "네트워크 보안",
+          "방화벽",
+          "endpoint security",
+          "firewall"
+        ],
+        "웹·앱": [
+          "웹 보안",
+          "앱 보안",
+          "애플리케이션 보안",
+          "웹·API 보안",
+          "WAF",
+          "SBOM",
+          "application security"
+        ],
+        "인증·접근": [
+          "ZTNA",
+          "NAC",
+          "접근제어",
+          "접근 통제",
+          "특권계정",
+          "다중인증",
+          "다중요소 인증",
+          "zero trust"
+        ],
+        "데이터 보호": [
+          "DLP",
+          "데이터 암호화",
+          "데이터 유출 방지",
+          "랜섬웨어",
+          "재해복구",
+          "data loss prevention"
+        ],
+        "보안관제": [
+          "SIEM",
+          "MSOC",
+          "MDR",
+          "보안관제",
+          "보안 관제",
+          "managed security"
+        ],
+        "보안 진단·감사": [
+          "보안 감사",
+          "보안 진단",
+          "사이버 보안 감사",
+          "cybersecurity",
+          "cyber security"
+        ]
+      },
+      "references": [
+        {
+          "id": "om-asyad-mss-202612",
+          "projectKey": "om-asyad-43-2026",
+          "company": "ASYAD",
+          "country": "오만",
+          "sector": "물류",
+          "products": [
+            "보안관제"
+          ],
+          "keywords": [
+            "관리형 보안",
+            "MSS",
+            "MSSP",
+            "물류",
+            "43/2026/ASYAD"
+          ],
+          "date": "2026-12-06",
+          "deadline": "2026-12-20T23:59:00+04:00",
+          "cutoff": "2026-12-10T23:59:00+04:00",
+          "cutoffName": "입찰서류 판매",
+          "title": "오만 ASYAD 관리형 보안서비스 갱신 공고",
+          "evidence": "ASYAD가 관리형 보안서비스 갱신을 위해 현지 업체 대상 공고 43/2026/ASYAD를 게시했다. 입찰서류 판매는 12월 10일에 끝났다.",
+          "stage": "신규 참여 마감",
+          "sources": [
+            [
+              "오만 전자조달청",
+              "ASYAD 관리형 보안서비스 갱신 공고 43/2026/ASYAD",
+              "https://etendering.tenderboard.gov.om/product/nitParameterView?CTRL_STRDIRECTION=LTR&PublicUrl=1&encparam=mode%2CtenderNo%2CPublicUrl%2CCTRL_STRDIRECTION%2Crandomno&hashval=c2f0af3bd19a257461732e02f1c09fc5177f97f8853812eb90a47fadd1017913&mode=public&tenderNo=102511"
+            ]
+          ],
+          "target": "오만 현지 보안관제 사업자 제휴 담당",
+          "constraint": "현지 업체 한정으로 대안 입찰은 허용되지 않는다. 이번 공고에는 신규 참여할 수 없다.",
+          "proposal": "물류 고객을 지원하는 현지 관제 사업자를 대상으로 향후 갱신과 신규 고객 제안에 쓸 다국어 보고 자동화 시연을 준비한다.",
+          "firstQuestion": "차기 물류 고객 제안 때 함께 검토할 보안관제 솔루션에 어떤 현지 지원 조건이 필요합니까?",
+          "actions": [
+            "이번 공고는 신규 응찰 대상에서 제외한다.",
+            "공식 낙찰 결과와 차기 공고를 확인한다.",
+            "현지 관제사에 물류 분야 사례와 다국어 운영 지원안을 소개한다."
+          ],
+          "unknowns": [
+            "최종 낙찰사와 계약 기간",
+            "차기 갱신 공고 시점"
+          ],
+          "kind": "closed",
+          "region": "중동",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "bh-bourse-falcon-202612",
+          "projectKey": "bh-bhb-5-2026",
+          "company": "Bahrain Bourse",
+          "country": "바레인",
+          "sector": "금융·증권",
+          "products": [
+            "단말·네트워크"
+          ],
+          "keywords": [
+            "CrowdStrike",
+            "Falcon",
+            "EDR",
+            "단말 보안",
+            "Bahrain Clear",
+            "5/2026/BHB"
+          ],
+          "date": "2026-12-02",
+          "deadline": "2026-12-22T13:30:00+03:00",
+          "cutoff": "2026-12-14T14:22:00+03:00",
+          "cutoffName": "입찰서류 구매",
+          "title": "바레인 증권거래소의 단말 보안 제품 지정 갱신",
+          "evidence": "바레인 증권거래소가 거래소와 Bahrain Clear의 CrowdStrike Falcon 1년 갱신 공고 5/2026/BHB를 냈다. 입찰서류 구매는 12월 14일 종료됐다.",
+          "stage": "신규 참여 마감",
+          "sources": [
+            [
+              "바레인 전자조달시스템",
+              "CrowdStrike Falcon 갱신 공고 5/2026/BHB",
+              "https://etendering.tenderboard.gov.bh/Tenders/nitParameterView?CTRL_STRDIRECTION=LTR&PublicUrl=1&encparam=mode%2CtenderNo%2CPublicUrl%2CCTRL_STRDIRECTION%2Crandomno&hashval=627c044d923305f2a45adc602ecfb453bd96e1c4297b53a90dcbe49544556cbe&mode=public&tenderNo=12161"
+            ]
+          ],
+          "target": "걸프협력회의(GCC) 지역 금융 보안 유통사",
+          "constraint": "GCC 지역 업체에 한정된 지정 제품 갱신으로 대안 입찰이 허용되지 않는다. 국산 대체품의 직접 제안은 제외한다.",
+          "proposal": "현지 금융 보안 유통사에 별도 조달이 가능한 보완 솔루션 수요가 있는지 확인하고 공급사 지정이 없는 차기 공고를 추적한다.",
+          "firstQuestion": "향후 특정 제조사 지정이 없는 금융권 단말 보안 사업에 참여하려면 어떤 실적 증빙이 필요합니까?",
+          "actions": [
+            "이번 갱신은 대체 제품 영업 대상에서 제외한다.",
+            "현지 유통사에 금융권 공급 자격을 확인한다.",
+            "새 공고에서 지정 제품과 대안 허용 조항을 먼저 확인한다."
+          ],
+          "unknowns": [
+            "별도 보완 솔루션 수요",
+            "다음 경쟁 조달 일정"
+          ],
+          "kind": "closed",
+          "region": "중동",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "qa-bein-pam-202611",
+          "projectKey": "qa-bein-bs-077-2026",
+          "company": "beIN Global",
+          "country": "카타르",
+          "sector": "방송·미디어",
+          "products": [
+            "인증·접근"
+          ],
+          "keywords": [
+            "PAM",
+            "특권계정관리",
+            "접근관리",
+            "BS/077/2026"
+          ],
+          "date": "2026-11-18",
+          "deadline": "2026-12-17T14:00:00+03:00",
+          "cutoff": "2026-11-25",
+          "cutoffName": "참여 등록·서류비 납부",
+          "title": "beIN Global의 특권계정관리 솔루션 조달",
+          "evidence": "beIN은 특권계정관리(PAM) 솔루션 입찰 BS/077/2026을 공고했다. 11월 25일까지 참여를 확인하고 서류비를 낸 기업에만 초청장을 발급한다고 명시했다.",
+          "stage": "신규 참여 마감",
+          "sources": [
+            [
+              "beIN Media Group",
+              "입찰 목록과 공고일",
+              "https://www.beinmediagroup.com/tenders-and-auctions/"
+            ],
+            [
+              "beIN Media Group",
+              "특권계정관리 입찰 BS/077/2026의 참여 조건",
+              "https://www.beinmediagroup.com/tenders-and-auctions/reference-bs-077-2026/"
+            ]
+          ],
+          "target": "beIN 입찰위원회 및 방송 분야 현지 시스템 통합사",
+          "constraint": "12월 17일은 기존 초청 업체의 제안 마감일이다. 서류비 납부와 신규 참여는 11월 25일에 종료됐다.",
+          "proposal": "차기 접근관리 공고에 대비해 방송사 협력업체의 한시적 접근 승인과 만료 기록을 보여주는 사례를 현지 파트너와 준비한다.",
+          "firstQuestion": "향후 접근관리 솔루션 입찰 공고와 사전 참여 절차는 어느 채널에서 확인할 수 있습니까?",
+          "actions": [
+            "신규 응찰 대상에서 제외하고 참여 등록 마감 사례로 기록한다.",
+            "차기 공고에서 참여 확인일과 제출일을 따로 등록한다.",
+            "현지 통합사와 보증·기술지원 준비 기간을 사전에 산정한다."
+          ],
+          "unknowns": [
+            "후속 조달 일정",
+            "차기 입찰의 공급사 자격과 보증 요건"
+          ],
+          "kind": "closed",
+          "channel": [
+            "beIN 입찰위원회 공고",
+            "https://www.beinmediagroup.com/tenders-and-auctions/"
+          ],
+          "region": "중동",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "sparrow-uae-202612",
+          "projectKey": "sparrow-gitex-2026",
+          "company": "스패로우 · RAS Infotech",
+          "country": "UAE",
+          "sector": "금융",
+          "products": [
+            "웹·앱",
+            "보안 진단·감사"
+          ],
+          "keywords": [
+            "두바이",
+            "은행",
+            "GITEX",
+            "SW 공급망",
+            "SBOM",
+            "스패로우 엔터프라이즈",
+            "라스인포텍"
+          ],
+          "date": "2026-12-14",
+          "deadline": null,
+          "cutoff": null,
+          "cutoffName": "",
+          "title": "UAE 은행에 납품한 스패로우, 두바이에서 공급망 보안 상담",
+          "evidence": "스패로우는 5월 UAE 대형 은행에 Sparrow Enterprise를 공급했다. 12월 두바이 GITEX에서는 정부·금융 관계자에게 소프트웨어 자재명세서(SBOM) 자동 생성 기능을 소개했다.",
+          "stage": "기존 납품 · 후속 상담",
+          "sources": [
+            [
+              "스패로우",
+              "GITEX 2026 참가와 중동 후속 협의",
+              "https://sparrow.im/kr/info/news/view/20261214/스패로우-gitex-global-2026-참가-중동아프리카-사업-확대/"
+            ],
+            [
+              "파수 AI",
+              "스패로우의 UAE 대형 은행 공급 발표",
+              "https://www.fasoo.ai/press-release/20260526"
+            ],
+            [
+              "조선비즈",
+              "두바이 현지 유통사와 금융권 공급 경로",
+              "https://biz.chosun.com/it-science/ict/2026/12/11/CKYCO7FZ2FA3NPJJUL4CEPPQQ4/"
+            ]
+          ],
+          "channel": [
+            "RAS Infotech 두바이 문의",
+            "https://rasinfotech-dubai.com/contact-us/"
+          ],
+          "target": "중동 보안 유통사 제휴팀과 은행의 소프트웨어 품질·보안 담당자",
+          "constraint": "은행명은 비공개다. 전시 상담에서 신규 계약이 체결됐는지는 확인되지 않았다.",
+          "proposal": "은행 협력사가 제출하는 SBOM을 모아 고객의 감사 양식으로 변환하는 기능을 현지 유통사에 제안한다.",
+          "firstQuestion": "은행 고객이 협력사별 SBOM을 대조하거나 감사 보고서를 작성할 때 어떤 부분을 수작업으로 처리하나요?",
+          "actions": [
+            "가상의 공급사 두 곳을 예로 든 영문 보고서를 만든다.",
+            "유통사에 기존 제품과 겹치지 않는 기능을 확인한다.",
+            "시범 적용 전후의 보고서 작성 시간을 비교한다."
+          ],
+          "unknowns": [
+            "은행별 제출 양식과 설치 환경",
+            "유통사의 추가 제품 취급 의향"
+          ],
+          "kind": "case",
+          "region": "중동",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "secern-technoblood-202612",
+          "projectKey": "secern-technoblood-japan",
+          "company": "시선AI · TechnoBlood",
+          "country": "일본",
+          "sector": "IT 서비스",
+          "products": [
+            "인증·접근",
+            "데이터 보호"
+          ],
+          "keywords": [
+            "지속인증",
+            "화면보안",
+            "테크노블러드",
+            "SEEU ON",
+            "씨유온",
+            "IT 자산관리"
+          ],
+          "date": "2026-12-11",
+          "deadline": null,
+          "cutoff": null,
+          "cutoffName": "",
+          "title": "일본 IT 자산관리 제품에 한국 화면보안 기능을 결합하는 공급 계약",
+          "evidence": "바이라인네트워크와 뉴스핌에 따르면 시선AI는 테크노블러드와 솔루션 공급 계약을 맺었다. 테크노블러드는 지속인증 기반 화면보안 제품 씨유온의 기능을 자사 IT 자산관리 제품에 결합할 계획이다.",
+          "stage": "공급 계약 보도 · 결합 판매 예정",
+          "sources": [
+            [
+              "바이라인네트워크",
+              "시선AI와 일본 테크노블러드의 공급 계약",
+              "https://byline.network/2026/12/11-738/"
+            ],
+            [
+              "뉴스핌",
+              "시선AI의 현지 제휴 및 판매 계획",
+              "https://member.newspim.com/news/view/20261211000100"
+            ],
+            [
+              "시선AI",
+              "씨유온 제품 설명",
+              "https://secern.ai/솔루션/seeu-on/"
+            ]
+          ],
+          "channel": [
+            "TechnoBlood 공식 문의",
+            "https://www.technoblood.com/contact"
+          ],
+          "target": "일본 IT 자산관리·업무용 PC 소프트웨어 기업의 제품기획팀",
+          "constraint": "계약 내용은 두 매체의 보도에 근거한다. 최종 고객의 구매 실적과 상용 출시 시점은 미확인이다.",
+          "proposal": "일본 소프트웨어사의 기존 관리 화면에서 인증 상태와 정보보호 정책을 확인하는 연동형 제품을 제안한다.",
+          "firstQuestion": "기존 PC 관리 제품과 함께 판매할 수 있는 정보보호 기능 중 고객이 별도 도입을 꺼리는 기능은 무엇인가요?",
+          "actions": [
+            "일본어로 기능별 공급 범위와 사용료를 정리한다.",
+            "개인정보 처리 범위와 보관 여부를 설명하는 자료를 만든다.",
+            "현지 업체와 제품 결합 방식 및 고객지원 책임을 협의한다."
+          ],
+          "unknowns": [
+            "기존 계약의 독점 범위",
+            "기업 고객이 허용하는 인증 방식"
+          ],
+          "kind": "case",
+          "region": "일본",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "stealien-indonesia-202612",
+          "projectKey": "stealien-appsuit-indonesia",
+          "company": "스틸리언 · Telkomsel",
+          "country": "인도네시아",
+          "sector": "통신",
+          "products": [
+            "웹·앱"
+          ],
+          "keywords": [
+            "모바일 앱 보안",
+            "텔콤셀",
+            "AppSuit",
+            "앱수트",
+            "통신사",
+            "모빌리티",
+            "은행"
+          ],
+          "date": "2026-12-09",
+          "deadline": null,
+          "cutoff": null,
+          "cutoffName": "",
+          "title": "인도네시아 금융·모빌리티에서 통신 앱으로 공급처 확대",
+          "evidence": "스틸리언은 12월 발표에서 인도네시아 은행·통신·모빌리티 기업에 앱수트를 공급한 실적을 공개했다. 9월에는 텔콤셀에 공급하는 제품으로 앱수트 프리미엄과 레이더를 공개했다.",
+          "stage": "공급 실적 발표",
+          "sources": [
+            [
+              "스틸리언",
+              "2026년 인도네시아 등 해외 공급 실적",
+              "https://stealien.com/press/431ecbe7b11880d990b0f28f5d3bbf7e"
+            ],
+            [
+              "스틸리언",
+              "텔콤셀 모바일 앱 보안 솔루션 공급",
+              "https://stealien.com/press/3dcecbe7b11880e0adc6c6b22cd4d8dd"
+            ]
+          ],
+          "channel": [
+            "Telkomsel 공급사 등록 안내",
+            "https://verona.telkomsel.com/ex/landingpage.php?lang=in"
+          ],
+          "target": "통신사 디지털서비스 기획팀과 모바일 앱 운영 협력사",
+          "constraint": "텔콤셀 공급은 기존 실적이다. 공급사 포털에서 해외 법인 등록 가능 시기와 자격을 따로 확인해야 한다.",
+          "proposal": "대규모 앱을 운영한 국내 실적과 함께 업데이트 시 앱 실행 속도와 고객 문의량을 비교하는 시범 적용안을 제시한다.",
+          "firstQuestion": "모바일 보안 기능을 추가할 때 앱 실행 시간과 고객 불편을 어떤 기준으로 평가하시나요?",
+          "actions": [
+            "유사한 이용자 규모의 공개 가능한 국내 실적을 추린다.",
+            "현지 협력사와 인도네시아어 고객지원 범위를 정한다.",
+            "시범 적용의 성능 지표와 도입 판단 기준을 제시한다."
+          ],
+          "unknowns": [
+            "신규 공급사 등록 일정",
+            "통신사와 앱 운영 협력사의 구매 권한 구분"
+          ],
+          "kind": "case",
+          "region": "동남아",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "ahnlab-rakeen-202612",
+          "projectKey": "ahnlab-rakeen-saudi",
+          "company": "안랩 · Rakeen",
+          "country": "사우디아라비아",
+          "sector": "공공",
+          "products": [
+            "단말·네트워크"
+          ],
+          "keywords": [
+            "사우디",
+            "라킨",
+            "SITE",
+            "합작법인",
+            "NGFW",
+            "IPS",
+            "방화벽",
+            "네트워크 보안",
+            "현지화"
+          ],
+          "date": "2026-12-07",
+          "deadline": null,
+          "cutoff": null,
+          "cutoffName": "",
+          "title": "안랩, 사우디 합작법인 라킨의 현지 지원으로 중동 수출 확대",
+          "evidence": "안랩은 사우디 SITE와 설립한 라킨을 통해 현지 맞춤 제품과 기술지원을 제공하며 중동 수출을 늘렸다고 밝혔다. 앞서 차세대 방화벽(NGFW)과 침입방지 제품(IPS)의 판매 성과도 공개했다. 2천만 달러는 2025년 7월부터 2026년 6월까지 전 세계 수출 실적이다.",
+          "stage": "합작법인 판매 실적",
+          "sources": [
+            [
+              "안랩",
+              "무역의 날 수출 실적과 중동 사업 성과",
+              "https://company.ahnlab.com/kr/news/press_release_view.do?seqPressRelease=11350"
+            ],
+            [
+              "안랩",
+              "2025년 실적과 라킨 네트워크 제품 판매",
+              "https://company.ahnlab.com/kr/news/press_release_view.do?seqPressRelease=10728"
+            ],
+            [
+              "안랩",
+              "사우디 SITE와 합작법인 라킨 출범",
+              "https://company.ahnlab.com/kr/news/press_release_view.do?seqPressRelease=9226"
+            ]
+          ],
+          "channel": [
+            "Rakeen 공식 문의",
+            "https://www.rakeen.com/en/contact_us"
+          ],
+          "target": "사우디 보안 솔루션사의 제품 제휴팀과 공공사업 기술지원 조직",
+          "constraint": "2천만 불 수출의 탑은 2025년 7월부터 2026년 6월까지 안랩의 전 세계 수출 기준이다. 사우디 단독 매출과 발주처는 공개되지 않았다.",
+          "proposal": "현지 파트너가 자사 브랜드로 제공할 수 있는 부가 기능과 아랍어 운영 교육, 한국 본사의 기술지원 범위를 함께 제시한다.",
+          "firstQuestion": "공공 고객용 네트워크 보안 제품에 추가하려는 기능과 현지 파트너가 직접 맡아야 할 기술지원 범위는 무엇인가요?",
+          "actions": [
+            "현지 제품군과 겹치지 않는 자사 기능 한 가지를 고른다.",
+            "영문·아랍어 교육과 장애 대응 분담표를 만든다.",
+            "제휴 창구에 공동 판매와 기술 검증 절차를 문의한다."
+          ],
+          "unknowns": [
+            "신규 기술 제휴 검토 여부",
+            "사업별 현지 인증과 기술지원 요건"
+          ],
+          "kind": "case",
+          "region": "중동",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "piolink-ncsc-202612",
+          "projectKey": "piolink-philippines-ncsc-pmc",
+          "company": "파이오링크 · KISA 컨소시엄",
+          "country": "필리핀",
+          "sector": "공공",
+          "products": [
+            "보안관제"
+          ],
+          "keywords": [
+            "NCSC",
+            "관제센터",
+            "PMC",
+            "SOC",
+            "KOICA",
+            "공적개발원조",
+            "ODA",
+            "보안 컨설팅"
+          ],
+          "date": "2026-12-04",
+          "deadline": null,
+          "cutoff": null,
+          "cutoffName": "",
+          "title": "필리핀 국가사이버안전센터 사업에 한국 보안관제 운영 경험 수출",
+          "evidence": "파이오링크는 6월 한국인터넷진흥원(KISA) 등과 필리핀 국가사이버안전센터 구축 사업의 사업관리 컨설팅(PMC)을 수주했다고 밝혔다. 12월 수출 실적 발표에서 보안관제센터(SOC) 운영전략을 담당한다고 설명했다.",
+          "stage": "컨설팅 수주 · 역할 공개",
+          "sources": [
+            [
+              "파이오링크",
+              "해외 보안 서비스 수출과 필리핀 사업 역할",
+              "https://www.piolink.com/kr/company/News.php?bbsCode=media_press&idx=933&page=1&vType=view"
+            ],
+            [
+              "파이오링크",
+              "필리핀 국가사이버안전센터 사업관리 컨설팅 수주",
+              "https://www.piolink.com/kr/company/News.php?bbsCode=media_press&idx=915&vType=view"
+            ],
+            [
+              "한국인터넷진흥원",
+              "필리핀 국가사이버안전센터 구축 사업 참여",
+              "https://www.kisa.or.kr/402/form?lang_type=KO&postSeq=2603"
+            ]
+          ],
+          "channel": [
+            "파이오링크 파트너 안내",
+            "https://www.piolink.com/kr/partner/Become-a-Partner.php"
+          ],
+          "target": "공적개발원조 사업을 준비하는 국내 컨소시엄의 해외사업·교육 담당자",
+          "constraint": "발표된 수주 범위는 사업관리 컨설팅이다. 장비 발주나 추가 협력사 모집 여부는 별도 공고로 확인해야 한다.",
+          "proposal": "유사한 해외 공공사업에 참여할 때 관제 인력의 교육과 운영 인수인계를 독립된 용역으로 설계해 제안한다.",
+          "firstQuestion": "차기 해외 관제센터 사업에서 현지 인력의 교육 이수와 독립 운영 역량을 어떤 기준으로 검수하실 계획인가요?",
+          "actions": [
+            "공개 가능한 관제 운영·교육 실적을 정리한다.",
+            "영문 교육 과정과 인수인계 평가표를 작성한다.",
+            "신규 사업 공고에서 참여 자격과 컨소시엄별 역할을 확인한다."
+          ],
+          "unknowns": [
+            "차기 유사 사업의 발주 일정",
+            "분야별 협력사의 참여 가능 범위"
+          ],
+          "kind": "case",
+          "region": "동남아",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "s2w-singapore-202612",
+          "projectKey": "s2w-singapore-government-renewal",
+          "company": "에스투더블유(S2W)",
+          "country": "싱가포르",
+          "sector": "공공",
+          "products": [
+            "보안관제"
+          ],
+          "keywords": [
+            "XARVIS",
+            "QUAXAR",
+            "자비스",
+            "퀘이사",
+            "위협 인텔리전스",
+            "CTI",
+            "보안 AI",
+            "재계약"
+          ],
+          "date": "2026-12-02",
+          "deadline": null,
+          "cutoff": null,
+          "cutoffName": "",
+          "title": "싱가포르 정부기관, S2W 보안 AI 서비스 3년 재계약",
+          "evidence": "S2W는 2024년 첫 공급 이후 맞춤형 정보와 기술지원을 제공해 온 싱가포르 정부기관과 자비스·퀘이사 공급 계약을 3년 연장하고 서비스 범위를 넓혔다고 발표했다.",
+          "stage": "3년 공급 재계약",
+          "sources": [
+            [
+              "S2W",
+              "싱가포르 정부기관 보안 AI 솔루션 장기 재계약",
+              "https://www.s2w.inc/ko/news/1177"
+            ],
+            [
+              "GeBIZ",
+              "공공조달 해외 공급사 등록 안내",
+              "https://www.gebiz.gov.sg/faq.html"
+            ]
+          ],
+          "channel": [
+            "싱가포르 GeBIZ 공급사 등록",
+            "https://www.gebiz.gov.sg/ptn/gtpregistration/signup.xhtml?faces-redirect=true"
+          ],
+          "target": "싱가포르 공공기관 보안 운영팀과 현지 보안 서비스 사업자",
+          "constraint": "계약 기관은 비공개다. GeBIZ는 싱가포르 공공조달의 일반 경로로, 해당 재계약의 체결 경로는 확인되지 않았다.",
+          "proposal": "정기 보고서의 활용도, 기술 문의 응답 시간, 사용자 교육을 연간 서비스 계약의 평가 항목으로 제안한다.",
+          "firstQuestion": "보안 정보 서비스의 연장 여부를 결정할 때 보고서 활용도와 기술지원 품질을 어떻게 측정하시나요?",
+          "actions": [
+            "기관 유형별 영문 보고서 예시를 준비한다.",
+            "초기 지원과 계약 갱신 시점의 성과 지표를 제시한다.",
+            "GeBIZ에서 해외 공급사 등록 요건과 유사 공고를 확인한다."
+          ],
+          "unknowns": [
+            "기관별 현지 지원 기준",
+            "신규 조달이나 추가 도입 계획"
+          ],
+          "kind": "case",
+          "region": "동남아",
+          "checked": "2026-12-16"
+        },
+        {
+          "id": "sa-etimad-261239000974",
+          "projectKey": "261239000974",
+          "company": "하일대학교",
+          "country": "사우디아라비아",
+          "sector": "교육·연구",
+          "products": [
+            "보안관제"
+          ],
+          "keywords": [
+            "University of Hail",
+            "MSOC",
+            "SIEM",
+            "0111/26"
+          ],
+          "date": "2026-12-08",
+          "deadline": "2027-01-07",
+          "cutoff": null,
+          "cutoffName": "",
+          "timeZone": "Asia/Riyadh",
+          "title": "사우디 하일대, 대학 소유 SIEM과 3년 보안관제 도입 추진",
+          "evidence": "하일대가 대학 데이터센터에 자체 소유 보안정보·이벤트 관리 시스템(SIEM)을 도입하고 3년간 관제를 맡길 사업자를 모집한다. Etimad 공개 색인에서 사업 범위와 기간을 확인했다. 게시·마감 일시는 보조 자료 기준이며 원문 재확인이 필요하다.",
+          "stage": "현지 관제사 협력 · 일정 재확인",
+          "sources": [
+            [
+              "사우디 Etimad",
+              "하일대학교 공식 공고 261239000974",
+              "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=9q7XbLha8feHTBtJwtTWVg%3D%3D"
+            ],
+            [
+              "Daall 입찰정보",
+              "게시일·질의·제출 기한 대조용 261239000974",
+              "https://mnaqasat.daall.sa/tender/261239000974"
+            ]
+          ],
+          "target": "하일대 계약부서와 사우디 관제 서비스 사업자",
+          "constraint": "기술·가격 제안서 분리와 입찰보증이 필요하다. 질의 기한은 보조 자료상 1월 2일이다.",
+          "proposal": "대학 소유로 공급할 수 있는 설치형 SIEM과 현지 관제 운영비를 구분해 산출한다.",
+          "firstQuestion": "대학이 소유권을 갖는 조건에서 허용되는 사용권 유형과 현장 지원 요건은 무엇입니까?",
+          "actions": [
+            "Etimad 공고 0111/26의 정정 내용 확인",
+            "현지 관제사와 상주 요건 및 제품 공급 범위 협의",
+            "대학 소유 모델의 3년 비용과 교육 계획 비교"
+          ],
+          "unknowns": [
+            "사용권 귀속 조건",
+            "현지 상주 인력의 세부 요건",
+            "공식 마감 시각과 정정 공고 여부"
+          ],
+          "kind": "watch",
+          "region": "중동",
+          "checked": "2026-12-16",
+          "dateLabel": "보조 자료"
+        },
+        {
+          "id": "sa-etimad-261139006126",
+          "projectKey": "261139006126",
+          "company": "사우디 통신정보기술부",
+          "country": "사우디아라비아",
+          "sector": "공공",
+          "products": [
+            "데이터 보호",
+            "보안 진단·감사"
+          ],
+          "keywords": [
+            "MCIT",
+            "파일 무결성",
+            "보안 교육",
+            "10688"
+          ],
+          "date": "2026-11-23",
+          "deadline": "2026-12-23",
+          "cutoff": null,
+          "cutoffName": "",
+          "timeZone": "Asia/Riyadh",
+          "title": "사우디 통신정보기술부, 파일 무결성 관리와 보안 교육 통합 조달",
+          "evidence": "통신정보기술부는 파일 무결성 관리, 설정 검토, 보안 인식 제고를 포함한 36개월 보안 소프트웨어·구독 사업을 공고했다. Etimad 공개 색인에서 사업 범위와 기간을 확인했다. 게시·마감 일시는 보조 자료 기준이며 원문 재확인이 필요하다.",
+          "stage": "통합사업자 공급 검토 · 일정 재확인",
+          "sources": [
+            [
+              "사우디 Etimad",
+              "사우디 통신정보기술부 공식 공고 261139006126",
+              "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=NEQGAtK01MXgBRfGMStQcg%3D%3D"
+            ],
+            [
+              "Daall 입찰정보",
+              "게시일·질의·제출 기한 대조용 261139006126",
+              "https://mnaqasat.daall.sa/tender/261139006126"
+            ]
+          ],
+          "target": "통신정보기술부 조달부서와 공공사업 참여 SI",
+          "constraint": "기술·가격 제안서 분리와 입찰보증이 필요하다. 보조 자료상 12월 3일 질의가 끝나 기존 참여사의 요구사항 확인이 우선이다.",
+          "proposal": "파일 무결성 관리 제품과 교육 서비스를 별도 항목으로 나누고 현지 SI의 제안 범위와 대조한다.",
+          "firstQuestion": "이미 확보하신 제안요청서에서 외부 공급사의 파일 무결성 관리 제품을 포함할 수 있습니까?",
+          "actions": [
+            "Etimad 10688의 최종 질의 회신 확인",
+            "참여 SI와 외산 제품 허용 범위 대조",
+            "36개월 기술지원 견적과 아랍어 교육 비용 확인"
+          ],
+          "unknowns": [
+            "신규 공급사 편입 가능 여부",
+            "현지 지원 언어 기준",
+            "공식 마감 시각과 정정 공고 여부"
+          ],
+          "kind": "watch",
+          "region": "중동",
+          "checked": "2026-12-16",
+          "dateLabel": "보조 자료"
+        },
+        {
+          "id": "sa-etimad-261239000779",
+          "projectKey": "261239000779",
+          "company": "사우디 미디어부",
+          "country": "사우디아라비아",
+          "sector": "공공",
+          "products": [
+            "보안 진단·감사",
+            "데이터 보호"
+          ],
+          "keywords": [
+            "Ministry of Media",
+            "라이선스 갱신",
+            "보안 자산 관리",
+            "761"
+          ],
+          "date": "2026-12-03",
+          "deadline": "2027-01-02",
+          "cutoff": null,
+          "cutoffName": "",
+          "timeZone": "Asia/Riyadh",
+          "title": "사우디 미디어부, 자산 보호와 보안 관리 소프트웨어 사용권 갱신",
+          "evidence": "미디어부는 문서·데이터 보호와 자산 보안 관리를 위해 1년간 보안 제품 사용권을 갱신하는 사업을 공고했다. Etimad 공개 색인에서 사업 범위와 기간을 확인했다. 게시·마감 일시는 보조 자료 기준이며 원문 재확인이 필요하다.",
+          "stage": "갱신 수요 관찰 · 일정 재확인",
+          "sources": [
+            [
+              "사우디 Etimad",
+              "사우디 미디어부 공식 공고 261239000779",
+              "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=L72ImIFGosHiOzjWupLHaQ%3D%3D"
+            ],
+            [
+              "Daall 입찰정보",
+              "게시일·질의·제출 기한 대조용 261239000779",
+              "https://mnaqasat.daall.sa/tender/261239000779"
+            ]
+          ],
+          "target": "미디어부 조달 담당부서와 기존 라이선스 공급사",
+          "constraint": "보조 자료상 질의 마감은 12월 13일이었다. 기존 제품의 갱신이므로 다른 제품으로 교체할 수 있는지는 불확실하다.",
+          "proposal": "기존 제품과 함께 도입할 수 있는 보안 관리·보고 기능의 범위를 확인한 뒤 차기 갱신 제안을 준비한다.",
+          "firstQuestion": "갱신 품목에 기존 제품 외의 보완 솔루션을 별도로 포함할 수 있습니까?",
+          "actions": [
+            "Etimad 761의 갱신 대상 품목 확인",
+            "현지 공급사와 기존 제조사 자격 요건 점검",
+            "신규 채택 여지가 없으면 차기 예산 편성 시점만 추적"
+          ],
+          "unknowns": [
+            "기존 제조사 지정 유무",
+            "추가 제품 제안 가능 여부",
+            "공식 마감 시각과 정정 공고 여부"
+          ],
+          "kind": "watch",
+          "region": "중동",
+          "checked": "2026-12-16",
+          "dateLabel": "보조 자료"
+        }
+      ]
+    }
+  ]
+}

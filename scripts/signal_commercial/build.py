@@ -126,12 +126,12 @@ s = re.sub(r'<style id="cm-views">.*?</style>', '', s, flags=re.S)
 s = s.replace('</head>', f'<style id="cm-views">html:not([data-sx-view]) main>section:is({hide}){{display:none}}</style></head>', 1)
 mp = ROOT / 'signal' / 'assets' / 'signal-media.js'
 mj = mp.read_text(encoding='utf-8')
-V_ALL = {'radar-all': ['industries', 'dashboard', 'news'], 'my-workspace': ['workspace'], **views}
+V_ALL = {'solutions': ['solutions'], 'radar-all': ['industries', 'dashboard', 'news'], 'my-workspace': ['workspace'], **views}
 L_ALL = {'dashboard': 'radar-all', 'news': 'radar-all', 'industries': 'radar-all', 'workspace': 'my-workspace', **D['legacy']}
 mj = re.sub(r'const VIEWS = \{.*?\};', 'const VIEWS = ' + json.dumps(V_ALL, ensure_ascii=False) + ';', mj, count=1)
 mj = re.sub(r'const LEGACY = \{.*?\};', 'const LEGACY = ' + json.dumps(L_ALL, ensure_ascii=False) + ';', mj, count=1)
 mp.write_text(mj, encoding='utf-8')
-s = re.sub(r'assets/signal-media.js\?v=[^"]*"', f'assets/signal-media.js?v={V}"', s)
+s = re.sub(r'assets/signal-media.js\?v=[^"]*"', 'assets/signal-media.js?v=20261216-solutions1"', s)
 
 # --- 바닥글 링크 ---
 FOOT = ('<p class="cm-foot"><a href="agents/">AI 영업팀</a> · <a href="ax/">AX 전환교육</a> · <a href="gtm/">국가별 GTM</a> · <a href="cases/">분석 사례</a> · '

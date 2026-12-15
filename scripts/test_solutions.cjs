@@ -1,0 +1,32 @@
+const assert=require('node:assert/strict');
+const ops=require('../signal/assets/signal-ops.js');
+const model=require('../signal/assets/solution-model.js');
+const {execFileSync}=require('node:child_process');
+const path=require('node:path');
+const agent=path.join(__dirname,'agents/solutions.cjs');
+execFileSync(process.execPath,[agent,'--check'],{stdio:'inherit'});
+const config=require('../signal/solutions.json');
+const category=config.categories.find(c=>c.id==='cybersecurity');
+const now='2026-12-15T15:05:00Z';
+assert(model.recent('2026-12-10',7,now));
+assert(!model.recent('2026-12-09',7,now));
+assert(!model.recent('2026-12-17',7,now));
+assert(model.recent('2026-11-17',30,now));
+assert(!model.recent('2026-11-16',30,now));
+assert(!model.recent(null,30,now));
+const probe={status:'active',region:'중동',title:'EDR',verification:{method:'official-page-read'},deadline:'2026-12-27',entryUntil:'2026-12-20T13:00:00+03:00'};
+assert.deepEqual(model.products(probe,category),['단말·네트워크']);
+assert.deepEqual(model.products({...probe,title:'FedRAMP'},category),[]);
+assert.deepEqual(model.products({...probe,origin:'manual'},category),[]);
+assert.deepEqual(model.products({...probe,title:'WMS'}, {id:'sample',products:{'창고관리':['WMS']}}),['창고관리']);
+assert(ops.active(probe,'2026-12-20T18:59:59+09:00'));
+assert(!ops.active(probe,'2026-12-20T19:00:01+09:00'));
+assert(!ops.active({...probe,entryUntil:null},'2026-12-28T01:00:00+09:00'));
+for(const c of config.categories){
+ const feed=require('../signal/signals.json');
+ const rows=model.collect(feed.signals,c,feed.generatedAt);
+ assert(rows.every(r=>!r.live||['bid','partner'].includes(r.kind)));
+ assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
+ assert.equal(model.summary(feed.signals,c,feed.generatedAt).active,rows.filter(r=>r.live).length);
+}
+console.log('Solution classification, KST windows, entry and bid deadlines passed');
