@@ -307,6 +307,7 @@ async function run() {
            assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('수출탑 집계 기간과 포상일을 구분하고, 전체 수출액을 개별 국가 실적으로 보지 않습니다.'),'export award period and country attribution notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('총판 계약액은 확정 개별 발주·실현 매출과 구분합니다.'),'distribution contract versus order and realized revenue notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('전체 판매량과 목적국별 수출 물량은 구분합니다.'),'domestic plus export sales volume versus destination shipment notice');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('계약 체결은 유상 도입·현지 출시 완료와 구분합니다. 정확한 성과일 미공개 시 확인 상한일을 명시합니다.'),'contract completion versus paid deployment and date uncertainty notice');
           const tabs=page.locator('#export-success [data-type]');
           assert.equal(await tabs.count(),10,'all export type filters');
           for(let i=0;i<await tabs.count();i++){
