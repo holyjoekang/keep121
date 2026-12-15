@@ -262,6 +262,7 @@ async function run() {
           assert.equal(await cards.count(),visibleCases.length,'only verified cases rendered');
           assert.deepEqual(await cards.locator('.es-outcome-kind').allTextContents(),visibleCases.map(c=>'성과 유형: '+c.outcomeKind),'export outcome kinds visible before opening detail');
           assert.deepEqual(await cards.locator('.es-source-date').allTextContents(),visibleCases.map(c=>'발행일: '+c.date),'export publication dates separately visible');
+          assert.deepEqual(await cards.locator('.es-checked-date').allTextContents(),visibleCases.map(c=>'확인일: '+c.checkedAt),'export verification dates separately visible');
           assert.deepEqual(await cards.locator('.es-card-ft .es-src').allTextContents(),visibleCases.map(c=>'성과 발생일: '+c.achievementDate),'export achievement dates visible separately');
           assert.deepEqual(await cards.locator('h4').allTextContents(),visibleCases.map(c=>c.company),'export default newest outcome first');
           assert(visibleCases.every((c,i)=>!i||visibleCases[i-1].achievementSort>=c.achievementSort),'export outcome date order');
