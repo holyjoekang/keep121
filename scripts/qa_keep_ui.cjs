@@ -283,6 +283,9 @@ async function run() {
           assert.equal(await caseDialog.locator('.es-agents li').count(),7,'export seven agent roles');
           assert((await caseDialog.locator('.es-product-note').textContent()).includes('개별 계약 품목은 성과 원문을 확인하세요'),'profile product distinct from contract item');
           assert.equal(await caseDialog.locator('.es-fact .es-cite a').first().getAttribute('href'),sample.url);
+          const evidenceLinks=await caseDialog.locator('.es-fact a[href]').evaluateAll(links=>links.map(el=>el.getAttribute('href')));
+          assert.equal(evidenceLinks.filter(h=>h===sample.url).length,1,'primary source link rendered once');
+          for(const href of new Set((sample.sourceLinks||[]).map(s=>s.url))) assert(evidenceLinks.includes(href),'supplemental evidence remains accessible '+href);
           const caseBounds=await caseDialog.boundingBox();
           assert(caseBounds.x>=-1 && caseBounds.x+caseBounds.width<=width+1,'export detail viewport');
           const caseDims=await caseDialog.evaluate(el=>[el.clientWidth,el.scrollWidth]);
@@ -298,6 +301,7 @@ async function run() {
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('인증·MOU만으로는 선정하지 않습니다.'),'MOU and certification alone not eligible');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('공동 계약액은 개별 기업 실적과 구분합니다.'),'consortium amount attribution notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('플랫폼 판매매출은 통관 수출액과 구분합니다.'),'platform sales versus customs export value notice');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('발주 확보는 실제 선적·수금 완료와 구분합니다.'),'purchase order versus shipment and collection notice');
           const tabs=page.locator('#export-success [data-type]');
           assert.equal(await tabs.count(),10,'all export type filters');
           for(let i=0;i<await tabs.count();i++){
