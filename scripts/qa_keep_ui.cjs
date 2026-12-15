@@ -260,6 +260,7 @@ async function run() {
           assert(exportData.types.every(t=>t.count===10),'export ten per type');
           assert(visibleCases.length>0,'export verified subset');
           assert.equal(await cards.count(),visibleCases.length,'only verified cases rendered');
+          assert.deepEqual(await cards.locator('.es-outcome-kind').allTextContents(),visibleCases.map(c=>'성과 유형: '+c.outcomeKind),'export outcome kinds visible before opening detail');
           assert.deepEqual(await cards.locator('h4').allTextContents(),visibleCases.map(c=>c.company),'export default newest outcome first');
           assert(visibleCases.every((c,i)=>!i||visibleCases[i-1].achievementSort>=c.achievementSort),'export outcome date order');
           const pending=exportData.cases.find(c=>c.selectionStatus==='pending');
