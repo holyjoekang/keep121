@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261215-selection4'
+V = '20261215-selection5'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -72,6 +72,7 @@ for c in cases:
     assert key and key not in seen, f"duplicate company: {c['company']} / {seen.get(key)}"
     seen[key] = c['company']
 assert len(seen) == 100
+assert len(P['types']) == 10 and {c['type'] for c in cases} == set(P['types']), 'export type set mismatch'
 assert all(sum(c['type'] == name for c in cases) == 10 for name in P['types'])
 
 types = []
