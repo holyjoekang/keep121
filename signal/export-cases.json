@@ -1635,6 +1635,121 @@
    ]
   },
   {
+   "company": "바이오바이오",
+   "industry": "화장품·뷰티",
+   "country": "대만",
+   "type": "전시회·상담회",
+   "product": "풋케어 화장품(풋샴푸·풋데오 미스트 전시)",
+   "profile": "경북 경산 소재 주식회사 바이오바이오, 김진이 대표. 2025년 설립, 헬스케어·뷰티 제품 연구개발·제조 및 전문교육. NICE 기업정보 검색 색인상 중소기업; 대학 입주기업 정보의 법인명·대표와 공식 브랜드 소개 내용 일치.",
+   "goal": "전문 풋케어 제품의 해외 유통 거래 확대(분석)",
+   "process": "손발 전문 케어 제품 연구·개발 → 2026년 7월 1~3일 인터참 코리아 수출상담회 참가 → 풋샴푸·풋데오 미스트 Rising Awards 선정 → 대만 D사와 수출계약 체결",
+   "fact": "경상북도 2026-07-07 공식 발표: 대만 D사와 2만 달러 수출계약 체결. 수상 제품과 계약 세부 품목의 동일 여부, 개별 계약일, 발주·선적·수금·실현 매출 미공개.",
+   "website": "https://www.biobiokorea.com/brand/brand-story",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.gb.go.kr/Main/open_contents/section/palgong/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=509569701&B_STEP=509569700&Start=280&V_NUM=14511&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=",
+   "date": "2026-07-07",
+   "agent": "대만 풋케어 수입·유통사, 제품 표시 규정과 전시회 바이어 적합성 비교",
+   "human": "전시 참가 예산·샘플·가격·계약조건 승인 및 실제 발주·선적·수금 확인",
+   "output": "바이어 검증 목록·전시 상담 기록·견적 및 계약 이행 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-15",
+   "outcomeKind": "수출계약(USD 20,000; 실현 매출 미확인)",
+   "successFactors": "전문 풋케어 제품 차별화와 전시회 바이어 상담의 결합(공식 발표 기반 분석); 수상이 계약에 미친 직접적 영향은 미확인.",
+   "research": {
+    "title": "Trade Shows and SME Internationalisation: Networking for Performance",
+    "authors": "Stephan Gerschewski, Natasha Evers, Anh Tuan Nguyen, Fabian Jintae Froese",
+    "year": 2020,
+    "url": "https://doi.org/10.1007/s11575-020-00421-y",
+    "scope": "일반 연구: 호주·뉴질랜드 중소기업 229개사 조사에서 전시회 네트워크가 운영 성과와 관련되지만 재무 성과와는 관련되지 않음. 개별 기업 성과 직접 근거 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 브랜드 소개",
+     "url": "https://www.biobiokorea.com/brand/brand-story"
+    },
+    {
+     "label": "기업 공식 풋케어 제품",
+     "url": "https://www.biobiokorea.com/"
+    },
+    {
+     "label": "대구한의대 입주기업 법인 정보(검색 색인; 직접 접근 실패)",
+     "url": "https://iur.dhu.ac.kr/main/menu?amember_id=JGMjplsQyOJ68083f2f&do=view&gc=ACOM&page=4"
+    },
+    {
+     "label": "NICE 중소기업 정보(검색 색인; 직접 접근 실패)",
+     "url": "https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=RL5152"
+    }
+   ],
+   "reviewStatus": "2026-12-15 경상북도 공식 발표와 기업 홈페이지 본문 직접 열람. 대표명·사업 분야는 대학 입주기업 정보 검색 색인과 일치; NICE 중소기업 분류 검색 색인 확인, 법정 중소기업 확인서 미확보. 대만 구매자 실명·실제 이행 미확인.",
+   "achievementDate": "2026-07-01~03 수출계약 체결",
+   "achievementSort": "2026-07-03",
+   "selectionStatus": "verified",
+   "selectionReason": "공식 기업 사이트 본문 및 경상북도 실명 수출계약 발표 직접 확인. 대학 법인 정보·NICE 분류 검색 색인 대조.",
+   "replacedCompany": "위니스트",
+   "steps": [
+    "손발 전문 케어 제품 연구·개발",
+    "2026년 7월 1~3일 인터참 코리아 수출상담회 참가",
+    "풋샴푸·풋데오 미스트 Rising Awards 선정",
+    "대만 D사와 수출계약 체결"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "풋케어 화장품(풋샴푸·풋데오 미스트 전시) 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "대만 화장품·뷰티 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "대만 풋케어 수입·유통사, 제품 표시 규정과 전시회 바이어 적합성 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "대만 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "전시 참가 예산·샘플·가격·계약조건 승인 및 실제 발주·선적·수금 확인",
+    "참가 예산 승인",
+    "현장 가격·물량 결정, 계약 이행"
+   ]
+  },
+  {
    "company": "아트박스",
    "industry": "뷰티·소비재",
    "country": "카자흐스탄",
@@ -11014,105 +11129,6 @@
     "샘플 품질·소재 표시·결제 조건 및 생산 승인",
     "개선 투자 규모 승인",
     "샘플 시험·양산 결정"
-   ]
-  },
-  {
-   "company": "위니스트",
-   "industry": "뷰티·소비재",
-   "country": "호주·뉴질랜드",
-   "type": "전시회·상담회",
-   "product": "핫팩·보온용품",
-   "profile": "2000년 창업, 2011년 법인 설립한 인천 보온용품 제조기업; 중기부 중소기업 협력 사례",
-   "goal": "한국 비수기에 남반구 신규 판매채널 확보",
-   "process": "롯데홈쇼핑과 호주 현지 시장성 검토 및 구매자 모집; 상품 포장·수출 가격 조정; 브랜드 엑스포 참가",
-   "fact": "중기부 2024-03-29 사례 기준 오세아니아 권역에 23만 달러 규모 샘플 수출. 정규 반복주문 및 수금 여부 미공개.",
-   "website": "https://winistwarmer.com/company/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1049268&cbIdx=86&parentSeq=1049268",
-   "date": "2024-03-29",
-   "agent": "호주·뉴질랜드 계절별 수요·소매 채널·제품 안전요건 조사",
-   "human": "발열 안전성·포장 표시·수출 가격·샘플 후속 계약 승인",
-   "output": "전시회 바이어 우선순위 및 후속 샘플 관리표",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
-   "outcomeKind": "실현 샘플 수출(반복 주문 미확인)",
-   "successFactors": "남반구 계절 역전 수요 및 전시회 사전 매칭(분석)",
-   "research": {
-    "title": "Trade Shows and SME Internationalisation: Networking for Performance",
-    "authors": "Stephan Gerschewski, Natasha Evers, Anh Tuan Nguyen & Fabian Jintae Froese",
-    "year": 2020,
-    "url": "https://doi.org/10.1007/s11575-020-00421-y",
-    "scope": "일반 전략 연구(호주·뉴질랜드 중소기업 229개 설문; 전시회 네트워크와 운영 성과의 관계, 재무 성과 효과는 확인되지 않음). 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "기업 제품 및 제조 소개",
-     "url": "https://winistlsp.com/"
-    }
-   ],
-   "reviewStatus": "2026-12-12 정부 발표 및 기업 공식 홈페이지 본문 검토; 해외 구매자 독립 확인·법정 기업규모 증빙은 별도 미확인",
-   "selectionStatus": "pending",
-   "selectionReason": "실제 2024~2026 성과 발생일·공식 원문·법인·영업 활용 가치 재선별 대기",
-   "steps": [
-    "롯데홈쇼핑과 호주 현지 시장성 검토 및 구매자 모집",
-    "상품 포장·수출 가격 조정",
-    "브랜드 엑스포 참가"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "핫팩·보온용품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "호주·뉴질랜드 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "호주·뉴질랜드 계절별 수요·소매 채널·제품 안전요건 조사",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "호주·뉴질랜드 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "발열 안전성·포장 표시·수출 가격·샘플 후속 계약 승인",
-    "참가 예산 승인",
-    "현장 가격·물량 결정, 계약 이행"
    ]
   },
   {
