@@ -283,6 +283,9 @@ async function run() {
           assert.equal(await caseDialog.locator('.es-agents li').count(),7,'export seven agent roles');
           assert((await caseDialog.locator('.es-product-note').textContent()).includes('개별 계약 품목은 성과 원문을 확인하세요'),'profile product distinct from contract item');
           assert.equal(await caseDialog.locator('.es-fact .es-cite a').first().getAttribute('href'),sample.url);
+          const evidenceLinks=await caseDialog.locator('.es-fact a[href]').evaluateAll(links=>links.map(el=>el.getAttribute('href')));
+          assert.equal(evidenceLinks.filter(h=>h===sample.url).length,1,'primary source link rendered once');
+          for(const href of new Set((sample.sourceLinks||[]).map(s=>s.url))) assert(evidenceLinks.includes(href),'supplemental evidence remains accessible '+href);
           const caseBounds=await caseDialog.boundingBox();
           assert(caseBounds.x>=-1 && caseBounds.x+caseBounds.width<=width+1,'export detail viewport');
           const caseDims=await caseDialog.evaluate(el=>[el.clientWidth,el.scrollWidth]);
