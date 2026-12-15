@@ -281,6 +281,7 @@ async function run() {
           assert(await caseDialog.isVisible(),'export detail visible');
           assert((await caseDialog.locator('#esDlgT').textContent()).includes(sample.company));
           assert.equal(await caseDialog.locator('.es-agents li').count(),7,'export seven agent roles');
+          assert((await caseDialog.locator('.es-product-note').textContent()).includes('개별 계약 품목은 성과 원문을 확인하세요'),'profile product distinct from contract item');
           assert.equal(await caseDialog.locator('.es-fact .es-cite a').first().getAttribute('href'),sample.url);
           const caseBounds=await caseDialog.boundingBox();
           assert(caseBounds.x>=-1 && caseBounds.x+caseBounds.width<=width+1,'export detail viewport');
