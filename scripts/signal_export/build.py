@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261215-selection3'
+V = '20261215-selection4'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -54,6 +54,7 @@ for c in D['cases']:
     c['plan'] = [{'id': k, 'no': a['no'], 'name': a['name'] + ' Agent', 'task': fill2(a['t']), 'output': AG[k]['output']}
                  for k, a in P['agents'].items()]
     c['decide'] = [c['human']] + [h for h in t['human'] if h != c['human']]
+    assert {a['id'] for a in c['plan']} == set(AG) and len(c['plan']) == 7, c['company']
     cases.append(c)
 
 cases.sort(key=lambda c: c.get('achievementSort', ''), reverse=True)
