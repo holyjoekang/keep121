@@ -28,6 +28,7 @@ for c in D['cases']:
         c.setdefault('checkedAt', '2026-12-12')
         c.setdefault('websiteStatus', '미확인')
     c.setdefault('selectionStatus', 'pending')
+    assert c['selectionStatus'] in ('verified', 'pending'), f"invalid selection status: {c['company']}"
     if c['selectionStatus'] == 'verified':
         assert c.get('websiteStatus') == '공식 사이트 확인' and c.get('sourceStatus') == '공개 원문 확인', c['company']
         assert all(c.get(k) for k in ('website', 'url', 'date', 'achievementDate', 'achievementSort', 'research', 'outcomeKind')), c['company']
