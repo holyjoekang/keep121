@@ -303,6 +303,7 @@ async function run() {
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('플랫폼 판매매출은 통관 수출액과 구분합니다.'),'platform sales versus customs export value notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('발주 확보는 실제 선적·수금 완료와 구분합니다.'),'purchase order versus shipment and collection notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('주문 순위는 실현 매출과 구분합니다.'),'order ranking versus realized revenue notice');
+           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('상품별 매출 순위·증가율은 법인 전체 수출액이 아닙니다.'),'product sales metrics versus company export value notice');
           const tabs=page.locator('#export-success [data-type]');
           assert.equal(await tabs.count(),10,'all export type filters');
           for(let i=0;i<await tabs.count();i++){
