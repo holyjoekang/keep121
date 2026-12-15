@@ -295,7 +295,7 @@ async function run() {
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('미검증 사례는 검색·추천 제외'),'pending visibility notice');
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('납품 완료는 수금 완료와 구분'),'delivery versus payment notice');
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('첫 수출은 법인 최초 수출 기준'),'first export legal entity scope notice');
-          assert((await page.locator('#export-success .es-note').textContent()).includes('인증·MOU만으로는 선정하지 않습니다.'),'MOU and certification alone not eligible');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('인증·MOU만으로는 선정하지 않습니다.'),'MOU and certification alone not eligible');
           const tabs=page.locator('#export-success [data-type]');
           assert.equal(await tabs.count(),10,'all export type filters');
           for(let i=0;i<await tabs.count();i++){
