@@ -312,6 +312,7 @@ async function run() {
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('특정 국가의 첫 수출은 법인 최초 수출과 구분합니다.'),'destination first export is not company first export');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('해외 거점의 지역 매출과 한국 법인의 실제 수출액은 구분합니다.'),'regional revenue versus Korean company export amount');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('현지화 제품 매출은 법인 전체 수출액·국가별 통관 수출액과 구분합니다.'),'localized product revenue attribution notice');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('해외 직영법인 실현 매출과 한국 본사 통관 수출액은 구분하며 인수통합 비용도 확인합니다.'),'direct hub revenue and integration costs notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('해외 전체 매출은 개별 국가 또는 제품 매출과 구분합니다.'),'aggregate overseas revenue attribution notice');
           const tabs=page.locator('#export-success [data-type]');
           assert.equal(await tabs.count(),10,'all export type filters');
