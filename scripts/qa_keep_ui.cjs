@@ -418,9 +418,15 @@ async function run() {
           assert.equal(await page.locator('.item:visible').count(),6);
           await page.locator('#query').fill('근거표');
           assert.equal(await page.locator('.item:visible').count(),1);
+          const originalFiles=await page.locator('.item .pad-file').evaluateAll(nodes=>nodes.map(a=>a.href));
+          assert.equal(new Set(originalFiles).size,32);
+          assert(originalFiles.every(url=>url.startsWith('https://padlet.com/fc2team/agent-_261216-17-s026elzrhmq0lt2psyn2/wish/')));
+          assert.equal(await page.locator('.item:visible a.pad-file').getAttribute('href'),'https://padlet.com/fc2team/agent-_261216-17-s026elzrhmq0lt2psyn2/wish/zV61Q6ED1GMBaO98');
+          await page.locator('#reset').click();
+          await page.locator('#query').fill('프롬프트2');
           await page.locator('.item:visible a.source').click();
           await page.locator('#notice').waitFor();
-          assert.equal(await page.locator('#keyword').textContent(),'근거표');
+          assert.equal(await page.locator('#keyword').textContent(),'프롬프트2');
           await page.locator('#return').click();
           await page.locator('#reset').click();
           assert.equal(await page.locator('.column:visible').count(),20);
