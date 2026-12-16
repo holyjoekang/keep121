@@ -328,6 +328,7 @@ async function run() {
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('날짜가 명시된 관련 기관 발표는 기업 원문 게시일이나 실제 계약일과 구분합니다.'),'dated related source versus actual contract and company publication');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('최초 상업 수출매출은 이전 임상용 제품 보급·국가별 통관 수출액·수금과 구분합니다.'),'first commercial export revenue versus clinical supply and collections');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('샘플링 규모 첫 수출 계약은 무상 샘플·확정 재주문·실현 매출과 구분합니다.'),'sample scale export versus repeat orders and revenue');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('첫 유료 컨설팅 수출과 후속 구독 매출의 발생 시점은 구분하고, 기관 발표의 입금 기록은 독립 회계·은행 증빙과 구분합니다.'),'first paid service export versus recurring revenue and independent collection proof');
           const tabs=page.locator('#export-success [data-type]');
           assert.equal(await tabs.count(),10,'all export type filters');
           for(let i=0;i<await tabs.count();i++){
