@@ -3301,6 +3301,129 @@
    ]
   },
   {
+   "company": "시니어바이브",
+   "industry": "디지털 헬스케어·웰니스 SaaS",
+   "country": "일본",
+   "type": "첫 수출 성공",
+   "product": "오후의 건강 — 거점 맞춤형 건강 멤버십 앱·유료 컨설팅",
+   "profile": "시니어바이브 주식회사(김수민 대표), 2025년 5월 설립, 경기 성남 판교 소재 중소기업. 공식 사이트 법인명·대표·사업자번호 441-86-03541 및 주소를 기업정보와 대조.",
+   "goal": "일본 웰니스 시설의 고객 회원화·재방문 개선 수요를 유료 서비스 수출 및 반복 매출로 전환",
+   "process": "2025년 5월 설립 → 2025년 12월 벤처기업협회 추천 및 JETRO 심사를 거쳐 일본 ILS 참가 → 2026년 2월 디딤돌 R&D 선정 → 3월 교토 온천시설 데모 → 6월 유료 컨설팅 첫 수출 → 7월 LOI → 8월 MOU(협력 단계) → 9월 현지 운영사 弘商会와 본계약 및 구독 매출 발생",
+   "fact": "이화여대기술지주 2026-11-11 발표: 6월 유료 컨설팅, 9월 본계약 후 교토 온천시설 2곳에서 유료 운영 및 반복 매출, 최초 도입료와 9·10·11월 월 구독료 입금 확인(기업 설명 기반). 11월 26일 보도는 6월을 첫 수출로 명시. 계약액·개별 매출액 및 독립 회계·수금 증빙 미공개. LOI·MOU는 상업 성과와 구분.",
+   "website": "https://senior-vibe.com/ko",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://holdings.ewha.ac.kr/bbs/holdings/394/34155/artclView.do",
+   "date": "2026-11-11",
+   "agent": "일본 온욕·웰니스 시설의 회원화·재방문·데이터 처리 요구와 건강관리 SaaS의 적합성 비교; 유료 컨설팅에서 구독 전환할 고객 후보 평가",
+   "human": "현지 개인정보·웰니스 표현 규제, 유료 PoC 범위, 도입료·월 구독료·계약·지원 SLA 승인 및 청구·입금 확인",
+   "output": "일본 웰니스 시설 구매조직 지도·유료 PoC 제안서·구독 전환 및 수금 체크리스트",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-17",
+   "outcomeKind": "첫 유료 서비스 수출 및 후속 구독 매출",
+   "successFactors": "공공·협회 추천으로 신뢰 확보, 현지 데모와 고객 과제 검증, 유료 컨설팅에서 반복 구독으로 전환(기관 발표에 근거한 분석; 개별 요인의 인과효과는 미확인).",
+   "research": {
+    "title": "The Uppsala internationalization process model revisited: From liability of foreignness to liability of outsidership",
+    "authors": "Jan Johanson & Jan-Erik Vahlne",
+    "year": 2009,
+    "url": "https://doi.org/10.1057/jibs.2009.24",
+    "scope": "일반 국제화 네트워크 연구: 신뢰 형성과 관계 내 지식 창출. 출판사 서지·초록 확인; 기업 성과 직접 증거 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 홈페이지 및 법인정보",
+     "url": "https://senior-vibe.com/ko"
+    },
+    {
+     "label": "NICE 중소기업 정보",
+     "url": "https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=RT2114"
+    },
+    {
+     "label": "이화여대기술지주 2026-11-11 계약·반복 매출 원문",
+     "url": "https://holdings.ewha.ac.kr/bbs/holdings/394/34155/artclView.do"
+    },
+    {
+     "label": "이화여대기술지주 2026-07-02 현지 실증 발표",
+     "url": "https://rwcms.ewha.ac.kr/bbs/holdings/394/33658/artclView.do"
+    },
+    {
+     "label": "2026-11-26 첫 수출·구독 전환 보도",
+     "url": "https://www.koreastocknews.com/news/articleView.html?idxno=122521"
+    }
+   ],
+   "reviewStatus": "2026-12-17 공식 홈페이지 본문·대표·법인정보 및 NICE 중소기업 분류 대조. 이화여대기술지주 공식 2026-11-11 원문에서 첫 유료 고객, 6월 컨설팅, 9월 본계약, 도입료 및 월 구독료 입금 확인. 11월 26일 보도의 6월 첫 수출 명시 교차 확인. 첫 수출 월인 6월 기간 종료일을 정렬에 사용(정확한 거래일 아님). 후속 구독은 9월부터 별도 성과. 기관 게시물은 기업 설명 기반이며 독립 회계·은행 증빙, 법정 중소기업 확인서 및 과거 전체 수출 신고 내역 미확보. DOI 출판사 초록 직접 확인.",
+   "achievementDate": "2026년 6월 첫 유료 컨설팅 수출 (정확한 일자 미공개); 9월 본계약·구독 매출",
+   "achievementSort": "2026-06-30",
+   "selectionStatus": "verified",
+   "selectionReason": "공식 회사 본문과 중소기업 정보 일치, 이화여대기술지주 날짜 명시 원문에서 첫 유료 고객 및 유료 컨설팅·반복 매출, 11월 보도에서 법인 첫 수출 명시 확인. MOU가 아닌 유료 서비스 성과.",
+   "replacedCompany": "파시",
+   "steps": [
+    "2025년 5월 설립",
+    "2025년 12월 벤처기업협회 추천 및 JETRO 심사를 거쳐 일본 ILS 참가",
+    "2026년 2월 디딤돌 R&D 선정",
+    "3월 교토 온천시설 데모",
+    "6월 유료 컨설팅 첫 수출",
+    "7월 LOI",
+    "8월 MOU(협력 단계)",
+    "9월 현지 운영사 弘商会와 본계약 및 구독 매출 발생"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "오후의 건강 — 거점 맞춤형 건강 멤버십 앱·유료 컨설팅 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "일본 디지털 헬스케어·웰니스 SaaS 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "일본 온욕·웰니스 시설의 회원화·재방문·데이터 처리 요구와 건강관리 SaaS의 적합성 비교; 유료 컨설팅에서 구독 전환할 고객 후보 평가",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "일본 1곳 진입 GTM: 가격대·유통 구조·경쟁제품 비교 후 첫 주문 시나리오 설계",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "일본 수입·유통사 후보 30곳의 공식 접촉 경로와 거래 이력 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "회사·제품 소개서와 첫 연락 메일 초안, 샘플 제안 조건표 작성",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출기반바우처 공고 확인, 해외시장조사·번역·홍보물 제작 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "현지 개인정보·웰니스 표현 규제, 유료 PoC 범위, 도입료·월 구독료·계약·지원 SLA 승인 및 청구·입금 확인",
+    "진출국 1곳 최종 선택",
+    "샘플·첫 주문 가격과 결제조건 승인"
+   ]
+  },
+  {
    "company": "플라즈맵",
    "industry": "바이오·의료",
    "country": "미국",
@@ -11523,117 +11646,6 @@
     "현지 제품군과 마케팅 비용 승인, 고객 인터뷰 및 판매 데이터를 검토해 SKU·재고·현지 캠페인 결정",
     "개선 투자 규모 승인",
     "샘플 시험·양산 결정"
-   ]
-  },
-  {
-   "company": "파시",
-   "industry": "뷰티·소비재",
-   "country": "미국",
-   "type": "첫 수출 성공",
-   "product": "화장품",
-   "profile": "중진공 고비즈수출지원 참여 화장품 기업; 자체 홈페이지 및 법정 규모 별도 미확인",
-   "goal": "미국 신규 바이어와 초도 주문 확보",
-   "process": "고비즈수출지원 콘텐츠 제작·전시회 대행; 바이어 발굴 및 샘플·무역서류 지원; 미국 바이어 매칭 및 초도 주문 수주",
-   "fact": "중진공 2022 연차보고서: 미국 초도 주문 17만 달러 선적 진행. 완료 선적·수금 여부는 해당 보고서 표현상 미확인.",
-   "website": null,
-   "websiteStatus": "미확인",
-   "url": "https://www.mss.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000001007519&fileSn=1#page=47",
-   "date": "2023(2022 연차보고서; 발행일 상세 미확인)",
-   "agent": "미국 화장품 수입사 후보·표시 규정·채널 분석",
-   "human": "샘플·성분 검토·수출서류·결제조건 승인",
-   "output": "미국 첫 주문 실행 체크리스트",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-14",
-   "outcomeKind": "초도 주문·선적 진행",
-   "successFactors": "콘텐츠·샘플·무역실무를 이어주는 단계별 지원(분석)",
-   "research": {
-    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
-    "authors": "Gaye Acikdilli, Alma Mintu-Wimsatt, Ali Kara, John E. Spillan",
-    "year": 2022,
-    "url": "https://doi.org/10.1080/10696679.2020.1809461",
-    "scope": "일반 전략 연구(튀르키예 중소 수출기업 346개 조사); 개별 기업 성과 직접 근거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "KITA tradeKorea FASCY CO LTD 기업 프로필(동일 법인 후보; 사례 동일성 미확인)",
-     "url": "https://fascy.tradekorea.com/main.do"
-    },
-    {
-     "label": "KITA FASCY CO LTD 상세 프로필(동일 법인 후보)",
-     "url": "https://fascy.tradekorea.com/company.do"
-    },
-    {
-     "label": "InterCHARM Korea 2026 참가사 소개(동일 법인 후보; 기업 제공)",
-     "url": "https://ick.intercharmkorea.com/eng/exhibitor/exhi_detail04.asp?idx=4933&param=fst_name%3DF%26page%3D1&ref_idx=14062"
-    },
-    {
-     "label": "시장경제 2021-08-10 전문무역상사 지정 보도(동일 법인 후보; 2022년 거래와 별개)",
-     "url": "https://www.meconomynews.com/news/articleView.html?idxno=56725"
-    }
-   ],
-   "reviewStatus": "2026-12-12 공개 원문 PDF 파싱 텍스트 검토(페이지 이미지 접근 실패); 해외 구매자 독립 증빙·법정 기업 규모 증명서는 별도 미확인. 독립 공식 홈페이지 미확인. / 2026-12-13: 파시랩 유사 브랜드 사이트는 2026년 제이에이치글로벌 운영으로 표시되어 2022년 사례 법인과 동일성 미확인; 공식 홈페이지로 채택하지 않음. 수출 원문 추가 확인 필요. / 2026-12-13: KITA 기업 프로필에 FASCY CO LTD, 2013년 설립, 미국 등 주요시장 기재. 중진공 사례 기업과 동일 법인인지 추가 근거 필요. 프로필에 기재된 영문 사이트 접속 실패; 상위 도메인은 무관한 내용으로 확인되어 링크 등록 금지. 기존 유사 브랜드 직접 링크를 삭제하고 법인 후보 기관 프로필만 남김. 거래 실적 합산 금지. / 2026-12-14: InterCHARM Korea 2026 및 KITA 상세 프로필에서 FASCY CO LTD의 대표자 표기와 브랜드 정보가 일치. 2021-08-10 보도에서 해당 브랜드의 전문무역상사 지정·미국 진출 언급 확인. 중진공 2022년 사례와 동일 법인인지 아직 미확인. 기존 기관에 기재된 fascy.com 상위 도메인이 무관한 도박 사이트로 표시되는 것을 재확인하여 직접 링크를 등록하지 않음. fascylab.co.kr 운영 법인이 제이에이치글로벌로 표시되므로 파시 자체 사이트로 채택하지 않음. 미국 17만 달러 주문의 이행 증거로 합산하지 않음. / 2026-12-17 추가 후보: 딥아이 공식 연혁(https://deep-ai.kr/ko/company/about) 2026년 4월 UAE 바라카 검사 용역 수행, 원자력생태계 기업정보(https://nisp.kr/?c=190&gbn=viewok&gp=11&gubun=recruit&ix=248&s=) 법인 및 소기업 확인, 강소특구 2026-09-04 보도 요약(https://innopolis.unist.ac.kr/innopolis/comunity/release.do?articleNo=307543&mode=view) 및 2026-09-03 보도(https://v.daum.net/v/20260903182246640) 작업완료 확인. 국내 원청 협력사로 참여하여 직접 서비스 수출·유상계약 귀속·최초 수출 범위 미확인. 디브이씨랩스 공식몰(https://dermelix.co.kr/)과 NICE 기업정보(https://www.saramin.co.kr/zf_user/company-info/view/csn/V0FZcWJCaVRDdUN0YmVsTlFkQkhodz09/company_nm/%28%EC%A3%BC%29%EB%94%94%EB%B8%8C%EC%9D%B4%EC%94%A8%EB%9E%A9%EC%8A%A4) 법인 확인, 2026년 6월 남아공 1500달러 첫 계약(https://www.newspim.com/news/view/20261028001502) 및 7월 첫 수출 보도(https://www.newsvalue.kr/news/articleView.html?idxno=25178) 확인. KOTRA 직접 성과 원문 미확보; 9~10월 MOU 제외. / 2026-12-17 71차: 와이엠엑스 공식 연락처(https://ymx.co.kr/contact) 실명 법인 확인. 2026-07-30 보도(https://www.etoday.co.kr/news/view/2609235) 싱가포르 Cubic 법인과 6월 XR PoC 계약 및 초기 개발 완료, 2024년 설립한 YMX 싱가포르 현지법인 수행. 한국 법인 직접 수출·유상 PoC·공식 성과 원문 미확인으로 보류. 피터페터 공식 2025-12-22 발표(https://www.pitterpetter.com/news/?bmode=view&idx=169155430)는 대만 계약을 일본에 이은 두 번째 확장으로 명시하여 법인 최초로 분류하지 않음. 2025 KOTRA 경북 AI무역지원센터 첫 수출 73개사 보도(https://www.yna.co.kr/view/AKR20251225023500003) 및 2026-02-10 경북 사회적경제기업 첫 수출 3개사 보도(https://v.daum.net/v/QkSIawWIlo)는 개별 법인명·성과 원문 미확보로 미선정.",
-   "selectionStatus": "pending",
-   "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
-   "steps": [
-    "고비즈수출지원 콘텐츠 제작·전시회 대행",
-    "바이어 발굴 및 샘플·무역서류 지원",
-    "미국 바이어 매칭 및 초도 주문 수주"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "화장품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "미국 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "미국 화장품 수입사 후보·표시 규정·채널 분석",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "미국 1곳 진입 GTM: 가격대·유통 구조·경쟁제품 비교 후 첫 주문 시나리오 설계",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "미국 수입·유통사 후보 30곳의 공식 접촉 경로와 거래 이력 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "회사·제품 소개서와 첫 연락 메일 초안, 샘플 제안 조건표 작성",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "수출기반바우처 공고 확인, 해외시장조사·번역·홍보물 제작 증빙 정리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "샘플·성분 검토·수출서류·결제조건 승인",
-    "진출국 1곳 최종 선택",
-    "샘플·첫 주문 가격과 결제조건 승인"
    ]
   },
   {
