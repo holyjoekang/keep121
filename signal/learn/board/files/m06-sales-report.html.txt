@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대외AM팀 4분기 연간 성과보고</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Samsung 템플릿 테마 */
+  --tx1:#242424; --tx-strong:#262626; --tx-label:#404040; --tx2:#575757; --muted:#8a8f99;
+  --blue:#1428A0; --blue2:#0F6FC5; --blue3:#3355B0; --navy:#002F87; --sky:#8FB6EA; --sky2:#9FC3F0;
+  --tint:#E8EEFB; --tint2:#EDF1FA; --tint3:#DCE8FA; --gray:#DDDDDD; --line:#d6dbe6;
+  --pink:#EC5F78; --pink-tx:#D9405C; --pink-soft:#FDE8EC;
+  --page:#e9ebef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--page);color:var(--tx1);font-family:"Nanum Gothic","나눔고딕","Noto Sans KR","맑은 고딕","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased}
+.doc-head{max-width:1280px;margin:24px auto 10px;padding:0 16px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.doc-head h1{font-size:20px;margin:0;font-weight:800}
+.doc-head p{margin:4px 0 0;color:var(--tx2);font-size:13px}
+.pill{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;background:var(--blue);color:#fff;margin-left:6px;font-weight:700}
+.pill.ghost{background:#fff;color:var(--blue);border:1px solid var(--blue)}
+.deck{padding:6px 16px 40px}
+.frame{margin:0 auto 24px;max-width:1280px}
+
+/* 슬라이드 13.333in × 7.5in = 1280 × 720 */
+.slide{width:1280px;height:720px;background:#fff;position:relative;padding:22px 33px 40px;display:flex;flex-direction:column;transform-origin:top left;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.kicker{font-size:24px;font-weight:800;color:var(--tx-label);letter-spacing:-.02em;padding-bottom:9px;border-bottom:1.5px solid var(--navy);display:flex;justify-content:space-between;align-items:flex-end}
+.kicker small{font-size:13px;font-weight:400;color:var(--tx2)}
+.title{font-size:21px;line-height:1.5;font-weight:800;color:var(--tx-strong);letter-spacing:-.03em;margin:12px 0 14px}
+.title .hl{color:var(--blue)}
+.title .ng{color:var(--pink-tx)}
+.slide footer{position:absolute;left:33px;right:33px;bottom:12px;display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted)}
+.body{flex:1;min-height:0;display:flex;flex-direction:column;gap:12px}
+.row{display:flex;gap:14px;min-height:0}
+.col{flex:1;min-width:0;display:flex;flex-direction:column;gap:12px}
+.card{background:var(--tint2);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column}
+.card h3{margin:0 0 8px;font-size:16px;font-weight:800;color:var(--blue);letter-spacing:-.02em}
+.card.line{background:#fff;border:1px solid var(--line)}
+.dag{color:var(--muted);font-weight:400;font-size:.85em}
+.note{font-size:13.5px;color:var(--tx2);line-height:1.55}
+ul.pts{margin:0;padding-left:17px;font-size:15px;line-height:1.6;letter-spacing:-.01em}
+ul.pts li{margin-bottom:4px}
+ul.pts li::marker{color:var(--blue)}
+ul.pts .sub{display:block;font-size:13.5px;color:var(--tx2);line-height:1.5;margin-top:2px}
+.take{background:var(--tint);border-left:5px solid var(--blue);padding:11px 14px;border-radius:0 8px 8px 0;font-size:14.5px;line-height:1.55}
+.take b.k{color:var(--blue);margin-right:6px}
+
+/* 상태 표시: 색 + 글자 */
+.badge{font-size:12px;font-weight:800;padding:3px 9px;border-radius:4px;white-space:nowrap}
+.b-miss{background:var(--pink);color:#fff}
+.b-warn{background:var(--pink-soft);color:var(--pink-tx);border:1px solid #f4b3bf}
+.b-ok{background:var(--blue);color:#fff}
+.b-ask{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+.rate{font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.rate.ng{color:var(--pink-tx)}
+.rate.ok{color:var(--blue)}
+
+/* KPI: 달성률 강조 */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:6px;padding:10px 14px 11px;background:#fff}
+.kpi.ng{border-top-color:var(--pink)}
+.kpi .lb{font-size:14px;font-weight:700;color:var(--tx-label);display:flex;justify-content:space-between;align-items:center}
+.kpi .v{font-size:44px;line-height:1.1;margin:6px 0 4px}
+.kpi .v small{font-size:20px;margin-left:2px}
+.kpi .s{font-size:13px;color:var(--tx2);line-height:1.5}
+.kpi .s b{color:var(--tx1)}
+
+/* 3단 요약 */
+.tri{display:grid;grid-template-columns:1fr 1.22fr 1.22fr;gap:12px;flex:1;min-height:0}
+.tri .card{background:var(--tint2);padding:0;overflow:hidden}
+.tri .hd{background:var(--navy);color:#fff;padding:9px 14px;font-size:14px;font-weight:800;display:flex;gap:8px;align-items:center}
+.tri .hd span{background:#fff;color:var(--navy);border-radius:3px;padding:1px 7px;font-size:12px}
+.tri .msg{font-size:18px;font-weight:800;margin:12px 14px 8px;line-height:1.45;color:var(--blue);letter-spacing:-.02em}
+.tri ul.pts{margin:0 14px 14px 14px;padding:4px 0 4px 17px;font-size:15.5px;line-height:1.6;flex:1;display:flex;flex-direction:column;justify-content:space-evenly;border-top:1px solid var(--tint3)}
+.tri ul.pts li{margin:0}
+.ask{display:flex;gap:12px;align-items:center;border:1.5px solid var(--navy);border-radius:6px;padding:10px 14px;font-size:14.5px;background:#fff}
+.ask b{white-space:nowrap;color:var(--navy)}
+
+/* 표: 네이비 헤더, 연블루 교대 */
+table.t{width:100%;border-collapse:collapse;font-size:14px}
+table.t th{background:var(--navy);color:#fff;font-weight:700;padding:7px 9px;text-align:left;font-size:13px}
+table.t td{padding:7px 9px;border-bottom:1px solid #e1e6f0;background:#fff}
+table.t tr:nth-child(odd) td{background:var(--tint2)}
+table.t td.n,table.t th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.t td.c,table.t th.c{text-align:center}
+table.t tr.hl td{font-weight:800}
+table.t td .rate{font-size:20px}
+.legend{display:flex;gap:14px;font-size:12.5px;color:var(--tx2);flex-wrap:wrap;margin-bottom:4px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+svg text{font-family:inherit}
+.chart{width:100%;display:block}
+
+/* 전략 01/02/03 배너 */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;flex:1;min-height:0}
+.pillar{display:flex;flex-direction:column;min-height:0}
+.pillar .ban{height:16px;transform:skewX(-30deg);border-radius:4px;margin:0 8px 0 14px}
+.pillar .num{font-size:36px;font-weight:800;text-align:center;margin:8px 0 0;line-height:1}
+.pillar .nm{font-size:19px;font-weight:800;text-align:center;margin:6px 0 10px;letter-spacing:-.02em}
+.pillar .goal{font-size:14px;background:var(--tint);border-radius:6px;padding:8px 12px;font-weight:700;color:var(--navy);margin-bottom:10px;line-height:1.5}
+.pillar ul.pts{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;font-size:15.5px;background:var(--tint2);border-radius:6px;margin-bottom:10px;padding:6px 12px 6px 30px}
+.pillar ul.pts li{margin:0}
+.pillar ul.pts .sub{font-size:14px}
+.pillar .eff{font-size:14.5px;border-top:1.5px solid var(--sky);padding-top:9px;line-height:1.55}
+.pillar .eff b{color:var(--blue)}
+
+/* 표지 */
+.cover{padding:0}
+.cover .box{position:absolute;left:50px;top:51px;width:1179px;height:538px;background:var(--gray);border-radius:30px}
+.cover h1{position:absolute;left:115px;top:150px;margin:0;font-size:50px;font-weight:800;letter-spacing:-.03em;color:var(--tx1)}
+.cover h2{position:absolute;left:117px;top:228px;margin:0;font-size:32px;font-weight:400;color:var(--tx1)}
+.cover .meta{position:absolute;left:117px;top:470px;color:#fff;font-size:21px;line-height:1.6}
+.cover .tag{position:absolute;left:117px;top:300px;font-size:16px;color:var(--tx2)}
+
+.appx table.t td{font-size:14px;vertical-align:top;padding:11px 10px;line-height:1.55}
+@media print{
+  body{background:#fff}.doc-head{display:none}.deck{padding:0}
+  .frame{margin:0;height:auto!important;max-width:none}.slide{transform:none!important;box-shadow:none;page-break-after:always}
+  @page{size:1280px 720px;margin:0}
+}
+</style>
+<style>
+.slide{word-break:keep-all}
+.kpi .v{font-size:40px;margin:4px 0 2px}
+.concl{background:var(--tint);border-left:6px solid var(--blue);border-radius:0 8px 8px 0;padding:10px 16px;margin:12px 0 12px;font-size:20px;line-height:1.5;font-weight:800;letter-spacing:-.03em;color:var(--tx-strong)}
+.concl .lb{display:inline-block;background:var(--navy);color:#fff;font-size:13px;padding:2px 9px;border-radius:4px;margin-right:10px;vertical-align:3px}
+.concl .hl{color:var(--blue)} .concl .ng{color:var(--pink-tx)}
+.cmp{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:6px;background:#fff;overflow:hidden}
+.cmp .hd{background:var(--navy);color:#fff;font-size:14px;font-weight:800;padding:7px 12px;display:flex;flex-direction:column;justify-content:center;line-height:1.35;width:178px}
+.cmp .hd small{font-size:12px;font-weight:400;color:#dfe6f7}
+.cmp .it{flex:1;padding:6px 12px;border-left:1px solid var(--tint3)}
+.cmp .it .nm{font-size:13px;font-weight:700;color:var(--tx-label)}
+.cmp .it .vs{display:flex;gap:6px;align-items:baseline;margin-top:1px;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}
+.cmp .it .vs b{font-weight:800;font-size:15px}
+.cmp .it .vs b.me{font-size:19px}
+.cmp .it .vs b.ng{color:var(--pink-tx)} .cmp .it .vs b.ok{color:var(--blue)}
+.tri{grid-template-columns:1fr 1.15fr 1.15fr}
+.tri .msg{font-size:17px;margin:10px 14px 6px}
+.tri ul.pts{font-size:15px;line-height:1.5}
+.ask .items{display:flex;gap:16px;flex-wrap:wrap}
+.tbd{display:inline-block;background:var(--pink-soft);color:var(--pink-tx);border:1px solid #f4b3bf;border-radius:4px;padding:1px 7px;font-size:12.5px;font-weight:800;white-space:nowrap}
+table.t.risk td{padding:7px 9px;font-size:14px;vertical-align:middle;white-space:nowrap}
+table.t.risk td .note{font-size:12.5px}
+table.t.q td,table.t.q th{padding:9px 10px}
+table.t.q td.n .rate{font-size:17px}
+.req{border:1.5px solid var(--navy);border-radius:6px;background:#fff;padding:10px 16px;display:flex;gap:16px;align-items:flex-start}
+.req .h{font-size:16px;font-weight:800;color:var(--navy);white-space:nowrap;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.req ol{margin:0;padding-left:20px;font-size:14.5px;line-height:1.55;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px 22px;flex:1}
+.req ol .sub{display:block;font-size:13px;color:var(--tx2)}
+.pillar .nm{margin:4px 0 8px}
+.pillar .num{font-size:30px}
+.pillar ul.pts{font-size:15px}
+</style>
+</head>
+<body>
+
+<div class="doc-head">
+  <div>
+    <h1>대외AM팀 2026년 4분기 · 연간 영업 성과보고</h1>
+    <p>보고 경로: 대외AM팀장 → 클라우드사업부장 · 금액 단위 억 원 · 실적 기준 2026-12 · 보고일 2027-01-14 · 원본: 영업실적_파이프라인_2026.xlsx</p>
+  </div>
+  <div><span class="pill">사업부장 보고용</span><span class="pill ghost">시안 v2 · 팀장 의견 5가지 반영</span></div>
+</div>
+
+<main class="deck">
+
+<!-- ============ 표지 ============ -->
+<div class="frame"><section class="slide cover">
+  <div class="box"></div>
+  <h1>대외AM팀 2026년 4분기 · 연간 영업 성과보고</h1>
+  <h2>실적 · 원인 분석 · 2027년 1분기 전략</h2>
+  <div class="tag">클라우드사업부 4분기 · 연간 실적회의</div>
+  <div class="meta">2027. 1.<br>클라우드사업부 대외AM팀</div>
+</section></div>
+
+<!-- ============ 1. 요약 ============ -->
+<div class="frame"><section class="slide">
+  <div class="kicker">4분기 · 연간 성과 요약<small>클라우드사업부 대외AM팀 · 2026년 4분기 · 연간</small></div>
+  <div class="concl"><span class="lb">4분기 결론</span>4분기는 매출 목표의 <span class="ng">95.4%</span>, 수주 <span class="ng">46.7%</span>로 클라우드사업부에서 유일하게 목표에 미달했으며, 1분기 만기 갱신 4건(<span class="hl">94.7억 원<span class="dag">†</span></span>) 조기 확정이 최우선 과제임</div>
+  <div class="body">
+    <div class="kpis">
+      <div class="kpi ng"><div class="lb">2026 연간 매출 달성률<span class="badge b-warn">주의</span></div><div class="v rate ng">95.5<small>%</small></div><div class="s">실적 <b>473.1억 원</b> / 목표 495.3억 원</div></div>
+      <div class="kpi ng"><div class="lb">4분기 매출 달성률<span class="badge b-warn">주의</span></div><div class="v rate ng">95.4<small>%</small></div><div class="s">실적 <b>124.0억 원</b> / 목표 130.0억 원</div></div>
+      <div class="kpi ng"><div class="lb">4분기 수주 달성률<span class="badge b-miss">미달</span></div><div class="v rate ng">46.7<small>%</small></div><div class="s">실적 <b>12.8억 원</b> / 목표 27.4억 원</div></div>
+      <div class="kpi"><div class="lb">2027 1분기 수주 커버리지<span class="badge b-ok">충분</span></div><div class="v rate ok">3.8<small>배</small></div><div class="s">예상수주 <b>130.6억 원</b> / 목표 34.4억 원</div></div>
+    </div>
+    <div class="cmp">
+      <div class="hd">사업부 내 달성률 비교<small>대외AM팀 / 제조AM팀 / 사업부 전체</small></div>
+      <div class="it"><div class="nm">연간 매출</div><div class="vs"><b class="me ng">95.5%</b>/<b class="ok">104.5%</b>/<b class="ok">102.0%</b></div></div>
+      <div class="it"><div class="nm">4분기 매출</div><div class="vs"><b class="me ng">95.4%</b>/<b class="ok">104.1%</b>/<b class="ok">101.8%</b></div></div>
+      <div class="it"><div class="nm">4분기 수주</div><div class="vs"><b class="me ng">46.7%</b>/<b class="ok">102.9%</b>/<b class="ng">99.4%</b></div></div>
+      <div class="it"><div class="nm">연간 수주</div><div class="vs"><b class="me ok">146.1%<span class="dag">†</span></b>/<b class="ng">87.4%<span class="dag">†</span></b>/<b class="ng">90.9%<span class="dag">†</span></b></div></div>
+    </div>
+    <div class="tri">
+      <div class="card"><div class="hd"><span>실적</span>성장률 미달</div>
+        <p class="msg">전년 대비 성장했으나<br>목표 성장률에 미달</p>
+        <ul class="pts">
+          <li>연간 매출 <b>+10.9%</b> 성장, 목표는 <b>+16.1%<span class="dag">†</span></b> 전제로 <b>22.2억 원<span class="dag">†</span> 부족</b></li>
+          <li>연간 수주 146.1%<span class="dag">†</span>이나 <b>83%<span class="dag">†</span>가 갱신</b>, 하반기 수주 달성률 <b>38.1%<span class="dag">†</span></b></li>
+        </ul></div>
+      <div class="card"><div class="hd"><span>원인</span>재계약 실기 · 기회발굴 부족</div>
+        <p class="msg">하반기 재계약 실기와<br>선행 기회발굴 부족</p>
+        <ul class="pts">
+          <li>만기 갱신 12건 중 <b>3건 실기</b>(갱신율 75%<span class="dag">†</span>, 목표 90%), 2건은 한결정보통신으로 전환</li>
+          <li>2분기 신규 기회발굴 <b>3건</b>, 4분기 수주 예정 물량이 <b>목표의 54.0%<span class="dag">†</span></b></li>
+        </ul></div>
+      <div class="card"><div class="hd"><span>전략</span>2027년 1분기 만회 방향</div>
+        <p class="msg">갱신 방어 → 집중 수주<br>→ 솔루션·AI 성장</p>
+        <ul class="pts">
+          <li>1분기 만기 갱신 4건 <b>94.7억 원<span class="dag">†</span></b> 조기 확정, 위험 6건 다음 행동 확정</li>
+          <li>집중 5건 <b>68.8억 원</b>, 미래온모빌리티 제외해도 목표 대비 <b>114.8%<span class="dag">†</span></b></li>
+        </ul></div>
+    </div>
+    <div class="ask"><span class="badge b-ask">팀장 확인</span><b>요청 사항</b><span class="items"><span>① 미래온모빌리티 원팀 지원</span><span>② 아라디스플레이 재계약 대응 방향 결정</span><span>③ 2027 수주 목표의 만기 갱신 반영 기준 확정</span></span></div>
+  </div>
+  <footer><span>† 원본 값을 더하거나 나눠 계산한 값 · 금액은 원본(백만원)을 억 원으로 환산, 소수 첫째 자리 반올림 · 비교는 달성률만 표시(팀 규모 차이)</span><span>1</span></footer>
+</section></div>
+
+<!-- ============ 2. 실적 ============ -->
+<div class="frame"><section class="slide">
+  <div class="kicker">01. 실적: 4분기 · 연간<small>매출 · 수주 · 목표 대비 달성률</small></div>
+  <h2 class="title">연간 매출 473.1억 원으로 전년 대비 10.9% 성장했으나 목표 대비 <span class="ng">95.5%</span>, 22.2억 원<span class="dag">†</span> 부족<br>12개월 중 11개월 목표 미달, 수주는 상반기 갱신 집중 후 하반기 <span class="ng">38.1%<span class="dag">†</span></span>로 급감</h2>
+  <div class="body">
+    <div class="row">
+      <div class="col" style="flex:1.35">
+        <div class="card" style="flex:1">
+          <h3>월별 매출 달성률 (경영목표 대비)</h3>
+          <svg id="c-rate" class="chart" viewBox="0 0 700 214" role="img" aria-label="2026년 월별 매출 달성률"></svg>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card line" style="flex:1">
+          <h3>2026년 수주 171.1억 원 구성</h3>
+          <table class="t">
+            <tr><th>구분</th><th class="c">건수</th><th class="n">금액</th><th class="n">비중</th></tr>
+            <tr class="hl"><td>갱신</td><td class="c">10</td><td class="n">142.3억 원</td><td class="n">83.2%<span class="dag">†</span></td></tr>
+            <tr><td>확대</td><td class="c">3</td><td class="n">18.0억 원</td><td class="n">10.5%<span class="dag">†</span></td></tr>
+            <tr><td>신규 고객</td><td class="c">1</td><td class="n">10.8억 원</td><td class="n">6.3%<span class="dag">†</span></td></tr>
+          </table>
+          <div class="note" style="margin-top:6px">실주 5건 20.7억 원<span class="dag">†</span>(확대 3건 12.5억 원, 갱신 2건 8.2억 원)</div>
+          <div class="take" style="margin-top:auto"><b class="k">시사점</b>갱신 제외 신규·확대 수주는 <b>28.8억 원</b>, 연간 수주 목표 대비 <b>24.6%<span class="dag">†</span></b></div>
+        </div>
+      </div>
+    </div>
+    <table class="t q">
+      <tr><th>구분</th><th class="n">1분기</th><th class="n">2분기</th><th class="n">3분기</th><th class="n">4분기</th><th class="n">2026 연간</th><th class="n">전년 대비</th></tr>
+      <tr><td>매출 실적</td><td class="n">112.4</td><td class="n">114.3</td><td class="n">122.4</td><td class="n"><b>124.0</b></td><td class="n"><b>473.1</b></td><td class="n">+10.9%</td></tr>
+      <tr><td>매출 목표</td><td class="n">115.9</td><td class="n">121.3</td><td class="n">128.1</td><td class="n">130.0</td><td class="n">495.3</td><td class="n">목표 +16.1%<span class="dag">†</span></td></tr>
+      <tr class="hl"><td>매출 달성률</td><td class="n"><span class="rate ng">97.0%</span><span class="dag">†</span></td><td class="n"><span class="rate ng">94.2%</span><span class="dag">†</span></td><td class="n"><span class="rate ng">95.5%</span><span class="dag">†</span></td><td class="n"><span class="rate ng">95.4%</span></td><td class="n"><span class="rate ng">95.5%</span></td><td class="n">4분기 +8.7%</td></tr>
+      <tr><td>수주 실적</td><td class="n">94.7</td><td class="n">55.0</td><td class="n">8.7</td><td class="n"><b>12.8</b></td><td class="n"><b>171.1</b></td><td class="n">-</td></tr>
+      <tr><td>수주 목표</td><td class="n">32.3</td><td class="n">28.3</td><td class="n">29.1</td><td class="n">27.4</td><td class="n">117.1</td><td class="n">-</td></tr>
+      <tr class="hl"><td>수주 달성률</td><td class="n"><span class="rate ok">293.1%</span><span class="dag">†</span></td><td class="n"><span class="rate ok">194.2%</span><span class="dag">†</span></td><td class="n"><span class="rate ng">29.9%</span><span class="dag">†</span></td><td class="n"><span class="rate ng">46.7%</span></td><td class="n"><span class="rate ok">146.1%</span><span class="dag">†</span></td><td class="n">-</td></tr>
+    </table>
+  </div>
+  <footer><span>† 원본 값을 더하거나 나눠 계산한 값 · 단위 억 원(원본 백만원 환산, 반올림으로 합계와 0.1 차이 가능)</span><span>2</span></footer>
+</section></div>
+
+<!-- ============ 3. 원인 ============ -->
+<div class="frame"><section class="slide">
+  <div class="kicker">02. 원인 분석: 매출 · 수주<small>3분기 → 4분기 매출 증감 · 재계약 · 기회발굴</small></div>
+  <h2 class="title">4분기 매출은 <span class="ng">이탈·감축으로 9.2억 원<span class="dag">†</span> 감소</span>해 순증 1.6억 원에 그침, 방어 시 <span class="hl">목표 초과 가능</span><br>수주는 2분기 기회발굴 공백(3건)으로 4분기 수주 예정 물량이 <span class="ng">목표의 54.0%<span class="dag">†</span></span> 수준</h2>
+  <div class="body">
+    <div class="row" style="flex:1">
+      <div class="col" style="flex:1.2">
+        <div class="card" style="flex:1">
+          <h3>4분기 매출 증감 (3분기 122.4억 원 → 4분기 124.0억 원)</h3>
+          <div class="legend"><span><i style="background:var(--blue)"></i>증가</span><span><i style="background:var(--pink)"></i>감소</span><span><i style="background:#c4c4c4"></i>분기 매출</span><span>점선: 4분기 목표 130.0억 원</span></div>
+          <svg id="c-bridge" class="chart" viewBox="0 0 660 330" role="img" aria-label="3분기에서 4분기 매출 증감 브리지"></svg>
+          <div class="take" style="margin-top:auto"><b class="k">시사점</b>이탈·감축 9.2억 원<span class="dag">†</span> 방어 시 133.2억 원<span class="dag">†</span>(목표 대비 102.5%<span class="dag">†</span>). 상위 4개 고객 매출 비중 <b>56.2%<span class="dag">†</span></b>로 재계약 관리가 최대 변수</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card line">
+          <h3>재계약 실기: 2026년 만기 갱신 12건 중 3건 (갱신율 75%<span class="dag">†</span>, 목표 90%)</h3>
+          <table class="t">
+            <tr><th>고객</th><th>상품</th><th class="n">계약</th><th>결과</th></tr>
+            <tr><td>금오제지</td><td>클라우드 MSP</td><td class="n">36.0억 원</td><td>재계약 실주 (한결정보통신)</td></tr>
+            <tr><td>태온섬유</td><td>SCP</td><td class="n">4.9억 원</td><td>재계약 실주 (한결정보통신)</td></tr>
+            <tr><td>동림유통</td><td>Brity Works</td><td class="n">4.8억 원</td><td>재계약 정체 86일</td></tr>
+          </table>
+          <div class="note" style="margin-top:6px">감축: 아라디스플레이 MSP 월 매출 8.2억 원(8월) → 6.5억 원(12월), 청하철강 −1.4억 원</div>
+        </div>
+        <div class="card line" style="flex:1">
+          <h3>기회발굴: 분기별 신규 등록 사업기회와 수주</h3>
+          <table class="t">
+            <tr><th>구분</th><th class="c">25년 4Q</th><th class="c">26년 1Q</th><th class="c">26년 2Q</th><th class="c">26년 3Q</th><th class="c">26년 4Q</th></tr>
+            <tr><td>신규 등록</td><td class="c">8건</td><td class="c">6건</td><td class="c"><b class="rate ng">3건</b></td><td class="c">8건</td><td class="c"><b class="rate ok">21건</b></td></tr>
+            <tr><td>수주 금액</td><td class="c">129.1</td><td class="c">94.7</td><td class="c">55.0</td><td class="c"><b class="rate ng">8.7</b></td><td class="c"><b class="rate ng">12.8</b></td></tr>
+          </table>
+          <div class="note" style="margin-top:8px">평균 영업기간 101일(전사)을 감안하면 2분기 발굴 공백이 하반기 수주 부진으로 이어짐. 4분기 21건 등록으로 회복세</div>
+          <div class="take" style="margin-top:auto"><b class="k">경쟁</b>2026년 실주 5건 모두 경쟁사로 전환: 한결정보통신은 <b>갱신 2건</b>, 노바스케일클라우드는 <b>확대 3건</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer><span>† 원본 값을 더하거나 나눠 계산한 값 · 단위 억 원(원본 백만원 환산) · 신규·재유입 4곳 중 이음헬스케어는 재유입(고객분석 기준)</span><span>3</span></footer>
+</section></div>
+
+<!-- ============ 4. 전망 · 위험 ============ -->
+<div class="frame"><section class="slide">
+  <div class="kicker">03. 2027년 1분기 전망 및 위험 사업기회<small>파이프라인 · 위험 건 관리표</small></div>
+  <h2 class="title">1분기 수주 목표 34.4억 원 대비 예상수주 <span class="hl">130.6억 원(3.8배)</span>, 미래온모빌리티 제외해도 <span class="hl">114.8%<span class="dag">†</span></span><br>단, 위험 6건 32.2억 원(정체 비율 <span class="ng">21.4%</span>, 상한 15%)은 다음 행동과 기한 확정이 필요</h2>
+  <div class="body">
+    <div class="card">
+      <h3>1~3월 예상수주 130.6억 원 구성</h3>
+      <div class="legend"><span><i style="background:var(--blue)"></i>확보 (Qualified 이상, 위험·미래온 제외)</span><span><i style="background:var(--blue2)"></i>미래온모빌리티 Qualified 2건</span><span><i style="background:var(--sky)"></i>초기 단계</span><span><i style="background:var(--pink)"></i>위험 (1분기 예정분)</span></div>
+      <svg id="c-cov" class="chart" viewBox="0 0 1180 92" role="img" aria-label="1분기 예상수주 구성과 목표"></svg>
+    </div>
+    <div class="card line" style="flex:1">
+      <h3 style="color:var(--pink-tx)">위험 사업기회 6건: 32.2억 원 (정체 = 최종 활동 후 30일 초과, 2027-01-14 기준)</h3>
+      <table class="t risk">
+        <tr><th>고객 · 사업기회</th><th>구분 · 단계</th><th class="n">금액</th><th>상태</th><th class="c">예상수주월</th><th>다음 행동</th><th class="c">담당</th><th class="c">기한</th></tr>
+        <tr><td><b>아라디스플레이</b> <span class="note">MSP 재계약</span></td><td>갱신 · Solutioned</td><td class="n">14.0억 원</td><td>정체 42일 · 한결 경합</td><td class="c">2027-01</td><td><span class="tbd">[담당 확인]</span></td><td class="c">차은우</td><td class="c"><span class="tbd">[담당 확인]</span></td></tr>
+        <tr><td><b>청하철강</b> <span class="note">MSP 운영 갱신</span></td><td>갱신 · Validated</td><td class="n">8.0억 원</td><td>정체 50일</td><td class="c">2027-02</td><td><span class="tbd">[담당 확인]</span></td><td class="c">박보검</td><td class="c"><span class="tbd">[담당 확인]</span></td></tr>
+        <tr><td><b>라온로지스</b> <span class="note">MSP 멀티클라우드 전환</span></td><td>확대 · Qualified</td><td class="n">6.0억 원</td><td>정체 34일 · 노바스케일 경합</td><td class="c">2027-03</td><td><span class="tbd">[담당 확인]</span></td><td class="c">박보검</td><td class="c"><span class="tbd">[담당 확인]</span></td></tr>
+        <tr><td><b>늘봄케미칼</b> <span class="note">보안관제 범위 확대</span></td><td>확대 · Qualified</td><td class="n">2.2억 원</td><td>정체 45일</td><td class="c">2027-01</td><td><span class="tbd">[담당 확인]</span></td><td class="c">차은우</td><td class="c"><span class="tbd">[담당 확인]</span></td></tr>
+        <tr><td><b>동림유통</b> <span class="note">Brity Works 재계약</span></td><td>갱신 · Solutioned</td><td class="n">1.2억 원</td><td>정체 86일 · 예정월 경과</td><td class="c">2026-11</td><td><span class="tbd">[담당 확인]</span></td><td class="c">안유진</td><td class="c"><span class="tbd">[담당 확인]</span></td></tr>
+        <tr><td><b>새결패션</b> <span class="note">Brity Works 전환</span></td><td>확대 · Qualified</td><td class="n">0.8억 원</td><td>정체 63일 · 예정월 경과</td><td class="c">2026-12</td><td><span class="tbd">[담당 확인]</span></td><td class="c">안유진</td><td class="c"><span class="tbd">[담당 확인]</span></td></tr>
+      </table>
+    </div>
+    <div class="take"><b class="k">파이프라인 외 변수</b>1분기 만기 갱신 4건 <b>94.7억 원<span class="dag">†</span></b>(율현전자 SCP 57.3억 원 1월, 도원제약 SCP 21.2억 원 2월, 소담바이오 SCP 12.7억 원 · 새결패션 3.6억 원 3월)은 갱신 사업기회로 미등록되어 커버리지에서 빠져 있음</div>
+  </div>
+  <footer><span>† 원본 값을 더하거나 나눠 계산한 값 · 단위 억 원(원본 백만원 환산) · 담당은 파이프라인_raw '담당' 열 · 다음 행동과 기한은 원본에 없어 담당 확인 필요</span><span>4</span></footer>
+</section></div>
+
+<!-- ============ 5. 전략 · 요청 ============ -->
+<div class="frame"><section class="slide">
+  <div class="kicker">04. 1분기 리커버리 전략 및 요청 사항<small>방어 → 수주 → 성장</small></div>
+  <h2 class="title">만기 갱신 <span class="hl">방어</span>를 최우선으로, 집중 5건으로 1분기 <span class="hl">수주</span> 목표를 초과하고 솔루션·AI로 <span class="hl">성장</span> 기반 마련<br>2026년 매출 부족분 22.2억 원<span class="dag">†</span>의 원인인 재계약 실기는 갱신 착수 원칙으로 재발 방지</h2>
+  <div class="body">
+    <div class="pillars">
+      <div class="pillar">
+        <div class="ban" style="background:var(--sky)"></div>
+        <div class="num" style="color:var(--sky)">01</div><div class="nm">방어: 매출 기반 유지</div>
+        <div class="goal">목표: 1분기 만기 갱신 4건 전량 갱신, 갱신율 90% 회복</div>
+        <ul class="pts">
+          <li>만기 갱신 4건 <b>94.7억 원<span class="dag">†</span></b> 사업기회 즉시 등록, 율현전자 SCP 57.3억 원(1월) 최우선</li>
+          <li>재계약 정체 해소: 아라디스플레이 14.0억 원, 청하철강 8.0억 원</li>
+          <li>만기 90일 전 갱신 착수 원칙화</li>
+        </ul>
+        <div class="eff"><b>우선 사유</b> 율현전자 SCP 한 건이 1분기 수주 목표(34.4억 원)보다 큼</div>
+      </div>
+      <div class="pillar">
+        <div class="ban" style="background:var(--blue2)"></div>
+        <div class="num" style="color:var(--blue2)">02</div><div class="nm">수주: 1분기 목표 초과</div>
+        <div class="goal">목표: 1분기 수주 34.4억 원 초과 (확보분만으로 114.8%<span class="dag">†</span>)</div>
+        <ul class="pts">
+          <li>집중 5건 <b>68.8억 원</b> 주간 점검, 2월 예정 율현전자 GPUaaS 9.5억 원 · 세온화학 6.5억 원 우선</li>
+          <li>미래온모빌리티 신규 2건 <b>46.0억 원</b>, 경쟁 2사 경합에 원팀 대응</li>
+          <li>정체 비율 21.4% → 15% 이하</li>
+        </ul>
+        <div class="eff"><b>기대 효과</b> 확보분 39.5억 원 + 미래온 2건 46.0억 원 = 85.5억 원<span class="dag">†</span>(목표 대비 248.5%<span class="dag">†</span>)</div>
+      </div>
+      <div class="pillar">
+        <div class="ban" style="background:var(--blue)"></div>
+        <div class="num" style="color:var(--blue)">03</div><div class="nm">성장: 2027 성장 동력</div>
+        <div class="goal">목표: 팀 첫 AI 매출 확보, 솔루션 성장 유지</div>
+        <ul class="pts">
+          <li>AI 매출 0, AI 진행 사업기회 <b>33.5억 원<span class="dag">†</span></b>에서 첫 수주</li>
+          <li>솔루션 연간 매출 24.7억 원 → 43.0억 원(<b>+74.0%<span class="dag">†</span></b>), 신규 고객 SI 후속 확대</li>
+        </ul>
+        <div class="eff"><b>기대 효과</b> 클라우드 편중(4분기 매출 78.0%<span class="dag">†</span>) 완화</div>
+      </div>
+    </div>
+    <div class="req">
+      <div class="h">사업부장 결정 · 지원 요청<span class="badge b-ask">팀장 확인</span></div>
+      <ol>
+        <li><b>미래온모빌리티 원팀 지원</b><span class="sub">1분기 예정 56.0억 원<span class="dag">†</span>, 경쟁 2사 경합</span></li>
+        <li><b>아라디스플레이 재계약 대응 방향</b><span class="sub">'비용 최적화' 요구, 14.0억 원, 한결정보통신 경합</span></li>
+        <li><b>2027 수주 목표의 갱신 반영 기준</b><span class="sub">1분기 목표 34.4억 원 &lt; 만기 갱신 94.7억 원<span class="dag">†</span></span></li>
+      </ol>
+    </div>
+  </div>
+  <footer><span>† 원본 값을 더하거나 나눠 계산한 값 · 단위 억 원(원본 백만원 환산) · 금액은 예상 수주금액(확률 미반영)</span><span>5</span></footer>
+</section></div>
+
+</main>
+
+<script>
+const NS='http://www.w3.org/2000/svg';
+const C={blue:'#1428A0',blue2:'#0F6FC5',navy:'#002F87',sky:'#8FB6EA',tint:'#E8EEFB',gray:'#c4c4c4',grid:'#e3e6ec',pink:'#EC5F78',pinkTx:'#D9405C',tx:'#242424',tx2:'#575757',mut:'#8a8f99'};
+const f1=n=>n.toFixed(1);
+function el(svg,tag,a,text){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(text!=null)e.textContent=text;svg.appendChild(e);return e;}
+function tip(e,t){const ti=document.createElementNS(NS,'title');ti.textContent=t;e.appendChild(ti);return e;}
+function hbarPath(x,y,w,h,r){r=Math.min(r,h/2,w);return `M${x},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+h-r}Q${x+w},${y+h} ${x+w-r},${y+h}H${x}Z`;}
+
+/* 월별 매출 달성률 (원본 백만원 → 억 원) */
+(function(){
+  const s=document.getElementById('c-rate');
+  const act=[3625,3941,3674,3700,3983,3749,4252,4110,3874,3959,4165,4275], tg=[3878,3924,3784,3936,4174,4020,4332,4333,4148,4103,4387,4507];
+  const rate=act.map((a,i)=>a/tg[i]*100);
+  const L=46,R=690,T=22,B=186, y=v=>B-(v-90)/(102-90)*(B-T), x=i=>L+22+i*((R-L-44)/11);
+  el(s,'rect',{x:x(9)-20,y:T-14,width:x(11)-x(9)+40,height:B-T+14,fill:C.tint});
+  el(s,'text',{x:(x(9)+x(11))/2,y:T,'text-anchor':'middle','font-size':12.5,fill:C.blue,'font-weight':800},'4분기');
+  [90,94,98,102].forEach(v=>{el(s,'line',{x1:L,x2:R,y1:y(v),y2:y(v),stroke:C.grid});el(s,'text',{x:L-8,y:y(v)+4,'text-anchor':'end','font-size':12,fill:C.mut},v+'%');});
+  el(s,'line',{x1:L,x2:R,y1:y(100),y2:y(100),stroke:C.navy,'stroke-width':1.5,'stroke-dasharray':'6 4'});
+  el(s,'text',{x:L+4,y:y(100)-6,'font-size':12,'font-weight':700,fill:C.navy},'목표 100%');
+  let d='';rate.forEach((r,i)=>d+=(i?'L':'M')+x(i)+','+y(r));
+  el(s,'path',{d,fill:'none',stroke:C.pink,'stroke-width':2.5});
+  rate.forEach((r,i)=>{
+    const ok=r>=100;
+    tip(el(s,'circle',{cx:x(i),cy:y(r),r:5.5,fill:ok?C.blue:C.pink,stroke:'#fff','stroke-width':2}),`${i+1}월 매출 ${f1(act[i]/100)}억 원 / 목표 ${f1(tg[i]/100)}억 원 → ${f1(r)}%`);
+    el(s,'text',{x:x(i),y:y(r)-11,'text-anchor':'middle','font-size':i>=9?14:12.5,'font-weight':800,fill:ok?C.blue:(i>=9?C.pinkTx:C.tx2)},f1(r));
+    el(s,'text',{x:x(i),y:B+20,'text-anchor':'middle','font-size':12.5,fill:C.tx2,'font-weight':700},(i+1)+'월');
+  });
+})();
+
+/* 4분기 매출 브리지 (억 원) */
+(function(){
+  const s=document.getElementById('c-bridge');
+  const steps=[['3분기',122.4,'t'],['신규·재유입 4곳',6.5,'p'],['기존 고객 확대',6.0,'p'],['SI 프로젝트 종료',-1.6,'n'],['MSP 감축 2곳',-4.4,'n'],['이탈 3곳',-4.9,'n'],['4분기',124.0,'t']];
+  const lo=115,hi=137,T=24,B=280,L=50,R=650,y=v=>B-(v-lo)/(hi-lo)*(B-T);
+  [115,120,125,130,135].forEach(v=>{el(s,'line',{x1:L,x2:R,y1:y(v),y2:y(v),stroke:C.grid});el(s,'text',{x:L-8,y:y(v)+4,'text-anchor':'end','font-size':12,fill:C.mut},v);});
+  el(s,'line',{x1:L,x2:R,y1:y(130),y2:y(130),stroke:C.navy,'stroke-dasharray':'6 4','stroke-width':1.5});
+  el(s,'text',{x:R,y:y(130)-7,'text-anchor':'end','font-size':12.5,'font-weight':700,fill:C.navy},'4분기 목표 130.0');
+  const bw=56,gap=(R-L-bw*steps.length)/steps.length;let run=0;
+  steps.forEach((st,i)=>{
+    const [lb,v,k]=st,x=L+gap/2+i*(bw+gap);let y0,y1,fill;
+    if(k==='t'){run=v;y0=y(v);y1=B;fill=C.gray;}
+    else{const a=run,b=run+v;y0=y(Math.max(a,b));y1=y(Math.min(a,b));run=b;fill=k==='p'?C.blue:C.pink;}
+    tip(el(s,'rect',{x,y:y0,width:bw,height:Math.max(y1-y0,1),rx:3,fill}),`${lb}: ${k==='t'?f1(v):(v>0?'+':'−')+f1(Math.abs(v))}억 원`);
+    el(s,'text',{x:x+bw/2,y:y0-7,'text-anchor':'middle','font-size':14,'font-weight':800,fill:k==='n'?C.pinkTx:C.tx},k==='t'?f1(v):(v>0?'+':'−')+f1(Math.abs(v)));
+    const parts=lb.split(' ');const lines=parts.length>=2?[parts.slice(0,-1).join(' '),parts[parts.length-1]]:[lb];
+    lines.forEach((ln,j)=>el(s,'text',{x:x+bw/2,y:B+18+j*15,'text-anchor':'middle','font-size':12.5,fill:C.tx2},ln));
+    if(i<steps.length-1){const ny=y(run);el(s,'line',{x1:x+bw,x2:x+bw+gap,y1:ny,y2:ny,stroke:'#9aa0aa','stroke-dasharray':'2 2'});}
+  });
+  el(s,'path',{d:`M${L-5},${B-6}l10,-5M${L-5},${B-1}l10,-5`,stroke:C.tx2,'stroke-width':1.3,fill:'none'});
+})();
+
+/* 1분기 커버리지 (억 원) */
+(function(){
+  const s=document.getElementById('c-cov');
+  const L=10,R=1170,max=136,w=v=>v/max*(R-L);
+  const seg=[[39.5,C.blue,'확보 39.5','#fff'],[46.0,C.blue2,'미래온 46.0','#fff'],[14.9,C.sky,'초기 단계 14.9',C.navy],[30.2,C.pink,'위험 30.2','#fff']];
+  let x=L;const y=22,h=34;
+  seg.forEach((sg,i)=>{const last=i===seg.length-1,ww=w(sg[0]);tip(el(s,'path',{d:last?hbarPath(x,y,ww,h,4):`M${x},${y}h${ww-2}v${h}h-${ww-2}Z`,fill:sg[1]}),sg[2]+'억 원');
+    el(s,'text',{x:x+ww/2,y:y+22,'text-anchor':'middle','font-size':14,'font-weight':800,fill:sg[3]},sg[2]);x+=ww;});
+  [[34.4,'1분기 수주 목표 34.4',0],[51.6,'커버리지 기준 1.5배 (51.6)',1]].forEach(([v,t,i])=>{const xx=L+w(v);el(s,'line',{x1:xx,x2:xx,y1:y-10,y2:y+h+8,stroke:C.tx,'stroke-width':2,'stroke-dasharray':i?'4 3':''});el(s,'text',{x:xx+(i?6:-6),y:i?y+h+22:y-12,'text-anchor':i?'start':'end','font-size':13,'font-weight':800,fill:C.tx},t);});
+  el(s,'text',{x:R,y:y+h+22,'text-anchor':'end','font-size':13.5,'font-weight':800,fill:C.blue},'합계 130.6억 원 = 목표의 3.8배');
+})();
+
+/* 화면 폭에 맞춰 슬라이드 축소 */
+function fit(){document.querySelectorAll('.frame').forEach(f=>{const sl=f.querySelector('.slide');const sc=Math.min(1,f.clientWidth/1280);sl.style.transform=sc<1?`scale(${sc})`:'';f.style.height=(720*sc)+'px';});}
+window.addEventListener('resize',fit);fit();
+</script>
+</body>
+</html>

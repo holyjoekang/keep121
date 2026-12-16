@@ -87,7 +87,7 @@ async function run() {
     const changed = process.argv.slice(2).filter(f => /\.html$/.test(f) && !/^(content\/|brand\/)|\/landing\.html$/.test(f)).map(f => '/' + f.replace(/index\.html$/, ''));
     for (const width of [390,768,1440]) {
       await page.setViewportSize({width,height:900});
-      for (const route of new Set([...shared, ...family, ...changed, '/signal/sales-lab/'])) {
+      for (const route of new Set([...shared, ...family, ...changed, '/signal/learn/', '/signal/learn/board/', '/signal/sales-lab/'])) {
         await visit(page,route);
         if (route === '/expert/') {
           await page.locator('#network a[href="brief/"]').waitFor();
@@ -176,15 +176,16 @@ async function run() {
           }
 
           assert((await page.locator('#cards .card:visible').count()) <= 5, 'Signal main radar shows Top 5');
-          for (const entry of ['.hero', '#site-nav', 'footer']) {
-            const lab = page.locator(entry+' a[href="/signal/sales-lab/"]');
-            assert.equal(await lab.count(), 1, 'Sales lab link in '+entry);
-            if (entry === '.hero') assert(await lab.isVisible(), 'Sales lab hero entry');
+          for (const entry of ['.hero a.sx-learn', '#site-nav > a.cm-top[href="/signal/learn/"]','footer a[href="/signal/learn/"]']) {
+            const hub = page.locator(entry);
+            assert.equal(await hub.getAttribute('href'), '/signal/learn/', 'Course hub '+entry);
+            if(entry.startsWith('.hero'))assert(await hub.isVisible());
           }
-          for (const selector of ['.sx-book','#site-nav','.cm-origin','footer']) {
-            const link = selector === '.sx-book' ? page.locator(selector) : page.locator(selector+' a[href="/signal/book/"]');
-            assert.equal(await link.getAttribute('href'), '/signal/book/', 'Internal workbook entry '+selector);
+          for(const target of ['/signal/book/', '/signal/sales-lab/', '/signal/learn/board/', 'ax/']) {
+            assert.equal(await page.locator('#site-nav > a[href="/signal/learn/"] + .cm-dd a[href="'+target+'"]').count(),1,'Course menu '+target);
           }
+          for(const target of ['/signal/book/','/signal/sales-lab/'])assert.equal(await page.locator('footer a[href="'+target+'"]').count(),1);
+          assert.equal(await page.locator('.cm-origin a[href="/signal/book/"]').count(),1);
           const menu = page.locator('.menu-toggle');
           if (await menu.isVisible()) {
             await menu.click();
@@ -360,6 +361,78 @@ async function run() {
           await page.locator('#cards [data-view]').first().waitFor({state:'attached'});
           assert((await page.locator('#activeProfile').textContent()).includes('한빛 글로벌로지스'));
           console.log(width + 'px: Signal persona, menu, brief modal, contact search and persistence passed');
+        }
+        if (route.startsWith('/signal/book/') || route.startsWith('/signal/learn/') || ['/signal/sales-lab/','/signal/ax/'].includes(route)) {
+          assert.equal(await page.locator('.ks-school a').count(),5,route+' learning links');
+          assert.equal(await page.locator('.ks-school a[aria-current="page"]').count(),1);
+          const bounds=await page.locator('.ks-school a').evaluateAll(nodes=>nodes.map(n=>n.getBoundingClientRect().width));
+          assert(bounds.every(v=>v>=43),route+' learning links touch size');
+        }
+        if (route === '/signal/learn/') {
+          assert.equal(await page.locator('.unit').count(),8);
+          assert.equal(await page.locator('.period').count(),16);
+          await page.locator('#days [data-day="2"]').click();
+          assert.equal(await page.locator('.unit:visible').count(),4);
+          await page.locator('.unit[data-module="5"] summary').click();
+          const target=page.locator('.period[data-key="5-0"]');
+          assert.equal(await target.getAttribute('href'),'../sales-lab/#/lesson/5/1');
+          await target.click();
+          await page.locator('#panel[open]').waitFor();
+          assert((await page.locator('#panel').textContent()).includes('실효 단가 비교'));
+          await page.locator('#panel [data-action="done"]').click();
+          await visit(page,route);
+          assert.equal(await page.locator('#done').getAttribute('value'),'1');
+          await page.evaluate(()=>localStorage.removeItem('ks.saleslab.v1'));
+          await page.locator('#days [data-day="1"]').click();
+          await page.waitForFunction(()=>document.querySelector('.poster img')?.naturalWidth>0);
+        }
+        if (route === '/signal/learn/board/') {
+          assert.equal(await page.locator('#padlet').getAttribute('src'),'https://padlet.com/embed/s026elzrhmq0lt2psyn2');
+          await page.locator('#downloadsLink').click();
+          await page.locator('#downloads').waitFor();
+          assert.equal(await page.locator('.download-row [data-file]').count(),21);
+          assert.equal(await page.locator('.column [data-file]').count(),21);
+          if(width===1440){
+            const [download]=await Promise.all([
+              page.waitForEvent('download',{timeout:60000}),
+              page.locator('[data-file="all"]').click()
+            ]);
+            const file=await download.path();
+            require('node:child_process').execFileSync('python3',['-c',[
+              'import sys,zipfile,hashlib,io',
+              'z=zipfile.ZipFile(sys.argv[1])',
+              'assert len(set(z.namelist()))==21 and z.testzip() is None',
+              'slides=z.read("영업Agent강의안.zip")',
+              'assert hashlib.sha256(slides).hexdigest()=="6f7b143505908ed63b8c87e58adabd2e85260085e8b963c1f99dededafe0e7e3"',
+              'assert len([n for n in zipfile.ZipFile(io.BytesIO(slides)).namelist() if n.endswith(".pdf")])==14',
+              'assert sum(n.endswith(".html") for n in z.namelist())==7'
+            ].join('\n'),file]);
+            await download.delete();
+          }
+          await layout(page,route+' downloads');
+          await page.locator('#catalogLink').click();
+          await page.locator('#shelf').waitFor();
+          assert.equal(await page.locator('.column').count(),20);
+          assert.equal(await page.locator('.coltop span').evaluateAll(nodes=>nodes.reduce((n,a)=>n+Number(a.textContent),0)),133);
+          await page.locator('#kind').selectOption({label:'XLSX'});
+          assert.equal(await page.locator('.item:visible').count(),6);
+          await page.locator('#query').fill('근거표');
+          assert.equal(await page.locator('.item:visible').count(),1);
+          const originalFiles=await page.locator('.item .pad-file').evaluateAll(nodes=>nodes.map(a=>a.href));
+          assert.equal(new Set(originalFiles).size,32);
+          assert(originalFiles.every(url=>url.startsWith('https://padlet.com/fc2team/agent-_261216-17-s026elzrhmq0lt2psyn2/wish/')));
+          assert.equal(await page.locator('.item:visible a.pad-file').getAttribute('href'),'https://padlet.com/fc2team/agent-_261216-17-s026elzrhmq0lt2psyn2/wish/zV61Q6ED1GMBaO98');
+          await page.locator('#reset').click();
+          await page.locator('#query').fill('프롬프트2');
+          await page.locator('.item:visible a.source').click();
+          await page.locator('#notice').waitFor();
+          assert.equal(await page.locator('#keyword').textContent(),'프롬프트2');
+          await page.locator('#return').click();
+          await page.locator('#reset').click();
+          assert.equal(await page.locator('.column:visible').count(),20);
+          await layout(page, route+' catalog');
+          await page.locator('#originalLink').click();
+          await page.locator('#padlet').waitFor();
         }
         if (route === '/signal/ax/') {
           assert(await page.locator('#lab a[href="/signal/sales-lab/"]').isVisible());

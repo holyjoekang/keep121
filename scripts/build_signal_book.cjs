@@ -28,10 +28,12 @@ ${home.match(/<link rel="icon"[^>]+>/)[0]}
 <link rel="stylesheet" href="/assets/css/keep-family-ci.css"><link rel="stylesheet" href="../assets/signal-reading.css">
 <link rel="stylesheet" href="book.css"><script src="/assets/js/reading-type.js"></script>
 ${kind==='hub'?'<link rel="preload" as="image" href="sales-desk.webp">':''}
+<link rel="stylesheet" href="/signal/learn/nav.css">
 </head>
 <body data-gs-page="${kind}" data-chapter="${chapter?.id||''}">
 <a class="skip" href="#main">본문 바로가기</a>
 ${header}
+<nav class="ks-school" aria-label="교육·실습"><div><a href="/signal/learn/">전체 과정</a><a href="/signal/book/" aria-current="page">워크북</a><a href="/signal/sales-lab/">16시간 실습</a><a href="/signal/learn/board/">강의 자료</a><a href="/signal/ax/">AX 교육</a></div></nav>
 <main class="gsb" id="main" tabindex="-1">
 <div class="gs-wrap fallback"><h1>${esc(title)}</h1>${fallback}${kind==='hub'?'<p><a href="/signal/sales-lab/">해외영업 실습실 · 2일 16시간 과정 →</a></p>':''}<ol>${toc}</ol><noscript>계산과 프롬프트 실습은 JavaScript를 켜면 사용할 수 있습니다.</noscript></div>
 </main>

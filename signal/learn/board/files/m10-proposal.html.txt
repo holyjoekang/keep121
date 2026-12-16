@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>미래온모빌리티 사전 제안 요약</title>
+<style>
+:root{--brand:#1428A0;--brand2:#2D4CC8;--soft:#E9EEFB;--soft2:#F3F5FA;--ink:#161B33;--ink2:#454B66;--muted:#737A96;--line:#E2E6F0;
+--accent:#00A3E0;--warn:#8A4B00;--warn-bg:#FFF4DE;--ok:#1E7B4A;--ok-bg:#E5F5EC}
+*{box-sizing:border-box}
+html,body{margin:0;background:#D9DDE8;color:var(--ink);font:15px/1.55 "Malgun Gothic","맑은 고딕","Apple SD Gothic Neo",sans-serif;-webkit-font-smoothing:antialiased}
+.deck{display:flex;flex-direction:column;align-items:center;gap:24px;padding:24px 12px}
+.page{position:relative;width:1280px;max-width:100%;aspect-ratio:16/9;background:#fff;box-shadow:0 4px 18px rgba(22,27,51,.14);
+  padding:56px 64px 48px;display:flex;flex-direction:column;overflow:hidden}
+.page::before{content:"";position:absolute;left:0;top:0;width:100%;height:8px;background:var(--brand)}
+.kicker{font-size:14px;font-weight:700;color:var(--brand2);letter-spacing:.2px}
+.page h2{margin:6px 0 4px;font-size:30px;line-height:1.3;letter-spacing:-.5px}
+.msg{margin:0 0 22px;font-size:18px;color:var(--ink2)}
+.msg b{color:var(--brand)}
+.body{flex:1;min-height:0;display:flex;flex-direction:column;gap:16px}
+.foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:10px;margin-top:14px;font-size:12px;color:var(--muted)}
+.pno{font-weight:700;color:var(--ink2)}
+.page.cover{background:var(--brand);color:#fff;justify-content:center;padding:80px 96px}
+.page.cover::before{background:var(--accent)}
+.cover .to{font-size:18px;opacity:.85}
+.cover h1{margin:14px 0 10px;font-size:46px;line-height:1.25;letter-spacing:-1px}
+.cover .sub{font-size:20px;opacity:.92;max-width:900px}
+.cover .meta{margin-top:56px;display:flex;gap:40px;font-size:15px;opacity:.9}
+.cover .meta b{display:block;font-size:12px;opacity:.75;font-weight:600;margin-bottom:2px}
+.cover .by{position:absolute;right:96px;bottom:56px;font-size:20px;font-weight:800;letter-spacing:.5px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:var(--soft2);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.card h3{margin:0 0 6px;font-size:17px;color:var(--brand)}
+.card p{margin:0;color:var(--ink2);font-size:14.5px}
+.card.blue{background:var(--brand);border-color:var(--brand);color:#fff}
+.card.blue h3,.card.blue p{color:#fff}
+.num{font-size:34px;font-weight:800;color:var(--brand);line-height:1.1;font-variant-numeric:tabular-nums}
+.num small{font-size:15px;color:var(--ink2);font-weight:600;margin-left:2px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--soft);color:var(--brand);margin:0 4px 4px 0}
+ul.dots{margin:0;padding-left:20px}ul.dots li{margin:4px 0}
+.sum{display:grid;grid-template-columns:1fr 1.25fr;gap:22px;flex:1;min-height:0}
+.sum .left{display:flex;flex-direction:column;gap:14px}
+.sum .goal{background:var(--brand);color:#fff;border-radius:10px;padding:18px 20px;font-size:19px;font-weight:700;line-height:1.45}
+.sum .right{display:flex;flex-direction:column;gap:12px}
+.row3{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:start;border-bottom:1px solid var(--line);padding-bottom:10px}
+.row3 .k{font-weight:800;color:var(--brand)}
+table.t{width:100%;border-collapse:collapse;font-size:14px}
+table.t th{background:var(--brand);color:#fff;font-weight:700;text-align:left;padding:9px 10px}
+table.t td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+table.t tr:nth-child(even) td{background:var(--soft2)}
+table.t td.us{font-weight:700;color:var(--brand)}
+.tl{display:grid;grid-template-columns:repeat(var(--n,5),1fr);gap:0;margin-top:8px}
+.tl .st{position:relative;padding:34px 12px 0 0}
+.tl .st::before{content:"";position:absolute;left:0;right:0;top:12px;height:4px;background:var(--soft)}
+.tl .st::after{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:var(--brand2);border:4px solid #fff;box-shadow:0 0 0 2px var(--brand2)}
+.tl .st.now::after{background:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.tl .d{font-weight:800;color:var(--brand)}
+.tl .w{font-size:14px;color:var(--ink2)}
+.page.evidence{background:#FFFDF6}
+.page.evidence::before{background:var(--warn)}
+.page.evidence .kicker{color:var(--warn)}
+.inner{display:inline-block;font-size:12px;font-weight:800;color:var(--warn);background:var(--warn-bg);border:1px solid #F2C46D;border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+.page.evidence table.t{font-size:12px;line-height:1.4}
+.page.evidence table.t th{padding:6px 8px}
+.page.evidence table.t td{padding:4px 8px}
+@media print{
+  @page{size:338.67mm 190.5mm;margin:0}
+  html,body{background:#fff}
+  .deck{padding:0;gap:0}
+  .page{width:338.67mm;height:190.5mm;max-width:none;aspect-ratio:auto;box-shadow:none;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media (max-width:760px){.page{padding:36px 22px 28px;aspect-ratio:auto;min-height:0}.g2,.g3,.g4,.sum{grid-template-columns:1fr}.cover h1{font-size:32px}.cover .meta{flex-wrap:wrap;gap:16px;margin-top:28px}.cover .by{position:static;margin-top:24px}}
+</style>
+</head>
+<body>
+<main class="deck">
+
+<!-- 1 표지 -->
+<section class="page cover">
+  <div class="to">미래온모빌리티 귀중</div>
+  <h1>임차 종료 전, 공장은 멈추지 않고<br>도면은 국내에 두는 전환</h1>
+  <div class="sub">사전 제안 요약 · 데이터센터 이전, 공장 시스템 무중단 전환, 보안 환경의 생성형 AI를 한 팀이 함께 돕겠습니다</div>
+  <div class="meta">
+    <div><b>제출일</b>2027-01-29</div>
+    <div><b>제출처</b>IT기획팀</div>
+    <div><b>문서</b>사전 제안 요약</div>
+  </div>
+  <div class="by">삼성SDS</div>
+</section>
+
+<!-- 2 한 장 요약 -->
+<section class="page">
+  <div class="kicker">한 장 요약</div>
+  <h2>2028년 3월 전에, 공장은 멈추지 않고 도면은 국내에</h2>
+  <p class="msg"><b>일정 · 무중단 · 데이터 보안</b>을 먼저 지키고, 그 위에 생성형 AI를 올리는 순서로 제안합니다.</p>
+  <div class="sum">
+    <div class="left">
+      <div class="goal">본사 데이터센터 임차가 2028년 3월에 끝나 그 전에 이전을 마쳐야 합니다. 24시간 가동되는 공장 시스템을 세우지 않고, 도면 데이터를 회사 밖으로 내보내지 않으면서 생성형 AI까지 도입해야 하는 과제로 이해했습니다.</div>
+      <div class="g2">
+        <div class="card"><div class="num">2028<small>년 3월</small></div><p>본사 데이터센터 임차 종료. 이전을 마쳐야 하는 시한</p></div>
+        <div class="card"><div class="num">6<small>곳</small></div><p>24시간 가동 중인 국내 공장. 이전 중에도 멈출 수 없는 MES</p></div>
+      </div>
+    </div>
+    <div class="right">
+      <div class="row3"><div class="k">시한 안의 이전</div><div>국내 데이터센터 기반 클라우드와 퍼블릭 클라우드 운영을 함께 써서, 본사 서버를 옮길 것과 남길 것으로 나눠 단계적으로 옮깁니다.</div></div>
+      <div class="row3"><div class="k">멈추지 않는 공장</div><div>제조 현장 솔루션 역량으로 공장별 시스템 상황에 맞춰 순서를 짜고, 무중단 전환을 원칙으로 이전합니다.</div></div>
+      <div class="row3"><div class="k">보안 환경의 생성형 AI</div><div>도면과 품질 데이터를 국내에 둔 보안 환경에서 설계자가 과거 도면과 품질 이슈를 빨리 찾게 돕습니다.</div></div>
+      <div class="row3"><div class="k">다른 점</div><div>자동차부품 공장의 무중단 이전 등 같은 업종에서 해 본 근거를 요구사항마다 붙였습니다. 전환 · 운영 · AI · 해외 네트워크를 한 팀이 수행합니다.</div></div>
+    </div>
+  </div>
+  <div class="foot"><span>미래온모빌리티 사전 제안 요약</span><span class="pno">2</span></div>
+</section>
+
+<!-- 3 과제 이해: 왜 지금 -->
+<section class="page">
+  <div class="kicker">과제 이해</div>
+  <h2>왜 지금인가</h2>
+  <p class="msg">정해진 시한 안에 <b>세 가지 과제</b>를 함께 풀어야 합니다.</p>
+  <div class="body">
+    <div class="g3">
+      <div class="card"><h3>데이터센터 임차 종료</h3><p>본사 데이터센터 임차 계약이 2028년 3월에 끝나고 연장하지 않습니다. ERP · 그룹웨어 · 설계 시스템을 포함한 본사 서버 약 420대의 행선지를 정해야 합니다.</p></div>
+      <div class="card"><h3>설계 · 품질 문서 업무 혁신</h3><p>생성형 AI로 설계 · 품질 문서 업무를 혁신하라는 경영진 지시가 있습니다. 1차 목표는 설계자가 과거 도면과 품질 이슈를 빨리 찾는 것입니다.</p></div>
+      <div class="card"><h3>해외 법인 네트워크 정리</h3><p>멕시코 · 체코 · 인도 · 베트남 · 중국 5개 법인의 네트워크를 한 번에 바꾸기보다, 국내 이전 뒤 단계적으로 잇고 넓히기를 원하십니다.</p></div>
+    </div>
+    <div class="card blue"><h3>그래서 저희는</h3><p>이전 일정이 밀리면 다른 과제도 의미가 없다는 말씀을 출발점으로 삼았습니다. 이전 일정을 먼저 지키고, 생성형 AI와 해외 법인은 그 일정 위에 단계적으로 올립니다.</p></div>
+  </div>
+  <div class="foot"><span>미래온모빌리티 사전 제안 요약</span><span class="pno">3</span></div>
+</section>
+
+<!-- 4 과제 이해: 반드시 지킬 조건 -->
+<section class="page">
+  <div class="kicker">과제 이해</div>
+  <h2>반드시 지킬 세 가지 조건</h2>
+  <p class="msg">일정, 무중단, 데이터 국내 보관은 <b>타협할 수 없는 조건</b>으로 이해했습니다.</p>
+  <div class="body">
+    <div class="g3">
+      <div class="card"><span class="tag">일정</span><h3>임차 종료 전 이전 완료</h3><p>임차 종료 전 이전 완료를 모든 일정의 기준으로 삼습니다. 일정은 임차 종료 시점에서 거꾸로 짭니다.</p></div>
+      <div class="card"><span class="tag">무중단</span><h3>공장 MES는 멈추지 않는다</h3><p>국내 공장 6곳의 MES는 24시간 가동됩니다. 이전 때문에 라인을 세우지 않는 것을 전제로 합니다. 공장마다 MES 버전이 달라 공장별 순서를 따로 짭니다.</p></div>
+      <div class="card"><span class="tag">보안</span><h3>도면은 회사 밖으로 나가지 않는다</h3><p>도면과 품질 데이터는 회사 밖, 특히 국외로 나가면 안 됩니다. 완성차 고객사의 보안 요구에 맞는 구성을 기준으로 합니다.</p></div>
+    </div>
+    <div class="card blue"><h3>설계 기준</h3><p>세 조건을 모든 대응의 설계 기준으로 삼습니다. 다음 쪽부터 요구사항마다 어떻게 지키는지와 근거를 보여 드립니다.</p></div>
+  </div>
+  <div class="foot"><span>미래온모빌리티 사전 제안 요약</span><span class="pno">4</span></div>
+</section>
+
+<!-- 5 요구사항별 대응 1 -->
+<section class="page">
+  <div class="kicker">요구사항별 대응 (1)</div>
+  <h2>데이터센터 이전과 공장 시스템</h2>
+  <p class="msg">국내 데이터센터 기반 클라우드와 <b>공장 시스템 전문 역량</b>으로 이전합니다.</p>
+  <div class="body">
+    <table class="t">
+      <thead><tr><th style="width:22%">요구사항</th><th>우리 대응</th><th style="width:26%">근거 · 사례</th></tr></thead>
+      <tbody>
+        <tr><td>2028년 3월 임차 종료 전 이전 완료</td><td class="us">국내 데이터센터 기반 Samsung Cloud Platform(SCP)과 클라우드 MSP로 이전합니다. 세부 일정 계획은 담당 부서 확인 후 확정합니다.</td><td>단우중공업: ERP 클라우드 전환 · 운영, 이전 중 장애 0건</td></tr>
+        <tr><td>본사 서버 약 420대를 옮길 것과 남길 것으로 분류</td><td class="us">SCP와 퍼블릭 클라우드 운영(클라우드 MSP)을 함께 놓고 시스템별 행선지를 나눕니다. 분류 방법과 범위는 담당 부서 확인 후 확정합니다.</td><td>단우중공업: ERP 클라우드 전환 · 운영</td></tr>
+        <tr><td>국내 공장 6곳 MES 무중단 이전</td><td class="us">제조 현장 솔루션 Nexplant와 클라우드 MSP로 무중단 전환을 원칙으로 이전합니다. 6곳의 무중단 방안은 담당 부서 확인 후 확정합니다.</td><td>가람오토텍: 자동차부품 공장 3곳 무중단 이전</td></tr>
+        <tr><td>공장별 MES 버전에 맞춘 이전 순서</td><td class="us">공장별 MES 현황을 받아 공장마다 순서를 따로 짭니다. 순서와 방식은 현황 자료를 받은 뒤 확정합니다.</td><td>가람오토텍: 공장별 순차 무중단 이전</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="foot"><span>미래온모빌리티 사전 제안 요약</span><span class="pno">5</span></div>
+</section>
+
+<!-- 6 요구사항별 대응 2 -->
+<section class="page">
+  <div class="kicker">요구사항별 대응 (2)</div>
+  <h2>생성형 AI, 도면 보안, 해외 법인</h2>
+  <p class="msg">도면을 국내에 둔 <b>보안 환경</b>에서 생성형 AI를 쓰고, 해외 법인은 단계적으로 잇습니다.</p>
+  <div class="body">
+    <table class="t">
+      <thead><tr><th style="width:22%">요구사항</th><th>우리 대응</th><th style="width:26%">근거 · 사례</th></tr></thead>
+      <tbody>
+        <tr><td>설계자가 과거 도면 · 품질 이슈를 빨리 찾기</td><td class="us">기업용 생성형 AI 플랫폼 FabriX와 사내 구축용 GPUaaS로 설계 · 품질 문서 검색을 돕습니다. 구축 범위는 담당 부서 확인 후 확정합니다.</td><td>국내 전자부품 제조사 A: 설계문서 생성형 AI 검색</td></tr>
+        <tr><td>도면 · 품질 데이터 회사 밖 · 국외 반출 금지</td><td class="us">국내 데이터센터 기반 SCP에 데이터를 두고, FabriX 보안 환경과 보안 서비스(보안관제)를 함께 씁니다. 데이터 처리 위치와 구성은 담당 부서 확인 후 확정합니다.</td><td>국내 데이터센터 기반 클라우드 · 보안 서비스</td></tr>
+        <tr><td>해외 법인 5곳 네트워크를 국내 이전 뒤 단계적으로 연결</td><td class="us">글로벌 네트워크(전용회선)로 국내 이전 이후 법인별로 단계적으로 연결합니다. 확산 순서와 계획은 담당 부서 확인 후 확정합니다.</td><td>아라디스플레이: 베트남 공장 네트워크 회선 이중화</td></tr>
+        <tr><td>해외 법인까지 함께 해 본 사례</td><td class="us">해외 사업장 네트워크 구축 사례를 바탕으로, 국내 이전과 해외 연결을 한 계획 안에서 다룹니다.</td><td>아라디스플레이(베트남), 국내 전자소재 제조사 C(중국)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="foot"><span>미래온모빌리티 사전 제안 요약</span><span class="pno">6</span></div>
+</section>
+
+<!-- 7 차별점 -->
+<section class="page">
+  <div class="kicker">차별점</div>
+  <h2>삼성SDS가 다른 점</h2>
+  <p class="msg">주장보다 근거로: <b>같은 업종에서 해 본 일</b>과 한 팀 수행입니다.</p>
+  <div class="body">
+    <div class="g3">
+      <div class="card"><h3>같은 업종의 무중단 이전 경험</h3><p>자동차부품 제조사의 공장 MES를 3곳에서 무중단으로 이전한 사례가 있습니다. 24시간 가동 공장의 이전을 해 본 경험으로 시작합니다.</p></div>
+      <div class="card"><h3>국내 보관과 생성형 AI를 함께</h3><p>국내 데이터센터 기반 클라우드에 데이터를 두고, 보안 환경에서 설계 · 품질 문서를 찾는 생성형 AI를 함께 제안합니다. 제조사 설계문서 검색 사례가 있습니다.</p></div>
+      <div class="card"><h3>전환부터 해외 연결까지 한 팀</h3><p>클라우드 전환 · 운영, 공장 시스템, 생성형 AI, 글로벌 네트워크를 한 팀이 수행합니다. 과제 사이의 순서와 책임이 나뉘지 않습니다.</p></div>
+    </div>
+    <div class="card blue"><h3>비교하기 쉽게</h3><p>요구사항마다 우리 대응과 근거 사례를 나란히 붙였습니다(5 · 6쪽). 본 제안에서도 같은 방식으로 근거를 붙여 드리겠습니다.</p></div>
+  </div>
+  <div class="foot"><span>미래온모빌리티 사전 제안 요약</span><span class="pno">7</span></div>
+</section>
+
+<!-- 8 TCO 접근 -->
+<section class="page">
+  <div class="kicker">TCO 접근</div>
+  <h2>3년 TCO를 이렇게 비교하겠습니다</h2>
+  <p class="msg">숫자보다 먼저 <b>비교 기준</b>을 함께 맞추겠습니다.</p>
+  <div class="body">
+    <div class="g3">
+      <div class="card"><h3>비교 범위</h3><p>지금의 데이터센터 임차 · 운영비를 기준으로, 전환 후 3년 동안의 총소유비용을 같은 범위에서 비교합니다.</p></div>
+      <div class="card"><h3>비교 방법</h3><p>인프라, 운영, 이전 비용을 항목별로 나눠 현재와 전환 후를 나란히 놓습니다. 어떤 항목이 줄고 늘어나는지 보이게 합니다.</p></div>
+      <div class="card"><h3>사용량 기반 요금은 범위로</h3><p>예측이 어렵다는 우려에 맞춰, 사용량 기반 요금은 한 숫자가 아니라 낮은 경우와 높은 경우의 범위로 보여 드립니다.</p></div>
+    </div>
+    <div class="card blue"><h3>다음 단계</h3><p>현재 임차 · 운영비 자료를 받아 본 제안에서 3년 TCO 비교표를 드리겠습니다.</p></div>
+  </div>
+  <div class="foot"><span>미래온모빌리티 사전 제안 요약</span><span class="pno">8</span></div>
+</section>
+
+<!-- 9 레퍼런스 -->
+<section class="page">
+  <div class="kicker">레퍼런스</div>
+  <h2>같은 과제를 먼저 해결한 사례</h2>
+  <p class="msg">제조업에서 <b>이전 · 무중단 · 생성형 AI · 해외 네트워크</b>를 수행했습니다.</p>
+  <div class="body">
+    <div class="g4">
+      <div class="card"><span class="tag">자동차부품</span><span class="tag">공장 MES 이전</span><h3>가람오토텍</h3><p>Nexplant와 클라우드 MSP로 공장 MES를 이전했습니다(2025). 성과: 공장 3곳 무중단 이전.</p></div>
+      <div class="card"><span class="tag">조선기자재</span><span class="tag">ERP 클라우드</span><h3>단우중공업</h3><p>SCP와 MSP로 ERP를 클라우드로 전환해 운영했습니다(2024~2025). 성과: 운영비 18% 절감, 이전 중 장애 0건.</p></div>
+      <div class="card"><span class="tag">전자부품</span><span class="tag">생성형 AI</span><h3>국내 전자부품 제조사 A</h3><p>FabriX와 GPUaaS로 설계문서 생성형 AI 검색을 구축했습니다(2025~2026). 성과: 문서 검색시간 60% 단축.</p></div>
+      <div class="card"><span class="tag">전자부품</span><span class="tag">해외 네트워크</span><h3>아라디스플레이</h3><p>글로벌 네트워크로 베트남 공장 네트워크 회선을 이중화했습니다(2025). 성과: 구축 10주, 전환 후 회선 장애 0건.</p></div>
+    </div>
+    <div class="card"><p>성과는 각 사례의 결과이며, 사업 범위와 조건에 따라 달라집니다.</p></div>
+  </div>
+  <div class="foot"><span>미래온모빌리티 사전 제안 요약</span><span class="pno">9</span></div>
+</section>
+
+<!-- 10 추진 체계와 일정 -->
+<section class="page">
+  <div class="kicker">추진 체계와 일정</div>
+  <h2>임차 종료에서 거꾸로 짠 일정</h2>
+  <p class="msg">고객 일정에 맞춰 <b>단계별로</b> 준비합니다. 세부 날짜는 일정이 정해지는 대로 함께 확정합니다.</p>
+  <div class="body">
+    <div class="tl" style="--n:5">
+      <div class="st now"><div class="d">2027-01-29</div><div class="w">사전 제안 요약 제출</div></div>
+      <div class="st"><div class="d">RFP 공고 후</div><div class="w">본 제안: 3년 TCO 비교표, 데모</div></div>
+      <div class="st"><div class="d">사업자 선정 후</div><div class="w">이전 설계: 서버 분류, 공장별 순서</div></div>
+      <div class="st"><div class="d">착수 후</div><div class="w">단계별 이전, 해외 법인 단계적 연결</div></div>
+      <div class="st"><div class="d">2028년 3월 전</div><div class="w">본사 데이터센터 이전 완료</div></div>
+    </div>
+    <div class="g4" style="margin-top:18px">
+      <div class="card"><h3>클라우드 전환 · 운영</h3><p>본사 서버 분류와 이전, 전환 후 운영(SCP · 클라우드 MSP)</p></div>
+      <div class="card"><h3>공장 시스템</h3><p>공장 6곳 MES 무중단 이전 계획과 수행(Nexplant)</p></div>
+      <div class="card"><h3>생성형 AI</h3><p>설계 · 품질 문서 검색 구축(FabriX · GPUaaS)</p></div>
+      <div class="card"><h3>글로벌 네트워크</h3><p>해외 법인 5곳 단계적 연결</p></div>
+    </div>
+    <p style="margin:0;font-size:13px;color:var(--muted)">분야별 담당자는 담당 부서 확인 후 확정해 본 제안 때 안내드리겠습니다.</p>
+  </div>
+  <div class="foot"><span>미래온모빌리티 사전 제안 요약</span><span class="pno">10</span></div>
+</section>
+
+<!-- 11 다음 단계 -->
+<section class="page">
+  <div class="kicker">다음 단계</div>
+  <h2>함께 정할 것과 다음 준비</h2>
+  <p class="msg">본 제안의 정확도를 높이기 위해 <b>몇 가지 자료</b>를 함께 확인하고 싶습니다.</p>
+  <div class="body g2">
+    <div class="card"><h3>고객과 함께 확인할 것</h3><ul class="dots"><li>현재 데이터센터 임차 · 운영비(3년 TCO 비교 기준)</li><li>공장별 MES 현황 자료(버전, 연동 시스템)</li><li>본사 서버 목록(약 420대)</li><li>해외 법인 연결 우선순위</li></ul></div>
+    <div class="card"><h3>저희가 준비할 것</h3><ul class="dots"><li>3년 TCO 비교 범위와 사용량 기반 요금 범위</li><li>도면 검색 생성형 AI 데모 시나리오</li><li>공장별 MES 이전 순서 초안(현황 자료를 받은 뒤)</li><li>본사 서버 이전 · 잔류 분류 방법</li></ul></div>
+  </div>
+  <div class="foot"><span>미래온모빌리티 사전 제안 요약</span><span class="pno">11</span></div>
+</section>
+
+
+</main>
+</body>
+</html>

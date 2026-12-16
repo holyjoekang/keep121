@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>누리생명 사전 제안 요약</title>
+<!--
+  사전 제안 요약서 양식 (삼성그룹 PPT 템플릿 16:9 Samsung 블루 디자인, html판)
+  쓰는 법
+  - 이 파일을 복사해 쓴다. 쪽마다 <section class="page"> 하나. 아래 쪽 종류를 골라 필요한 만큼 복사해 전체 10~15쪽으로 만든다.
+  - [대괄호] 자리는 모두 실제 내용으로 바꾼다. 숫자와 사실은 자료에 있는 것만 쓴다. 도표 · 그래프도 자료에 있는 숫자로만 그린다.
+  - 글자: 쪽 제목 24pt, 섹션 라벨 · 키워드 16pt, 본문 최소 14pt, 줄간격 1.3. 넘치면 글자를 줄이지 말고 문장을 줄이거나 쪽을 나눈다.
+  - 쪽 아래 빈 공간을 남기지 않는다(.ct 안의 블록이 아래까지 채운다). 1280px로 열어 쪽마다 넘침이 없는지 본다.
+  - 색은 블루 계열만(--p --b2 --b3 --nv --sky --lt). 글꼴은 나눔고딕(없으면 맑은 고딕).
+  - 쪽 번호(.pno)는 차례대로 고친다. 표지 · INDEX에는 넣지 않는다.
+  - 마지막 근거 쪽(class="page evidence")은 내부용이다. 발송본에서는 이 쪽을 지운다.
+  - 외부 글꼴 · 라이브러리 · 그림 파일 없이 이 파일 하나로 열린다. 인쇄(PDF 저장)하면 쪽마다 한 장씩 나온다.
+-->
+<style>
+:root{--p:#1428A0;--b2:#0F6FC5;--b3:#3355B0;--nv:#002F87;--sky:#9FC3F0;--b6:#0047BB;--lt:#8FB6EA;
+--t1:#E8EEFB;--t2:#EDF1FA;--t3:#DCE8FA;--ink:#242424;--ink2:#575757;--gray:#DDDDDD;--line:#D5DCEB;--s:1}
+*{box-sizing:border-box;line-height:1.3}
+html,body{margin:0;word-break:keep-all;overflow-wrap:break-word;background:#D9DDE8;color:var(--ink);font-family:"NanumGothic","나눔고딕","Noto Sans KR","맑은 고딕","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased}
+.deck{display:flex;flex-direction:column;align-items:center;gap:24px;padding:24px 0}
+.page{position:relative;width:1280px;height:720px;background:#fff;overflow:hidden;box-shadow:0 4px 18px rgba(22,27,51,.14);zoom:var(--s);font-size:14pt}
+p{margin:0}
+/* 머리: 섹션 라벨 · 구분선 · 제목 · 핵심 메시지 */
+.sec{position:absolute;left:33px;top:20px;font-size:16pt;font-weight:700;color:#404040;letter-spacing:-.4px}
+.sec b{color:var(--p);margin-right:8px}
+.rule{position:absolute;left:33px;right:33px;top:58px;height:2px;background:var(--nv)}
+.page h2{position:absolute;left:33px;right:33px;top:68px;margin:0;font-size:24pt;font-weight:800;color:#262626;letter-spacing:-.6px;white-space:nowrap}
+.lead{position:absolute;left:33px;right:33px;top:116px;font-size:16pt;color:#3A3A3A}
+.lead::before{content:"•";color:var(--p);margin-right:8px}
+.lead b{color:var(--p)}
+.ct{position:absolute;left:33px;right:33px;top:158px;bottom:30px;display:flex;flex-direction:column;gap:14px}
+.pno{position:absolute;right:33px;bottom:7px;font-size:11pt;color:var(--ink2)}
+/* 공통 부품 */
+.k16{font-size:16pt;font-weight:800;color:var(--p);letter-spacing:-.3px}
+.t14{font-size:14pt;color:#333}
+.cap{font-size:14pt;color:var(--ink2)}
+.cap::before{content:"※ "}
+.card{background:var(--t1);border-radius:10px;padding:14px 18px;display:flex;flex-direction:column;gap:6px}
+.navy{background:var(--nv);color:#fff}
+.navy .k16,.navy .t14,.blue .k16,.blue .t14{color:#fff}
+.blue{background:var(--p);color:#fff}
+.banner{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;border-radius:10px;padding:14px 22px}
+.ic{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.icc{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;flex:none;color:#fff;background:var(--p)}
+.icc.l{background:#fff;color:var(--p);border:2px solid var(--lt)}
+.tag{display:inline-block;font-size:14pt;font-weight:700;padding:1px 10px;border-radius:999px;background:var(--t3);color:var(--p)}
+.fill{flex:1;min-height:0}
+/* 표지 */
+.cover .box{position:absolute;left:50px;top:51px;right:50px;bottom:51px;border-radius:36px;background:var(--gray);padding:70px 80px;display:flex;flex-direction:column}
+.cover h1{margin:0;font-size:40pt;font-weight:800;letter-spacing:-1.2px;line-height:1.3;color:var(--ink)}
+.cover .sub{margin-top:14px;font-size:28pt;color:#333}
+.cover .kw{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+.cover .kw span{font-size:16pt;font-weight:700;color:var(--p);background:#fff;border-radius:999px;padding:4px 16px}
+.cover .bot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end}
+.cover .meta{font-size:16.5pt;color:#fff;background:#8C8C8C;border-radius:12px;padding:12px 20px}
+.cover .logo{font-size:30pt;font-weight:800;color:var(--p);letter-spacing:.5px}
+/* INDEX */
+.idx .box{position:absolute;left:50px;top:51px;right:50px;bottom:51px;border-radius:36px;border:1.5px solid #BFBFBF;padding:56px 80px 50px;display:flex;flex-direction:column}
+.idx h1{margin:0 0 26px;font-size:29pt;font-weight:700;color:var(--ink2);letter-spacing:.5px}
+.idx .list{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,1fr);grid-auto-flow:column;column-gap:60px;row-gap:12px}
+.idx .it{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:14px;border-bottom:1.5px solid var(--t3)}
+.idx .n{font-size:26pt;font-weight:800;color:var(--p)}
+.idx .nm{font-size:18pt;font-weight:700}
+.idx .pg{font-size:14pt;color:var(--ink2)}
+/* 3쪽 한 장 요약 */
+.sumg{flex:1;display:grid;grid-template-columns:470px 1fr;gap:20px;min-height:0}
+.col{display:flex;flex-direction:column;gap:14px;min-height:0}
+.goal{border-radius:10px;padding:16px 20px;font-size:16pt;font-weight:700}
+.goal .k16{display:block;margin-bottom:4px;font-size:16pt;color:var(--sky)}
+.kpi4{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px}
+.kp{border-radius:10px;padding:12px 16px;color:#fff;background:linear-gradient(125deg,var(--p),var(--b3) 60%,var(--b2));display:flex;flex-direction:column;justify-content:space-between}
+.kp .big{font-size:30pt;font-weight:800;letter-spacing:-.5px}
+.kp .big small{font-size:16pt;font-weight:700;margin-left:3px}
+.kp .t14{color:#fff}
+.dir{flex:1;display:grid;grid-template-columns:58px 1fr;gap:16px;align-items:center;background:var(--t2);border-radius:10px;padding:10px 18px}
+.no{width:56px;height:56px;border-radius:50%;color:#fff;font-size:20pt;font-weight:800;display:grid;place-items:center}
+/* 4쪽 */
+.why{flex:1;display:grid;grid-template-columns:390px 1fr;gap:40px;min-height:0}
+.ringw{display:grid;place-items:center}
+.ring{width:350px;height:350px;border-radius:50%;background:conic-gradient(var(--p) 0 50%,var(--b2) 50% 75%,var(--b3) 75% 92%,var(--sky) 92% 100%);display:grid;place-items:center}
+.ring .in{width:262px;height:262px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px}
+.ring .big{font-size:30pt;font-weight:800;color:var(--p)}
+.sat{display:flex;flex-direction:column;gap:14px;min-height:0}
+.sc{flex:1;position:relative;display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:center;background:var(--t2);border-radius:10px;padding:10px 18px;border-left:8px solid var(--p)}
+.sc::before{content:"";position:absolute;left:-48px;top:50%;width:40px;border-top:2px dashed var(--lt)}
+/* 5쪽 */
+.cond{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;min-height:0}
+.cc{display:flex;flex-direction:column;gap:10px;min-height:0}
+.ban{height:26px;transform:skewX(-28deg);border-radius:6px;margin:0 10px}
+.bn{font-size:32pt;font-weight:800;text-align:center}
+.cc .card{flex:1;background:var(--t2);border-bottom:4px solid var(--lt);justify-content:center}
+.cc .hdr{display:flex;align-items:center;gap:12px}
+/* 표 */
+table.tb{width:100%;height:100%;border-collapse:separate;border-spacing:0 6px;font-size:14pt}
+table.tb th{background:var(--nv);color:#fff;font-size:16pt;font-weight:700;text-align:left;padding:8px 14px}
+table.tb th:first-child{border-radius:8px 0 0 8px}table.tb th:last-child{border-radius:0 8px 8px 0}
+table.tb td{padding:8px 14px;vertical-align:middle;background:var(--t2)}
+table.tb td.rq{background:var(--p);color:#fff;font-weight:700;border-radius:8px 0 0 8px}
+table.tb td.us{background:#fff;border-top:1.5px solid var(--t3);border-bottom:1.5px solid var(--t3)}
+table.tb td.ev{border-radius:0 8px 8px 0}
+table.tb td.ev b{display:block;color:var(--p)}
+/* 패널 */
+.two{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:20px;min-height:0}
+.pn{display:flex;flex-direction:column;border:1.5px solid var(--t3);border-radius:12px;overflow:hidden;min-height:0}
+.ph{background:var(--p);color:#fff;font-size:16pt;font-weight:800;padding:9px 18px;display:flex;align-items:center;gap:10px}
+.pb{flex:1;padding:14px 18px;display:flex;flex-direction:column;gap:12px;min-height:0}
+/* 7쪽 트리 */
+.troot{border-radius:10px;padding:10px 16px;text-align:center;font-size:16pt;font-weight:800}
+.troot span{display:block;font-size:14pt;font-weight:400}
+.stem{width:2px;height:16px;background:var(--lt);margin:-12px auto -12px}
+.tbr{flex:1;position:relative;padding-top:22px;display:grid;grid-template-columns:1.6fr 1fr;gap:14px;min-height:0}
+.tbr::before{content:"";position:absolute;top:0;left:31%;right:19%;height:22px;border:2px solid var(--lt);border-bottom:0;border-radius:8px 8px 0 0}
+.tcol{display:flex;flex-direction:column;gap:10px;min-height:0}
+.tlab{background:var(--b2);color:#fff;font-size:16pt;font-weight:800;text-align:center;border-radius:8px;padding:5px}
+.tcol.keep .tlab{background:var(--b3)}
+.leafs{flex:1;display:grid;gap:10px}
+.leaf{background:var(--t1);border-radius:10px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.fac{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.fac div{display:flex;flex-direction:column;align-items:center;gap:4px;background:var(--t2);border-radius:10px;padding:8px 4px;color:var(--p);font-size:14pt;font-weight:700}
+.vst{flex:1;display:flex;flex-direction:column;gap:6px;min-height:0}
+.vs{flex:1;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;background:var(--t2);border-radius:10px;padding:6px 14px}
+.vs .no{width:42px;height:42px;font-size:16pt}
+.down{text-align:center;color:var(--lt);font-size:14pt;line-height:.7}
+/* 9쪽 */
+.secure{flex:1;position:relative;border:2.5px dashed var(--p);border-radius:12px;padding:44px 14px 14px;display:flex;flex-direction:column;gap:12px;min-height:0}
+.secure .chip{position:absolute;left:14px;top:-1px;transform:translateY(-50%);background:var(--nv);color:#fff;font-size:14pt;font-weight:700;border-radius:999px;padding:3px 14px}
+.flow3{flex:1;display:grid;grid-template-columns:1fr 22px 1fr 22px 1fr;align-items:stretch;gap:4px}
+.fb{background:var(--t1);border-radius:10px;padding:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px}
+.fb.hl{background:var(--p);color:#fff}.fb.hl .k16{color:#fff}
+.ar{display:grid;place-items:center;color:var(--p);font-size:20pt;font-weight:800}
+.band{background:var(--b2);color:#fff;border-radius:8px;padding:6px 14px;text-align:center;font-size:14pt;font-weight:700}
+.nox{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;background:#F2F2F2;border-radius:10px;padding:8px 14px}
+.nox .x{width:40px;height:40px;border-radius:50%;border:2.5px solid #8C8C8C;color:#8C8C8C;display:grid;place-items:center;font-size:18pt;font-weight:800}
+.hub{flex:1;position:relative;min-height:0}
+.hub svg.ln{position:absolute;inset:0;width:100%;height:100%}
+.hub .c{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:150px;height:150px;border-radius:50%;background:var(--nv);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:16pt;font-weight:800;box-shadow:0 0 0 10px var(--t1)}
+.hub .nd{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--b2);border-radius:999px;padding:6px 16px;font-size:16pt;font-weight:800;color:var(--p);white-space:nowrap}
+.hub .nd .ic{width:24px;height:24px}
+/* 10쪽 */
+.quad{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;position:relative;min-height:0}
+.q{background:var(--t2);border-radius:14px;padding:20px 28px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.q .hdr{display:flex;align-items:center;gap:12px}
+.q1{padding-right:110px}.q2{padding-left:110px}.q3{padding-right:110px}.q4{padding-left:110px}
+.q4{background:var(--t1)}
+.dia{position:absolute;left:50%;top:50%;width:150px;height:150px;transform:translate(-50%,-50%) rotate(45deg);background:var(--nv);border-radius:14px;border:8px solid #fff;display:grid;place-items:center}
+.dia div{transform:rotate(-45deg);color:#fff;font-size:16pt;font-weight:800;text-align:center}
+/* 11쪽 */
+.steps{display:grid;grid-template-columns:1fr 26px 1fr 26px 1fr 26px 1fr;align-items:stretch}
+.stp{border:1.5px solid var(--t3);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;background:#fff}
+.stp .top{display:flex;align-items:center;gap:10px}
+.stp .no{width:40px;height:40px;font-size:16pt}
+.chev{display:grid;place-items:center;color:var(--lt);font-size:22pt;font-weight:800}
+.low{flex:1;display:grid;grid-template-columns:1.25fr 1fr;gap:20px;min-height:0}
+table.cmp{width:100%;height:100%;border-collapse:collapse;font-size:14pt}
+table.cmp th{background:var(--t3);color:var(--p);font-weight:800;padding:6px 12px;text-align:left}
+table.cmp td{border-bottom:1.5px solid var(--t3);padding:6px 12px}
+table.cmp td.e{color:#8C8C8C}
+table.cmp tr td:first-child{font-weight:700}
+.range{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.rbar{position:relative;height:40px;border-radius:20px;background:linear-gradient(90deg,var(--sky),var(--b2) 55%,var(--p))}
+.rbar .m{position:absolute;top:-8px;width:6px;height:56px;border-radius:3px;background:var(--nv)}
+.rlab{display:flex;justify-content:space-between;font-size:14pt;font-weight:700;color:var(--p)}
+/* 12쪽 */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{border-radius:12px;padding:12px 16px;color:#fff;background:linear-gradient(125deg,var(--nv),var(--p) 55%,var(--b2));display:flex;flex-direction:column;gap:2px}
+.tile .nm{font-size:16pt;font-weight:800}
+.tile .big{font-size:32pt;font-weight:800;letter-spacing:-.5px}
+.tile .big small{font-size:16pt;margin-left:2px}
+.tile .t14{color:#fff}
+table.mx{width:100%;height:100%;border-collapse:separate;border-spacing:0;font-size:14pt}
+table.mx th{background:var(--nv);color:#fff;font-weight:700;padding:7px 10px;text-align:center}
+table.mx th:first-child,table.mx th:nth-child(2){text-align:left}
+table.mx td{padding:6px 10px;border-bottom:1.5px solid var(--t3);text-align:center}
+table.mx td:first-child{text-align:left;font-weight:800;color:var(--p)}
+table.mx td:nth-child(2){text-align:left}
+table.mx tr:nth-child(even) td{background:var(--t2)}
+.dot{display:inline-block;width:24px;height:24px;border-radius:50%;background:var(--p);vertical-align:middle}
+.dot.o{background:transparent;border:2px solid var(--t3)}
+/* 13쪽 */
+.ms{position:relative;flex:1;display:grid;grid-template-columns:repeat(5,1fr);align-items:start;align-content:center;gap:10px;background:var(--t2);border-radius:14px;padding:10px 6px}
+.mi{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.mi:not(:last-child)::after{content:"";position:absolute;left:50%;right:calc(-50% - 10px);top:55px;border-top:3px dashed var(--lt);z-index:0}
+.mi .mc{position:relative;z-index:1}
+.mc{width:110px;height:110px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:18pt;font-weight:800;border:6px solid #fff;box-shadow:0 0 0 2px var(--t3)}
+.roles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.rl{background:var(--t2);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;border-top:6px solid var(--p)}
+.rl .hdr{display:flex;align-items:center;gap:10px}
+/* 14쪽 */
+.chv{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.cv{clip-path:polygon(0 0,calc(100% - 24px) 0,100% 50%,calc(100% - 24px) 100%,0 100%,18px 50%);padding:12px 34px 12px 38px;color:#fff;font-size:16pt;font-weight:800;text-align:center}
+.cv:first-child{clip-path:polygon(0 0,calc(100% - 24px) 0,100% 50%,calc(100% - 24px) 100%,0 100%);border-radius:8px 0 0 8px}
+.cv span{display:block;font-size:14pt;font-weight:400}
+.lst{flex:1;display:flex;flex-direction:column;gap:8px;min-height:0}
+.li{flex:1;display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;background:var(--t2);border-radius:10px;padding:6px 14px}
+.li .icc{width:40px;height:40px}
+.li .icc .ic{width:22px;height:22px}
+/* 근거(내부용) */
+.page.evidence{background:#FFFDF6}
+.page.evidence .rule{background:#8A4B00}
+.inner{display:inline-block;font-size:14pt;font-weight:800;color:#8A4B00;background:#FFF4DE;border:1px solid #F2C46D;border-radius:6px;padding:0 8px;margin-left:8px;vertical-align:middle}
+table.ev{width:100%;height:100%;border-collapse:collapse;font-size:14pt}
+table.ev th{background:#8A4B00;color:#fff;text-align:left;padding:5px 10px}
+table.ev td{padding:3px 10px;border-bottom:1px solid #EADBB8;vertical-align:middle}
+@media print{
+  @page{size:13.333in 7.5in;margin:0}
+  html,body{background:#fff}
+  .deck{padding:0;gap:0}
+  .page{box-shadow:none;break-after:page;zoom:1;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-fac" viewBox="0 0 24 24"><path d="M3 21V10l6 4V10l6 4V5h6v16z"/><path d="M7 18h2M12 18h2M17 18h1"/></symbol>
+  <symbol id="i-shd" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-srv" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="6" rx="1.5"/><rect x="4" y="14" width="16" height="6" rx="1.5"/><path d="M8 7h.01M8 17h.01"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></symbol>
+  <symbol id="i-glb" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-chk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></symbol>
+  <symbol id="i-cht" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+  <symbol id="i-ppl" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2c3 .3 5.5 2.6 5.5 5.8"/></symbol>
+  <symbol id="i-net" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5.5M12 12l6 5.5"/></symbol>
+  <symbol id="i-cld" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 18z"/></symbol>
+  <symbol id="i-won" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M7 9l2 6 3-6 3 6 2-6M6.5 11.5h11"/></symbol>
+</svg>
+<main class="deck">
+<!-- 1 표지 -->
+<section class="page cover">
+  <div class="box">
+    <h1>상담은 AI로 가볍게,<br>운영은 금융 규제 안에서 단단하게</h1>
+    <div class="sub">누리생명 사전 제안 요약</div>
+    <div class="kw"><span>상담 요약 AI</span><span>전체 상담 품질평가</span><span>개인신용정보 보호</span><span>차세대 클라우드 운영</span></div>
+    <div class="bot">
+      <div class="meta">2027-02-05 제출<br>제출처: 누리생명 IT전략팀</div>
+      <div class="logo">삼성SDS</div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 INDEX -->
+<section class="page idx">
+  <div class="box">
+    <h1>INDEX</h1>
+    <div class="list">
+      <div class="it"><span class="n">01</span><span class="nm">한 장 요약</span><span class="pg">3</span></div>
+      <div class="it"><span class="n">02</span><span class="nm">과제 이해</span><span class="pg">4~5</span></div>
+      <div class="it"><span class="n">03</span><span class="nm">요구사항별 대응</span><span class="pg">6~9</span></div>
+      <div class="it"><span class="n">04</span><span class="nm">차별점</span><span class="pg">10</span></div>
+      <div class="it"><span class="n">05</span><span class="nm">TCO 접근</span><span class="pg">11</span></div>
+      <div class="it"><span class="n">06</span><span class="nm">레퍼런스</span><span class="pg">12</span></div>
+      <div class="it"><span class="n">07</span><span class="nm">추진 체계와 일정</span><span class="pg">13</span></div>
+      <div class="it"><span class="n">08</span><span class="nm">다음 단계</span><span class="pg">14</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 한 장 요약 -->
+<section class="page">
+  <div class="sec"><b>01</b>한 장 요약</div><div class="rule"></div>
+  <h2>개인신용정보는 국내에서 지키고, 상담과 운영은 가볍게</h2>
+  <p class="lead">상담 AI와 차세대 운영을 <b>하나의 보호 원칙과 하나의 운영 체계</b>로 묶어 제안합니다</p>
+  <div class="ct">
+    <div class="sumg">
+      <div class="col">
+        <div class="goal navy"><span class="k16">과제 이해</span>상담 뒤 정리 시간이 고객 대기로 이어지고, 품질평가는 일부 상담만 봅니다. 2027년 10월 오픈 예정인 차세대 시스템의 운영까지 금융 규제 안에서 함께 정해야 합니다.</div>
+        <div class="kpi4">
+          <div class="kp"><div class="big">600<small>명</small></div><div class="t14">서울 · 대전 상담사</div></div>
+          <div class="kp"><div class="big">2만<small>건/일</small></div><div class="t14">하루 평균 상담</div></div>
+          <div class="kp"><div class="big">2분 40<small>초</small></div><div class="t14">상담 1건 후처리 평균</div></div>
+          <div class="kp"><div class="big">3<small>%</small></div><div class="t14">지금 품질평가 범위</div></div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="dir"><div class="no" style="background:var(--b2)">01</div><div><div class="k16">AI가 쓰고 상담사는 고치기만</div><div class="t14">상담 요약을 AI가 먼저 쓰고, 대전 센터에서 효과를 확인한 뒤 서울로 넓힙니다.</div></div></div>
+        <div class="dir"><div class="no" style="background:var(--b3)">02</div><div><div class="k16">전체 상담에서 징후를 먼저</div><div class="t14">상품 설명 누락 같은 불완전판매 징후를 전체 상담에서 골라 품질관리에 넘기는 방식을 데모로 보여 드립니다.</div></div></div>
+        <div class="dir"><div class="no" style="background:var(--p)">03</div><div><div class="k16">규제 절차와 함께 3년 운영</div><div class="t14">감독 규정 절차 준비부터 24시간 대응, 피크 확장까지 운영 체계로 묶습니다. 체계는 담당 부서 확인 후 확정합니다.</div></div></div>
+        <div class="banner navy"><div class="k16">다른 점</div><div class="t14">AI 플랫폼과 국내 데이터센터 기반 클라우드를 직접 갖춘 사업자로, 보호 원칙 하나로 설계합니다.</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="pno">누리생명 사전 제안 요약  |  3</div>
+</section>
+
+<!-- 4 과제 이해: 왜 지금 -->
+<section class="page">
+  <div class="sec"><b>02</b>과제 이해</div><div class="rule"></div>
+  <h2>상담 현장과 차세대 운영을 이번에 함께 정해야 합니다</h2>
+  <p class="lead">세 과제는 따로 보이지만 <b>같은 상담 데이터와 같은 클라우드</b> 위에 놓입니다</p>
+  <div class="ct">
+    <div class="why">
+      <div class="ringw"><div class="ring" style="background:var(--p)"><div class="in"><div class="k16">상담 1건 후처리</div><div class="big">2분 40초</div><div class="t14">상담이 끝난 뒤<br>정리에 드는 평균 시간</div></div></div></div>
+      <div class="sat">
+        <div class="sc" style="border-left-color:var(--b2)"><div class="icc" style="background:var(--b2)"><svg class="ic"><use href="#i-ppl"/></svg></div><div><div class="k16">후처리가 대기 시간으로</div><div class="t14">하루 약 2만 건을 상담사가 직접 정리합니다. 정리가 길수록 다음 고객이 기다립니다.</div></div></div>
+        <div class="sc" style="border-left-color:var(--b3)"><div class="icc" style="background:var(--b3)"><svg class="ic"><use href="#i-ai"/></svg></div><div><div class="k16">품질평가는 약 3%만</div><div class="t14">담당자 12명이 녹취를 들어 평가합니다. 금융소비자 보호 점검이 강화돼 전체를 볼 방법이 필요합니다.</div></div></div>
+        <div class="sc"><div class="icc"><svg class="ic"><use href="#i-cld"/></svg></div><div><div class="k16">차세대 오픈 뒤 3년 운영</div><div class="t14">2027년 10월 오픈 예정이며, 그 뒤 클라우드 운영을 맡깁니다. 월말 수납과 연말정산 때 사용량이 몰립니다.</div></div></div>
+      </div>
+    </div>
+    <div class="banner navy"><div class="k16">그래서 저희는</div><div class="t14">한 원칙 아래 함께 설계하는 방향을 제안합니다.</div></div>
+  </div>
+  <div class="pno">누리생명 사전 제안 요약  |  4</div>
+</section>
+
+<!-- 5 과제 이해: 반드시 지킬 조건 -->
+<section class="page">
+  <div class="sec"><b>02</b>과제 이해</div><div class="rule"></div>
+  <h2>먼저 지킬 세 가지 조건</h2>
+  <p class="lead">워크숍에서 말씀하신 조건을 <b>설계의 출발점</b>으로 둡니다</p>
+  <div class="ct">
+    <div class="cond">
+      <div class="cc"><div class="ban" style="background:var(--lt)"></div><div class="bn" style="color:var(--lt)">01</div>
+        <div class="card"><div class="hdr"><div class="icc" style="background:var(--lt)"><svg class="ic"><use href="#i-shd"/></svg></div><div><span class="tag">개인신용정보</span><div class="k16">가린 뒤에 AI로</div></div></div><div class="t14">녹취와 텍스트의 주민등록번호, 계좌번호, 병력 정보는 가린 다음에 AI에 넣습니다. 가림 방식은 담당 부서 확인 후 확정합니다.</div></div></div>
+      <div class="cc"><div class="ban" style="background:var(--b2)"></div><div class="bn" style="color:var(--b2)">02</div>
+        <div class="card"><div class="hdr"><div class="icc" style="background:var(--b2)"><svg class="ic"><use href="#i-srv"/></svg></div><div><span class="tag">데이터 위치</span><div class="k16">국내 보관, 외부 학습 금지</div></div></div><div class="t14">상담 데이터는 국내에만 두고, 이 데이터로 외부 AI 모델을 학습시키지 않는 구조로 설계합니다.</div></div></div>
+      <div class="cc"><div class="ban" style="background:var(--p)"></div><div class="bn" style="color:var(--p)">03</div>
+        <div class="card"><div class="hdr"><div class="icc"><svg class="ic"><use href="#i-doc"/></svg></div><div><span class="tag">금융 감독</span><div class="k16">클라우드 이용 절차</div></div></div><div class="t14">업무 중요도 평가, 클라우드 사업자 안전성 평가, 이사회 보고 절차를 함께 준비하는 방안을 담당 부서 확인 후 제시합니다.</div></div></div>
+    </div>
+    <div class="banner navy"><div class="k16">정리</div><div class="t14">세 조건은 상담 AI와 차세대 운영 모두에 똑같이 적용합니다. 망분리 예외 범위는 귀사 정보보호팀 검토 결과에 맞춥니다.</div></div>
+  </div>
+  <div class="pno">누리생명 사전 제안 요약  |  5</div>
+</section>
+
+<!-- 6 요구사항별 대응 1 -->
+<section class="page">
+  <div class="sec"><b>03</b>요구사항별 대응</div><div class="rule"></div>
+  <h2>상담 AI: 요약, 확산 순서, 품질평가, 효과 측정</h2>
+  <p class="lead">고객센터에서 말씀하신 네 가지에 <b>하나씩 대응</b>합니다</p>
+  <div class="ct">
+    <div class="fill">
+    <table class="tb">
+      <colgroup><col style="width:25%"><col style="width:48%"><col style="width:27%"></colgroup>
+      <thead><tr><th>요구사항</th><th>우리 대응</th><th>근거 · 사례</th></tr></thead>
+      <tbody>
+        <tr><td class="rq">AI가 요약, 상담사는 고치기만</td><td class="us">생성형 AI가 상담 요약 초안을 쓰고 상담사가 고쳐 저장합니다. 상품 구성은 담당 부서 확인 후 확정합니다.</td><td class="ev"><b>국내 금융사 B</b>상담 요약 AI 수행(2026)</td></tr>
+        <tr><td class="rq">대전 먼저, 서울로 확대</td><td class="us">대전 센터에 먼저 적용해 효과와 사용성을 확인하고, 그 결과로 서울 확대 범위를 정합니다.</td><td class="ev"><b>고객 요청 순서</b>워크숍에서 말씀하신 순서</td></tr>
+        <tr><td class="rq">불완전판매 징후 먼저 선별</td><td class="us">전체 상담에서 상품 설명 누락 같은 징후를 골라 품질관리 담당자에게 넘기는 방식을 데모로 보여 드립니다.</td><td class="ev"><b>데모로 제시</b>귀사 평가 기준표를 받아 반영</td></tr>
+        <tr><td class="rq">도입 효과를 숫자로</td><td class="us">후처리 시간과 품질평가 범위를 도입 전후로 같은 기준으로 측정하는 방법을 정합니다. 목표 값은 담당 부서 확인 후 확정합니다.</td><td class="ev"><b>현재 값</b>후처리 2분 40초, 평가 약 3%</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+  <div class="pno">누리생명 사전 제안 요약  |  6</div>
+</section>
+
+<!-- 7 요구사항별 대응 2 -->
+<section class="page">
+  <div class="sec"><b>03</b>요구사항별 대응</div><div class="rule"></div>
+  <h2>보호 · 규제 · 운영: 지킬 것과 맡을 것</h2>
+  <p class="lead">정보보호와 금융 규제는 <b>확인된 것만 약속</b>하고, 나머지는 확인 후 확정합니다</p>
+  <div class="ct">
+    <div class="fill">
+    <table class="tb">
+      <colgroup><col style="width:25%"><col style="width:48%"><col style="width:27%"></colgroup>
+      <thead><tr><th>요구사항</th><th>우리 대응</th><th>근거 · 사례</th></tr></thead>
+      <tbody>
+        <tr><td class="rq">개인신용정보 보호</td><td class="us">가림 처리, 국내 보관, 외부 학습 금지를 함께 지키는 구조로 설계합니다. 세부 기능은 담당 부서 확인 후 확정합니다.</td><td class="ev"><b>국내 데이터센터 기반</b>삼성SDS 클라우드 플랫폼</td></tr>
+        <tr><td class="rq">감독 규정 절차 준비</td><td class="us">업무 중요도 평가, 사업자 안전성 평가, 이사회 보고에 필요한 자료를 함께 준비하는 방안을 담당 부서 확인 후 확정합니다.</td><td class="ev"><b>확인 후 안내</b>관련 이력은 확인해 안내</td></tr>
+        <tr><td class="rq">차세대 오픈 뒤 3년 운영</td><td class="us">클라우드 전환과 운영 대행 경험으로 운영 체계를 맡습니다. 운영 범위는 담당 부서 확인 후 확정합니다.</td><td class="ev"><b>단우중공업 · 라온로지스</b>클라우드 전환 · 운영(제조 · 물류)</td></tr>
+        <tr><td class="rq">24시간 대응, 피크 확장</td><td class="us">월말 수납과 연말정산 때 자원을 늘리는 방식과 24시간 대응 체계를 제시합니다. 체계는 담당 부서 확인 후 확정합니다.</td><td class="ev"><b>미르리테일</b>피크 트래픽 3배 대응(유통)</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+  <div class="pno">누리생명 사전 제안 요약  |  7</div>
+</section>
+
+<!-- 8 데이터 경계 + 통합 운영 -->
+<section class="page">
+  <div class="sec"><b>03</b>요구사항별 대응</div><div class="rule"></div>
+  <h2>상담 데이터는 경계 안에서, 운영은 한 곳에서</h2>
+  <p class="lead">데이터가 흐르는 길과 운영이 모이는 곳을 <b>그림 하나씩</b>으로 정리했습니다</p>
+  <div class="ct">
+    <div class="two">
+      <div class="pn">
+        <div class="ph"><svg class="ic"><use href="#i-shd"/></svg>상담 데이터가 흐르는 길</div>
+        <div class="pb">
+          <div class="secure">
+            <span class="chip">국내 보관 경계</span>
+            <div class="flow3">
+              <div class="fb"><svg class="ic" style="color:var(--p)"><use href="#i-ppl"/></svg><div class="k16">상담 녹취</div><div class="t14">텍스트로 바꿈</div></div>
+              <div class="ar">›</div>
+              <div class="fb hl"><svg class="ic"><use href="#i-shd"/></svg><div class="k16">가림 처리</div><div class="t14" style="color:#fff">개인정보 가린 뒤</div></div>
+              <div class="ar">›</div>
+              <div class="fb"><svg class="ic" style="color:var(--p)"><use href="#i-ai"/></svg><div class="k16">AI 요약 · 평가</div><div class="t14">상담사가 확인</div></div>
+            </div>
+            <div class="band">모든 단계를 국내 데이터센터 안에 두는 구조로 설계</div>
+          </div>
+          <div class="nox"><div class="x">✕</div><div class="t14"><b>외부 AI 학습</b>: 상담 데이터로 외부 모델을 학습시키지 않는 구조로 설계합니다</div></div>
+          <div class="cap">가림 방식과 망분리 예외 범위: 담당 부서 확인 후 확정합니다.</div>
+        </div>
+      </div>
+      <div class="pn">
+        <div class="ph"><svg class="ic"><use href="#i-net"/></svg>운영이 모이는 곳</div>
+        <div class="pb">
+          <div class="hub">
+            <svg class="ln" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <g stroke="#8FB6EA" stroke-width="2" stroke-dasharray="6 5">
+                <line x1="50" y1="50" x2="24" y2="12" vector-effect="non-scaling-stroke"/>
+                <line x1="50" y1="50" x2="76" y2="12" vector-effect="non-scaling-stroke"/>
+                <line x1="50" y1="50" x2="80" y2="62" vector-effect="non-scaling-stroke"/>
+                <line x1="50" y1="50" x2="50" y2="92" vector-effect="non-scaling-stroke"/>
+                <line x1="50" y1="50" x2="20" y2="62" vector-effect="non-scaling-stroke"/>
+              </g>
+            </svg>
+            <div class="c"><svg class="ic"><use href="#i-net"/></svg>통합<br>운영</div>
+            <div class="nd" style="left:24%;top:12%"><svg class="ic"><use href="#i-srv"/></svg>차세대 시스템</div>
+            <div class="nd" style="left:76%;top:12%"><svg class="ic"><use href="#i-ai"/></svg>상담 AI</div>
+            <div class="nd" style="left:80%;top:62%"><svg class="ic"><use href="#i-cld"/></svg>AI 자원</div>
+            <div class="nd" style="left:50%;top:92%"><svg class="ic"><use href="#i-cal"/></svg>24시간 대응</div>
+            <div class="nd" style="left:20%;top:62%"><svg class="ic"><use href="#i-cht"/></svg>피크 확장</div>
+          </div>
+          <div class="t14">차세대 시스템과 상담 AI를 같은 운영 창구에서 봅니다.</div>
+          <div class="cap">운영 범위와 대응 체계: 담당 부서 확인 후 확정합니다.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pno">누리생명 사전 제안 요약  |  8</div>
+</section>
+
+<!-- 9 도입 범위와 순서 -->
+<section class="page">
+  <div class="sec"><b>03</b>요구사항별 대응</div><div class="rule"></div>
+  <h2>무엇을 맡고, 어떤 순서로 넓힐까</h2>
+  <p class="lead">상담 AI는 <b>대전에서 먼저 확인</b>하고, 운영은 차세대 오픈에 맞춥니다</p>
+  <div class="ct">
+    <div class="two">
+      <div class="pn">
+        <div class="ph"><svg class="ic"><use href="#i-srv"/></svg>사업 범위</div>
+        <div class="pb">
+          <div class="troot navy">고객센터 AI + 차세대 운영<span>이번에 함께 선정하는 두 영역</span></div>
+          <div class="stem"></div>
+          <div class="tbr">
+            <div class="tcol"><div class="tlab">고객센터 AI</div><div class="leafs" style="grid-template-columns:1fr 1fr">
+              <div class="leaf"><div class="k16">상담 요약</div><div class="t14">AI 초안, 상담사 수정</div></div>
+              <div class="leaf"><div class="k16">품질평가</div><div class="t14">전체 상담 징후 선별</div></div>
+            </div></div>
+            <div class="tcol keep"><div class="tlab">차세대 운영</div><div class="leafs">
+              <div class="leaf"><div class="k16" style="color:var(--b3)">클라우드 운영</div><div class="t14">오픈 뒤 3년</div></div>
+            </div></div>
+          </div>
+          <div class="cap">세부 범위와 상품 구성: 담당 부서 확인 후 확정합니다.</div>
+        </div>
+      </div>
+      <div class="pn">
+        <div class="ph"><svg class="ic"><use href="#i-fac"/></svg>상담 AI 도입 순서</div>
+        <div class="pb">
+          <div class="vst">
+            <div class="vs"><div class="no" style="background:var(--lt)">1</div><div><div class="k16">대전 센터 적용</div><div class="t14">상담 요약을 먼저 써 봅니다</div></div></div>
+            <div class="down">▼</div>
+            <div class="vs"><div class="no" style="background:var(--b2)">2</div><div><div class="k16">효과 확인</div><div class="t14">후처리 시간과 평가 범위를 측정합니다</div></div></div>
+            <div class="down">▼</div>
+            <div class="vs"><div class="no" style="background:var(--p)">3</div><div><div class="k16">서울 센터 확대</div><div class="t14">확인 결과로 범위와 시기를 정합니다</div></div></div>
+          </div>
+          <div class="cap">단계별 시기: 귀사와 협의해 정합니다.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pno">누리생명 사전 제안 요약  |  9</div>
+</section>
+
+<!-- 10 차별점 -->
+<section class="page">
+  <div class="sec"><b>04</b>차별점</div><div class="rule"></div>
+  <h2>보호 원칙 하나로 AI와 운영을 함께</h2>
+  <p class="lead"><b>규제 준수와 운영 안정성</b>으로 판단하실 수 있게 준비했습니다</p>
+  <div class="ct">
+    <div class="quad">
+      <div class="q q1"><div class="hdr"><div class="icc"><svg class="ic"><use href="#i-srv"/></svg></div><div class="k16">국내 데이터센터 기반</div></div><div class="t14">삼성SDS 클라우드 플랫폼은 국내 데이터센터 기반이라, 데이터를 국내에 두는 조건에서 출발합니다.</div></div>
+      <div class="q q2"><div class="hdr"><div class="icc"><svg class="ic"><use href="#i-shd"/></svg></div><div class="k16">보호를 먼저 설계</div></div><div class="t14">가림, 국내 보관, 외부 학습 금지를 따로 붙이지 않고 처음부터 한 구조로 그립니다.</div></div>
+      <div class="q q3"><div class="hdr"><div class="icc"><svg class="ic"><use href="#i-ai"/></svg></div><div class="k16">AI와 클라우드를 직접</div></div><div class="t14">생성형 AI 플랫폼과 클라우드 운영을 직접 갖춰, 상담 AI와 차세대 운영을 한 창구에서 맡습니다.</div></div>
+      <div class="q q4"><div class="hdr"><div class="icc"><svg class="ic"><use href="#i-chk"/></svg></div><div class="k16">금융사 상담 요약 경험</div></div><div class="t14">국내 금융사 B에서 상담 요약 AI를 수행해 상담 후처리 시간 35% 단축을 낸 경험이 있습니다.</div></div>
+      <div class="dia"><div>규제 준수<br>운영 안정</div></div>
+    </div>
+  </div>
+  <div class="pno">누리생명 사전 제안 요약  |  10</div>
+</section>
+
+<!-- 11 TCO 접근 -->
+<section class="page">
+  <div class="sec"><b>05</b>TCO 접근</div><div class="rule"></div>
+  <h2>3년 운영 비용은 사용량 시나리오로 범위를 만듭니다</h2>
+  <p class="lead">말씀하신 대로 <b>연도별로, 적게 쓸 때와 많이 쓸 때를 나눠</b> 보여 드리겠습니다</p>
+  <div class="ct">
+    <div class="steps">
+      <div class="stp"><div class="top"><div class="no" style="background:var(--lt)">1</div><div class="k16">사용량 기준</div></div><div class="t14">상담 건수와 피크 시기 사용량을 귀사 통계로 정리</div></div>
+      <div class="chev">›</div>
+      <div class="stp"><div class="top"><div class="no" style="background:var(--b2)">2</div><div class="k16">두 시나리오</div></div><div class="t14">적게 쓸 때와 많이 쓸 때로 나눔</div></div>
+      <div class="chev">›</div>
+      <div class="stp"><div class="top"><div class="no" style="background:var(--b3)">3</div><div class="k16">연도별 범위</div></div><div class="t14">1~3년 차를 해마다 따로 계산</div></div>
+      <div class="chev">›</div>
+      <div class="stp"><div class="top"><div class="no" style="background:var(--p)">4</div><div class="k16">범위 제시</div></div><div class="t14">내부 검토를 거쳐 범위 숫자를 제시</div></div>
+    </div>
+    <div class="low">
+      <div class="pn">
+        <div class="ph"><svg class="ic"><use href="#i-cht"/></svg>비용 범위 표의 구조</div>
+        <div class="pb" style="padding:8px 14px">
+          <table class="cmp">
+            <thead><tr><th>비용 항목</th><th>적게 쓸 때</th><th>많이 쓸 때</th></tr></thead>
+            <tbody>
+              <tr><td>상담 AI 이용</td><td class="e">확정 후 제시</td><td class="e">확정 후 제시</td></tr>
+              <tr><td>클라우드 운영</td><td class="e">확정 후 제시</td><td class="e">확정 후 제시</td></tr>
+              <tr><td>AI용 자원</td><td class="e">확정 후 제시</td><td class="e">확정 후 제시</td></tr>
+              <tr><td>연도별 합계</td><td class="e">확정 후 제시</td><td class="e">확정 후 제시</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="pn">
+        <div class="ph"><svg class="ic"><use href="#i-won"/></svg>한 숫자가 아니라 범위로</div>
+        <div class="pb">
+          <div class="range">
+            <div class="t14">사용량 요금은 수납과 연말정산 피크에 따라 달라져 한 숫자로 정하기 어렵습니다.</div>
+            <div class="rbar"><span class="m" style="left:18%"></span><span class="m" style="left:80%"></span></div>
+            <div class="rlab"><span>적게 쓸 때</span><span>제시 범위</span><span>많이 쓸 때</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="banner navy"><div class="k16">다음 단계</div><div class="t14">상담 유형 통계와 피크 사용량을 받은 뒤, 내부 검토를 거쳐 범위 숫자를 따로 제시드리겠습니다.</div></div>
+  </div>
+  <div class="pno">누리생명 사전 제안 요약  |  11</div>
+</section>
+
+<!-- 12 레퍼런스 -->
+<section class="page">
+  <div class="sec"><b>06</b>레퍼런스</div><div class="rule"></div>
+  <h2>상담 AI와 클라우드 운영 수행 사례</h2>
+  <p class="lead">금융 상담 AI 사례와 <b>업종이 다른 운영 사례</b>를 구분해 보여 드립니다</p>
+  <div class="ct">
+    <div class="tiles">
+      <div class="tile"><div class="nm">국내 금융사 B</div><div class="big">35<small>%</small></div><div class="t14">상담 후처리 시간 단축</div></div>
+      <div class="tile"><div class="nm">단우중공업</div><div class="big">18<small>%</small></div><div class="t14">운영비 절감, 이전 중 장애 0건</div></div>
+      <div class="tile"><div class="nm">라온로지스</div><div class="big">22<small>%</small></div><div class="t14">인프라 비용 절감</div></div>
+      <div class="tile"><div class="nm">미르리테일</div><div class="big">3<small>배</small></div><div class="t14">피크 트래픽 대응</div></div>
+    </div>
+    <div class="fill">
+      <table class="mx">
+        <colgroup><col style="width:19%"><col style="width:33%"><col><col><col><col></colgroup>
+        <thead><tr><th>사례</th><th>업종 · 상품 · 기간</th><th>금융권</th><th>상담 AI</th><th>클라우드 운영</th><th>피크 확장</th></tr></thead>
+        <tbody>
+          <tr><td>국내 금융사 B</td><td>금융 · Brity Copilot · 2026</td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot o"></span></td><td><span class="dot o"></span></td></tr>
+          <tr><td>단우중공업</td><td>조선기자재 · SCP + MSP · 2024~2025</td><td><span class="dot o"></span></td><td><span class="dot o"></span></td><td><span class="dot"></span></td><td><span class="dot o"></span></td></tr>
+          <tr><td>라온로지스</td><td>물류 · 클라우드 MSP · 2023~2024</td><td><span class="dot o"></span></td><td><span class="dot o"></span></td><td><span class="dot"></span></td><td><span class="dot o"></span></td></tr>
+          <tr><td>미르리테일</td><td>유통 · SCP · 2025</td><td><span class="dot o"></span></td><td><span class="dot o"></span></td><td><span class="dot o"></span></td><td><span class="dot"></span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cap">성과는 각 사례의 결과이며, 사업 범위와 조건에 따라 달라집니다.</div>
+  </div>
+  <div class="pno">누리생명 사전 제안 요약  |  12</div>
+</section>
+
+<!-- 13 추진 체계와 일정 -->
+<section class="page">
+  <div class="sec"><b>07</b>추진 체계와 일정</div><div class="rule"></div>
+  <h2>사전 제안에서 3년 운영까지의 흐름</h2>
+  <p class="lead">2월 5일 제출 뒤의 단계는 <b>귀사 일정에 맞춰</b> 순서로만 표시했습니다</p>
+  <div class="ct">
+    <div class="ms">
+      <div class="mi"><div class="mc" style="background:var(--b2)">01</div><div class="k16">02-05</div><div class="t14">사전 제안 요약 제출</div></div>
+      <div class="mi"><div class="mc" style="background:var(--p)">02</div><div class="k16">RFP 공고 후</div><div class="t14">본 제안서 제출</div></div>
+      <div class="mi"><div class="mc" style="background:var(--b2)">03</div><div class="k16">선정 후</div><div class="t14">대전 센터 상담 AI 착수</div></div>
+      <div class="mi"><div class="mc" style="background:var(--p)">04</div><div class="k16">효과 확인 후</div><div class="t14">서울 센터 확대</div></div>
+      <div class="mi"><div class="mc" style="background:var(--nv)">05</div><div class="k16">차세대 오픈 후</div><div class="t14">3년 클라우드 운영</div></div>
+    </div>
+    <div class="roles">
+      <div class="rl" style="border-top-color:var(--p)"><div class="hdr"><div class="icc" style="background:var(--p)"><svg class="ic"><use href="#i-ppl"/></svg></div><div class="k16">고객 창구</div></div><div class="t14">일정 · 자료 · 의견을 한 곳에서 받습니다</div></div>
+      <div class="rl" style="border-top-color:var(--b2)"><div class="hdr"><div class="icc" style="background:var(--b2)"><svg class="ic"><use href="#i-ai"/></svg></div><div class="k16">상담 AI</div></div><div class="t14">요약 · 품질평가 설계와 데모</div></div>
+      <div class="rl" style="border-top-color:var(--b3)"><div class="hdr"><div class="icc" style="background:var(--b3)"><svg class="ic"><use href="#i-cld"/></svg></div><div class="k16">클라우드 운영</div></div><div class="t14">차세대 운영, 피크 확장, 24시간 대응</div></div>
+      <div class="rl" style="border-top-color:var(--nv)"><div class="hdr"><div class="icc" style="background:var(--nv)"><svg class="ic"><use href="#i-shd"/></svg></div><div class="k16">보호 · 규제</div></div><div class="t14">개인정보 보호와 감독 절차 준비</div></div>
+    </div>
+    <div class="cap">역할별 담당자는 본 제안 때 안내드립니다.</div>
+  </div>
+  <div class="pno">누리생명 사전 제안 요약  |  13</div>
+</section>
+
+<!-- 14 다음 단계 -->
+<section class="page">
+  <div class="sec"><b>08</b>다음 단계</div><div class="rule"></div>
+  <h2>함께 확인할 것과 저희가 준비할 것</h2>
+  <p class="lead">자료를 받는 대로 <b>데모와 비용 범위</b>를 구체화하겠습니다</p>
+  <div class="ct">
+    <div class="chv">
+      <div class="cv" style="background:var(--lt);color:var(--nv)">지금<span>사전 제안 요약</span></div>
+      <div class="cv" style="background:var(--b2)">다음<span>자료 받아 구체화</span></div>
+      <div class="cv" style="background:var(--p)">그다음<span>RFP 공고 후 본 제안</span></div>
+    </div>
+    <div class="two">
+      <div class="pn">
+        <div class="ph"><svg class="ic"><use href="#i-ppl"/></svg>고객과 함께 확인할 것</div>
+        <div class="pb"><div class="lst">
+          <div class="li"><div class="icc l"><svg class="ic"><use href="#i-chk"/></svg></div><div class="t14">상담 품질 평가 기준표(42개 항목)와 상담 유형 통계</div></div>
+          <div class="li"><div class="icc l"><svg class="ic"><use href="#i-chk"/></svg></div><div class="t14">망분리 예외 적용 범위(정보보호팀 검토 결과)</div></div>
+          <div class="li"><div class="icc l"><svg class="ic"><use href="#i-chk"/></svg></div><div class="t14">피크 시기 사용량 등 비용 계산에 쓸 기준</div></div>
+          <div class="li"><div class="icc l"><svg class="ic"><use href="#i-chk"/></svg></div><div class="t14">RFP의 발주 범위와 제출 양식</div></div>
+        </div></div>
+      </div>
+      <div class="pn">
+        <div class="ph"><svg class="ic"><use href="#i-chk"/></svg>저희가 준비할 것</div>
+        <div class="pb"><div class="lst">
+          <div class="li"><div class="icc"><svg class="ic"><use href="#i-chk"/></svg></div><div class="t14">상담 요약 · 품질평가 데모(개인정보 가림 포함)</div></div>
+          <div class="li"><div class="icc"><svg class="ic"><use href="#i-chk"/></svg></div><div class="t14">3년 운영 비용 범위(연도별, 사용량 두 시나리오)</div></div>
+          <div class="li"><div class="icc"><svg class="ic"><use href="#i-chk"/></svg></div><div class="t14">금융 클라우드 감독 절차 준비 방안</div></div>
+          <div class="li"><div class="icc"><svg class="ic"><use href="#i-chk"/></svg></div><div class="t14">클라우드 안전성 평가 관련 이력 확인과 안내</div></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+  <div class="pno">누리생명 사전 제안 요약  |  14</div>
+</section>
+
+</main>
+<script>
+(function(){function f(){var w=document.documentElement.clientWidth,s=w>=1296?1:(w-16)/1280;document.documentElement.style.setProperty('--s',s>0?s:1)}f();addEventListener('resize',f)})();
+</script>
+</body>
+</html>
