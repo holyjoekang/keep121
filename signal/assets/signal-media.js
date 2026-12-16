@@ -13,7 +13,7 @@
   const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const safe = v => { if (!v) return ''; try { const u = new URL(v, location.href); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch (e) { return ''; } };
   let M = { photos: {}, companies: {} }, feed = [], ind = '', current = '', newsAll = 6, ready = false, radarLimit = 12, META = {}, CASES = [], GTMD = {};
-  const TOP = 5, PAGE = 12, FULL = 'radar-all', TABS = ['', '한국', '중국', '일본', '동남아', '아시아'];
+  const TOP = 5, PAGE = 12, FULL = 'radar-all', TABS = ['', '한국', '중국', '일본', '동남아', '아시아', '중동', '아프리카', '유럽', '미주', '오세아니아', '기타'];
   const co = id => M.companies[id] || null;
   const sig = id => feed.find(s => s.id === id);
   const photo = key => M.photos[key] || M.photos[{ materials: 'factory', battery: 'factory', healthcare: 'biotech' }[key]] || null;
@@ -129,9 +129,10 @@
         card.dataset.sx = '1';
         const o = mainOrg(id) || { name: card.querySelector('h3') ? card.querySelector('h3').textContent : '' };
         const k = c && IND[c.industry] ? c.industry : '';
+        if(s?.solution) card.classList.add('ks-solution-card');
         const first = card.firstElementChild;
         if (first) first.classList.add('sx-main');
-        card.insertAdjacentHTML('afterbegin', `<div class="sx-media" style="${k ? bg(k) : ''}">${k ? `<span class="sx-ind-label">${esc(IND[k][0])}</span>` : ''}${logo(o)}</div>`);
+        card.insertAdjacentHTML('afterbegin', `<div class="sx-media" style="${k ? bg(k) : ''}">${k ? `<span class="sx-ind-label">${esc(IND[k][0])}</span>` : s?.solution ? `<span class="sx-ind-label">${esc(s.solution.country)}</span>` : ''}${logo(o)}</div>`);
         if (c) {
           const links = c.orgs.filter(x => safe(x.homepage)).map(x => `<a href="${esc(safe(x.homepage))}" target="_blank" rel="noopener noreferrer">${esc(short(x.name))} 홈페이지 ↗</a>`);
           if (c.news && c.news.length) links.push(`<span class="sx-news-n">관련 뉴스 ${c.news.length}건 · 브리프에서 보기</span>`);
@@ -172,7 +173,7 @@
   }
 
   /* hash sub-pages: main story vs tool views */
-  const VIEWS = {"radar-all":["industries","dashboard","news"],"my-workspace":["workspace"],"why":["why"],"services":["services","ai-team","gtm-intro","ax"],"cases":["cases","export-success"],"pricing":["pricing","voucher"],"about":["about"],"start":["adopt","contact"]};
+  const VIEWS = {"solutions":["solutions"],"radar-all":["industries","dashboard","news"],"my-workspace":["workspace"],"why":["why"],"services":["services","ai-team","gtm-intro","ax"],"cases":["cases","export-success"],"pricing":["pricing","voucher"],"about":["about"],"start":["adopt","contact"]};
   const LEGACY = {"dashboard":"radar-all","news":"radar-all","industries":"radar-all","workspace":"my-workspace","how":"why","method":"start","ai-team":"services","gtm-intro":"services","ax":"services","voucher":"pricing","export-voucher":"pricing","subscriptions":"pricing","pilotCta":"pricing","about-expertise":"about","about-impact":"about","family":"about","adopt":"start","contact":"start","export-success":"cases"};
   const hashId = () => decodeURIComponent(location.hash.slice(1));
   const viewOf = () => VIEWS[hashId()] ? hashId() : (LEGACY[hashId()] || '');
@@ -186,7 +187,7 @@
     if (h) h.textContent = '전체 영업기회';
     if (was && !full) {
       ind = ''; radarLimit = PAGE;
-      ['search', 'regionFilter', 'typeFilter'].forEach(id => { const el = $(id); if (el) el.value = ''; });
+      ['search', 'solutionFilter', 'regionFilter', 'typeFilter'].forEach(id => { const el = $(id); if (el) el.value = ''; });
       const rf = $('regionFilter'); if (rf) rf.dispatchEvent(new Event('change', { bubbles: true }));
       industries();
     }
@@ -285,7 +286,8 @@
     }
   }, true);
 
-  ['search', 'regionFilter', 'typeFilter', 'sort'].forEach(id => { const el = $(id); if (el) el.addEventListener(id === 'search' ? 'input' : 'change', () => { radarLimit = PAGE; }, true); });
+  ['search', 'solutionFilter', 'regionFilter', 'typeFilter', 'sort'].forEach(id => { const el = $(id); if (el) el.addEventListener(id === 'search' ? 'input' : 'change', () => { radarLimit = PAGE; }, true); });
+  $('solutionFilter').addEventListener('change', () => { ind = ''; industries(); decorateCards(); });
   const onlySaved = $('onlySaved'); if (onlySaved) onlySaved.addEventListener('click', () => { radarLimit = PAGE; }, true);
 
   const obs = new MutationObserver(() => {
@@ -302,6 +304,10 @@
     M = { photos: (m && m.photos) || {}, companies: (m && m.companies) || {} };
     feed = Array.isArray(s && s.signals) ? s.signals.filter(x=>!window.KeepSignalOps||KeepSignalOps.active(x,new Date().toISOString())) : [];
     feed.forEach(x=>{if(!M.companies[x.id])M.companies[x.id]={industry:x.industry||'consulting',orgs:[{name:x.company}],news:[]};});
+    feed.filter(x=>x.solution&&x.publishedAt&&x.opportunityKind==='announced-project').forEach(x=>{
+      const org=M.companies[x.id];
+      if(!org.news?.length)org.news=[{title:x.title,source:x.source,date:x.publishedAt,url:x.url}];
+    });
     ready = true;
     all();
     applyMode(isFull());
