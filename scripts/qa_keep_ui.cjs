@@ -393,10 +393,12 @@ async function run() {
           assert.equal(await page.locator('.column').count(),20);
           assert.equal(await page.locator('.item').count(),139);
           assert.equal(await page.locator('.item[data-kind="수강생 예시"]').count(),32);
-          assert.equal(await page.locator('.column [data-file]').count(),49);
-          assert.equal(await page.locator('.download-row [data-file]').count(),49);
+          assert.equal(await page.locator('.column [data-file]').count(),52);
+          assert.equal(await page.locator('#section-11 .item[data-kind="MD"]').count(),3);
+          assert.equal(await page.locator('.download-row [data-file]').count(),52);
           assert.equal(await page.locator('.item template').evaluateAll(ts=>ts.filter(t=>!t.content.textContent.trim()).length),0);
           await page.locator('#promptLink').click();
+          await page.locator('#promptLink[aria-current="page"]').waitFor({timeout:5000});
           assert.equal(await page.locator('.item:visible').count(),44);
           await page.locator('#query').fill('지휘하는 순서를 표로');
           const visible=page.locator('.item:visible');

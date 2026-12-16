@@ -497,6 +497,30 @@
       "files/instructor-v1-33.part",
       "files/instructor-v1-34.part"
     ]
+  },
+  {
+    "name": "DESIGN-claude.md",
+    "size": 34778,
+    "sha256": "8ab0131ba2d0afa3a1c584d9abe24d38e257eb897447c07ac1b5c840370ed4cd",
+    "sources": [
+      "files/design-claude.md"
+    ]
+  },
+  {
+    "name": "DESIGN-airbnb.md",
+    "size": 31709,
+    "sha256": "aed88795f18368b53e3ed45dc043f076bce8211280b409b8a780903575d4b085",
+    "sources": [
+      "files/design-airbnb.md"
+    ]
+  },
+  {
+    "name": "DESIGN-ferrari.md",
+    "size": 25558,
+    "sha256": "3c9dcf6ef3c271aa2ee69416ed9226a1e28b237c05b40edc1950a2dbc40ecd92",
+    "sources": [
+      "files/design-ferrari.md"
+    ]
   }
 ];
   const order=[13,12,11,10,9,8,7,6,5,4,3,2,1,0,16,15,14,19,18,17,20];

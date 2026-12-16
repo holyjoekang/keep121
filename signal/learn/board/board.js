@@ -52,7 +52,12 @@
   $('#reset').onclick=()=>{reset();change();q.focus()};
   groupButtons.forEach(b=>{b.onclick=()=>{group=b.dataset.group;col.value='';change()}});
   [q,kind,col].forEach(el=>el.addEventListener(el===q?'input':'change',()=>{if(el===col)group='all';change()}));
-  tabs.forEach(t=>t.addEventListener('click',e=>{if(t.hash===location.hash){e.preventDefault();view()}}));
+  tabs.forEach(t=>t.addEventListener('click',e=>{
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
+    e.preventDefault();
+    if(t.hash!==location.hash)history.pushState(null,'',t.hash);
+    view();
+  }));
   $('#prev').onclick=()=>slide(-1);$('#next').onclick=()=>slide(1);
   function slide(n){const c=columns.find(x=>!x.hidden);if(c)shelf.scrollBy({left:n*(c.offsetWidth+18),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}
   const dialog=$('#reader'),paper=$('#paper'),save=$('#saveBody'),copy=$('#copyBody');
