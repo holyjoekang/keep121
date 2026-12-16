@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261217-selection67'
+V = '20261217-selection69'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -48,6 +48,10 @@ for c in D['cases']:
         if '정확한 체결일 미공개' in c['achievementDate'] and '현재 계약' in c['achievementDate']:
             assert '상한일' in c['reviewStatus'] and '미공개' in c['fact'], f"missing contract date uncertainty: {c['company']}"
             assert datetime.date.fromisoformat(c['achievementSort']) <= datetime.date.fromisoformat(c['date']), f"contract confirmation after source: {c['company']}"
+        if c['outcomeKind'] == '법인 최초 상업 수출매출':
+            assert c['type'] == '첫 수출 성공' and all(w in c['fact'] for w in ('수출매출 없음', '임상연구용', '국가별 금액', '통관 수출액', '수금', '미공개')), f"missing first commercial revenue evidence limits: {c['company']}"
+            assert '기간 종료일' in c['reviewStatus'] and '실제 첫 거래일이 아님' in c['reviewStatus'], f"missing first revenue period provenance: {c['company']}"
+            assert c['achievementSort'] <= c['date'], f"first revenue period after disclosure: {c['company']}"
         if c['outcomeKind'] == '첫 해외 산업 AI 공급 계약 체결':
             assert c['type'] == '첫 수출 성공' and all(w in c['fact'] for w in ('첫 해외 공급계약', '계약일이 아님', '유상 도입', '실현 매출', '수금')), f"missing industrial AI export stage: {c['company']}"
             assert all(w in c['reviewStatus'] for w in ('상한일', '기업 원문 게시일 미공개', '독립')), f"missing source-date provenance: {c['company']}"

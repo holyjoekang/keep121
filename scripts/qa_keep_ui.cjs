@@ -325,6 +325,7 @@ async function run() {
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('첫 해외 기술 수출계약은 기술·장비 도입 완료 및 후속 사업 전망과 구분합니다.'),'first technology export versus deployment and future project');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('첫 해외 소프트웨어 라이선스 계약은 계정 활성화·유상 도입·실현 매출과 구분합니다.'),'first software license contract versus activation and realized revenue');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('날짜가 명시된 관련 기관 발표는 기업 원문 게시일이나 실제 계약일과 구분합니다.'),'dated related source versus actual contract and company publication');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('최초 상업 수출매출은 이전 임상용 제품 보급·국가별 통관 수출액·수금과 구분합니다.'),'first commercial export revenue versus clinical supply and collections');
           const tabs=page.locator('#export-success [data-type]');
           assert.equal(await tabs.count(),10,'all export type filters');
           for(let i=0;i<await tabs.count();i++){
