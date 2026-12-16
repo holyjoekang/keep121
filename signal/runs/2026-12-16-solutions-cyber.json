@@ -11,7 +11,27 @@
   },
   "count": 164,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "status": "verified",
+    "verifiedAt": "2026-12-16T09:12:16+09:00",
+    "commit": "02f4b451b93fddd78705e42d701dbc4395379b90",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/218",
+    "workflow": "https://github.com/holyjoekang/keep121/actions/runs/49680609110",
+    "url": "https://keep121.co.kr/signal/#solutions",
+    "feedUrl": "https://keep121.co.kr/signal/signals.json",
+    "feedRunId": "2026-12-16-solutions-cyber",
+    "count": 164,
+    "activeCount": 158,
+    "solutionCount": 34,
+    "solutionActive": 22,
+    "checks": [
+      "Keep family UI QA passed",
+      "KeepSignal data QA passed",
+      "Pages deployment succeeded",
+      "Production feed run ID, input hash, count, Bahrain and GEOSA records verified",
+      "Public solutions page 7d 13 / 30d 33, Middle East 8 of 16, Bahrain brief and radar filter 22 verified"
+    ]
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
