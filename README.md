@@ -1,8 +1,40 @@
 # Keep121 — Every one, kept. 한 사람도 빠짐없이, 지키다
 
-단체 안전 플랫폼 Keep121(구 SafeFlock) 소개 홈페이지 (GitHub Pages). 디자인은 Keep121 브랜드 가이드 v1.0(색상·글꼴·로고·명칭 체계)을 따릅니다.
+[Keep121 운영 사이트](https://keep121.co.kr/)와 각 서비스의 소스, 운영 데이터, 배포 절차를 관리합니다. GitHub Pages에서 제공하는 정적 사이트입니다. 아래 표는 현재 서비스의 출발점이며, 11월부터의 사업 계획과 변경 기록은 하단에 보존했습니다.
 
-**https://holyjoekang.github.io/keep121/**
+## 서비스 안내
+
+| 서비스 | 주요 업무 | 관련 문서와 소스 |
+|---|---|---|
+| [Keep121](https://keep121.co.kr/) · [Guide](https://keep121.co.kr/guide/) | 단체 점호와 승하차 확인, 미확인자 대응 | [메뉴 구성](data/site.json) · [Guide 계획](docs/guide-v3-mvp.md) |
+| [KeepSignal](https://keep121.co.kr/signal/) | 해외영업 기회 조사, 고객별 제안 준비, 현업 실습 | [진행 현황](signal/README.md) · [조사와 검증](signal/OPERATIONS.md) |
+| [KeepExpert](https://keep121.co.kr/expert/) | 전문가 프로필과 개인별 브리프 | [브리프 운영](expert/brief/README.md) |
+| [KeepHome](https://keep121.co.kr/home/) | 개인 홈페이지 제작 서비스 | [소스](home/) |
+| [KeepNews](https://keep121.co.kr/news/) · [KeepTrend](https://keep121.co.kr/trend/) | 뉴스와 트렌드 퀴즈 | [뉴스](news/) · [트렌드](trend/) |
+| [관련 서비스](https://keep121.co.kr/related.html) | KeepTrip, KeepMentor 등 다른 서비스로 이동 | [안내 본문](content/pages/related.html) |
+
+## 2026-12-17 진행 현황
+
+- **KeepSignal 교육·실습**을 [하나의 메뉴](https://keep121.co.kr/signal/learn/)로 통합했습니다. 해외영업 워크북 11장, 이틀간의 16교시 실습, 강의 자료, 수업 후 AX 적용을 순서대로 이용할 수 있습니다.
+- [강의 자료실](https://keep121.co.kr/signal/learn/board/)에서 20개 주제의 카드 139개를 검색하고 프롬프트 44개를 복사하거나 자료 52개를 개별로 받을 수 있습니다. 본문과 파일은 이 저장소에서 제공합니다. [파일 구성 및 미확보 내역](signal/learn/board/README.md)을 구분해 기록했습니다.
+- [교육 메뉴 통합 #243](https://github.com/holyjoekang/keep121/pull/243) · [독립 자료실 #245](https://github.com/holyjoekang/keep121/pull/245) · [수출 사례 출처 검토 #244](https://github.com/holyjoekang/keep121/pull/244)
+
+## 메뉴 변경과 README 운영
+
+1. 새 화면이나 기능을 수정할 때 해당 폴더의 README에 목적·사용법·제약을 적고, 빌드 원본과 배포 파일을 함께 갱신합니다. 화면 변경은 [공통 UI 및 QA 지침](docs/keep-family-ci.md)에 따라 대상 주소와 검사 결과를 PR에 남깁니다.
+2. `main`에 변경이 들어오면 [Keep121 menu README](https://github.com/holyjoekang/keep121/actions/workflows/menu-readmes.yml)가 변경된 HTML 메뉴 폴더와 HTML을 가진 상위 폴더, 루트의 `README.md`에 최근 5건을 기록합니다. 새 메뉴에는 문서를 만듭니다. 예를 들어 자료실 파일 교체는 `signal/learn/board`, `signal/learn`, `signal`, 루트에 기록됩니다.
+3. 한국 시각의 커밋 일시, 제목, 변경 파일, 커밋 링크를 표시합니다. 작성자가 쓴 설명은 유지합니다. README만 바뀐 커밋은 건너뜁니다. 메뉴가 없는 자료 폴더의 변경은 가장 가까운 메뉴에서 확인합니다. 다른 워크플로가 만든 커밋 등 누락분은 6시간 간격으로 재확인합니다.
+
+[자동 기록 코드](scripts/sync_menu_readmes.py) · [테스트](scripts/test_menu_readmes.py) · [실행 설정](.github/workflows/menu-readmes.yml)
+
+저장소 루트에서 Python 3.9 이상과 전체 Git 이력으로 점검합니다. `--check`는 누락된 경로를 표시하고 파일을 수정하지 않습니다. 초기 기준은 교육 메뉴 통합 직전이며 이후에는 루트 문서 안의 마지막 처리 커밋을 읽습니다.
+
+```bash
+python3 scripts/test_menu_readmes.py -v
+python3 scripts/sync_menu_readmes.py --before e1103b61be700d54440e5b11f125ed77db9bd125 --check
+```
+
+## Keep121 본사이트와 이전 변경 기록
 
 ## 2026-11-12 시장 규모·연도별 목표 재산정
 

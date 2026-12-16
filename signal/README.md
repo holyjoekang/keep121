@@ -1,6 +1,57 @@
-# KeepSignal — 공개 영업기회 피드 (2026-12-09)
+# KeepSignal · 해외영업 기회 발굴과 실무 교육
 
-현재 운영 계약: [OPERATIONS.md](OPERATIONS.md). 아래 V0.1~V0.5 내용은 변경 이력이며 현재 평가/갱신은 V0.6을 따른다.
+[운영 사이트](https://keep121.co.kr/signal/) · [교육·실습](https://keep121.co.kr/signal/learn/) · [조사·검증·발행 기준](OPERATIONS.md) · [Keep121 전체 서비스](../README.md)
+
+## 2026-12-17 진행 현황
+
+공개 자료에서 영업 기회를 찾고, 검토할 기업을 고른 뒤 첫 질문과 제안서를 준비합니다. 교육 과정에서는 같은 순서를 가상 고객에게 적용합니다. 신호가 실제 구매 의사를 뜻하지는 않습니다. 비용, 계약 조건, 고객 발송은 담당자가 결정합니다.
+
+| 단계 | 화면과 자료 | 운영 상태 |
+|---|---|---|
+| 기회 발굴 | [홈](https://keep121.co.kr/signal/) · [기회](signals.json) · [공식 접점](contacts.json) | 회사와 지역, 발표일과 원문을 확인하고 다음 행동을 정합니다. 발행·보류·중복 판정은 [운영 기준](OPERATIONS.md)을 따릅니다. |
+| 시장과 솔루션 | [국가별 GTM](https://keep121.co.kr/signal/gtm/) · [솔루션](solutions.json) | 국가별 우선 후보와 기업 브리프를 검토합니다. [GTM 관리](gtm/README.md)에서 생성 방법을 확인합니다. |
+| 영업 전략 | [AI 글로벌 영업팀](https://keep121.co.kr/signal/agents/) · [사례](https://keep121.co.kr/signal/cases/) · [Smart BTU](https://keep121.co.kr/signal/cases/smart-btu/) | 기존 7개 역할의 산출물과 검토자를 구분합니다. Smart BTU에서는 고정 후보 10곳을 비교합니다. |
+| 수출 사례 | [수출 성공사례](https://keep121.co.kr/signal/#export-success) · [사례 데이터](export-cases.json) | 10개 유형별 100선의 원문 사실과 적용안을 구분합니다. [#244](https://github.com/holyjoekang/keep121/pull/244) 시점의 근거 검토 진도는 98/100입니다. |
+| 교육·실습 | [과정 안내](learn/README.md) · [실습실](sales-lab/README.md) · [자료실](learn/board/README.md) | 워크북에서 사례를 읽고, 교시별 실습과 자료를 연 뒤, AX 현업 적용으로 이어집니다. |
+
+## 교육·실습 개편
+
+[메뉴 통합 #243](https://github.com/holyjoekang/keep121/pull/243)에서 홈, 워크북, AX 교육과 실습실을 연결했고 [독립 자료실 #245](https://github.com/holyjoekang/keep121/pull/245)에서 강의 본문과 첨부 자료를 저장소로 옮겼습니다. 이전 외부 보드를 열거나 로그인할 필요가 없습니다.
+
+| 과정 | 진행 방법 | 결과물 |
+|---|---|---|
+| 수업 전 | [워크북](https://keep121.co.kr/signal/book/) 11장·실습 29개 중 3장의 중국 대리상 메일 읽기 | 확인된 사실과 추가 질문 |
+| 1일차 8시간 | [1교시 시작](https://keep121.co.kr/signal/sales-lab/#/lesson/1/1) · AI 업무 분류, 메일 회신, 중국 시장과 파트너 조사, 파이프라인 검산 | 중국어 회신 초안, 파트너 평가표, 우선 기회 1건 |
+| 2일차 8시간 | [2일차 시작](https://keep121.co.kr/signal/sales-lab/#/lesson/2/1) · 마진과 협상, 제안서, 역할과 검수, 신규 고객 적용 | 한 장 제안서, 주간 보고 지침, 90일 실행계획과 3분 발표 |
+| 현업 적용 | [AX 전환교육](https://keep121.co.kr/signal/ax/)에서 팀 업무를 선정하고 4주간 추적 | 업무별 소요 시간과 검토 기록 |
+
+[시간표](https://keep121.co.kr/signal/learn/#plan)는 매일 09:00–18:00, 점심 1시간을 제외한 8교시입니다. 각 교시는 설명 10분, 실습 35분, 검토 15분입니다. 실습실에서 완료를 표시하면 같은 브라우저의 과정 안내에서 진도를 확인할 수 있습니다.
+
+### 강의 자료실과 남은 작업
+
+- [강의 보드](https://keep121.co.kr/signal/learn/board/)에 20개 주제와 139개 카드를 배치했습니다. [프롬프트 44개](https://keep121.co.kr/signal/learn/board/#prompts)와 비식별 처리한 수강생 예시 32개를 포함합니다. 주제·유형·본문·파일명으로 검색합니다.
+- [파일 52개](https://keep121.co.kr/signal/learn/board/#downloads)는 강의 항목에 대응하는 44개, 실습자료에서 추가한 5개, 공개 출처의 디자인 Markdown 3개입니다. 기본 묶음은 21개입니다. 원래 첨부 53개와 새 자료실 파일의 집계 기준이 다릅니다.
+- 출결 PDF, As-Is/To-Be 워크시트, 채팅 이메일 취합 결과, 분기 보고 SKILL.md, 업무분장표 PNG, 강사용 464MB ZIP 등 **원본 6개는 미확보**입니다. 디자인 문서 3개도 원본과 버전 일치 여부를 확인하지 못했습니다. [자료실 갱신 절차](learn/board/README.md)를 참고하세요.
+- 출결, 참가자 신원, 실제 고객명 및 비공개 계약 조건을 공개 저장소에 올리지 않습니다. 예제에는 가상 데이터를 사용합니다. 실습 노트와 진도는 해당 브라우저에서만 관리합니다.
+
+## 유지보수와 검증
+
+| 수정 범위 | 관리 위치 | 확인 항목 |
+|---|---|---|
+| 교육 메뉴·시간표 | [learn](learn/README.md) · [sales-lab](sales-lab/README.md) | 8개 모듈, 16교시 연결, 날짜별 탭, 진도 복원 |
+| 강의 보드 | [learn/board](learn/board/README.md) | 필터 건수, 전문·복사, 개별 파일과 기본 묶음, 분할 파일 재조립 및 SHA-256 |
+| 워크북·AX | [book](book/README.md) · [ax](ax/README.md) | 생성기와 배포본의 공통 메뉴, 교시 이동, 자료실 복귀 |
+| 공개 영업기회 | [OPERATIONS.md](OPERATIONS.md) | 원문 발표일, 근거, 중복과 상태, 연락 경로, 데이터 검사 |
+
+- [#245 UI 검사](https://github.com/holyjoekang/keep121/actions/runs/49922408806)와 [데이터 검사](https://github.com/holyjoekang/keep121/actions/runs/49922408794)를 통과했습니다. [운영 배포 기록](https://github.com/holyjoekang/keep121/actions/runs/49923657407)에는 #244와 #245가 함께 포함됩니다.
+- 저장소 루트에서 `python3 -m http.server 5173`을 실행하고 `/signal/learn/`과 `/signal/learn/board/`를 엽니다. [공통 점검 기준](../docs/keep-family-ci.md)에 따라 390·768·1440px에서 확인합니다.
+- 각 하위 메뉴의 변경 이력은 [자동 기록 작업](../.github/workflows/menu-readmes.yml)이 관리합니다. 절차와 미완료 항목은 담당자가 이 문서와 각 폴더의 설명에 갱신합니다.
+
+## 과거 버전과 기능별 구현 기록
+
+아래 수치와 일정은 각 버전을 작성한 시점의 기록입니다. 최신 발행 절차는 [운영 기준](OPERATIONS.md)을 우선합니다.
+
+### 초기 공개 영업기회 피드
 
 - URL: https://keep121.co.kr/signal/
 - 정적 HTML/CSS/JS + signals.json. 별도 서버나 유료 API 불필요.
