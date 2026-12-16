@@ -7,8 +7,8 @@
   const terms=x=>[...new Set(norm(x).split(/[,;·/]+/).flatMap(x=>[x.trim(),...x.trim().split(/\s+/)]).filter(x=>x.length>=2))];
   const day=x=>String(x||'').slice(0,10);
   const age=(a,b)=>Math.max(0,Math.floor((Date.parse(day(a))-Date.parse(day(b)))/86400000));
-  const regionMatch=(focus,region)=>!focus||focus==='아시아'||focus===region||region==='아시아'||(focus==='중국·동남아'&&['중국','동남아'].includes(region));
-  function active(s,now){return (s.status==='active'||s.origin==='manual')&&(!s.deadline||Date.parse(s.deadline.length===10?s.deadline+'T23:59:59+09:00':s.deadline)>=Date.parse(now));}
+  const regionMatch=(focus,region)=>!focus||focus===region||(focus==='아시아'&&!['아프리카','유럽','미주','오세아니아','기타'].includes(region))||(region==='아시아'&&['한국','중국','일본','동남아','중국·동남아'].includes(focus))||(focus==='중국·동남아'&&['중국','동남아'].includes(region));
+  function active(s,now){return (s.status==='active'||s.origin==='manual')&&(!s.entryUntil||Date.parse(s.entryUntil)>=Date.parse(now))&&(!s.deadline||Date.parse(s.deadline.length===10?s.deadline+'T23:59:59+09:00':s.deadline)>=Date.parse(now));}
   function score(s,q,now){
     const corpus=norm([s.title,s.evidence,s.type,...(s.tags||[])].join(' '));
     const hits=terms(q.product).filter(x=>corpus.includes(x)),sectors=terms(q.targetSector).filter(x=>corpus.includes(x));

@@ -19,7 +19,7 @@ DAILY, STATE, HIST = OUT / 'daily.json', OUT / 'state.json', OUT / 'history'
 KST = dt.timezone(dt.timedelta(hours=9))
 PROFILE_NAMES = {'export': '수출 중소기업', 'it': 'B2B 솔루션 스타트업', 'partner': '중국·아시아 진출 기업',
                  'strategy': '사업개발 컨설팅', 'institution': '창업지원기관', 'logistics': '물류 영업', 'buy': '구매·SCM'}
-OVERSEAS = ('중국', '일본', '동남아', '아시아')
+OVERSEAS = ('중국', '일본', '동남아', '아시아', '중동', '아프리카', '유럽', '미주', '오세아니아')
 VOUCHER_LISTS = ['https://www.exportvoucher.com/portal/board/boardList?bbs_id=1']
 VOUCHER_VIEW = 'https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id={}'
 VOUCHER_KEYS = ('수출바우처', '바우처', '수행기관', '모집', '공고', '2027', '수출기반', '수출성장')
@@ -129,7 +129,7 @@ def run(offline=False):
     state = load(STATE, {}) or {}
     signals = feed['signals']
     act = [s for s in signals if s.get('status') == 'active' and
-           (not s.get('deadline') or parse_time(s['deadline']) >= now)]
+           all(not s.get(k) or parse_time(s[k]) >= now for k in ('deadline', 'entryUntil'))]
     by_id = {s['id']: s for s in signals}
     ranks, scoring = rank(signals, now)
     prev = state.get('ranks', {})
@@ -158,6 +158,9 @@ def run(offline=False):
               'stale': len(stale), 'feedAgeHours': round((now - gen).total_seconds() / 3600, 1),
               'newest': [brief(s) for s in newest]}
 
+    # Category matching uses the same public evidence, deadline and keyword rules as the website.
+    signal['solutions'] = json.loads(subprocess.check_output(
+        ['node', str(ROOT / 'scripts/agents/solutions.cjs'), '--summary', now.isoformat()], text=True))
     # 3. 매칭: 프로필별 Top 3와 전일 대비 변화
     matching = []
     for p, rk in ranks.items():
@@ -196,10 +199,13 @@ def run(offline=False):
     # 6. 영업: 21일 이내 마감 공식 모집
     due = []
     for s in act:
-        d = parse_time(s.get('deadline'))
+        d = parse_time(s.get('entryUntil') or s.get('deadline'))
         if d and s.get('opportunityKind') == 'open-call' and (d - now).days <= 21:
             b = brief(s)
-            b['dday'] = (d.date() - now.date()).days
+            if s.get('entryUntil'):
+                b['deadline'] = s['entryUntil']
+                b['title'] = (s['solution'].get('cutoffName') or '마감 시각 재확인') + ' · ' + b['title']
+            b['dday'] = (d.astimezone(KST).date() - now.date()).days
             b['nextAction'] = ((s.get('opportunity') or {}).get('nextActions') or [None])[0]
             due.append(b)
     due.sort(key=lambda b: (b['dday'], b['deadline']))
@@ -218,6 +224,8 @@ def run(offline=False):
         f"상위 후보 {buyer['topCandidates']}건 중 공식 접점 확인 필요 {len(need)}건",
         '수출바우처 포털: ' + vw['message'].split(' — ')[0],
     ]
+    for category in signal['solutions']:
+        headline.append(f"{category['name']} 수출 기회 {category['active']}건 · 입찰 {category['bids']}건 · 7일 이내 발표 {category['recent']}건")
     if signal['feedAgeHours'] > 14:
         headline.insert(0, f"주의: 기회 피드가 {signal['feedAgeHours']}시간 전 자료입니다.")
     status = {'diagnosis': 'ok', 'signal': 'warn' if signal['feedAgeHours'] > 14 else 'ok', 'matching': 'ok',

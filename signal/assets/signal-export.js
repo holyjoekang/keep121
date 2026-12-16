@@ -4,13 +4,13 @@
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const uniq=a=>[...new Set(a)].filter(Boolean);
   let D,T={},st={type:'',q:'',ind:'전체',cty:'전체',fit:false};
-  fetch('export-cases.json?v=20261216-selection24',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
+  fetch('export-cases.json?v=20261216-selection25',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;d.types.forEach(t=>T[t.name]=t);render();}).catch(()=>{root.innerHTML='<p class="es-loading">사례 데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';});
 
   function render(){
     const h=D.head,cs=D.cases.filter(c=>c.selectionStatus==='verified'),countries=uniq(cs.map(c=>c.country));
     root.innerHTML=`<div class="es-head"><span class="kicker light">${esc(h.kicker)}</span><h2>${h.title}</h2><p class="section-lead">${esc(h.lead)}</p>
       <div class="es-kpi"><div><b>${cs.length}</b><span>선별 완료 사례<small>목표 ${D.target}건 · 공개 제외 ${D.target-cs.length}건 · 미검증 사례는 검색·추천 제외 · 납품 완료는 수금 완료와 구분 · 첫 수출은 법인 최초 수출 기준</small></span></div><div><b>${D.types.length}</b><span>성공 유형<small>유형별 플레이북</small></span></div><div><b>${countries.filter(c=>c!=='미확인').length}</b><span>국가·지역 조합<small>사례에 기재된 지역 묶음</small></span></div><div><b>7</b><span>AI Agent 적용안<small>실제 이용 기록 아닌 제안</small></span></div></div>
-      <p class="es-note">성과는 계약·발주·선적·유상 도입·실현 매출을 구분합니다. 선적은 매출·수금이나 현지 실증 성공을 보장하지 않습니다. 계약액은 실현 매출이 아닙니다. 공동 계약액은 개별 기업 실적과 구분합니다. 플랫폼 판매매출은 통관 수출액과 구분합니다. 발주 확보는 실제 선적·수금 완료와 구분합니다. 주문 순위는 실현 매출과 구분합니다. 상품별 매출 순위·증가율은 법인 전체 수출액이 아닙니다. 수출탑 집계 기간과 포상일을 구분하고, 전체 수출액을 개별 국가 실적으로 보지 않습니다. 총판 계약액은 확정 개별 발주·실현 매출과 구분합니다. 전체 판매량과 목적국별 수출 물량은 구분합니다. 계약 체결은 유상 도입·현지 출시 완료와 구분합니다. 정확한 성과일 미공개 시 확인 상한일을 명시합니다. 인증·MOU만으로는 선정하지 않습니다. 성과일이 기간으로만 확인되면 기간 종료일로 정렬합니다.</p><ol class="es-how">${h.how.map((x,i)=>`<li><b>${i+1}</b><div><strong>${esc(x[0])}</strong><span>${esc(x[1])}</span></div></li>`).join('')}</ol></div>
+      <p class="es-note">성과는 계약·발주·선적·유상 도입·실현 매출을 구분합니다. 선적은 매출·수금이나 현지 실증 성공을 보장하지 않습니다. 계약액은 실현 매출이 아닙니다. 공동 계약액은 개별 기업 실적과 구분합니다. 플랫폼 판매매출은 통관 수출액과 구분합니다. 발주 확보는 실제 선적·수금 완료와 구분합니다. 주문 순위는 실현 매출과 구분합니다. 상품별 매출 순위·증가율은 법인 전체 수출액이 아닙니다. 수출탑 집계 기간과 포상일을 구분하고, 전체 수출액을 개별 국가 실적으로 보지 않습니다. 총판 계약액은 확정 개별 발주·실현 매출과 구분합니다. 전체 판매량과 목적국별 수출 물량은 구분합니다. 계약 체결은 유상 도입·현지 출시 완료와 구분합니다. 정확한 성과일 미공개 시 확인 상한일을 명시합니다. 특정 국가의 첫 수출은 법인 최초 수출과 구분합니다. 인증·MOU만으로는 선정하지 않습니다. 성과일이 기간으로만 확인되면 기간 종료일로 정렬합니다.</p><ol class="es-how">${h.how.map((x,i)=>`<li><b>${i+1}</b><div><strong>${esc(x[0])}</strong><span>${esc(x[1])}</span></div></li>`).join('')}</ol></div>
       <div class="es-block"><div class="es-bh"><h3>① 10개 성공 유형 플레이북</h3><p>유형을 누르면 성공 조건과 단계가 열리고, 아래 사례가 그 유형으로 걸러집니다.</p></div>
       <div class="es-types" role="tablist">${D.types.map(t=>`<button type="button" role="tab" data-type="${esc(t.name)}" style="--c:${t.color}" aria-selected="false"><i>${esc(t.code)}<em>${cs.filter(c=>c.type===t.name).length}/${t.count}건</em></i>${esc(t.name)}</button>`).join('')}</div>
       <div id="esPlay" class="es-play"></div></div>

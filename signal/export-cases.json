@@ -3043,6 +3043,118 @@
    ]
   },
   {
+   "company": "에스엠엘제니트리",
+   "industry": "의료·바이오",
+   "country": "미국",
+   "type": "전시회·상담회",
+   "product": "미국 맞춤형 성매개 감염·요로 감염 분자진단 검사제품",
+   "profile": "2015년 주식회사 제니트리리서치 설립, 2020년 주식회사 에스엠엘제니트리로 상호 변경. 서울 문정 소재 분자진단 제조기업. 공식 연혁의 2022 Inno-Biz·Main-Biz, 2023 서울시 유망중소기업 지정 및 2026 글로벌 강소기업 1000+ 유망 단계 선정 기록 확인. 법정 기업규모 확인서 별도 미확보.",
+   "goal": "미국 임상검사실의 LDT 시장에 맞춘 제품 수출 및 현지 레퍼런스 확보",
+   "process": "2025년 미국 ADLM 전시회 참가 및 CLIA 인증 검사실 대상 제품 소개 → 미국 시장 맞춤 검사제품 개발 및 현지 CLIA Lab 성능 평가(개별 날짜 미공개) → 2026년 5월 미국 CLIA Lab 대상 실제 수출 개시 → 2026년 5월 31일 영문 공식 발표 및 6월 1일 국문 기업 발행 보도자료 → 8월 4일 ResInnova와 후속 파트너십 발표(별도 계약·매출로 합산하지 않음)",
+   "fact": "2026년 5월 미국 CLIA Lab에 미국 맞춤형 성매개 감염 및 요로 감염 검사제품의 실제 수출을 시작했다고 기업 공식 발표에서 확인. 개별 선적일·물량·금액·실현 매출·수금은 미공개. 기존 일본·유럽·중남미 진출 이력이 있어 법인 최초 수출이 아님. CLIA는 검사실 기준이며 제품 FDA 허가를 의미하지 않음.",
+   "website": "https://genetree.co.kr/who-we-are",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.newswire.co.kr/newsRead.php?no=1035495",
+   "date": "2026-06-01",
+   "agent": "미국 ADLM 및 CLIA 검사실 수요, LDT 검사 적용 환경과 미국 맞춤형 검사제품의 기술 적합성·규제 요건을 비교",
+   "human": "전시 예산·검사실 평가 범위·현지화 사양·가격·수출조건 승인 및 제품별 규제 자문, 발주·선적·매출·수금 증빙 관리",
+   "output": "전시 상담 기록·검사실 후보 목록·제품 적합성 및 규제 검토표·현지 평가 계획·수출 단계별 증빙표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-16",
+   "outcomeKind": "전시회 후 미국 실제 수출 개시",
+   "successFactors": "미국 전시에서 현지 검사실과 접점을 확보하고 미국용 제품 개발 및 현지 성능 평가로 이어진 과정. 회사의 설명에 따른 성공 요인이며 독립적 인과 검증은 아님.",
+   "research": {
+    "title": "The Uppsala internationalization process model revisited: From liability of foreignness to liability of outsidership",
+    "authors": "Jan Johanson & Jan-Erik Vahlne",
+    "year": 2009,
+    "url": "https://doi.org/10.1057/jibs.2009.24",
+    "scope": "일반 국제화 네트워크 연구: 관계 기반 시장지식 및 신뢰 형성. 출판사 서지·초록 직접 확인. 기업 실적 또는 의료기기 효능의 직접 증거 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 영문 공식 수출 원문(2026-05-31)",
+     "url": "https://www.smlgenetree.com/news/?bmode=view&category=2f3E3Tx38f&idx=171573664&q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6MTt9&t=board"
+    },
+    {
+     "label": "국문 공식 뉴스 목록",
+     "url": "https://genetree.co.kr/news"
+    },
+    {
+     "label": "기업 후속 파트너십 발표(2026-08-04)",
+     "url": "https://press1.newswire.co.kr/newsRead.php?no=1039832"
+    }
+   ],
+   "reviewStatus": "2026-12-16 공식 국문 회사소개 본문과 공식 영문 수출 원문 및 국문 기업 발행 보도자료 직접 확인. 기업 연혁의 중소기업 지정 기록 대조. 성과월 2026년 5월 말일을 정렬 기준으로 사용(정확한 선적일 아님). 8월 파트너십과 수출 개시를 분리. DOI 출판사 서지·초록 확인.",
+   "achievementDate": "2026년 5월 (개별 수출일 미공개; 월말 정렬)",
+   "achievementSort": "2026-05-31",
+   "selectionStatus": "verified",
+   "selectionReason": "ADLM 2025 전시 참가가 현지 검사실 접점·제품 평가 및 2026년 실제 수출로 연결된 회사 공식 원문 확인. 해사랑의 원발행 기관 발표 및 목적국 미확보 사례를 동일 전시회·상담회 유형에서 교체. 법인 최초 수출로 분류하지 않음.",
+   "replacedCompany": "해사랑",
+   "steps": [
+    "2025년 미국 ADLM 전시회 참가 및 CLIA 인증 검사실 대상 제품 소개",
+    "미국 시장 맞춤 검사제품 개발 및 현지 CLIA Lab 성능 평가(개별 날짜 미공개)",
+    "2026년 5월 미국 CLIA Lab 대상 실제 수출 개시",
+    "2026년 5월 31일 영문 공식 발표 및 6월 1일 국문 기업 발행 보도자료",
+    "8월 4일 ResInnova와 후속 파트너십 발표(별도 계약·매출로 합산하지 않음)"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "미국 맞춤형 성매개 감염·요로 감염 분자진단 검사제품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국 의료·바이오 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "미국 ADLM 및 CLIA 검사실 수요, LDT 검사 적용 환경과 미국 맞춤형 검사제품의 기술 적합성·규제 요건을 비교",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "미국 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "전시 예산·검사실 평가 범위·현지화 사양·가격·수출조건 승인 및 제품별 규제 자문, 발주·선적·매출·수금 증빙 관리",
+    "참가 예산 승인",
+    "현장 가격·물량 결정, 계약 이행"
+   ]
+  },
+  {
    "company": "아이엠티",
    "industry": "반도체·전자",
    "country": "대만",
@@ -10029,114 +10141,6 @@
     "수의약품 허가·품질관리·냉장 운송·책임과 공급계약 승인",
     "진출국 1곳 최종 선택",
     "샘플·첫 주문 가격과 결제조건 승인"
-   ]
-  },
-  {
-   "company": "해사랑",
-   "industry": "식품·농업",
-   "country": "태국",
-   "type": "전시회·상담회",
-   "product": "김",
-   "profile": "충북 청주 소재 김 가공 기업(조미김·유기농 김)",
-   "goal": "동남아 식품 바이어 대상 김 수출 확대",
-   "process": "충북도 공동관으로 2026 태국 국제식품박람회(5월 26~30일, 방콕) 참가 → 공동 통역·행정 지원 → 현장 상담 → 계약·MOU 체결",
-   "fact": "수출계약 130만 달러(약 19.5억 원) + MOU 30만 달러(약 4.5억 원)(연합뉴스·KITA 게재). MOU는 확정 주문·매출에 합산하지 않음.",
-   "website": "https://www.haesarang.com/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.kita.net/board/totalTradeNews/totalTradeNewsDetail.do?no=102160&siteId=1",
-   "date": "2026-06-09",
-   "agent": "사전 바이어 후보, 상담자료, 후속 활동 정리",
-   "human": "제품 시식·협상, 계약 이행 및 납품",
-   "output": "바이어 상담 및 후속 계획",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-12",
-   "outcomeKind": "수출계약 및 별도 MOU; 이행·매출 미확인",
-   "successFactors": "현지 전시회 상담과 공동 지원 활용(전략 해석)",
-   "research": {
-    "title": "Trade Shows and SME Internationalisation: Networking for Performance",
-    "authors": "Stephan Gerschewski, Natasha Evers, Anh Tuan Nguyen & Fabian Jintae Froese",
-    "year": 2020,
-    "url": "https://doi.org/10.1007/s11575-020-00421-y",
-    "scope": "일반 전략 연구(호주·뉴질랜드 중소기업 229개 설문; 전시회 네트워크와 운영 성과의 관계, 재무 성과 효과는 확인되지 않음). 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "수산물 국가통합브랜드 KFISH 기업 등록",
-     "url": "https://kfish.k-seafoodtrade.kr/seller/seller_store_main.php?mem_data=aWR4PTk0MCZzdGFydFBhZ2U9MCZsaXN0Tm89JnRhYmxlPWNzX2dvb2RzJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2Noaz0mb3JkZXJfbGlzdD0%3D%7C%7C"
-    },
-    {
-     "label": "충북 글로벌 마케팅 시스템(2026-06-11, 한국무역신문 재게시; 동일 발표 교차 확인)",
-     "url": "https://cbgms.chungbuk.go.kr/info/biznewsView.jsp?seqno=NjQyNDc%3D"
-    },
-    {
-     "label": "화성시 공식 계약 성과",
-     "url": "https://www.hscity.go.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1051&q_bbscttSn=20261201090139984"
-    }
-   ],
-   "reviewStatus": "이번 회차 공개 근거 확인 / 2026-12-13: 기업 공식 사이트와 KFISH 등록 정보의 상호·청주 주소 일치. KITA 게재 2026-06-09 기사에서 130만 달러 수출계약 및 별도 30만 달러 MOU 확인; 실현 매출 미확인. / 2026-12-13: 충북도 글로벌 마케팅 시스템의 2026-06-11 재게시 자료에서 5월 26~30일 행사 및 기업별 계약액 재대조. 같은 충북도 발표 기반의 재게시로 독립 구매자 증빙이 아니며 실제 선적·매출·대금회수 미확인. / 2026-12-14: 충북도 인용 재게시와 공식 사이트 재확인. 130만 달러 계약과 30만 달러 MOU 구분; 원발행 기관 발표 및 목적국 확인 대기. / 2026-12-16: 교체 후보 나노웰텍코리아: 화성시 2026-12-01 원문, 11월 23~28일 태국·싱가포르 상담단에서 4건 65,000달러 계약. 개별 목적국 및 공식 법인 홈페이지 미확보로 보류.",
-   "selectionStatus": "pending",
-   "selectionReason": "충북도 인용 재게시와 공식 사이트 재확인. 130만 달러 계약과 30만 달러 MOU 구분; 원발행 기관 발표 및 목적국 확인 대기.",
-   "steps": [
-    "충북도 공동관으로 2026 태국 국제식품박람회(5월 26~30일, 방콕) 참가",
-    "공동 통역·행정 지원",
-    "현장 상담",
-    "계약·MOU 체결"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "김 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "태국 식품·농업 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "사전 바이어 후보, 상담자료, 후속 활동 정리",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "태국 전시회·상담회 일정 비교와 참가 우선순위, 사전 홍보 계획",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "참가 바이어 목록 사전 확인, 상담 우선순위와 공식 연락처 검증",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "상담 자료·견적표·후속 메일 초안, 상담 기록과 D+14 후속 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "지자체·기관 전시회 지원사업 공고 확인, 참가 증빙 정리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "제품 시식·협상, 계약 이행 및 납품",
-    "참가 예산 승인",
-    "현장 가격·물량 결정, 계약 이행"
    ]
   },
   {
