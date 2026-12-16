@@ -775,6 +775,51 @@
           "region": "중동",
           "checked": "2026-12-16",
           "dateLabel": "보조 자료"
+        },
+        {
+          "id": "za-idc-t71-11-26",
+          "projectKey": "T71/11/26",
+          "company": "Industrial Development Corporation (IDC)",
+          "country": "남아프리카공화국",
+          "sector": "금융",
+          "products": [
+            "보안 진단·감사"
+          ],
+          "keywords": [
+            "IT 감사",
+            "SAP",
+            "T71/11/26"
+          ],
+          "date": "2026-12-01",
+          "deadline": "2026-12-15T11:00:00+02:00",
+          "cutoff": null,
+          "cutoffName": "",
+          "title": "남아공 IDC, IT·보안·SAP 통제 공동 감사 용역",
+          "evidence": "IDC의 공동 감사 용역 제안요청서에 기재된 제출 기한은 현지 시각 12월 15일 11시였다.",
+          "stage": "제안서 제출 마감",
+          "sources": [
+            [
+              "남아공 eTenders",
+              "IDC 제안요청서 T71/11/26 1쪽",
+              "https://www.etenders.gov.za/home/Download?blobName=64f2428f-5042-4cac-a36b-ac0e553d8b6b.pdf&downloadedFileName=T71-11-26-PROVIDE+INFORMATION+TECHNOLOGY+AUDIT%2C+CYBERSECURITY%2C+SAP+SECURITY+AND+APPLICATION+CONTROLS+REVIEW+SERVICES.pdf"
+            ]
+          ],
+          "target": "남아공 현지 IT 감사 사업자",
+          "constraint": "원공고 기한이 지났으며 연장 또는 재공고 여부는 확인되지 않았다.",
+          "proposal": "향후 유사 사업에서 공동 감사 범위와 외부 전문기업의 참여 자격을 확인한다.",
+          "firstQuestion": "후속 공고에서 외부 감사 전문사의 공동 참여를 허용합니까?",
+          "actions": [
+            "기한이 지난 사업은 신규 추천에서 제외한다.",
+            "공식 정정 및 재공고 여부를 확인한다.",
+            "후속 사업의 공동 수행 요건을 대조한다."
+          ],
+          "unknowns": [
+            "정정 및 낙찰 결과",
+            "차기 조달 일정"
+          ],
+          "kind": "closed",
+          "region": "아프리카",
+          "checked": "2026-12-17"
         }
       ]
     }
