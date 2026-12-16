@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261216-selection30'
+V = '20261216-selection31'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -48,6 +48,8 @@ for c in D['cases']:
         if '정확한 체결일 미공개' in c['achievementDate'] and '현재 계약' in c['achievementDate']:
             assert '상한일' in c['reviewStatus'] and '미공개' in c['fact'], f"missing contract date uncertainty: {c['company']}"
             assert datetime.date.fromisoformat(c['achievementSort']) <= datetime.date.fromisoformat(c['date']), f"contract confirmation after source: {c['company']}"
+        if c['outcomeKind'] == '첫 수출 계약 및 후속 독일 실제 수출':
+            assert c['type'] == '첫 수출 성공' and all(w in c['fact'] for w in ('첫 계약과 실제 수출 완료는 별도 단계', '최초 계약의 개별 국가', '미공개', '수금')), f"missing first-contract and shipment distinction: {c['company']}"
         if '전시회 후 미국 실제 수출 개시' == c['outcomeKind']:
             assert all(w in c['fact'] for w in ('법인 최초 수출이 아님', '수금', '미공개')), f"missing first-destination export attribution: {c['company']}"
         if '전시회 후' in c['outcomeKind'] and '출고' in c['outcomeKind']:
