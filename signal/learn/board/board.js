@@ -3,7 +3,7 @@
   const $=s=>document.querySelector(s), q=$('#query'), kind=$('#kind'), col=$('#col'), shelf=$('#shelf');
   const columns=Array.from(document.querySelectorAll('.column'));
   const norm=s=>s.toLowerCase().normalize('NFC').replace(/[\s._-]+/g,'');
-  const tabs=[$('#originalLink'),$('#catalogLink')];
+  const tabs=[$('#originalLink'),$('#catalogLink'),$('#downloadsLink')];
   let needle='', source='', originCard=null;
   function arrows(){
     $('#prev').disabled=shelf.scrollLeft<2;
@@ -32,8 +32,10 @@
   function view(){
     const pos=location.hash.match(/^#section-([1-9]|1\d|20)$/);
     const lookup=!!pos||location.hash==='#catalog';
-    $('#original').hidden=lookup;$('#catalog').hidden=!lookup;
-    tabs.forEach((a,i)=>{if(i===Number(lookup))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+    const download=location.hash==='#downloads';
+    $('#downloads').hidden=!download;
+    $('#original').hidden=lookup||download;$('#catalog').hidden=!lookup;
+    tabs.forEach((a,i)=>{if(i===(download?2:Number(lookup)))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
     if(pos){col.value=pos[1];kind.value=q.value='';filter()}
     else if(lookup){
       filter(false);

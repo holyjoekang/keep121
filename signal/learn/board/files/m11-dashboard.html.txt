@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>누리생명 제안 준비 현황</title>
+<!--
+  제안 준비 현황 대시보드 양식 (사내 보고용, 고객에게 보내지 않는다 · 삼성그룹 PPT 템플릿 16:9 Samsung 블루 디자인, html판)
+  쓰는 법
+  - 이 파일을 복사해 쓴다. 16:9 4쪽: 한눈에 보기 · 일정과 팀 진행 · 남은 결정과 위험 · [확인 필요].
+  - [대괄호] 자리는 모두 실제 내용으로 바꾼다. 숫자는 자료와 팀 결과 파일에 있는 값을 그대로 쓴다(단위만 바꿀 수 있다).
+  - 막대 길이(style="width:%")는 가장 큰 값을 100%로 놓고 비율로 넣는다. 기준선(.line) 위치도 같은 비율로.
+  - 줄이 모자라면 같은 모양의 줄을 복사해 늘린다. 쓸 내용이 없는 칸은 '없음'으로 적는다.
+  - 상태 표시: 끝남(.ok) · 남음(.wait) · 미확정(.un) · 고정(.fix). 색은 블루 계열만, 기준선 하나만 핑크.
+  - 글자: 쪽 제목 24pt, 키워드 16pt, 본문 최소 14pt, 줄간격 1.3. 쪽 아래 빈 공간 없이 채운다.
+-->
+<style>
+:root{--p:#1428A0;--b2:#0F6FC5;--b3:#3355B0;--nv:#002F87;--sky:#9FC3F0;--lt:#8FB6EA;
+--t1:#E8EEFB;--t2:#EDF1FA;--t3:#DCE8FA;--ink:#242424;--ink2:#575757;--gray:#DDDDDD;--s:1}
+*{box-sizing:border-box;line-height:1.3}
+html,body{margin:0;word-break:keep-all;overflow-wrap:break-word;background:#D9DDE8;color:var(--ink);font-family:"NanumGothic","나눔고딕","Noto Sans KR","맑은 고딕","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased}
+.deck{display:flex;flex-direction:column;align-items:center;gap:24px;padding:24px 0}
+.page{position:relative;width:1280px;height:720px;background:#fff;overflow:hidden;box-shadow:0 4px 18px rgba(22,27,51,.14);zoom:var(--s);font-size:14pt}
+p{margin:0}
+.sec{position:absolute;left:33px;top:20px;font-size:16pt;font-weight:700;color:#404040;letter-spacing:-.4px}
+.sec b{color:var(--p);margin-right:8px}
+.inner{position:absolute;right:33px;top:20px;font-size:14pt;font-weight:800;color:#fff;background:var(--nv);border-radius:999px;padding:1px 14px}
+.rule{position:absolute;left:33px;right:33px;top:58px;height:2px;background:var(--nv)}
+.page h2{position:absolute;left:33px;right:33px;top:68px;margin:0;font-size:24pt;font-weight:800;color:#262626;letter-spacing:-.6px;white-space:nowrap}
+.lead{position:absolute;left:33px;right:33px;top:116px;font-size:16pt;color:#3A3A3A}
+.lead::before{content:"•";color:var(--p);margin-right:8px}
+.lead b{color:var(--p)}
+.ct{position:absolute;left:33px;right:33px;top:158px;bottom:30px;display:flex;flex-direction:column;gap:14px}
+.pno{position:absolute;right:33px;bottom:7px;font-size:11pt;color:var(--ink2)}
+.k16{font-size:16pt;font-weight:800;color:var(--p);letter-spacing:-.3px}
+.t14{font-size:14pt;color:#333}
+.mut{color:var(--ink2)}
+.fill{flex:1;min-height:0}
+.ic{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.pn{display:flex;flex-direction:column;border:1.5px solid var(--t3);border-radius:12px;overflow:hidden;min-height:0}
+.ph{background:var(--p);color:#fff;font-size:16pt;font-weight:800;padding:8px 16px;display:flex;align-items:center;gap:10px}
+.ph .r{margin-left:auto;font-size:14pt;font-weight:700;opacity:.9}
+.pb{flex:1;padding:12px 16px;display:flex;flex-direction:column;gap:10px;min-height:0}
+.g2{flex:1;display:grid;grid-template-columns:1.15fr 1fr;gap:18px;min-height:0}
+/* 쪽 1 */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kp{border-radius:12px;padding:12px 18px;color:#fff;background:linear-gradient(125deg,var(--nv),var(--p) 55%,var(--b2));display:flex;flex-direction:column;gap:2px}
+.kp .lb{font-size:16pt;font-weight:800}
+.kp .big{font-size:32pt;font-weight:800;letter-spacing:-.5px}
+.kp .big small{font-size:16pt;margin-left:3px}
+.kp .t14{color:#fff}
+.bars{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:6px}
+.br{display:grid;grid-template-columns:330px 1fr 62px;gap:12px;align-items:center}
+.br .nm b{display:block;color:var(--p);font-size:14pt}
+.br .nm span{font-size:14pt;color:var(--ink2)}
+.br .track{height:30px;background:var(--t2);border-radius:0 6px 6px 0}
+.br .bar{height:100%;border-radius:0 6px 6px 0}
+.br .v{font-size:16pt;font-weight:800;color:var(--nv);text-align:right}
+.sum{display:flex;justify-content:space-between;border-top:2px solid var(--t3);padding-top:8px;font-size:16pt;font-weight:800;color:var(--nv)}
+.thr{position:relative;height:46px;background:var(--t2);border-radius:0 8px 8px 0;margin-top:30px}
+.thr .bar{position:absolute;left:0;top:0;bottom:0;border-radius:0 8px 8px 0;background:linear-gradient(90deg,var(--p),var(--b2));color:#fff;font-size:16pt;font-weight:800;display:flex;align-items:center;justify-content:flex-end;padding-right:12px}
+.thr .line{position:absolute;top:-30px;bottom:-6px;border-left:3px dashed #EC5F78}
+.thr .line span{position:absolute;top:0;left:6px;white-space:nowrap;font-size:14pt;font-weight:800;color:#C2405A}
+.scale{display:flex;justify-content:space-between;font-size:14pt;color:var(--ink2)}
+.st3{flex:1;display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr;align-items:stretch}
+.sb{border-radius:10px;padding:10px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:4px;background:var(--t1)}
+.sb.done{background:var(--p);color:#fff}.sb.done .k16{color:#fff}
+.sb.wait{border:2px dashed var(--b2);background:#fff}
+.chev{display:grid;place-items:center;color:var(--lt);font-size:22pt;font-weight:800}
+/* 쪽 2 */
+.tlw{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:0 26px;min-height:0}
+.tlc{display:flex;flex-direction:column;justify-content:space-between;position:relative;padding-left:4px}
+.tlc::before{content:"";position:absolute;left:15px;top:14px;bottom:14px;border-left:3px solid var(--t3)}
+.tr{position:relative;display:grid;grid-template-columns:24px 118px 1fr auto;gap:10px;align-items:center}
+.dot{width:24px;height:24px;border-radius:50%;z-index:1}
+.dot.ok{background:var(--nv)}.dot.wait{background:var(--sky);border:3px solid var(--b2)}.dot.un{background:#fff;border:3px solid #A6A6A6}.dot.fix{background:#fff;border:4px solid var(--p)}
+.tr .d{font-size:16pt;font-weight:800;color:var(--p)}
+.chip{font-size:14pt;font-weight:700;border-radius:999px;padding:0 10px;white-space:nowrap}
+.chip.ok{background:var(--nv);color:#fff}.chip.wait{background:var(--t3);color:var(--p)}.chip.un{background:#F0F0F0;color:#595959;border:1px solid #BFBFBF}.chip.fix{background:#fff;color:var(--p);border:2px solid var(--p)}
+.legend{display:flex;gap:18px;font-size:14pt;color:var(--ink2);align-items:center}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend .dot{width:18px;height:18px}
+.flow{display:grid;grid-template-columns:repeat(11,1fr);gap:6px}
+.fs{position:relative;border-radius:10px;background:var(--t2);padding:8px 4px 8px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px;border-top:5px solid var(--p)}
+.fs b{font-size:16pt;color:var(--p)}
+.fs .t14{font-size:14pt}
+.fs.star{background:#EEF3FD;border-top-color:var(--b2)}
+.fs .ck{width:26px;height:26px;border-radius:50%;background:var(--p);color:#fff;display:grid;place-items:center}
+.fs .ck .ic{width:16px;height:16px;stroke-width:2.6}
+/* 쪽 3 */
+.open{border-radius:12px;background:var(--nv);color:#fff;padding:14px 20px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.open .k16{color:#fff}
+.open .t14{color:#fff}
+.open .tag{background:#fff;color:var(--nv);font-size:14pt;font-weight:800;border-radius:999px;padding:2px 12px;white-space:nowrap}
+.lst{flex:1;display:flex;flex-direction:column;gap:8px;min-height:0}
+.li{flex:1;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:center;background:var(--t2);border-radius:10px;padding:4px 14px}
+.li .m{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--p)}
+.li .m .ic{width:18px;height:18px;stroke-width:2.4}
+.li .m.rk{background:#fff;color:var(--nv);border:2px solid var(--nv);font-weight:800;font-size:14pt}
+.li .m.nx{background:var(--b2)}
+/* 쪽 4 */
+.split{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.sbar{display:flex;height:40px;border-radius:8px;overflow:hidden;font-size:16pt;font-weight:800;color:#fff}
+.sbar div{display:flex;align-items:center;padding-left:14px}
+table.cf{width:100%;height:100%;border-collapse:separate;border-spacing:0;font-size:14pt}
+table.cf th{background:var(--nv);color:#fff;text-align:left;padding:6px 12px;font-weight:700}
+table.cf th:first-child{border-radius:8px 0 0 0}table.cf th:last-child{border-radius:0 8px 0 0}
+table.cf td{padding:2px 12px;border-bottom:1.5px solid var(--t3);vertical-align:middle}
+table.cf tr:nth-child(even) td{background:var(--t2)}
+table.cf td.n{font-weight:800;color:var(--p);text-align:center}
+.who{display:inline-block;font-size:14pt;font-weight:800;border-radius:999px;padding:0 10px}
+.who.c{background:var(--p);color:#fff}.who.i{background:#fff;color:var(--p);border:2px solid var(--p)}
+@media print{
+  @page{size:13.333in 7.5in;margin:0}
+  html,body{background:#fff}
+  .deck{padding:0;gap:0}
+  .page{box-shadow:none;break-after:page;zoom:1;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-cht" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+  <symbol id="i-chk" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-ppl" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2c3 .3 5.5 2.6 5.5 5.8"/></symbol>
+  <symbol id="i-shd" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-alr" viewBox="0 0 24 24"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></symbol>
+  <symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-q" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17h.01"/></symbol>
+</svg>
+<main class="deck">
+<!-- 쪽 1: 한눈에 보기 -->
+<section class="page">
+  <div class="sec"><b>01</b>한눈에 보기</div><div class="inner">사내용 · 고객 발송 금지</div><div class="rule"></div>
+  <h2>누리생명 제안 준비 현황</h2>
+  <p class="lead">기준일 2027-01-15 · 신규 고객(거래 이력 없음) · 다음 큰 일정: <b>02-05 사전 제안 요약 제출</b></p>
+  <div class="ct">
+    <div class="kpis">
+      <div class="kp"><div class="lb">예상 수주금액 합계</div><div class="big">31<small>억 원</small></div><div class="t14">사업기회 3건, 모두 5월 수주 예정</div></div>
+      <div class="kp"><div class="lb">수주심의위원회</div><div class="big">대상</div><div class="t14">대외 20억 원 이상, 승인 전</div></div>
+      <div class="kp"><div class="lb">남은 결정(사람)</div><div class="big">4<small>건</small></div><div class="t14">8-2는 끝남, 발송은 프로님이 직접</div></div>
+      <div class="kp"><div class="lb">[확인 필요]</div><div class="big">17<small>건</small></div><div class="t14">고객 8건 · 사내 9건</div></div>
+    </div>
+    <div class="g2">
+      <div class="pn">
+        <div class="ph"><svg class="ic"><use href="#i-cht"/></svg>사업기회별 예상 수주금액<span class="r">단위: 억 원</span></div>
+        <div class="pb">
+          <div class="bars">
+            <div class="br"><div class="nm"><b>D-2642 차세대 MSP 운영 3년</b><span>단가계약(사용량) · 수주 예정 2027-05</span></div><div class="track"><div class="bar" style="width:100%;background:var(--nv)"></div></div><div class="v">15</div></div>
+            <div class="br"><div class="nm"><b>D-2641 상담 요약 · 품질평가</b><span>확정금액 · 수주 예정 2027-05</span></div><div class="track"><div class="bar" style="width:80%;background:var(--b2)"></div></div><div class="v">12</div></div>
+            <div class="br"><div class="nm"><b>D-2643 상담 AI용 GPUaaS</b><span>단가계약(사용량) · 수주 예정 2027-05</span></div><div class="track"><div class="bar" style="width:26.7%;background:var(--b3)"></div></div><div class="v">4</div></div>
+          </div>
+          <div class="sum"><span>합계</span><span>31</span></div>
+        </div>
+      </div>
+      <div class="pn">
+        <div class="ph"><svg class="ic"><use href="#i-shd"/></svg>수주심의위원회</div>
+        <div class="pb">
+          <div class="t14">3건 합계 31억 원으로 기준 20억 원 이상입니다. 한 건만으로는 넘지 않아(최대 15억 원), 분리 발주가 확인되면 다시 판정합니다.</div>
+          <div class="thr"><div class="bar" style="width:77.5%">31억</div><div class="line" style="left:50%"><span>기준 20억</span></div></div>
+          <div class="scale"><span>0</span><span>10억</span><span>20억</span><span>30억</span><span>40억</span></div>
+          <div class="st3">
+            <div class="sb done"><div class="k16">판정</div><div class="t14" style="color:#fff">대상</div></div>
+            <div class="chev">›</div>
+            <div class="sb wait"><div class="k16">요청</div><div class="t14">2월 첫째 주 안 목표</div></div>
+            <div class="chev">›</div>
+            <div class="sb wait"><div class="k16">승인</div><div class="t14">승인 전</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pno">누리생명 제안 준비 현황(사내용)  |  1</div>
+</section>
+
+<!-- 쪽 2: 일정과 팀 진행 -->
+<section class="page">
+  <div class="sec"><b>02</b>일정과 팀 진행</div><div class="inner">사내용 · 고객 발송 금지</div><div class="rule"></div>
+  <h2>제출까지 21일, 팀 초안은 모두 나왔습니다</h2>
+  <p class="lead">고정된 날짜는 <b>02-05 제출</b> 하나이고, RFP 이후 일정은 모두 미확정입니다</p>
+  <div class="ct">
+    <div class="pn fill">
+      <div class="ph"><svg class="ic"><use href="#i-cal"/></svg>일정<span class="r legend" style="color:#fff"><span><i class="dot ok" style="border:2px solid #fff"></i>끝남</span><span><i class="dot wait"></i>남음</span><span><i class="dot un"></i>미확정</span><span><i class="dot fix"></i>고정</span></span></div>
+      <div class="pb">
+        <div class="tlw">
+          <div class="tlc">
+            <div class="tr"><i class="dot ok"></i><span class="d">12-28</span><span class="t14">고객 요청 메일 접수</span><span class="chip ok">끝남</span></div>
+            <div class="tr"><i class="dot ok"></i><span class="d">01-07</span><span class="t14">요구사항 워크숍</span><span class="chip ok">끝남</span></div>
+            <div class="tr"><i class="dot ok"></i><span class="d">01-12</span><span class="t14">원팀 회의</span><span class="chip ok">끝남</span></div>
+            <div class="tr"><i class="dot ok"></i><span class="d">01-15</span><span class="t14">팀 결과 1~9번 초안</span><span class="chip ok">끝남</span></div>
+            <div class="tr"><i class="dot wait"></i><span class="d">01-29</span><span class="t14">요약서 초안 팀장 검토</span><span class="chip wait">남음</span></div>
+          </div>
+          <div class="tlc">
+            <div class="tr"><i class="dot wait"></i><span class="d">02-01</span><span class="t14">수주심의 요청(권고일)</span><span class="chip wait">남음</span></div>
+            <div class="tr"><i class="dot fix"></i><span class="d">02-05</span><span class="t14">사전 제안 요약 제출</span><span class="chip fix">고정</span></div>
+            <div class="tr"><i class="dot un"></i><span class="d">02월</span><span class="t14">고객 경영위원회 보고</span><span class="chip un">미확정</span></div>
+            <div class="tr"><i class="dot un"></i><span class="d">04월 초</span><span class="t14">RFP 공고(예정)</span><span class="chip un">미확정</span></div>
+            <div class="tr"><i class="dot un"></i><span class="d">05월</span><span class="t14">우선협상대상자 선정</span><span class="chip un">미확정</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pn">
+      <div class="ph"><svg class="ic"><use href="#i-ppl"/></svg>팀 진행(실행로그 기준)<span class="r">돌려보낸 일 1건 · 끝난 단계 11/11</span></div>
+      <div class="pb">
+        <div class="flow">
+          <div class="fs"><span class="ck"><svg class="ic"><use href="#i-chk"/></svg></span><b>1</b><span class="t14">요구사항<br>아이유</span></div>
+          <div class="fs"><span class="ck"><svg class="ic"><use href="#i-chk"/></svg></span><b>3-1</b><span class="t14">수주심의<br>손예진</span></div>
+          <div class="fs"><span class="ck"><svg class="ic"><use href="#i-chk"/></svg></span><b>2-1</b><span class="t14">역할 분담<br>아이유</span></div>
+          <div class="fs"><span class="ck"><svg class="ic"><use href="#i-chk"/></svg></span><b>4-1</b><span class="t14">레퍼런스<br>박서준</span></div>
+          <div class="fs"><span class="ck"><svg class="ic"><use href="#i-chk"/></svg></span><b>5</b><span class="t14">차별화<br>박서준</span></div>
+          <div class="fs star"><span class="ck" style="background:var(--b2)"><svg class="ic"><use href="#i-chk"/></svg></span><b>★</b><span class="t14">4단계<br>기본값</span></div>
+          <div class="fs"><span class="ck"><svg class="ic"><use href="#i-chk"/></svg></span><b>6</b><span class="t14">제안목차<br>팀장</span></div>
+          <div class="fs"><span class="ck"><svg class="ic"><use href="#i-chk"/></svg></span><b>7</b><span class="t14">요약서<br>팀장</span></div>
+          <div class="fs"><span class="ck"><svg class="ic"><use href="#i-chk"/></svg></span><b>8-1</b><span class="t14">검수<br>조인성</span></div>
+          <div class="fs"><span class="ck"><svg class="ic"><use href="#i-chk"/></svg></span><b>9</b><span class="t14">대시보드<br>팀장</span></div>
+          <div class="fs star"><span class="ck" style="background:var(--b2)"><svg class="ic"><use href="#i-chk"/></svg></span><b>★</b><span class="t14">8-2<br>발송 승인</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pno">누리생명 제안 준비 현황(사내용)  |  2</div>
+</section>
+
+<!-- 쪽 3: 남은 결정과 위험 -->
+<section class="page">
+  <div class="sec"><b>03</b>남은 결정과 위험</div><div class="inner">사내용 · 고객 발송 금지</div><div class="rule"></div>
+  <h2>가장 큰 위험은 금융권 운영 실적과 보호 근거</h2>
+  <p class="lead">RFP 필수 요건인 <b>금융권 수행 실적</b>을 상담 AI 1건으로만 채우고 있습니다</p>
+  <div class="ct">
+    <div class="open"><span class="tag">★ 남은 결정</span><div><div class="k16">수주심의 승인 · 원팀 담당 확정 · 비용 범위 제시 시점 · 안전성 평가 이력</div><div class="t14">정하기 전에는 가격 숫자, 단계별 계약 안, 참여 확정 표현을 고객에게 쓰지 않습니다.</div></div></div>
+    <div class="g2">
+      <div class="pn">
+        <div class="ph"><svg class="ic"><use href="#i-chk"/></svg>결정된 것(★ 4 · 8단계, 팀장 판단)</div>
+        <div class="pb"><div class="lst">
+          <div class="li"><span class="m"><svg class="ic"><use href="#i-chk"/></svg></span><span class="t14">수주심의: 3건 합산으로 '대상' 판정 유지</span></div>
+          <div class="li"><span class="m"><svg class="ic"><use href="#i-chk"/></svg></span><span class="t14">3년 비용: 요약서에는 범위를 만드는 방법만, 숫자 없음</span></div>
+          <div class="li"><span class="m"><svg class="ic"><use href="#i-chk"/></svg></span><span class="t14">금융 사례: 실명 동의 요청 없이 '국내 금융사 B'로</span></div>
+          <div class="li"><span class="m"><svg class="ic"><use href="#i-chk"/></svg></span><span class="t14">역할 분담: 초안 담당은 합의된 것으로, 빈 기한은 확인 필요</span></div>
+          <div class="li"><span class="m"><svg class="ic"><use href="#i-chk"/></svg></span><span class="t14">발송본: 8-1 남은 것 9건을 추천대로 반영, 근거 쪽 삭제</span></div>
+        </div></div>
+      </div>
+      <div class="pn">
+        <div class="ph"><svg class="ic"><use href="#i-alr"/></svg>위험과 다음 할 일</div>
+        <div class="pb"><div class="lst">
+          <div class="li"><span class="m rk">!</span><span class="t14">금융권 MSP 사례 없음: 영업지원팀에 목록 밖 사례 확인</span></div>
+          <div class="li"><span class="m rk">!</span><span class="t14">가림 · 국내 보관 · 학습 금지 근거 없음: 담당 부서 확인</span></div>
+          <div class="li"><span class="m rk">!</span><span class="t14">CIO 질문(안전성 평가 이력) 미답: 클라우드사업부 확인</span></div>
+          <div class="li"><span class="m rk">!</span><span class="t14">구매팀이 원한 비용 범위 숫자를 02-05에 못 줌: 제시 시점 결정</span></div>
+          <div class="li"><span class="m rk">!</span><span class="t14">분리 발주면 각 건 20억 원 미만: RFP 발주 범위 확인</span></div>
+          <div class="li"><span class="m nx"><svg class="ic"><use href="#i-arr"/></svg></span><span class="t14">요약서 초안 검토 · 이제훈 · 01-29까지</span></div>
+          <div class="li"><span class="m nx"><svg class="ic"><use href="#i-arr"/></svg></span><span class="t14">수주심의 요청 · 김혜수 팀장 · 2월 첫째 주(02-01 권고)</span></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+  <div class="pno">누리생명 제안 준비 현황(사내용)  |  3</div>
+</section>
+
+<!-- 쪽 4: [확인 필요] -->
+<section class="page">
+  <div class="sec"><b>04</b>[확인 필요]</div><div class="inner">사내용 · 고객 발송 금지</div><div class="rule"></div>
+  <h2>[확인 필요] 17건: 고객 8건 · 사내 9건</h2>
+  <p class="lead">팀원 결과를 합치고 비슷한 것은 한 줄로 묶었습니다. <b>답을 받기 전에는 확정으로 쓰지 않습니다.</b></p>
+  <div class="ct">
+    <div class="split"><span class="k16">누구에게</span><div class="sbar"><div style="width:47.1%;background:var(--p)">고객 8건</div><div style="width:52.9%;background:var(--lt);color:var(--nv)">사내 9건</div></div></div>
+    <div class="fill">
+      <table class="cf">
+        <colgroup><col style="width:6%"><col style="width:11%"><col><col style="width:26%"></colgroup>
+        <thead><tr><th>#</th><th>누구에게</th><th>확인할 것</th><th>영향</th></tr></thead>
+        <tbody>
+          <tr><td class="n">1</td><td><span class="who c">고객</span></td><td>RFP 세부 평가항목 · 필수 요건 · 양식, 공고일</td><td>본 제안 구성, 수주심의 기한</td></tr>
+          <tr><td class="n">2</td><td><span class="who c">고객</span></td><td>사전 제안 요약 평가 방식, 제출 시각 · 분량 · 형식</td><td>02-05 제출본 형식</td></tr>
+          <tr><td class="n">3</td><td><span class="who c">고객</span></td><td>최종 의사결정권자, 경영위원회 보고 날짜</td><td>설득 대상과 시점</td></tr>
+          <tr><td class="n">4</td><td><span class="who c">고객</span></td><td>망분리 예외 적용 범위(정보보호팀 검토)</td><td>데이터 경계 설계</td></tr>
+          <tr><td class="n">5</td><td><span class="who c">고객</span></td><td>품질 평가 기준표(42개) · 상담 유형 통계 수령</td><td>데모 · 비용 범위</td></tr>
+          <tr><td class="n">6</td><td><span class="who c">고객</span></td><td>상담 AI와 MSP를 한 사업으로 발주하는지</td><td>수주심의 재판정</td></tr>
+          <tr><td class="n">7</td><td><span class="who i">사내</span></td><td>클라우드 금융권 안전성 평가 이력(CIO 질문)</td><td>요약서 미기재 상태</td></tr>
+          <tr><td class="n">8</td><td><span class="who i">사내</span></td><td>3년 비용 범위 숫자와 제시 시점</td><td>구매팀 요청, 가격 20점</td></tr>
+          <tr><td class="n">9</td><td><span class="who i">사내</span></td><td>금융권 MSP 사례, 24시간 대응 체계 근거</td><td>필수 요건, 운영 비교</td></tr>
+          <tr><td class="n">10</td><td><span class="who i">사내</span></td><td>보호 기능 근거, 상담 AI 상품 구성 · 금융용 자료</td><td>정보보호 비교 축</td></tr>
+          <tr><td class="n">11</td><td><span class="who i">사내</span></td><td>역할 기한 빈칸 · 제안 담당 확정, 수주심의 요청일</td><td>2-2 확정본</td></tr>
+          <tr><td class="n">12</td><td><span class="who i">사내</span></td><td>경쟁 정보 검증(전언 · 공개 자료 확인)</td><td>비교 근거 신뢰도</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="pno">누리생명 제안 준비 현황(사내용)  |  4</div>
+</section>
+</main>
+<script>
+(function(){function f(){var w=document.documentElement.clientWidth,s=w>=1296?1:(w-16)/1280;document.documentElement.style.setProperty('--s',s>0?s:1)}f();addEventListener('resize',f)})();
+</script>
+</body>
+</html>

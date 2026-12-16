@@ -76,7 +76,7 @@ dialog(m.title,`<div class="topline"><span>${m.day}일차 · M${m.id} · ${m.top
 ${m.id===7?'<details><summary>교재의 AI 영업팀 8개 역할</summary>'+COURSE.roles.map(a=>'<p><b>'+a[0]+'</b><br>'+a[1]+'<br>사람이 할 일 · '+a[2]+'</p>').join('')+'</details>':''}
 <label for="note-${m.id}-${lesson}">내 실습 노트</label>${notes(m,lesson)}<small class="fine">이 브라우저에만 저장됩니다. 익명으로 기록하세요.</small>
 <h3>실습 자료</h3>${files(m).map(file).join('')}
-<h3>함께 볼 강의 자료</h3><a class="sub" href="../learn/board/#section-${[6,7,8,10,9,9,13,17][m.id-1]}">관련 패들렛 강의 자료 보기 →</a>
+<h3>함께 볼 강의 자료</h3><a class="sub" href="../learn/board/#downloads">강의안·실습 파일 21개 ↓</a> &nbsp; <a class="sub" href="../learn/board/#section-${[6,7,8,10,9,9,13,17][m.id-1]}">관련 패들렛 강의 자료 보기 →</a>
 <h3>교재로 더 읽기</h3>${m.chapters.map(textbook).join('')}`,
 `<button class="btn" data-action="done" aria-pressed="${done}">${ic('check')}${done?'완료 취소':'실습 완료'}</button><button class="btn primary" data-action="next">${lesson===0?'다음 교시':id==8?'실습 노트 보기':id==4?'2일차 시작':'다음 모듈'}</button>`)
 }

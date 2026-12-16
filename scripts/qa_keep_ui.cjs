@@ -387,6 +387,28 @@ async function run() {
         }
         if (route === '/signal/learn/board/') {
           assert.equal(await page.locator('#padlet').getAttribute('src'),'https://padlet.com/embed/s026elzrhmq0lt2psyn2');
+          await page.locator('#downloadsLink').click();
+          await page.locator('#downloads').waitFor();
+          assert.equal(await page.locator('.download-row [data-file]').count(),21);
+          assert.equal(await page.locator('.column [data-file]').count(),21);
+          if(width===1440){
+            const [download]=await Promise.all([
+              page.waitForEvent('download',{timeout:60000}),
+              page.locator('[data-file="all"]').click()
+            ]);
+            const file=await download.path();
+            require('node:child_process').execFileSync('python3',['-c',[
+              'import sys,zipfile,hashlib,io',
+              'z=zipfile.ZipFile(sys.argv[1])',
+              'assert len(set(z.namelist()))==21 and z.testzip() is None',
+              'slides=z.read("영업Agent강의안.zip")',
+              'assert hashlib.sha256(slides).hexdigest()=="6f7b143505908ed63b8c87e58adabd2e85260085e8b963c1f99dededafe0e7e3"',
+              'assert len([n for n in zipfile.ZipFile(io.BytesIO(slides)).namelist() if n.endswith(".pdf")])==14',
+              'assert sum(n.endswith(".html") for n in z.namelist())==7'
+            ].join('\n'),file]);
+            await download.delete();
+          }
+          await layout(page,route+' downloads');
           await page.locator('#catalogLink').click();
           await page.locator('#shelf').waitFor();
           assert.equal(await page.locator('.column').count(),20);

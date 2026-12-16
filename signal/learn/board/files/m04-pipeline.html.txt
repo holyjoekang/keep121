@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>파이프라인 대시보드</title>
+<!--
+  화면 틀(이 파일) + 대시보드_생성.py가 맨 아래 id="data" 자리에 넣는 파이프라인_분석.xlsx 셀 값 = 04_산출물/파이프라인_대시보드.html
+  - [엑셀 불러오기] 버튼은 같은 render()로 고른 xlsx를 그린다. 외부 라이브러리 없음(브라우저 기본 DecompressionStream으로 xlsx 압축 해제).
+  - 숫자는 엑셀 셀 값 그대로 표시(쉼표·% 서식만). 합계·비율을 새로 계산하지 않는다. 막대 길이만 화면 배치용으로 계산한다.
+  - 담당자 이름은 표시하지 않는다.
+-->
+<style>
+:root{--bg:#F3F5FA;--surface:#FFFFFF;--ink:#161B33;--ink2:#454B66;--muted:#737A96;--line:#E2E6F0;--grid:#EEF1F7;
+--brand:#1428A0;--brand-ink:#FFFFFF;--hl:#2D4CC8;--base:#6F8EE6;--soft:#E9EEFB;
+--risk:#C0392B;--risk-bg:#FDECEA;--risk2:#8E1F14;--warn:#8A4B00;--warn-bg:#FFF4DE;--warn-line:#F2C46D;--track:#EEF1F8;--ok:#1E7B4A;--ok-bg:#E5F5EC}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1222;--surface:#171C30;--ink:#E8EBF5;--ink2:#B8BED3;--muted:#8A91AB;
+--line:#2A3150;--grid:#222842;--brand:#1428A0;--hl:#6E8AEE;--base:#3A57CC;--soft:#1F2850;--risk:#FF7A6B;--risk-bg:#3A1C1E;--risk2:#FFB0A6;
+--warn:#FFCB7A;--warn-bg:#3A2C12;--warn-line:#7A5A1E;--track:#222842;--ok:#7FD8A6;--ok-bg:#16301F}}
+:root[data-theme="dark"]{--bg:#0E1222;--surface:#171C30;--ink:#E8EBF5;--ink2:#B8BED3;--muted:#8A91AB;--line:#2A3150;--grid:#222842;
+--brand:#1428A0;--hl:#6E8AEE;--base:#3A57CC;--soft:#1F2850;--risk:#FF7A6B;--risk-bg:#3A1C1E;--risk2:#FFB0A6;--warn:#FFCB7A;--warn-bg:#3A2C12;--warn-line:#7A5A1E;--track:#222842;--ok:#7FD8A6;--ok-bg:#16301F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 "Malgun Gothic","맑은 고딕","Apple SD Gothic Neo",sans-serif;-webkit-font-smoothing:antialiased}
+header{background:var(--brand);color:var(--brand-ink);padding:18px 24px}
+header .in,main{max-width:1240px;margin:0 auto}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header h1{margin:0;font-size:22px;letter-spacing:-.3px}
+header p{margin:4px 0 0;opacity:.88;font-size:13px}
+header .src{opacity:1;display:inline-block;margin-top:8px;background:rgba(255,255,255,.14);padding:3px 10px;border-radius:999px}
+.btn{display:inline-flex;align-items:center;gap:6px;background:#fff;color:#1428A0;font-weight:800;font-size:14px;padding:8px 16px;border-radius:8px;cursor:pointer;
+box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.btn:hover{background:#E9EEFB}.btn:focus-within{outline:3px solid #fff;outline-offset:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.msg{margin:10px 0 0;padding:8px 12px;border-radius:8px;font-size:13px;background:var(--surface);color:var(--ink)}
+.msg.ok{background:var(--ok-bg);color:var(--ok)}.msg.err{background:var(--risk-bg);color:var(--risk)}
+body.drag main{outline:3px dashed var(--hl);outline-offset:6px}
+main{padding:20px 24px 40px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px}
+.kpi{display:flex;flex-direction:column;gap:2px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--hl);border-radius:10px;
+padding:14px 16px;color:inherit;text-decoration:none;transition:box-shadow .15s}
+.kpi:hover,.kpi:focus-visible{box-shadow:0 4px 14px rgba(20,40,160,.14);outline:none}
+.kpi.risk{border-top-color:var(--risk)}
+.kpi-label{font-size:13px;color:var(--ink2);font-weight:700}
+.kpi-big{font-size:32px;font-weight:800;line-height:1.15;font-variant-numeric:tabular-nums}
+.kpi-big small{font-size:15px;font-weight:600;margin-left:2px;color:var(--ink2)}
+.kpi-amt{font-size:16px;font-weight:700;font-variant-numeric:tabular-nums}
+.kpi-amt em,.kpi-sub{font-style:normal;font-size:12px;color:var(--muted);font-weight:400}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.grid2.wideL{grid-template-columns:1.25fr 1fr}
+section.panel .scroll{overflow-x:auto}
+section.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;min-width:0;scroll-margin-top:12px}
+section.panel>h2{margin:0 0 2px;font-size:16px}
+section.panel>.desc{margin:0 0 12px;color:var(--muted);font-size:12px}
+h3{font-size:13px;margin:16px 0 8px;color:var(--ink2)}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{font-size:12px;color:var(--muted);font-weight:600;text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl td{padding:8px;border-bottom:1px solid var(--grid);vertical-align:middle}
+.tbl tbody tr:hover,.tbl tbody tr:focus-visible{background:var(--soft);outline:none}
+.tbl tfoot td,.tbl tr.tot td{font-weight:700;border-top:1px solid var(--line);border-bottom:0}
+.tbl tr.child td:first-child{padding-left:22px;color:var(--ink2)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.c{text-align:center;white-space:nowrap}
+.sub{display:block;font-size:11.5px;color:var(--muted);font-weight:400}
+.stage{font-size:11.5px;padding:1px 6px;border-radius:4px;background:var(--soft);color:var(--ink2)}
+.barcell{min-width:150px;white-space:nowrap}
+.track{position:relative;display:inline-block;vertical-align:middle;width:calc(100% - 44px);height:12px}
+.bar{display:block;height:12px;border-radius:0 4px 4px 0}
+.bar.base{background:var(--base)}.bar.hl{background:var(--hl)}.bar.risk{background:var(--risk)}
+.thr{position:absolute;top:-3px;bottom:-3px;border-left:2px dashed var(--ink2)}
+.thr-key{display:inline-block;width:0;height:10px;border-left:2px dashed var(--ink2);margin:0 4px 0 8px;vertical-align:-1px}
+.legend-inline{font-weight:400}
+.bv{display:inline-block;width:40px;text-align:right;font-variant-numeric:tabular-nums;font-size:12.5px;color:var(--ink2)}
+.badge{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;margin:1px 4px 1px 0;white-space:nowrap}
+.badge.risk{background:var(--risk-bg);color:var(--risk)}
+.badge.risk2{background:var(--risk-bg);color:var(--risk2);border:1px dashed var(--risk)}
+.badge.est{background:var(--soft);color:var(--ink2);font-weight:600;margin-left:6px}
+.badge.gray{background:var(--grid);color:var(--muted)}
+.hbars{display:flex;flex-direction:column;gap:2px}
+.hrow{display:grid;grid-template-columns:22px minmax(150px,1.1fr) 2fr 92px;align-items:center;gap:10px;padding:7px 4px;border-radius:6px}
+.hrow.compact{grid-template-columns:minmax(90px,.8fr) 2fr 64px;padding:5px 4px}
+.hrow:hover,.hrow:focus-visible{background:var(--soft);outline:none}
+.rank{font-weight:800;color:var(--hl);text-align:center}
+.hlabel{min-width:0}.hlabel b{font-size:13.5px}
+.htrack{display:block;height:14px}
+.htrack.sm{display:inline-block;vertical-align:middle;width:calc(100% - 44px);height:12px}
+.htrack .bar{height:100%}
+.hval{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--ink2);margin:6px 0 8px}
+.legend .muted{color:var(--muted);margin-left:auto}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.sw.hl{background:var(--hl)}.sw.base{background:var(--base)}
+.stack{display:flex;gap:2px;height:22px}
+.stack .seg{display:block;height:100%}
+.stack .seg:first-child{border-radius:4px 0 0 4px}.stack .seg:last-child{border-radius:0 4px 4px 0}
+.stack .seg.hl{background:var(--hl)}.stack .seg.base{background:var(--base)}
+.stack .seg:hover,.stack .seg:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.total{font-size:12.5px;color:var(--ink2);text-align:right;margin-top:6px;font-weight:700}
+.notes{margin:12px 0 0;padding-left:0;list-style:none;font-size:12px;color:var(--muted)}
+.notes li{margin:2px 0}
+.note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.churns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.churn{border:1px solid var(--line);border-left:4px solid var(--risk);border-radius:8px;padding:10px 12px}
+.churn-head{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.churn-nums{display:flex;gap:12px;font-size:12px;color:var(--muted);margin-top:6px;flex-wrap:wrap}
+.churn-nums b{color:var(--ink);font-variant-numeric:tabular-nums}
+.churn-note{font-size:12px;color:var(--ink2);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}
+.check{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:10px;padding:14px 18px;margin-bottom:16px;color:var(--warn);scroll-margin-top:12px}
+.check h2{margin:0 0 6px;font-size:15px}
+.check ul{margin:0;padding-left:18px}.check .why{display:block;font-size:12.5px}
+.defs{font-size:12px;color:var(--muted);columns:2;column-gap:28px;margin:0;padding-left:18px}
+.defs li{break-inside:avoid;margin:2px 0}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:40px;text-align:center;color:var(--muted)}
+footer{max-width:1240px;margin:0 auto;padding:0 24px 28px;font-size:11.5px;color:var(--muted)}
+.flow{display:grid;grid-template-columns:104px repeat(var(--n),minmax(0,1fr));column-gap:8px;row-gap:6px;align-items:stretch}
+.flow>*{grid-column:var(--c);grid-row:var(--r);min-width:0}
+.fhead{display:flex;flex-direction:column;gap:4px;padding-bottom:6px}
+.chev{height:34px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;padding:0 10px;
+clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)}
+.fhead.first .chev{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);border-radius:6px 0 0 6px}
+.chev.s0{background:#C9D5F7;color:#14205E}.chev.s1{background:#93A9EE;color:#0F1A52}.chev.s2{background:#4F6FDB;color:#fff}.chev.s3{background:#1428A0;color:#fff}
+.fhead.end .chev{background:var(--grid);color:var(--ink2);clip-path:none;border-radius:0 6px 6px 0;border:1px dashed var(--muted)}
+.fnum{text-align:center;font-variant-numeric:tabular-nums}.fnum b{font-size:22px}.fnum span{display:block;font-size:13px;color:var(--ink2);font-weight:700}
+.fhead.end .fnum{color:var(--muted)}
+.fbar{height:8px;background:var(--track);border-radius:4px;overflow:hidden}.fbar span{display:block;height:100%;background:var(--hl);border-radius:0 4px 4px 0}
+.fhead.end .fbar span{background:var(--muted)}
+.flabel{display:flex;align-items:center;font-size:12px;font-weight:700;padding-left:8px;border-left:4px solid}
+.flabel.focus{border-color:var(--hl);color:var(--hl)}.flabel.risk{border-color:var(--risk);color:var(--risk)}.flabel.warn{border-color:var(--warn-line);color:var(--warn)}
+.fcell{display:flex;flex-direction:column;gap:4px;padding:6px;background:var(--bg);border-radius:6px;min-height:38px}
+.none{color:var(--muted);text-align:center;font-size:12px;line-height:26px}
+.chip{display:block;font-size:12px;line-height:1.35;padding:4px 7px;border-radius:5px;text-decoration:none;color:var(--ink);background:var(--surface);
+border:1px solid var(--line);border-left-width:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip span{float:right;margin-left:6px;font-weight:700;font-variant-numeric:tabular-nums}
+.chip.focus{border-left-color:var(--hl)}.chip.risk{border-left-color:var(--risk)}.chip.warn{border-left-color:var(--warn-line);background:var(--warn-bg)}
+.chip:hover,.chip:focus-visible{border-color:var(--ink2);outline:none}
+.flow-legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;color:var(--muted);margin-top:10px}
+#tip{position:fixed;z-index:10;pointer-events:none;max-width:340px;background:var(--ink);color:var(--surface);font-size:12px;line-height:1.5;
+padding:8px 10px;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.2);opacity:0;transition:opacity .1s}
+#tip b{display:block;margin-bottom:2px}
+@media (max-width:900px){.grid2,.grid2.wideL{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.defs{columns:1}}
+@media (max-width:560px){header,main{padding-left:16px;padding-right:16px}footer{padding:0 16px 24px}
+.kpis{gap:10px}.kpi{padding:12px}.kpi-big{font-size:26px}.churns{grid-template-columns:1fr}
+.hrow{grid-template-columns:18px 1fr 80px}.hrow .htrack{grid-column:2/4;order:4}
+.hrow.compact{grid-template-columns:1fr 64px}.hrow.compact .htrack{grid-column:1/3}
+.scroll .tbl{min-width:620px}}
+@media (max-width:760px){.flow{grid-template-columns:1fr;row-gap:4px}
+.flow>*{grid-column:auto;grid-row:auto;order:calc(var(--c) * 10 + var(--r))}
+.flabel{display:none}.fhead{margin-top:10px;flex-direction:row;align-items:center;gap:10px;padding-bottom:0}
+.fhead .chev{flex:0 0 128px;height:30px;font-size:13px}
+.fhead .fnum{text-align:left;white-space:nowrap}.fhead .fnum b{font-size:18px}.fhead .fnum span{display:inline;margin-left:6px}.fhead .fbar{flex:1}
+.fcell{min-height:0;padding:4px 6px}
+.fcell::before{content:attr(data-lane);font-size:11px;font-weight:700;color:var(--muted)}
+.fcell:has(.none){display:none}}
+@media print{header{-webkit-print-color-adjust:exact;print-color-adjust:exact}.kpi,section.panel{break-inside:avoid}.btn{display:none}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <div class="topbar">
+    <h1>파이프라인 현황</h1>
+    <label class="btn" title="03_작업/파이프라인_분석.xlsx를 고르세요">엑셀 불러오기<input class="vh" type="file" id="file" accept=".xlsx"></label>
+  </div>
+  <p id="hsub"></p>
+  <span class="src" id="src"></span>
+  <p id="msg" class="msg" hidden></p>
+</div></header>
+<main id="app"></main>
+<footer>원본(01_원본)을 고쳤다면 먼저 03_작업/파이프라인_분석.bat을 실행해 분석 엑셀을 다시 만든 뒤, [엑셀 불러오기]로 03_작업/파이프라인_분석.xlsx를 고르세요.
+  파일을 화면에 끌어다 놓아도 됩니다. · 정의 02_참고/데이터사전.xlsx · 내부 검토용</footer>
+<div id="tip" role="tooltip"></div>
+<script id="data" type="application/json">{"grids": {"① 진행 사업기회 요약": [["① 진행 사업기회 요약", null, null, null, null, null], ["기준일 2027-01-15 · 금액 단위 백만원 · 원본 01_원본/파이프라인_A.xlsx · 정의 02_참고/데이터사전.xlsx", null, null, null, null, null], [null, null, null, null, null, null], ["전체", null, null, null, null, null], ["구분", "건수", "예상 수주금액", null, null, null], ["진행 사업기회", 28, 18460, null, null, null], ["  위험 사업기회(정체·수주월 경과)", 6, 3220, null, null, null], ["  집중 사업기회 TOP5", 5, 6880, null, null, null], ["참고: 종료(Won·Lost)", 4, 2500, null, null, null], ["※ 진행 사업기회 = 단계가 Won·Lost가 아닌 건.", null, null, null, null, null], [null, null, null, null, null, null], ["단계별 (진행 사업기회)", null, null, null, null, null], ["단계", "건수", "예상 수주금액", null, null, null], ["Lead", 4, 1400, null, null, null], ["Validated", 7, 4490, null, null, null], ["Qualified", 10, 8490, null, null, null], ["Solutioned", 7, 4080, null, null, null], ["합계", 28, 18460, null, null, null], [null, null, null, null, null, null], [null, null, null, null, null, null], ["상품군별 (진행 사업기회)", null, null, null, null, null], ["상품군", "건수", "예상 수주금액", null, null, null], ["클라우드", 10, 9990, null, null, null], ["솔루션", 9, 4410, null, null, null], ["AI", 6, 3350, null, null, null], ["네트워크", 2, 490, null, null, null], ["보안", 1, 220, null, null, null], ["합계", 28, 18460, null, null, null], [null, null, null, null, null, null], [null, null, null, null, null, null], ["사업유형별 (진행 사업기회)", null, null, null, null, null], ["사업유형", "건수", "예상 수주금액", null, null, null], ["서비스형", 18, 10410, null, null, null], ["구축형", 10, 8050, null, null, null], ["합계", 28, 18460, null, null, null], ["※ 서비스형은 단가×수량·사용량 기반이라 예상 수주금액이 추정치(데이터사전).", null, null, null, null, null], [null, null, null, null, null, null], [null, null, null, null, null, null], ["확인 필요 값 (원본 값은 고치지 않고 표시만 함)", null, null, null, null, null], ["사업기회ID", "고객", "단계", "예상 수주금액", "확률", "확인 필요"], ["D-2617", "정우반도체소재", "Lead", 450, 0.7, "Lead 단계 확률 가이드(0%~20%)를 벗어난 70%"]], "② 위험 사업기회": [["② 위험 사업기회 - 6건 (정체 또는 수주월 경과)", null, null, null, null, null, null, null, null, null, null, null, null, null], ["기준일 2027-01-15 · 금액 단위 백만원 · 원본 01_원본/파이프라인_A.xlsx · 정의 02_참고/데이터사전.xlsx · 정체: 기준일 − 최종활동일 > 30일 · 수주월 경과: 예상수주월 < 2027-01", null, null, null, null, null, null, null, null, null, null, null, null, null], [null, null, null, null, null, null, null, null, null, null, null, null, null, null], ["사업기회ID", "고객", "상품", "단계", "예상 수주금액", "확률", "최종활동일", "경과일", "예상수주월", "정체", "수주월 경과", "위험 이유", "담당", "확인 필요"], ["D-2624", "동림유통", "Brity Works 재계약", "Solutioned", 120, 0.4, 46315.0, 87, "2026-11", "Y", "Y", "정체: 최종활동일(2026-10-20) 후 87일 경과 (기준 30일 초과) / 수주월 경과: 예상수주월 2026-11이 2027-01보다 앞서는데 Solutioned 단계로 진행 중", null, null], ["D-2623", "새결패션", "기업 전화 → Brity Works 전환", "Qualified", 80, 0.5, 46338.0, 64, "2026-12", "Y", "Y", "정체: 최종활동일(2026-11-12) 후 64일 경과 (기준 30일 초과) / 수주월 경과: 예상수주월 2026-12이 2027-01보다 앞서는데 Qualified 단계로 진행 중", null, null], ["D-2608", "청하철강", "MSP 운영 갱신", "Validated", 800, 0.5, 46351.0, 51, "2027-02", "Y", null, "정체: 최종활동일(2026-11-25) 후 51일 경과 (기준 30일 초과)", null, null], ["D-2614", "늘봄케미칼", "보안관제 범위 확대", "Qualified", 220, 0.5, 46356.0, 46, "2027-01", "Y", null, "정체: 최종활동일(2026-11-30) 후 46일 경과 (기준 30일 초과)", null, null], ["D-2606", "아라디스플레이", "MSP 재계약(비용 최적화)", "Solutioned", 1400, 0.6, 46359.0, 43, "2027-01", "Y", null, "정체: 최종활동일(2026-12-03) 후 43일 경과 (기준 30일 초과)", null, null], ["D-2619", "라온로지스", "MSP 멀티클라우드 전환", "Qualified", 600, 0.4, 46367.0, 35, "2027-03", "Y", null, "정체: 최종활동일(2026-12-11) 후 35일 경과 (기준 30일 초과)", null, null], ["합계", null, null, null, 3220, null, null, null, null, null, null, null, null, null], ["※ 정렬: 두 사유 모두 해당 → 경과일 긴 순.", null, null, null, null, null, null, null, null, null, null, null, null, null]], "③ 집중 사업기회 TOP5": [["③ 집중 사업기회 TOP5", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null], ["기준일 2027-01-15 · 금액 단위 백만원 · 원본 01_원본/파이프라인_A.xlsx · 정의 02_참고/데이터사전.xlsx · 조건: 예상수주월 2027-01~2027-03 + 단계 Qualified·Solutioned + 위험 아님 → 예상 수주금액 상위 5건", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null], [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null], ["순위", "사업기회ID", "고객", "상품군", "상품", "사업유형", "단계", "예상수주월", "예상 수주금액", "확률", "최종활동일", "경과일", "담당", "경쟁사", "비고", "확인 필요"], [1, "D-2602", "미래온모빌리티", "클라우드", "MSP 운영 3년", "서비스형", "Qualified", "2027-03", 3000, 0.5, 46395.0, 7, null, "한결정보통신, 노바스케일클라우드", "서비스형: 예상 수주금액은 추정치", null], [2, "D-2601", "미래온모빌리티", "클라우드", "SCP 전환 구축", "구축형", "Qualified", "2027-03", 1600, 0.5, 46395.0, 7, null, "한결정보통신, 노바스케일클라우드", null, null], [3, "D-2605", "율현전자", "클라우드", "GPUaaS 증설", "서비스형", "Solutioned", "2027-02", 950, 0.7, 46399.0, 3, null, "노바스케일클라우드", "서비스형: 예상 수주금액은 추정치", null], [4, "D-2610", "소담바이오", "클라우드", "SCP 확장(연구 데이터)", "서비스형", "Qualified", "2027-03", 680, 0.5, 46388.0, 14, null, "노바스케일클라우드", "서비스형: 예상 수주금액은 추정치", null], [5, "D-2620", "세온화학", "솔루션", "품질분석 시스템 구축(SI)", "구축형", "Solutioned", "2027-02", 650, 0.7, 46398.0, 4, null, "한결정보통신", null, null], ["합계", null, null, null, null, null, null, null, 6880, null, null, null, null, null, null, null], ["※ 집중 후보 11건 중 상위 5건. 6위는 D-2611 미르리테일(예상 수주금액 520).", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null], ["※ 금액·단계 조건은 맞지만 위험이라 제외: D-2614 늘봄케미칼(220), D-2606 아라디스플레이(1,400), D-2619 라온로지스(600)", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null], ["※ 고객 쏠림: 미래온모빌리티 2건이 TOP5 금액의 67%(4,600/6,880)", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]], "④ 고객 구분": [["④ 고객 구분 (잠재·신규·기존·이탈)", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null], ["당분기 2026-10~12 · 전분기 2026-07~09 · 전년동기 2025-10~12 · 매출 단위 백만원 · 매출 유무는 분기 합계로 판정 · 원본 01_원본/매출_A.xlsx, 파이프라인_A.xlsx · 정의 02_참고/데이터사전.xlsx", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null], [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null], ["고객 구분", "고객 수", "당분기 매출", "전분기 매출", "진행 사업기회 건수", "진행 사업기회 금액", "정의", null, null, null, null, null, null, null, null, null], ["잠재", 1, 0, 0, 4, 6000, "매출 데이터에 없고 파이프라인에만 있음", null, null, null, null, null, null, null, null, null], ["신규", 4, 1015, 420, 3, 1350, "당분기 매출 > 0, 계약 갱신 0회", null, null, null, null, null, null, null, null, null], ["기존", 17, 11384, 11331, 19, 10840, "당분기 매출 > 0, 계약 갱신 1회 이상", null, null, null, null, null, null, null, null, null], ["이탈", 4, 0, 485, 2, 270, "당분기 매출 합계 = 0 (전분기 매출 있으면 이번 분기 이탈)", null, null, null, null, null, null, null, null, null], ["  └ 이번 분기 이탈", 3, 0, 485, 1, 120, "전분기 매출이 있었던 이탈 고객", null, null, null, null, null, null, null, null, null], ["합계", 26, 12399, 12236, 28, 18460, null, null, null, null, null, null, null, null, null, null], [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null], ["고객별 판정", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null], ["고객 구분", "이번 분기 이탈", "고객코드", "고객사", "산업", "주요 서비스", "계약 갱신 횟수", "전년동기", "전분기", "당분기", "판정 근거", "진행 건수", "진행 금액", "위험 건수", "비고", "확인 필요"], ["잠재", null, "C026", "미래온모빌리티", null, null, null, null, null, null, "매출 데이터에 없고 파이프라인에만 있음", 4, 6000, null, null, null], ["신규", null, "C017", "하람전선", "전기·전선", "구축(SI)", 0, 0, 420, 450, "당분기 매출 합계 450 > 0 · 계약 갱신 0회", 1, 500, null, "당분기 중 매출 0인 달이 있으나 분기 합계로 판정", null], ["신규", null, "C020", "정우반도체소재", "전자소재", "구축(SI)", 0, 0, 0, 380, "당분기 매출 합계 380 > 0 · 계약 갱신 0회", 1, 450, null, "2026-12부터 첫 매출(데이터 기간 내)", null], ["신규", null, "C018", "대운기계", "기계", "SCP", 0, 0, 0, 155, "당분기 매출 합계 155 > 0 · 계약 갱신 0회", 1, 400, null, "2026-10부터 첫 매출(데이터 기간 내)", null], ["신규", null, "C019", "서림식품", "식품", "Brity Works", 0, 0, 0, 30, "당분기 매출 합계 30 > 0 · 계약 갱신 0회", null, null, null, "2026-11부터 첫 매출(데이터 기간 내)", null], ["기존", null, "C011", "아라디스플레이", "전자부품", "MSP·SCP", 4, 2220, 2410, 2110, "당분기 매출 합계 2,110 > 0 · 계약 갱신 4회", 1, 1400, 1, null, null], ["기존", null, "C004", "단우중공업", "조선기자재", "MSP", 3, 1830, 1920, 1965, "당분기 매출 합계 1,965 > 0 · 계약 갱신 3회", 1, 1600, null, null, null], ["기존", null, "C003", "율현전자", "전자부품", "SCP·GPUaaS", 2, 1185, 1385, 1620, "당분기 매출 합계 1,620 > 0 · 계약 갱신 2회", 2, 1650, null, null, null], ["기존", null, "C008", "청하철강", "철강", "MSP", 5, 1440, 1410, 1275, "당분기 매출 합계 1,275 > 0 · 계약 갱신 5회", 1, 800, 1, null, null], ["기존", null, "C016", "늘봄케미칼", "화학", "보안관제", 2, 615, 660, 735, "당분기 매출 합계 735 > 0 · 계약 갱신 2회", 1, 220, 1, null, null], ["기존", null, "C002", "가람오토텍", "자동차부품", "MSP", 3, 635, 692, 725, "당분기 매출 합계 725 > 0 · 계약 갱신 3회", 1, 1100, null, null, null], ["기존", null, "C005", "도원제약", "제약", "SCP", 2, 465, 513, 560, "당분기 매출 합계 560 > 0 · 계약 갱신 2회", 1, 300, null, null, null], ["기존", null, "C013", "미르리테일", "유통", "SCP", 2, 398, 465, 530, "당분기 매출 합계 530 > 0 · 계약 갱신 2회", 2, 820, null, null, null], ["기존", null, "C006", "세온화학", "화학", "구축(SI)", 2, 600, 610, 450, "당분기 매출 합계 450 > 0 · 계약 갱신 2회", 1, 650, null, "당분기 중 매출 0인 달이 있으나 분기 합계로 판정", null], ["기존", null, "C009", "소담바이오", "제약·바이오", "SCP", 1, 195, 285, 353, "당분기 매출 합계 353 > 0 · 계약 갱신 1회", 2, 1060, null, null, null], ["기존", null, "C014", "라온로지스", "물류", "MSP", 3, 285, 294, 294, "당분기 매출 합계 294 > 0 · 계약 갱신 3회", 1, 600, 1, null, null], ["기존", null, "C001", "해솔전자", "전자부품", "글로벌 네트워크", 4, 255, 255, 255, "당분기 매출 합계 255 > 0 · 계약 갱신 4회", null, null, null, null, null], ["기존", null, "C012", "다솜물산", "유통", "Brity Works", 2, 135, 156, 156, "당분기 매출 합계 156 > 0 · 계약 갱신 2회", 1, 150, null, null, null], ["기존", null, "C007", "해담식품", "식품", "Brity Works", 3, 105, 114, 114, "당분기 매출 합계 114 > 0 · 계약 갱신 3회", 1, 60, null, null, null], ["기존", null, "C015", "새결패션", "유통", "기업 전화(Telephony)", 5, 84, 90, 90, "당분기 매출 합계 90 > 0 · 계약 갱신 5회", 1, 80, 1, null, null], ["기존", null, "C021", "이음헬스케어", "의료기기", "SCP", 1, 60, 0, 80, "당분기 매출 합계 80 > 0 · 계약 갱신 1회", 1, 260, null, "전분기 매출 0 → 당분기 다시 발생", null], ["기존", null, "C010", "온결정밀", "기계", "네트워크(대외)", 6, 72, 72, 72, "당분기 매출 합계 72 > 0 · 계약 갱신 6회", 1, 90, null, null, null], ["이탈", null, "C025", "청람가구", "가구", "구축(SI)", 0, 90, 0, 0, "당분기·전분기 매출 합계 0 (전년동기 90) → 이전에 이탈", 1, 150, null, "진행 사업기회 1건(D-2627 Lead) - 잠재 아님(과거 거래 있음)", null], ["이탈", "Y", "C022", "동림유통", "유통", "Brity Works", 3, 120, 120, 0, "당분기 매출 합계 0 · 전분기 120 → 이번 분기 이탈", 1, 120, 1, "진행 사업기회 1건(D-2624 Solutioned)", null], ["이탈", "Y", "C023", "금오제지", "제지", "MSP", 4, 450, 300, 0, "당분기 매출 합계 0 · 전분기 300 → 이번 분기 이탈", null, null, null, "D-2632 Lost(MSP 재계약)", null], ["이탈", "Y", "C024", "태온섬유", "섬유", "SCP", 2, 165, 65, 0, "당분기 매출 합계 0 · 전분기 65 → 이번 분기 이탈", null, null, null, null, null], ["※ 전년동기·전분기·당분기 = 각 분기 3개월 매출 합계. 진행·위험 건수/금액은 ①·② 시트와 같은 기준.", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]]}, "meta": {"file": "파이프라인_분석.xlsx", "saved": 1799660825612.9155, "generated": "2027-01-11 18:47"}}</script>
+<script>
+(function () {
+'use strict';
+var SH = {s1: '① 진행 사업기회 요약', s2: '② 위험 사업기회', s3: '③ 집중 사업기회 TOP5', s4: '④ 고객 구분'};
+var ANALYSIS = '파이프라인_분석.xlsx';
+
+// ---- 표시 서식 (값은 그대로, 모양만) ----
+function esc(v) { return v == null ? '' : String(v).replace(/[&<>"']/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]; }); }
+function n(v) { return v == null || v === '' ? '-' : Number(v).toLocaleString('en-US', {maximumFractionDigits: 0}); }
+function pct(v) { return Math.round(v * 100) + '%'; }
+function w(v, mx) { return !v || !mx ? 0 : Math.max(1.5, v / mx * 100); }   // 막대 길이(화면 배치용)
+function ymd(v) { return typeof v === 'number' ? new Date(Math.round((v - 25569) * 86400000)).toISOString().slice(0, 10) : (v == null ? '' : String(v)); }
+function stamp(ms) { var d = new Date(ms), p = function (x) { return String(x).padStart(2, '0'); };
+  return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes()); }
+function trim(v) { return typeof v === 'string' ? v.trim() : v; }
+function strip(s) { return String(s || '').replace(/^※\s*/, ''); }
+
+// ---- 시트에서 표 찾기 (대시보드_생성.py 이전 버전과 같은 규칙) ----
+function find(rows, text, col, start) {
+  col = col || 0;
+  for (var i = start || 0; i < rows.length; i++) { var v = (rows[i] || [])[col]; if (typeof v === 'string' && v.trim() === text) return i; }
+  throw new Error("'" + text + "' 항목을 찾지 못했습니다.");
+}
+function emptyRow(r) { return !r || r.every(function (v) { return v == null || v === ''; }); }
+function table(rows, hr) {
+  var H = rows[hr], out = [];
+  for (var i = hr + 1; i < rows.length; i++) {
+    var r = rows[i];
+    if (emptyRow(r) || (typeof r[0] === 'string' && r[0].indexOf('※') === 0)) break;
+    var o = {};
+    H.forEach(function (h, j) { if (h != null) o[h] = r[j] == null ? null : r[j]; });
+    out.push(o);
+  }
+  return out;
+}
+function notes(rows, start) { return rows.slice(start).filter(function (r) { return r && typeof r[0] === 'string' && r[0].indexOf('※') === 0; }).map(function (r) { return r[0]; }); }
+function byKey(arr, k) { var m = {}; arr.forEach(function (d) { m[trim(d[k])] = d; }); return m; }
+function sheet(g, name) { if (!g[name]) throw new Error("'" + name + "' 시트가 없습니다. 03_작업/" + ANALYSIS + '을 골라 주세요.'); return g[name]; }
+function pick(parts, head) { return parts.filter(function (p) { return p.indexOf(head) === 0; })[0] || ''; }
+
+function extract(g) {
+  var s1 = sheet(g, SH.s1), s2 = sheet(g, SH.s2), s3 = sheet(g, SH.s3), s4 = sheet(g, SH.s4), M = {};
+  var p1 = String(s1[1][0]).split('·').map(trim);
+  M.기준일 = p1[0]; M.단위 = p1[1];
+  var 전체 = byKey(table(s1, find(s1, '구분')), '구분');
+  M.진행 = 전체['진행 사업기회']; M.위험k = 전체['위험 사업기회(정체·수주월 경과)']; M.집중k = 전체['집중 사업기회 TOP5']; M.종료 = 전체['참고: 종료(Won·Lost)'];
+  if (!M.진행 || !M.위험k || !M.집중k || !M.종료) throw new Error("① 시트 '전체' 표의 행 이름이 예상과 다릅니다.");
+  M.note진행 = s1[find(s1, '참고: 종료(Won·Lost)') + 1][0];
+  M.단계표 = table(s1, find(s1, '단계')); M.상품군표 = table(s1, find(s1, '상품군')); M.유형표 = table(s1, find(s1, '사업유형'));
+  M.note서비스 = (s1[find(s1, '사업유형') + M.유형표.length + 1] || [])[0] || '';
+  try { M.확인표 = table(s1, find(s1, '사업기회ID')); } catch (e) { M.확인표 = []; }
+
+  var sub2 = String(s2[1][0]), i2 = find(s2, '사업기회ID'), t2 = table(s2, i2);
+  M.위험 = t2.filter(function (d) { return d['사업기회ID'] !== '합계'; });
+  M.위험합계 = (t2.filter(function (d) { return d['사업기회ID'] === '합계'; })[0] || {})['예상 수주금액'];
+  M.notes2 = notes(s2, i2);
+  var m = sub2.match(/최종활동일 > (\d+)일/); M.정체기준 = m ? +m[1] : null;
+  var p2 = sub2.split('·').map(trim); M.정의정체 = pick(p2, '정체'); M.정의수주월 = pick(p2, '수주월 경과');
+
+  var sub3 = String(s3[1][0]), i3 = find(s3, '순위'), t3 = table(s3, i3);
+  M.집중 = t3.filter(function (d) { return d['순위'] !== '합계'; });
+  M.집중합계 = (t3.filter(function (d) { return d['순위'] === '합계'; })[0] || {})['예상 수주금액'];
+  M.notes3 = notes(s3, i3);
+  var 쏠림 = M.notes3.filter(function (x) { return x.indexOf('고객 쏠림') >= 0; })[0];
+  M.쏠림고객 = 쏠림 ? (쏠림.match(/고객 쏠림: (\S+)/) || [])[1] : null;
+  M.쏠림문구 = 쏠림 ? 쏠림.replace('※ 고객 쏠림: ', '') : '';
+  M.조건3 = (sub3.match(/조건: .*/) || [''])[0];
+
+  M.sub4 = String(s4[1][0]);
+  M.구분표 = table(s4, find(s4, '고객 구분')); M.구분 = byKey(M.구분표, '고객 구분');
+  var j = find(s4, '고객별 판정');
+  M.이탈 = table(s4, find(s4, '고객 구분', 0, j)).filter(function (c) { return c['고객 구분'] === '이탈'; });
+  M.note4 = notes(s4, j);
+  return M;
+}
+
+// ---- 화면 그리기 ----
+function kpi(href, label, big, unit, amount, sub, tone) {
+  return '<a class="kpi ' + (tone || '') + '" href="#' + href + '"><span class="kpi-label">' + label + '</span>' +
+    '<span class="kpi-big">' + esc(big == null ? '-' : big) + '<small>' + unit + '</small></span>' +
+    '<span class="kpi-amt">' + amount + '</span><span class="kpi-sub">' + sub + '</span></a>';
+}
+function g(M, key, f) { var d = M.구분[key]; return d ? d[f] : null; }
+
+function flowHtml(M) {
+  var 흐름 = M.단계표.filter(function (d) { return d['단계'] !== '합계'; }).map(function (d) { return [d['단계'], d['건수'], d['예상 수주금액']]; })
+    .concat([['종료(Won·Lost)', M.종료['건수'], M.종료['예상 수주금액']]]);
+  var mx = Math.max.apply(null, 흐름.map(function (x) { return x[2] || 0; })), 칸 = {}, cells = '', 밖 = [];
+  흐름.forEach(function (x, i) { 칸[x[0]] = i + 2; });
+  var 레인 = [
+    ['집중 TOP5', 'focus', '#sec-focus', M.집중.map(function (d) { return [d['단계'], d['사업기회ID'], d['고객'], d['예상 수주금액'],
+      d['순위'] + '위 ' + d['사업기회ID'] + ' ' + d['고객'] + '|' + d['상품'] + ' · 예상수주월 ' + d['예상수주월']]; })],
+    ['위험', 'risk', '#sec-risk', M.위험.map(function (d) { return [d['단계'], d['사업기회ID'], d['고객'], d['예상 수주금액'],
+      d['사업기회ID'] + ' ' + d['고객'] + '|' + d['위험 이유']]; })],
+    ['사람 확인 필요', 'warn', '#sec-check', M.확인표.map(function (d) { return [d['단계'], d['사업기회ID'], d['고객'], d['예상 수주금액'],
+      d['사업기회ID'] + ' ' + d['고객'] + '|' + d['확인 필요']]; })]
+  ];
+  흐름.forEach(function (x, i) {
+    cells += '<div class="fhead' + (i === 흐름.length - 1 ? ' end' : '') + (i === 0 ? ' first' : '') + '" style="--c:' + 칸[x[0]] + ';--r:1">' +
+      '<div class="chev s' + Math.min(i, 3) + '">' + esc(x[0]) + '</div>' +
+      '<div class="fnum"><b>' + esc(x[1]) + '</b>건 <span>' + n(x[2]) + '</span></div>' +
+      '<div class="fbar"><span style="width:' + w(x[2], mx).toFixed(1) + '%"></span></div></div>';
+  });
+  레인.forEach(function (L, k) {
+    var r = k + 2;
+    cells += '<div class="flabel ' + L[1] + '" style="--c:1;--r:' + r + '">' + esc(L[0]) + '</div>';
+    Object.keys(칸).forEach(function (name) {
+      var chips = L[3].filter(function (it) { return it[0] === name; }).map(function (it) {
+        return '<a class="chip ' + L[1] + '" href="' + L[2] + '" data-tip="' + esc(it[4]) + '"><b>' + esc(it[1]) + '</b> ' + esc(it[2]) + ' <span>' + n(it[3]) + '</span></a>';
+      }).join('');
+      cells += '<div class="fcell" data-lane="' + esc(L[0]) + '" style="--c:' + 칸[name] + ';--r:' + r + '">' + (chips || '<span class="none">-</span>') + '</div>';
+    });
+    L[3].forEach(function (it) { if (!(it[0] in 칸)) 밖.push(L[0] + ' ' + it[1] + '(' + it[0] + ')'); });
+  });
+  return '<div class="flow" style="--n:' + 흐름.length + '">' + cells + '</div>' +
+    (밖.length ? '<p class="note">흐름에 없는 단계의 건: ' + esc(밖.join(', ')) + '</p>' : '');
+}
+
+function riskHtml(M) {
+  var mx = Math.max.apply(null, M.위험.map(function (d) { return d['경과일'] || 0; }).concat([M.정체기준 || 0])) * 1.08;
+  var rows = M.위험.map(function (d) {
+    var badges = (d['정체'] === 'Y' ? '<span class="badge risk">정체</span>' : '') + (d['수주월 경과'] === 'Y' ? '<span class="badge risk2">수주월 경과</span>' : '');
+    var tip = d['사업기회ID'] + ' ' + d['고객'] + '|' + d['위험 이유'] + '|최종활동일 ' + ymd(d['최종활동일']) + ' · 예상수주월 ' + d['예상수주월'];
+    return '<tr tabindex="0" data-tip="' + esc(tip) + '"><td><b>' + esc(d['고객']) + '</b><span class="sub">' + esc(d['사업기회ID']) + ' · ' + esc(d['상품']) + '</span></td>' +
+      '<td class="c"><span class="stage">' + esc(d['단계']) + '</span></td><td class="num">' + n(d['예상 수주금액']) + '</td>' +
+      '<td class="barcell"><div class="track"><div class="bar risk" style="width:' + w(d['경과일'], mx).toFixed(1) + '%"></div>' +
+      (M.정체기준 ? '<div class="thr" style="left:' + (M.정체기준 / mx * 100).toFixed(1) + '%"></div>' : '') + '</div><span class="bv">' + esc(d['경과일']) + '일</span></td>' +
+      '<td class="c">' + esc(d['예상수주월']) + '</td><td>' + badges + '</td></tr>';
+  }).join('');
+  return '<div class="scroll"><table class="tbl"><thead><tr><th>고객 · 사업기회</th><th class="c">단계</th><th class="num">예상 수주금액</th>' +
+    '<th>최종활동 후 경과일' + (M.정체기준 ? ' <span class="legend-inline"><i class="thr-key"></i>정체 기준 ' + M.정체기준 + '일</span>' : '') + '</th>' +
+    '<th class="c">예상수주월</th><th>위험 사유</th></tr></thead><tbody>' + rows + '</tbody>' +
+    '<tfoot><tr><td>합계</td><td></td><td class="num">' + n(M.위험합계) + '</td><td colspan="3"></td></tr></tfoot></table></div>' +
+    '<ul class="notes">' + M.notes2.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
+}
+
+function focusHtml(M) {
+  var mx = Math.max.apply(null, M.집중.map(function (d) { return d['예상 수주금액'] || 0; }));
+  var rows = M.집중.map(function (d) {
+    var hl = M.쏠림고객 && d['고객'] === M.쏠림고객;
+    var est = d['비고'] ? '<span class="badge est" title="' + esc(d['비고']) + '">추정</span>' : '';
+    var tip = d['순위'] + '위 ' + d['사업기회ID'] + ' ' + d['고객'] + '|' + d['상품'] + ' (' + d['상품군'] + ' · ' + d['사업유형'] + ')' +
+      '|단계 ' + d['단계'] + ' · 예상수주월 ' + d['예상수주월'] + ' · 최종활동 후 ' + d['경과일'] + '일' +
+      (d['경쟁사'] ? '|경쟁사: ' + d['경쟁사'] : '') + (d['비고'] ? '|' + d['비고'] : '');
+    return '<div class="hrow" tabindex="0" data-tip="' + esc(tip) + '"><span class="rank">' + esc(d['순위']) + '</span>' +
+      '<span class="hlabel"><b>' + esc(d['고객']) + '</b><span class="sub">' + esc(d['사업기회ID']) + ' · ' + esc(d['상품']) + ' · ' + esc(d['단계']) + ' · ' + esc(d['예상수주월']) + '</span></span>' +
+      '<span class="htrack"><span class="bar ' + (hl ? 'hl' : 'base') + '" style="width:' + w(d['예상 수주금액'], mx).toFixed(1) + '%"></span></span>' +
+      '<span class="hval">' + n(d['예상 수주금액']) + est + '</span></div>';
+  }).join('');
+  var legend = M.쏠림고객 ? '<span><i class="sw hl"></i>' + esc(M.쏠림고객) + '</span><span><i class="sw base"></i>그 외 고객</span>' : '';
+  return '<div class="legend">' + legend + '<span class="muted">단위 백만원 · 합계 ' + n(M.집중합계) + '</span></div><div class="hbars">' + rows + '</div>' +
+    '<ul class="notes">' + M.notes3.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
+}
+
+function hbars(data, key) {
+  var body = data.filter(function (d) { return d[key] !== '합계'; }), tot = data.filter(function (d) { return d[key] === '합계'; })[0] || {};
+  var mx = Math.max.apply(null, body.map(function (d) { return d['예상 수주금액'] || 0; }));
+  return '<div class="hbars">' + body.map(function (d) {
+    return '<div class="hrow compact" tabindex="0" data-tip="' + esc(d[key] + '|건수 ' + d['건수'] + '건 · 예상 수주금액 ' + n(d['예상 수주금액'])) + '">' +
+      '<span class="hlabel"><b>' + esc(d[key]) + '</b><span class="sub">' + esc(d['건수']) + '건</span></span>' +
+      '<span class="htrack"><span class="bar base" style="width:' + w(d['예상 수주금액'], mx).toFixed(1) + '%"></span></span>' +
+      '<span class="hval">' + n(d['예상 수주금액']) + '</span></div>';
+  }).join('') + '</div><div class="total">합계 ' + esc(tot['건수']) + '건 · ' + n(tot['예상 수주금액']) + '</div>';
+}
+
+function typeHtml(M) {
+  var body = M.유형표.filter(function (d) { return d['사업유형'] !== '합계'; }), tot = M.유형표.filter(function (d) { return d['사업유형'] === '합계'; })[0] || {};
+  var seg = body.map(function (d, i) { return '<span class="seg ' + (i === 0 ? 'hl' : 'base') + '" style="flex:' + (d['예상 수주금액'] || 0) + '" tabindex="0" data-tip="' +
+    esc(d['사업유형'] + '|건수 ' + d['건수'] + '건 · 예상 수주금액 ' + n(d['예상 수주금액'])) + '"></span>'; }).join('');
+  var leg = body.map(function (d, i) { return '<span><i class="sw ' + (i === 0 ? 'hl' : 'base') + '"></i><b>' + esc(d['사업유형']) + '</b> ' + esc(d['건수']) + '건 · ' + n(d['예상 수주금액']) + '</span>'; }).join('');
+  return '<div class="stack">' + seg + '</div><div class="legend">' + leg + '</div><div class="total">합계 ' + esc(tot['건수']) + '건 · ' + n(tot['예상 수주금액']) + '</div>' +
+    '<p class="note">' + esc(strip(M.note서비스)) + '</p>';
+}
+
+function custHtml(M) {
+  var mx = Math.max.apply(null, M.구분표.filter(function (d) { return trim(d['고객 구분']) !== '합계'; }).map(function (d) { return d['고객 수'] || 0; }));
+  var rows = M.구분표.map(function (d) {
+    var gname = trim(d['고객 구분']), child = gname.indexOf('└') === 0, tot = gname === '합계';
+    var bar = tot ? '' : '<span class="htrack sm"><span class="bar ' + (gname === '이탈' || child ? 'risk' : 'base') + '" style="width:' + w(d['고객 수'], mx).toFixed(1) + '%"></span></span>';
+    return '<tr class="' + (child ? 'child' : '') + (tot ? ' tot' : '') + '" tabindex="0" data-tip="' + esc(gname + '|' + (d['정의'] || '')) + '">' +
+      '<td>' + esc(gname) + '</td><td class="barcell">' + bar + '<span class="bv">' + esc(d['고객 수']) + '곳</span></td>' +
+      '<td class="num">' + n(d['당분기 매출']) + '</td><td class="num">' + n(d['전분기 매출']) + '</td>' +
+      '<td class="num">' + esc(d['진행 사업기회 건수']) + '건</td><td class="num">' + n(d['진행 사업기회 금액']) + '</td></tr>';
+  }).join('');
+  var cards = M.이탈.map(function (c) {
+    return '<div class="churn"><div class="churn-head"><b>' + esc(c['고객사']) + '</b>' +
+      (c['이번 분기 이탈'] === 'Y' ? '<span class="badge risk">이번 분기 이탈</span>' : '<span class="badge gray">이전 이탈</span>') + '</div>' +
+      '<div class="sub">' + esc(c['산업']) + ' · ' + esc(c['주요 서비스']) + ' · 계약 갱신 ' + esc(c['계약 갱신 횟수']) + '회</div>' +
+      '<div class="churn-nums"><span>전년동기 <b>' + n(c['전년동기']) + '</b></span><span>전분기 <b>' + n(c['전분기']) + '</b></span><span>당분기 <b>' + n(c['당분기']) + '</b></span></div>' +
+      (c['비고'] ? '<div class="churn-note">' + esc(c['비고']) + '</div>' : '') + '</div>';
+  }).join('');
+  return '<div class="grid2" style="margin:0"><div class="scroll"><table class="tbl"><thead><tr><th>고객 구분</th><th>고객 수</th><th class="num">당분기 매출</th>' +
+    '<th class="num">전분기 매출</th><th class="num">진행 건수</th><th class="num">진행 금액</th></tr></thead><tbody>' + rows + '</tbody></table>' +
+    '<p class="note">' + esc(M.sub4.split(' · 원본')[0]) + '</p></div>' +
+    '<div><h3 style="margin-top:0">이탈 고객 ' + esc(g(M, '이탈', '고객 수')) + '곳</h3><div class="churns">' + cards + '</div></div></div>';
+}
+
+function render(M, src) {
+  var 구분4 = ['잠재', '신규', '기존', '이탈'];
+  var defs = [strip(M.note진행), M.정의정체, M.정의수주월, M.조건3]
+    .concat(M.구분표.filter(function (d) { return 구분4.indexOf(trim(d['고객 구분'])) >= 0; }).map(function (d) { return trim(d['고객 구분']) + ': ' + d['정의']; }))
+    .concat(M.note4.map(strip)).concat([strip(M.note서비스)]).filter(Boolean);
+  var check = M.확인표.map(function (d) {
+    return '<li><b>' + esc(d['사업기회ID']) + ' ' + esc(d['고객']) + '</b> · ' + esc(d['단계']) + ' · 예상 수주금액 ' + n(d['예상 수주금액']) +
+      ' · 확률 ' + (typeof d['확률'] === 'number' ? pct(d['확률']) : esc(d['확률'])) + '<span class="why">' + esc(d['확인 필요']) + '</span></li>';
+  }).join('') || '<li>없음</li>';
+
+  document.getElementById('hsub').textContent = M.기준일 + ' · ' + M.단위 + ' · 카드·칩을 누르면 해당 영역으로 이동, 막대·행·칩에 마우스를 올리면 상세 정보';
+  document.getElementById('src').textContent = '숫자 출처: ' + src.file + ' (엑셀 저장 ' + stamp(src.saved) + ') · ' + src.how;
+
+  document.getElementById('app').innerHTML =
+    '<section class="panel" id="sec-flow" style="margin-bottom:16px"><h2>파이프라인 흐름 - 진행 사업기회 ' + esc(M.진행['건수']) + '건 · ' + n(M.진행['예상 수주금액']) + '</h2>' +
+    '<p class="desc">단계별 건수·예상 수주금액(① 단계별 표) · 각 단계에 집중 TOP5·위험·사람 확인 필요 건 표시 · 엑셀에 건이 있는 단계만 표시</p>' + flowHtml(M) +
+    '<div class="flow-legend"><span>막대 길이 = 예상 수주금액</span><span>종료(Won·Lost)는 참고용(진행 사업기회 아님)</span><span>금액 단위 백만원</span></div></section>' +
+    '<div class="kpis">' +
+      kpi('sec-flow', '① 진행 사업기회', M.진행['건수'], '건', n(M.진행['예상 수주금액']) + ' <em>백만원</em>', esc(strip(M.note진행))) +
+      kpi('sec-risk', '② 위험 사업기회', M.위험k['건수'], '건', n(M.위험k['예상 수주금액']) + ' <em>백만원</em>', '정체 또는 수주월 경과', 'risk') +
+      kpi('sec-focus', '③ 집중 사업기회 TOP5', M.집중k['건수'], '건', n(M.집중k['예상 수주금액']) + ' <em>백만원</em>', esc(M.쏠림문구)) +
+      kpi('sec-cust', '④ 고객', g(M, '합계', '고객 수'), '곳', '이탈 ' + esc(g(M, '이탈', '고객 수')) + '곳 <em>(이번 분기 ' + esc(g(M, '└ 이번 분기 이탈', '고객 수')) + '곳)</em>',
+        구분4.map(function (k) { return k + ' ' + esc(g(M, k, '고객 수')); }).join(' · ')) +
+    '</div>' +
+    '<div class="grid2 wideL"><section class="panel" id="sec-risk"><h2>② 위험 사업기회 ' + esc(M.위험k['건수']) + '건 · ' + n(M.위험k['예상 수주금액']) + '</h2>' +
+      '<p class="desc">' + esc(M.정의정체) + ' · ' + esc(M.정의수주월) + '</p>' + riskHtml(M) + '</section>' +
+    '<section class="panel" id="sec-focus"><h2>③ 집중 사업기회 TOP5 · ' + n(M.집중k['예상 수주금액']) + '</h2><p class="desc">' + esc(M.조건3) + '</p>' + focusHtml(M) + '</section></div>' +
+    '<div class="grid2"><section class="panel" id="sec-prod"><h2>① 상품군별 예상 수주금액</h2><p class="desc">진행 사업기회 기준</p>' + hbars(M.상품군표, '상품군') + '</section>' +
+    '<section class="panel" id="sec-type"><h2>① 사업유형별 예상 수주금액</h2><p class="desc">진행 사업기회 기준</p>' + typeHtml(M) + '</section></div>' +
+    '<section class="panel" id="sec-cust" style="margin-bottom:16px"><h2>④ 고객 구분 · ' + 구분4.map(function (k) { return k + ' ' + esc(g(M, k, '고객 수')); }).join(' · ') + '</h2>' +
+      '<p class="desc">매출 유무는 분기 합계로 판정 · 매출·금액 단위 백만원</p>' + custHtml(M) + '</section>' +
+    '<div class="check" id="sec-check" role="note"><h2>⚠ 사람 확인 필요 - 원본 값은 고치지 않고 표시만 함</h2><ul>' + check + '</ul></div>' +
+    '<section class="panel"><h2>정의</h2><ul class="defs">' + defs.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></section>';
+}
+
+// ---- xlsx 읽기 (zip 해제 + XML) ----
+async function unzip(buf) {
+  var u8 = new Uint8Array(buf), dv = new DataView(buf), e = -1, files = {};
+  for (var i = u8.length - 22; i >= Math.max(0, u8.length - 65557); i--) { if (dv.getUint32(i, true) === 0x06054b50) { e = i; break; } }
+  if (e < 0) throw new Error('엑셀(xlsx) 파일이 아닙니다.');
+  var cnt = dv.getUint16(e + 10, true), p = dv.getUint32(e + 16, true), dec = new TextDecoder();
+  for (var k = 0; k < cnt; k++) {
+    if (dv.getUint32(p, true) !== 0x02014b50) throw new Error('엑셀 파일 구조를 읽지 못했습니다.');
+    var nlen = dv.getUint16(p + 28, true), xlen = dv.getUint16(p + 30, true), clen = dv.getUint16(p + 32, true);
+    files[dec.decode(u8.subarray(p + 46, p + 46 + nlen))] = {method: dv.getUint16(p + 10, true), size: dv.getUint32(p + 20, true), off: dv.getUint32(p + 42, true)};
+    p += 46 + nlen + xlen + clen;
+  }
+  return async function (name) {
+    var f = files[name]; if (!f) return null;
+    var start = f.off + 30 + dv.getUint16(f.off + 26, true) + dv.getUint16(f.off + 28, true), data = u8.subarray(start, start + f.size), out;
+    if (f.method === 0) out = data;
+    else if (f.method === 8) out = new Uint8Array(await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
+    else throw new Error('지원하지 않는 압축 방식입니다.');
+    return dec.decode(out);
+  };
+}
+function xml(s) { return new DOMParser().parseFromString(s, 'application/xml'); }
+function texts(node) { return Array.prototype.filter.call(node.getElementsByTagName('t'), function (t) { return t.parentNode.nodeName !== 'rPh'; }).map(function (t) { return t.textContent; }).join(''); }
+function colIdx(ref) { var c = 0; for (var i = 0; i < ref.length; i++) { var k = ref.charCodeAt(i); if (k < 65 || k > 90) break; c = c * 26 + (k - 64); } return c - 1; }
+
+async function readGrids(get) {
+  var wbx = await get('xl/workbook.xml'), relx = await get('xl/_rels/workbook.xml.rels');
+  if (!wbx || !relx) throw new Error('엑셀(xlsx) 파일이 아닙니다.');
+  var rels = {}, ss = [], grids = {}, sst = await get('xl/sharedStrings.xml');
+  Array.prototype.forEach.call(xml(relx).getElementsByTagName('Relationship'), function (r) { rels[r.getAttribute('Id')] = r.getAttribute('Target'); });
+  if (sst) Array.prototype.forEach.call(xml(sst).getElementsByTagName('si'), function (si) { ss.push(texts(si)); });
+  var sheets = Array.prototype.map.call(xml(wbx).getElementsByTagName('sheet'), function (s) { return [s.getAttribute('name'), rels[s.getAttribute('r:id')]]; });
+  var want = Object.keys(SH).map(function (k) { return SH[k]; });
+  for (var i = 0; i < sheets.length; i++) {
+    var name = sheets[i][0], target = sheets[i][1];
+    if (want.indexOf(name) < 0 || !target) continue;
+    var path = target.charAt(0) === '/' ? target.slice(1) : 'xl/' + target.replace(/^\.\//, '');
+    var doc = xml(await get(path)), rows = [], last = 0;
+    Array.prototype.forEach.call(doc.getElementsByTagName('row'), function (row) {
+      var ri = row.getAttribute('r') ? +row.getAttribute('r') - 1 : last, arr = [], ci = 0;
+      Array.prototype.forEach.call(row.getElementsByTagName('c'), function (c) {
+        var ref = c.getAttribute('r'); if (ref) ci = colIdx(ref);
+        var t = c.getAttribute('t'), v = c.getElementsByTagName('v')[0], val = null;
+        if (t === 's') val = v ? ss[+v.textContent] : null;
+        else if (t === 'inlineStr') val = texts(c);
+        else if (t === 'str' || t === 'e') val = v ? v.textContent : null;
+        else if (t === 'b') val = v ? v.textContent === '1' : null;
+        else val = v && v.textContent !== '' ? parseFloat(v.textContent) : null;
+        arr[ci++] = val;
+      });
+      rows[ri] = Array.from(arr, function (x) { return x === undefined ? null : x; });
+      last = ri + 1;
+    });
+    grids[name] = Array.from(rows, function (r) { return r || []; });
+  }
+  return grids;
+}
+
+// ---- 메시지 · 불러오기 ----
+function msg(text, kind) { var m = document.getElementById('msg'); m.hidden = !text; m.textContent = text || ''; m.className = 'msg ' + (kind || ''); }
+async function load(file) {
+  if (!file) return;
+  msg(file.name + ' 읽는 중…');
+  try {
+    if (typeof DecompressionStream === 'undefined') throw new Error('이 브라우저는 엑셀 읽기를 지원하지 않습니다. 최신 Chrome·Edge에서 열어 주세요.');
+    var M = extract(await readGrids(await unzip(await file.arrayBuffer())));
+    render(M, {file: file.name, saved: file.lastModified, how: stamp(Date.now()) + '에 [엑셀 불러오기]로 읽은 값'});
+    msg(file.name + '을(를) 불러왔습니다.' + (file.name !== ANALYSIS ? ' 파일명이 ' + ANALYSIS + '이 아닙니다. 맞는 파일인지 확인해 주세요.' : ''), file.name !== ANALYSIS ? 'err' : 'ok');
+  } catch (e) {
+    msg('불러오지 못했습니다: ' + e.message + ' 화면은 이전 값 그대로입니다.', 'err');
+  }
+}
+document.getElementById('file').addEventListener('change', function (e) { load(e.target.files[0]); e.target.value = ''; });
+document.addEventListener('dragover', function (e) { e.preventDefault(); document.body.classList.add('drag'); });
+document.addEventListener('dragleave', function (e) { if (!e.relatedTarget) document.body.classList.remove('drag'); });
+document.addEventListener('drop', function (e) { e.preventDefault(); document.body.classList.remove('drag'); load(e.dataTransfer.files[0]); });
+
+// ---- 툴팁 ----
+var tip = document.getElementById('tip');
+function showTip(el, x, y) {
+  var p = el.getAttribute('data-tip').split('|');
+  tip.innerHTML = '<b>' + esc(p[0]) + '</b>' + p.slice(1).map(esc).join('<br>');
+  tip.style.opacity = 1;
+  var r = tip.getBoundingClientRect(), X = x + 14, Y = y + 14;
+  if (X + r.width > innerWidth - 8) X = x - r.width - 14;
+  if (Y + r.height > innerHeight - 8) Y = y - r.height - 14;
+  tip.style.left = Math.max(8, X) + 'px'; tip.style.top = Math.max(8, Y) + 'px';
+}
+document.addEventListener('mousemove', function (e) { var el = e.target.closest && e.target.closest('[data-tip]'); if (el) showTip(el, e.clientX, e.clientY); else tip.style.opacity = 0; });
+document.addEventListener('focusin', function (e) { var el = e.target.closest && e.target.closest('[data-tip]'); if (el) { var r = el.getBoundingClientRect(); showTip(el, r.left + 20, r.bottom - 6); } });
+document.addEventListener('focusout', function () { tip.style.opacity = 0; });
+
+// ---- 처음 열 때: 대시보드_생성.py가 넣어 둔 값 ----
+var D = JSON.parse(document.getElementById('data').textContent);
+if (D && typeof D === 'object') {
+  try { render(extract(D.grids), {file: D.meta.file, saved: D.meta.saved, how: '대시보드를 만들 때(' + D.meta.generated + ') 넣어 둔 값'}); }
+  catch (e) { msg('넣어 둔 값을 그리지 못했습니다: ' + e.message, 'err'); }
+} else {
+  document.getElementById('app').innerHTML = '<div class="empty">[엑셀 불러오기]를 눌러 03_작업/' + ANALYSIS + '을 골라 주세요.</div>';
+}
+})();
+</script>
+</body>
+</html>
