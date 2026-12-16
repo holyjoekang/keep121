@@ -62,10 +62,12 @@ page = f'''<!doctype html>
 <link rel="canonical" href="https://keep121.co.kr/signal/ax/">
 <meta property="og:title" content="KeepSignal AX 전환교육 · 제안부터 현업 적용까지"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="https://keep121.co.kr/signal/ax/"><meta property="og:type" content="website"><meta property="og:image" content="https://keep121.co.kr/assets/pics/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#14213d"><link rel="stylesheet" href="/assets/css/keep-family-ci.css"><link rel="stylesheet" href="ax.css?v={V}">
+<link rel="stylesheet" href="/signal/learn/nav.css">
 </head><body id="top">
 {sprite}
 <a class="skip" href="#content">본문으로</a>
 <header class="site-header"><div class="wrap header-inner">{BRAND}<button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button><nav class="nav" id="site-nav" aria-label="주 메뉴">{NAV}</nav></div></header>
+<nav class="ks-school" aria-label="교육·실습"><div><a href="/signal/learn/">전체 과정</a><a href="/signal/book/">워크북</a><a href="/signal/sales-lab/">16시간 실습</a><a href="/signal/learn/board/">강의 자료</a><a href="/signal/ax/" aria-current="page">AX 교육</a></div></nav>
 <main id="content" tabindex="-1">
 <section class="hero" aria-labelledby="heroTitle"><div class="wrap hero-inner"><div>
 <span class="kicker">{e(lab["kicker"])}</span><h1 id="heroTitle">{e(lab["heroTitle"])}<em>제안부터 현업 적용까지</em></h1>

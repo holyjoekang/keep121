@@ -1,0 +1,8 @@
+.ks-school.ks-school{display:block;position:relative;z-index:5;background:#fff;color:#263656;height:auto;width:100%;border-block:1px solid #dce3ed;letter-spacing:-.025em;margin:0;padding:0}
+.ks-school>div{box-sizing:border-box;display:flex;align-items:stretch;justify-content:center;gap:clamp(18px,5vw,78px);width:min(96%,1240px);margin:auto}
+.ks-school>div>a{position:relative;display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:48px;color:#465671!important;font-size:15px;font-weight:650;line-height:1.35;text-decoration:none;text-align:center;height:auto;padding:6px 4px;white-space:nowrap}
+.ks-school>div>a:is([aria-current],:hover){color:#1b397c!important;font-weight:800;text-decoration:none}
+.ks-school a[aria-current]:after{content:"";position:absolute;inset:auto 0 -1px;height:3px;background:#ec9d29}
+.ks-school a:focus-visible{outline:3px solid #168282;outline-offset:-3px}
+@media(max-width:600px){.ks-school>div{width:100%;gap:0;justify-content:space-evenly}.ks-school>div>a{font-size:14px;letter-spacing:-.06em;min-width:44px;padding-inline:2px}}@media(max-width:355px){.ks-school>div>a{white-space:normal;word-break:keep-all;flex:1;min-width:0}}
+@media print{.ks-school.ks-school{display:none}}

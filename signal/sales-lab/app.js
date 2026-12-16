@@ -33,7 +33,7 @@ function notes(m,k){let key=m.id+'-'+k;return '<textarea id="note-'+key+'" data-
 function render(){
 let q=input.value.trim().toLowerCase(),grid=view==='board'||view==='saved';
 $('#total').textContent=state.saved.length?' '+state.saved.length:'';
-$('.saved').classList.toggle('on',view==='saved');$$('nav a').forEach(a=>{a.classList.toggle('on',a.hash==='#/'+view);if(a.hash==='#/'+view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+$('.saved').classList.toggle('on',view==='saved');$$('#site-nav a').forEach(a=>{a.classList.toggle('on',a.hash==='#/'+view);if(a.hash==='#/'+view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
 $('.hero').hidden=view!=='board';$('.layout').hidden=!grid;$$('.layout button').forEach(b=>{b.classList.toggle('on',b.dataset.action===state.layout);b.setAttribute('aria-pressed',b.dataset.action===state.layout)});
 const tabs={board:'',schedule:'전체 시간표',saved:'북마크',notes:'실습 노트',files:'자료실'};
 $('#tabs').innerHTML=view==='board'?days.map((v,i)=>`<button data-action="day" data-id="${i+1}" class="${day===i+1?'on':''}" aria-pressed="${day===i+1}"><strong>DAY ${i+1}</strong>${v}</button>`).join(''):'<h2>'+tabs[view]+'</h2>';
@@ -51,10 +51,20 @@ viewbox.innerHTML=lf.length+filtered.length+ch.length?`<div class="stack">${lf.l
 viewbox.innerHTML=`<div class="fheader"><div><b>${state.done.length} / 16교시 완료</b><p class="fine">${storage?'이 브라우저에만 자동 저장됩니다.':'이 기기에서 저장할 수 없습니다. 다운로드로 보관하세요.'} 실명과 계약 정보는 입력하지 마세요.</p></div><button class="btn primary" data-action="export">${ic('download')} 노트 받기</button></div><div class="notegrid">${filtered.map(m=>m.lessons.map((l,k)=>`<section class="paper"><button data-action="open" data-id="${m.id}" data-k="${k}"><span class="fine">${m.day}일차 · ${l.hour}교시 ${isDone(m,k)?' · 완료':''}</span><b>${l.title}</b></button>${notes(m,k)}</section>`).join('')).join('')||blank('해당 노트를 찾을 수 없습니다.')}</div>`
 }
 }
-function route(){view=location.hash.replace(/^#\/?/,'');if(!['board','files','notes','saved','schedule'].includes(view))view='board';if(panel.open)panel.close();input.value='';render();window.scrollTo(0,0)}
+function route(){
+  const dest=location.hash.replace(/^#\/?/,'');
+  const match=dest.match(/^lesson\/([1-8])\/([12])$/);
+  view=['board','files','notes','saved','schedule'].includes(dest)?dest:'board';
+  if(panel.open)panel.close();
+  input.value='';
+  if(match)day=byId(match[1]).day;
+  render();window.scrollTo(0,0);
+  if(match)openLesson(Number(match[1]),Number(match[2])-1);
+}
 function dialog(title,body,foot=''){document.body.appendChild($('#toast'));panel.innerHTML='<div class="dialogbar"><h2 id="paneltitle">'+title+'</h2><button aria-label="닫기" class="round" data-action="close">'+ic('close')+'</button></div><div class="dialogcontent">'+body+'</div>'+(foot?'<div class="dialogfoot">'+foot+'</div>':'');if(!panel.open)panel.showModal();$('.dialogcontent').scrollTop=0}
 function openLesson(id,k){
 const m=byId(id);active=m.id;lesson=k==null?(isDone(m,0)&&!isDone(m,1)?1:0):Number(k);
+if(location.hash.startsWith('#/lesson/'))history.replaceState(null,'','#/lesson/'+m.id+'/'+(lesson+1));
 let l=m.lessons[lesson],done=isDone(m,lesson);
 dialog(m.title,`<div class="topline"><span>${m.day}일차 · M${m.id} · ${m.topic}</span><span class="fine">총 120분</span></div>
 <h3>실습 사례</h3><p>${m.scenario}</p>
@@ -66,6 +76,7 @@ dialog(m.title,`<div class="topline"><span>${m.day}일차 · M${m.id} · ${m.top
 ${m.id===7?'<details><summary>교재의 AI 영업팀 8개 역할</summary>'+COURSE.roles.map(a=>'<p><b>'+a[0]+'</b><br>'+a[1]+'<br>사람이 할 일 · '+a[2]+'</p>').join('')+'</details>':''}
 <label for="note-${m.id}-${lesson}">내 실습 노트</label>${notes(m,lesson)}<small class="fine">이 브라우저에만 저장됩니다. 익명으로 기록하세요.</small>
 <h3>실습 자료</h3>${files(m).map(file).join('')}
+<h3>함께 볼 강의 자료</h3><a class="sub" href="../learn/board/#section-${[6,7,8,10,9,9,13,17][m.id-1]}">관련 패들렛 강의 자료 보기 →</a>
 <h3>교재로 더 읽기</h3>${m.chapters.map(textbook).join('')}`,
 `<button class="btn" data-action="done" aria-pressed="${done}">${ic('check')}${done?'완료 취소':'실습 완료'}</button><button class="btn primary" data-action="next">${lesson===0?'다음 교시':id==8?'실습 노트 보기':id==4?'2일차 시작':'다음 모듈'}</button>`)
 }
@@ -91,7 +102,11 @@ if(a==='next'){if(lesson===0)openLesson(active,1);else if(active===8){panel.clos
 if(a==='export')exportNotes();
 if(a==='about')dialog('수업 안내 및 출처',`<h3>2일 동안 무엇을 만드나요?</h3><p>첫날 중국 대리상 메일 세 통을 분석하고 영업 기회를 고릅니다. 둘째 날에는 가격을 협상하고 한 장 제안서를 만든 뒤, 같은 절차를 다른 고객에게 적용해 90일 계획을 발표합니다.</p><h3>실습 준비</h3><p>전체 자료를 내려받아 압축을 풀고 Excel과 사용하는 AI 도구를 준비하세요. 실습은 교시마다 설명 10분, 실습 35분, 검토 15분입니다. 각 교시의 프롬프트는 직접 복사해 실행합니다. 노트는 이 브라우저에만 저장되며, 실습 노트 메뉴에서 파일로 받을 수 있습니다.</p><h3>자료 구성</h3><p>강신조의 『AI 플러스 해외영업』과 2026년 12월 16일 영업 Agent 강의 기록, 수업 게시판의 자료 구성을 바탕으로 새로 작성했습니다. 거래금액, 점수, 고객 별칭은 교육용 예시입니다.</p><div class="links"><a href="${book}" target="_blank" rel="noopener">KeepSignal 교재</a><a href="https://padlet.com/fc2team/agent-_261216-17-s026elzrhmq0lt2psyn2" target="_blank" rel="noopener">참고 강의 게시판</a></div><h3>사진</h3><p>상단 화물선은 AI로 제작한 이미지입니다. 모듈 사진은 KeepSignal 워크북에 사용된 Unsplash 사진입니다.</p><div class="links">${[['airfocus','v89zhr0iBFY'],['felixv143','WEKYnsgn0x8'],['solaticace','5HF_v4W4s6g'],['lukechesser','JKUTrJ4vK00'],['adeolueletu','E7RLgUjjazc'],['cytonn_photography','n95VMLxqM2I'],['simonkadula','8gr6bObQLOI'],['davidvives','zLcV9nXr2y0']].map(([a,b])=>'<a href="https://unsplash.com/photos/'+b+'" rel="noopener" target="_blank">'+a+'</a>').join('')}</div>`)
 });
-panel.addEventListener('close',()=>{document.body.appendChild($('#toast'));panel.innerHTML='';render()});
+panel.addEventListener('close',()=>{
+  if(panel.open)return;
+  if(location.hash.startsWith('#/lesson/'))history.replaceState(null,'','#/board');
+  document.body.appendChild($('#toast'));panel.innerHTML='';render()
+});
 panel.addEventListener('click',e=>{if(e.target===panel){let b=panel.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)panel.close()}});
 addEventListener('hashchange',route);route();
 

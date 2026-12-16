@@ -476,6 +476,22 @@
         [
           "데이터 검증 기준",
           "#method"
+        ],
+        [
+          "회사 소개",
+          "#about"
+        ],
+        [
+          "전문성",
+          "#about-expertise"
+        ],
+        [
+          "효과",
+          "#about-impact"
+        ],
+        [
+          "Keep Family 연계",
+          "#family"
         ]
       ]
     ],
@@ -500,24 +516,8 @@
           "#gtm-intro"
         ],
         [
-          "AX 전환교육",
-          "#ax"
-        ],
-        [
           "AI 영업팀 상세 ↗",
           "agents/"
-        ],
-        [
-          "AX 전환교육 상세 ↗",
-          "ax/"
-        ],
-        [
-          "해외영업 실무 워크북",
-          "/signal/book/"
-        ],
-        [
-          "해외영업 실습실 · 16시간",
-          "/signal/sales-lab/"
         ]
       ]
     ],
@@ -562,6 +562,36 @@
       ]
     ],
     [
+      "교육·실습",
+      "/signal/learn/",
+      [
+        [
+          "과정 안내 및 시작",
+          "/signal/learn/"
+        ],
+        [
+          "해외영업 실무 워크북",
+          "/signal/book/"
+        ],
+        [
+          "2일 16시간 실습실",
+          "/signal/sales-lab/"
+        ],
+        [
+          "강의 자료 보드",
+          "/signal/learn/board/"
+        ],
+        [
+          "AX 전환교육",
+          "ax/"
+        ],
+        [
+          "교육 도입 절차",
+          "#ax"
+        ]
+      ]
+    ],
+    [
       "요금제",
       "#pricing",
       [
@@ -576,28 +606,6 @@
         [
           "도입 절차·FAQ",
           "#adopt"
-        ]
-      ]
-    ],
-    [
-      "회사 소개",
-      "#about",
-      [
-        [
-          "만든 계기",
-          "#about"
-        ],
-        [
-          "전문성",
-          "#about-expertise"
-        ],
-        [
-          "효과",
-          "#about-impact"
-        ],
-        [
-          "Keep Family 연계",
-          "#family"
         ]
       ]
     ],
