@@ -47,7 +47,7 @@ order_old = [k for k, _ in sections(rest)]
 book = re.search(r'<a class="sx-book".*?</a>', hero, re.S)
 book = book.group(0) if book else ''
 hero = re.sub(r'<div class="wrap hero-grid"><div>.*?</div><div class="hero-visual">',
-              f'<div class="wrap hero-grid"><div><div data-cm="hero"></div>{book}</div><div class="hero-visual">', hero, count=1, flags=re.S)
+              f'<div class="wrap hero-grid"><div><div data-cm="hero"></div><a class="ks-quick" href="#solutions"><b>솔루션별 기회</b> 사이버보안 수출 · 해외 입찰 →</a>{book}</div><div class="hero-visual">', hero, count=1, flags=re.S)
 assert 'data-cm="hero"' in hero
 
 # --- 기존 요소 보존: 데이터 기준 상세, 시간가치 계산기, 파일럿 메일 버튼 ---

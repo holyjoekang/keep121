@@ -86,3 +86,6 @@ a.ks-entry{background:#202e61;color:white;padding:20px 24px}
  .ks-count{gap:6px}.ks-tools{margin-bottom:16px}
 }
 @media(max-width:374px){.ks-inputs{grid-template-columns:1fr}}
+html.keep-product .hero a.ks-quick{display:inline-flex;align-items:center;min-height:44px;flex-wrap:wrap;gap:3px 9px;max-width:100%;border-radius:12px;background:#20346b;color:white!important;padding:9px 14px;font-size:15px;line-height:1.5;font-weight:670;margin:14px 10px 0 0;word-break:keep-all}
+html.keep-product .hero a.ks-quick b{color:#ffcf84}
+html.keep-product .hero a.ks-quick:hover{background:#324b91}

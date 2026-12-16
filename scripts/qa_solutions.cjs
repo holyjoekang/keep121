@@ -1,11 +1,16 @@
 const assert=require('node:assert/strict');
 module.exports=async function checkSolutions(page,width){
- const entry=page.locator('[data-cm="hero"] a[href="#solutions"]');
+ const entry=page.locator('.hero a.ks-quick[href="#solutions"]');
  await entry.click();
  await page.locator('#solutions #ksCount').waitFor({state:'visible'});
  assert.equal(await page.locator('#solutions').isVisible(),true);
  const fit=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'solutions overflow at '+width);
  await fit();
+ if(width===390){
+   await page.setViewportSize({width:320,height:750});
+   await fit();
+   await page.setViewportSize({width,height:900});
+ }
  await page.locator('[data-ks-period="7"]').click();
  assert.equal(await page.locator('[data-ks-period="7"]').getAttribute('aria-pressed'),'true');
  await page.locator('[data-ks-period="30"]').click();

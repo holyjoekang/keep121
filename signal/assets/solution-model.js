@@ -32,7 +32,7 @@
         date:s.publishedAt||s.eventDate||null,dateLabel:s.publishedAt?'발표':s.eventDate?'개시':'확인',
         checked:s.verifiedAt.slice(0,10),deadline:s.deadline,entryUntil:s.entryUntil,title:s.title,
         evidence:s.evidence,stage:s.stage,kind,live:active,proposal:o.proposal,firstQuestion:o.firstQuestion,
-        actions:o.nextActions,unknowns:o.unknowns,constraint:a.constraint||s.verification.notes,
+        actions:o.nextActions,unknowns:o.unknowns,constraint:a.constraint||o.unknowns?.join(' · ')||s.verification.notes,
         target:a.target||s.contact?.label,channel:s.contact?.status==='official-channel'?[s.contact.label,s.contact.url]:null,
         sources:s.sources.map(src=>[src.publisher,src.title,src.url])});
     }
