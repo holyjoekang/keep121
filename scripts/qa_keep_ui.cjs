@@ -301,6 +301,7 @@ async function run() {
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('첫 수출은 법인 최초 수출 기준'),'first export legal entity scope notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('인증·MOU만으로는 선정하지 않습니다.'),'MOU and certification alone not eligible');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('공동 계약액은 개별 기업 실적과 구분합니다.'),'consortium amount attribution notice');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('정부 기술이전·실증 지원은 실제 해외 계약 및 이행과 구분합니다.'),'government technology transfer versus commercial outcome notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('플랫폼 판매매출은 통관 수출액과 구분합니다.'),'platform sales versus customs export value notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('발주 확보는 실제 선적·수금 완료와 구분합니다.'),'purchase order versus shipment and collection notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('주문 순위는 실현 매출과 구분합니다.'),'order ranking versus realized revenue notice');

@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261216-selection29'
+V = '20261216-selection30'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -69,6 +69,8 @@ for c in D['cases']:
             assert all(w in c['fact'] for w in ('한국 셀러', '통관 수출액', '수금')), f"missing order ranking scope: {c['company']}"
         if '해외 플랫폼' in c['outcomeKind'] and ('순위' in c['outcomeKind'] or '인기 상품' in c['outcomeKind']):
             assert all(w in c['fact'] for w in ('통관 수출액', '수금', '미공개')), f"missing platform metric attribution: {c['company']}"
+        if '공동 수출계약' in c['outcomeKind']:
+            assert all(word in c['fact'] for word in ('전체 계약액', '개별 기업 실적', '선적', '실현 매출', '수금')), f"missing joint export contract attribution: {c['company']}"
         if '컨소시엄' in c['outcomeKind']:
             assert all(word in c['fact'] for word in ('전체', '개별')), f"missing consortium amount attribution: {c['company']}"
         assert re.search(r'202[456]-\d{2}-\d{2}', c['date']), f"missing dated source: {c['company']}"
