@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261216-selection27'
+V = '20261216-selection28'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -57,6 +57,8 @@ for c in D['cases']:
         if '수출탑 집계' in c['outcomeKind']:
             assert all(w in c['fact'] for w in ('포상일', '전체 수출액', '국가별 수출액')), f"missing export award period or attribution: {c['company']}"
         # Overseas hub outcomes may report regional revenue or a restart without values; in both cases require explicit attribution and collection limits.
+        if '현지화 제품 실현 매출' == c['outcomeKind']:
+            assert all(w in c['fact'] for w in ('법인 전체 수출액', '국가별 통관 수출액', '수금', '미공개')), f"missing localized product revenue attribution: {c['company']}"
         if '해외 거점 운영' in c['outcomeKind']:
             assert all(w in c['fact'] for w in ('지역 매출', '국가별 수출액', '수금', '미공개')), f"missing overseas hub revenue attribution: {c['company']}"
         if 'PO' in c['outcomeKind']:
