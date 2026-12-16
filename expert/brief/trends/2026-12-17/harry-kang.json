@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "profileId": "harry-kang",
+  "slug": "harry",
+  "name": "Harry (BS) KANG",
+  "trends": [
+    {
+      "title": "Korean Alchemist research projects report nine startup spinouts",
+      "fact": "A December 16 report on the industry ministry's Alchemist showcase records KRW 68.4 billion in cumulative private investment, nine startups and seven newly announced cooperation arrangements.",
+      "implication": "For deep-tech matching, separate licensed research, functioning prototypes, investment commitments and signed commercial contracts; identify the actual validation partner.",
+      "sourceTitle": "Korean Social Welfare Journal — Alchemist project results, December 16",
+      "url": "https://www.ksw-news.com/news/articleView.html?idxno=3077082",
+      "date": "2026-12-16",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "title": "Hong Kong reports a record 5,654 startups",
+      "fact": "Hong Kong's government published its 2026 startup and non-local company survey results on December 15. It counted 5,654 startups, up 8% year on year, and 11,810 companies with Mainland or overseas parent companies.",
+      "implication": "Use the two populations separately to identify potential technology suppliers and corporate buyers; validate the sector and local decision maker before requesting an introduction.",
+      "sourceTitle": "Hong Kong Government — 2026 non-local company and startup surveys",
+      "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121400598.htm",
+      "date": "2026-12-15",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "title": "APEC startup alliance schedules its first business meetup",
+      "fact": "On December 10, Korea's SME ministry announced the first business meetup of the APEC Startup Alliance at COMEUP, alongside international Korean founder exchanges and global corporate collaboration sessions.",
+      "implication": "Build a post-event follow-up list by use case, market and proof-of-concept readiness; request public results or confirmed introductions instead of assuming that announced meetings produced contracts.",
+      "sourceTitle": "Ministry of SMEs and Startups — global startup ecosystem at COMEUP",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073220&cbIdx=86",
+      "date": "2026-12-10",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "title": "Global investor meetings in Seoul",
+      "fact": "The Herald Business reported on Dec 6 that K-Venture Investment Connect is scheduled for Dec 8–9 at COEX, with more than 80 Korean startups and over 120 planned investment consultations.",
+      "implication": "Prepare an English-language founder shortlist, separating investment readiness from pilot readiness; verify event access before outreach.",
+      "sourceTitle": "The Herald Business — K-Venture Investment Connect",
+      "url": "https://biz.heraldcorp.com/article/10960252",
+      "date": "2026-12-06",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "Korea's 2027 startup funding priorities",
+      "fact": "The Dec 4 government budget summary says the SME ministry's 2027 spending is finalized and the Everyone's Startup initiative is planned to expand.",
+      "implication": "Track the detailed calls and determine which cohorts may benefit from overseas market validation; do not assume SCCEI has an allocation.",
+      "sourceTitle": "Korean government policy news — 2027 SME budget",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977261",
+      "date": "2026-12-04",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "Hong Kong–Shenzhen research connectivity",
+      "fact": "A Dec 2 legislative reply describes real-data transfer pilot tests in late November and a planned bridge targeted for mid-2027.",
+      "implication": "Create a Mandarin/English checklist for data transfer, IP, and local pilot eligibility; treat regulatory plans as pending.",
+      "sourceTitle": "Hong Kong ITIB — cross-boundary research flows",
+      "url": "https://www.itib.gov.hk/en/legislative_council_business/questions/2026/pr_20261202a.html",
+      "date": "2026-12-02",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "Advanced packaging and semiconductor pilots",
+      "fact": "On Dec 3 Hong Kong's Chief Executive described two microelectronics pilot lines expected to begin operating this month.",
+      "implication": "Identify Korean semiconductor and advanced packaging startups that could explore research or validation contacts; confirm operating status.",
+      "sourceTitle": "Hong Kong Government — Advanced Packaging Developer Conference",
+      "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120200194.htm",
+      "date": "2026-12-03",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "Foreign founder challenge in Seoul",
+      "fact": "Korea University's Nov 27 notice lists the OASIS-6 Global Startup Challenge on Dec 7, with 20 finalist teams and expert consultations. Registration deadline was Dec 2.",
+      "implication": "Review publicly announced finalists or results after the event for inbound collaboration themes, rather than assume attendance is available.",
+      "sourceTitle": "Korea University Global Service Center — OASIS-6",
+      "url": "https://gsc.korea.ac.kr/gsc/Life/Career/Career.do?article.offset=0&articleLimit=10&articleNo=1589654&mode=view&totalBoardNo=&totalNoticeYn=N",
+      "date": "2026-11-27",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "AI infrastructure in Hong Kong",
+      "fact": "A separate Dec 2 policy reply outlines three innovation parks and five research institutions, including an AI research institute expected to start this year.",
+      "implication": "Map institutional research and commercial testbed capabilities separately; bilingual research can help identify relevant points of contact.",
+      "sourceTitle": "Hong Kong ITIB — AI development",
+      "url": "https://www.itib.gov.hk/en/legislative_council_business/questions/2026/pr_20261202b.html",
+      "date": "2026-12-02",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "title": "Venture studios and founder formation",
+      "fact": "Korea's SME ministry published a venture-studio activation policy on Dec 3, describing an investor-led company-building model.",
+      "implication": "Watch the implementation criteria and distinguish studio formation support from cross-border acceleration.",
+      "sourceTitle": "Korean government — venture studio policy",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792234",
+      "date": "2026-12-03",
+      "updatedAt": "2026-12-07"
+    }
+  ],
+  "translations": {
+    "ko": [
+      {
+        "title": "한국 알키미스트 연구사업에서 창업기업 9곳 배출",
+        "fact": "12월 16일 산업부 알키미스트 성과보고회 보도에 따르면 누적 민간투자 684억 원, 창업기업 9곳, 새로 발표된 협력 7건이 집계됐다.",
+        "implication": "딥테크 매칭에서 기술이전, 작동하는 시제품, 투자확약, 체결된 상용 계약을 구분하고 실제 검증 파트너를 찾는다.",
+        "sourceTitle": "한국사회복지저널 — 12월 16일 알키미스트 사업 성과"
+      },
+      {
+        "title": "홍콩 스타트업 5,654개로 역대 최대",
+        "fact": "홍콩 정부는 12월 15일 2026년 스타트업과 역외 모기업 보유 기업 조사 결과를 공개했다. 스타트업은 전년 대비 8% 증가한 5,654개, 중국 본토 또는 해외 모기업을 둔 기업은 11,810개였다.",
+        "implication": "두 모집단을 구분해 기술 공급기업과 잠재 구매기업을 찾고, 소개를 요청하기 전 산업과 현지 의사결정자를 검증한다.",
+        "sourceTitle": "홍콩 정부 — 2026년 역외 모기업 보유 기업 및 스타트업 조사"
+      },
+      {
+        "title": "APEC 스타트업 얼라이언스 첫 기업 밋업 개최 계획",
+        "fact": "중소벤처기업부는 12월 10일 컴업에서 APEC 스타트업 얼라이언스 첫 기업 밋업과 해외 한인 창업가 교류, 글로벌 기업 협업 세션 개최를 발표했다.",
+        "implication": "활용 사례·시장·실증 준비도별 후속 연락 목록을 만들고, 발표된 미팅이 계약으로 이어졌다고 가정하지 말고 공개 결과나 확인된 소개를 요청한다.",
+        "sourceTitle": "중소벤처기업부 — 컴업 글로벌 창업 생태계"
+      },
+      {
+        "title": "서울 글로벌 투자자 미팅",
+        "fact": "헤럴드경제는 12월 6일 K-Venture Investment Connect가 12월 8~9일 코엑스에서 열릴 예정이며 한국 스타트업 80개 이상과 투자 상담 120건 이상이 계획됐다고 보도했습니다.",
+        "implication": "투자 준비도와 실증 준비도를 구분한 영문 후보 목록을 작성하고 접촉 전 참가 가능 여부를 확인하세요.",
+        "sourceTitle": "헤럴드경제 · K-Venture Investment Connect"
+      },
+      {
+        "title": "2027년 한국 창업지원 예산 우선순위",
+        "fact": "12월 4일 정부 예산 요약에 따르면 중기부 2027년 지출 규모가 확정됐고 모두의 창업 사업 확대가 계획됐습니다.",
+        "implication": "세부 공고와 해외 시장 검증에 적합한 대상을 확인하되 센터의 예산 배정은 단정하지 마세요.",
+        "sourceTitle": "대한민국 정책브리핑 · 중기부 2027년 예산"
+      },
+      {
+        "title": "홍콩·선전 연구 연결",
+        "fact": "12월 2일 입법회 답변은 11월 말 실제 데이터 전송 실증과 2027년 중반 목표의 연계 계획을 설명했습니다.",
+        "implication": "중국어·영어 데이터 전송, IP 및 현지 실증 자격 체크리스트를 준비하고 규제 계획은 확정 전으로 구분하세요.",
+        "sourceTitle": "홍콩 혁신기술산업국 · 국경 간 연구 데이터"
+      },
+      {
+        "title": "첨단 패키징 및 반도체 실증",
+        "fact": "12월 3일 홍콩 행정장관은 이번 달 운영 개시가 예상되는 마이크로전자 실증 라인 2개를 설명했습니다.",
+        "implication": "연구 및 검증 접점을 탐색할 한국 반도체·첨단 패키징 스타트업을 파악하고 운영 현황을 확인하세요.",
+        "sourceTitle": "홍콩 정부 · 첨단 패키징 개발자 회의"
+      },
+      {
+        "title": "서울 외국인 창업자 챌린지",
+        "fact": "고려대 11월 27일 공지에 따르면 12월 7일 OASIS-6 글로벌 스타트업 챌린지에 결선 20팀과 전문가 상담이 예정됐습니다. 등록은 12월 2일 마감됐습니다.",
+        "implication": "참가 가능하다고 가정하지 말고 행사 이후 공개 결선팀 및 결과에서 국내 진출 협력 주제를 파악하세요.",
+        "sourceTitle": "고려대 글로벌서비스센터 · OASIS-6"
+      },
+      {
+        "title": "홍콩 AI 인프라",
+        "fact": "별도 12월 2일 정책 답변은 혁신단지 3곳과 연구기관 5곳 및 올해 출범 예정 AI 연구기관을 설명했습니다.",
+        "implication": "기관 연구 역량과 상업적 실증 시설을 별도로 정리하고 다국어 조사를 통해 접점을 찾으세요.",
+        "sourceTitle": "홍콩 혁신기술산업국 · AI 발전"
+      },
+      {
+        "title": "벤처스튜디오와 창업",
+        "fact": "중기부는 12월 3일 투자자 주도 기업 설립 모델의 벤처스튜디오 활성화 정책을 발표했습니다.",
+        "implication": "시행 기준을 관찰하고 스튜디오 설립 지원과 해외 액셀러레이팅을 구분하세요.",
+        "sourceTitle": "대한민국 정책브리핑 · 벤처스튜디오 정책"
+      }
+    ],
+    "zh": [
+      {
+        "title": "韩国Alchemist科研项目孵化九家创业公司",
+        "fact": "12月16日关于韩国产业部门Alchemist成果报告会的报道显示，累计私人投资684亿韩元、创业公司九家，并新公布七项合作安排。",
+        "implication": "深科技匹配应区分技术许可、可运行原型、投资承诺与已签商业合同，并识别实际验证伙伴。",
+        "sourceTitle": "韩国社会福利期刊——12月16日Alchemist项目成果"
+      },
+      {
+        "title": "香港初创企业达到创纪录的5654家",
+        "fact": "香港政府于12月15日公布2026年初创企业和境外母公司驻港企业调查结果。初创企业共5654家，同比增长8%；母公司位于中国内地或海外的企业共11810家。",
+        "implication": "分别利用两类调查对象识别潜在技术供应商和企业买方，在请求引荐之前核实行业及当地决策者。",
+        "sourceTitle": "香港政府——2026年驻港公司及初创企业调查"
+      },
+      {
+        "title": "APEC初创企业联盟安排首次商务对接",
+        "fact": "韩国中小风险企业部于12月10日宣布在COMEUP举办APEC初创企业联盟首次商务对接，同时安排海外韩裔创业者交流和全球企业合作活动。",
+        "implication": "按应用场景、市场和概念验证准备程度建立会后跟进名单，索取公开成果或已确认的引荐，不假定已公布的会议产生了合同。",
+        "sourceTitle": "韩国中小风险企业部——COMEUP全球创业生态"
+      },
+      {
+        "title": "首尔全球投资者对接",
+        "fact": "《Herald Business》12月6日报道，K-Venture Investment Connect 计划于12月8日至9日在 COEX 举行，预计有80多家韩国初创企业及120多场投资咨询。",
+        "implication": "准备英文创业团队候选名单，区分融资准备与试点准备，并在联系之前确认参与资格。",
+        "sourceTitle": "Herald Business · K-Venture Investment Connect"
+      },
+      {
+        "title": "韩国2027年创业资金重点",
+        "fact": "12月4日政府预算摘要称，中小企业主管部门2027年支出已确定，并计划扩大 Everyone's Startup 项目。",
+        "implication": "跟踪具体公告，识别适合海外市场验证的团队，不假设 SCCEI 已获得专项额度。",
+        "sourceTitle": "韩国政府政策新闻 · 2027年中小企业预算"
+      },
+      {
+        "title": "香港—深圳研发互联",
+        "fact": "12月2日立法会答复介绍11月下旬真实数据传输试验及计划于2027年年中推进的连接方案。",
+        "implication": "建立中英文数据传输、知识产权和本地试点资格清单，将监管计划视为待落实事项。",
+        "sourceTitle": "香港创新科技及工业局 · 跨境研究数据"
+      },
+      {
+        "title": "先进封装及半导体试点",
+        "fact": "12月3日香港行政长官介绍两条预计本月开始运行的微电子试点生产线。",
+        "implication": "识别可探索科研或验证合作的韩国半导体和先进封装企业，并核实运行状态。",
+        "sourceTitle": "香港政府 · 先进封装开发者会议"
+      },
+      {
+        "title": "首尔外国创业者挑战赛",
+        "fact": "高丽大学11月27日通知显示，12月7日 OASIS-6 全球创业挑战赛计划有20支决赛团队及专家咨询，报名已于12月2日截止。",
+        "implication": "活动后查看公开决赛团队或结果，寻找进入韩国的合作主题，不假设仍可报名。",
+        "sourceTitle": "高丽大学全球服务中心 · OASIS-6"
+      },
+      {
+        "title": "香港人工智能基础设施",
+        "fact": "另一份12月2日政策答复概述三个创新园区、五家研究机构，包括预计今年启动的人工智能研究机构。",
+        "implication": "分别梳理机构研发和商业试验平台能力，利用双语研究寻找相关联系渠道。",
+        "sourceTitle": "香港创新科技及工业局 · 人工智能发展"
+      },
+      {
+        "title": "创业工作室与企业创立",
+        "fact": "韩国中小企业主管部门12月3日发布创业工作室促进政策，介绍投资者主导的企业建设模式。",
+        "implication": "关注实施标准，区分创业工作室设立扶持和跨境加速项目。",
+        "sourceTitle": "韩国政府 · 创业工作室政策"
+      }
+    ]
+  }
+}
