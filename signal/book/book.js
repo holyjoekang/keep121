@@ -187,7 +187,7 @@ function hub(data, workbook) {
   <h1>${esc(data.title)}</h1>
   <p class="gs-sub">중국 대리상 세 곳에서 같은 날 도착한 메일. <br>가격과 영업권, 인센티브가 왜 함께 꼬였을까요?</p>
   <p class="byline">강신조 지음 &nbsp; · &nbsp; 출간 준비 중 &nbsp; · &nbsp; 11장 29개 실습</p>
-  <div class="gs-actions"><a class="gs-btn light" href="#map">전체 구성도 보기 ↓</a><a class="gs-btn line" href="ch01.html">1장부터 읽기 →</a></div>
+  <div class="gs-actions"><a class="gs-btn light" href="#map">전체 구성도 보기 ↓</a><a class="gs-btn line" href="ch01.html">1장부터 읽기 →</a><a class="gs-btn light" href="/signal/sales-lab/">해외영업 실습실 · 16시간 →</a></div>
   <nav class="cover-nav" aria-label="빠른 이동"><a href="intro.html">집필 배경과 목차</a><a href="#gs-ctx-title">내 회사 설정</a><a href="ch06.html#field">실제 기회로 실습</a></nav></div></div></header>
   <div class="gs-wrap">${mapView(data)}
   <section class="gs-section gs-thesis"><p class="gs-eyebrow">30년의 현장 경험 &nbsp; / &nbsp; 강신조</p><blockquote>${esc(data.thesis)}</blockquote><p>${esc(data.lead)}</p></section>

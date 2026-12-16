@@ -47,7 +47,7 @@ order_old = [k for k, _ in sections(rest)]
 book = re.search(r'<a class="sx-book".*?</a>', hero, re.S)
 book = book.group(0) if book else ''
 hero = re.sub(r'<div class="wrap hero-grid"><div>.*?</div><div class="hero-visual">',
-              f'<div class="wrap hero-grid"><div><div data-cm="hero"></div><a class="ks-quick" href="#solutions"><b>솔루션별 기회</b> 사이버보안 수출 · 해외 입찰 →</a>{book}</div><div class="hero-visual">', hero, count=1, flags=re.S)
+              f'<div class="wrap hero-grid"><div><div data-cm="hero"></div><a class="ks-quick" href="#solutions"><b>솔루션별 기회</b> 사이버보안 수출 · 해외 입찰 →</a><div class="sx-learning">{book}<a class="sx-lab" href="/signal/sales-lab/"><b>해외영업 실습실</b> 2일 · 16시간 →</a></div></div><div class="hero-visual">', hero, count=1, flags=re.S)
 assert 'data-cm="hero"' in hero
 
 # --- 기존 요소 보존: 데이터 기준 상세, 시간가치 계산기, 파일럿 메일 버튼 ---
@@ -134,7 +134,7 @@ mp.write_text(mj, encoding='utf-8')
 s = re.sub(r'assets/signal-media.js\?v=[^"]*"', 'assets/signal-media.js?v=20261216-solutions1"', s)
 
 # --- 바닥글 링크 ---
-FOOT = ('<p class="cm-foot"><a href="agents/">AI 영업팀</a> · <a href="ax/">AX 전환교육</a> · <a href="gtm/">국가별 GTM</a> · <a href="cases/">분석 사례</a> · '
+FOOT = ('<p class="cm-foot"><a href="agents/">AI 영업팀</a> · <a href="ax/">AX 전환교육</a> · <a href="/signal/sales-lab/">해외영업 실습실</a> · <a href="gtm/">국가별 GTM</a> · <a href="cases/">분석 사례</a> · '
         '<a href="#my-workspace">나의 영업관리</a> · <a href="#pricing">요금제</a> · <a href="#contact">도입 신청</a></p>')
 s = re.sub(r'<p class="cm-foot">.*?</p>', '', s, flags=re.S)
 s = s.replace('<footer><div class="wrap"><strong>KeepSignal · A Keep121 service</strong>', '<footer><div class="wrap"><strong>KeepSignal · A Keep121 service</strong>' + FOOT, 1)
@@ -143,7 +143,7 @@ assert 'cm-foot' in s
 # --- 자산 --- (고객 여정 렌더러는 commercial 렌더러로 대체)
 s = re.sub(r'<script src="assets/signal-journey.js\?v=[^"]*"[^>]*></script>', '', s)
 s = re.sub(r'<link rel="stylesheet" href="assets/signal-commercial.css\?v=[^"]*">', '', s)
-s = s.replace('</head>', f'<link rel="stylesheet" href="assets/signal-commercial.css?v={V}"></head>', 1)
+s = s.replace('</head>', f'<link rel="stylesheet" href="assets/signal-commercial.css?v=20261216-saleslab"></head>', 1)
 s = re.sub(r'<script src="assets/signal-commercial.js\?v=[^"]*" defer></script>', '', s)
 s = s.replace('</body>', f'<script src="assets/signal-commercial.js?v=20261214-book" defer></script></body>', 1)
 s = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="중소기업의 AI 해외영업팀 KeepSignal. 해외 기업의 투자·증설·입찰 신호를 매일 찾아 지금 연락할 고객과 제안 방법을 정리합니다. 월 9.9만원 구독, 전문가 대행, 수출바우처 결제.">', s, count=1)

@@ -87,7 +87,7 @@ async function run() {
     const changed = process.argv.slice(2).filter(f => /\.html$/.test(f) && !/^(content\/|brand\/)|\/landing\.html$/.test(f)).map(f => '/' + f.replace(/index\.html$/, ''));
     for (const width of [390,768,1440]) {
       await page.setViewportSize({width,height:900});
-      for (const route of new Set([...shared, ...family, ...changed])) {
+      for (const route of new Set([...shared, ...family, ...changed, '/signal/sales-lab/'])) {
         await visit(page,route);
         if (route === '/expert/') {
           await page.locator('#network a[href="brief/"]').waitFor();
@@ -176,6 +176,11 @@ async function run() {
           }
 
           assert((await page.locator('#cards .card:visible').count()) <= 5, 'Signal main radar shows Top 5');
+          for (const entry of ['.hero', '#site-nav', 'footer']) {
+            const lab = page.locator(entry+' a[href="/signal/sales-lab/"]');
+            assert.equal(await lab.count(), 1, 'Sales lab link in '+entry);
+            if (entry === '.hero') assert(await lab.isVisible(), 'Sales lab hero entry');
+          }
           for (const selector of ['.sx-book','#site-nav','.cm-origin','footer']) {
             const link = selector === '.sx-book' ? page.locator(selector) : page.locator(selector+' a[href="/signal/book/"]');
             assert.equal(await link.getAttribute('href'), '/signal/book/', 'Internal workbook entry '+selector);
@@ -351,6 +356,24 @@ async function run() {
           assert((await page.locator('#activeProfile').textContent()).includes('한빛 글로벌로지스'));
           console.log(width + 'px: Signal persona, menu, brief modal, contact search and persistence passed');
         }
+        if (route === '/signal/ax/') {
+          assert(await page.locator('#lab a[href="/signal/sales-lab/"]').isVisible());
+        }
+        if (route === '/signal/sales-lab/') {
+          assert.equal(await page.locator('h1').textContent(), 'AI 플러스 해외영업');
+          assert.equal(await page.locator('#view .cover').count(), 4);
+          assert(await page.locator('#view .cardOpen[data-id="1"]').isVisible());
+          await page.locator('#tabs [data-id="2"]').click();
+          assert(await page.locator('#view .cardOpen[data-id="5"]').isVisible());
+          assert.equal(await page.locator('#view .cover').count(), 4);
+          assert.equal(await page.locator('header .keep-ci').getAttribute('href'), '/signal/');
+          assert(await page.locator('footer a[href$="/signal/book/"]').isVisible());
+          await page.evaluate(() => { location.hash = '/schedule'; });
+          await page.locator('#view .row').first().waitFor();
+          assert.equal(await page.locator('#view .row').count(), 16);
+          await page.evaluate(() => { location.hash = '/board'; });
+          await page.locator('#view .cover').first().waitFor();
+        }
         if (route.startsWith('/signal/book/')) {
           await page.locator('main[data-ready=true]').waitFor();
           assert.equal(await page.locator('h1').count(),1);
@@ -362,6 +385,7 @@ async function run() {
             assert(fs.existsSync(target), route+' missing workbook destination '+dest.pathname);
           }
           if (route === '/signal/book/') {
+            assert(await page.locator('.cover .gs-actions a[href="/signal/sales-lab/"]').isVisible());
             assert.equal(await page.locator('.gs-card').count(),11);
             assert.equal(await page.locator('.steps button').count(),5);
             assert.equal(await page.locator('.team-pick button').count(),7);

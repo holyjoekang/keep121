@@ -122,3 +122,11 @@ html:not([data-sx-view]) .cm-viewbar,html:not([data-sx-view]) .cm-view-intro,htm
 @media(max-width:1100px){.cm-font{margin-left:auto}}
 @media(max-width:900px){.cm-chapters{grid-template-columns:repeat(2,minmax(0,1fr))}.cm-origin{grid-template-columns:1fr}.cm-facts{grid-template-columns:repeat(3,minmax(0,1fr))}.cm-fam-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.cm-chapters,.cm-expected,.cm-next{grid-template-columns:1fr}.cm-stats,.cm-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.cm-next .cm-go{text-align:left;align-items:flex-start}.cm-font span{display:none}}
+/* 워크북과 2일 실습 과정 */
+.hero .sx-learning{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.hero .sx-learning a{display:inline-flex;align-items:center;flex-wrap:wrap;gap:2px 8px;min-height:44px;margin:0;max-width:100%;padding:8px 14px;border-radius:12px;font-size:14px;font-weight:600;line-height:1.45}
+.hero .sx-learning .sx-lab{background:#ffca7a;color:#14213d!important;border:1px solid #ffca7a}
+.hero .sx-lab b{color:inherit}
+.hero .sx-learning .sx-lab:hover{background:#ffdcaa;text-decoration:none}
+.hero .sx-learning a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:600px){.hero .sx-learning a{width:100%;justify-content:space-between}}

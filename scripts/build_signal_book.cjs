@@ -33,12 +33,12 @@ ${kind==='hub'?'<link rel="preload" as="image" href="sales-desk.webp">':''}
 <a class="skip" href="#main">본문 바로가기</a>
 ${header}
 <main class="gsb" id="main" tabindex="-1">
-<div class="gs-wrap fallback"><h1>${esc(title)}</h1>${fallback}<ol>${toc}</ol><noscript>계산과 프롬프트 실습은 JavaScript를 켜면 사용할 수 있습니다.</noscript></div>
+<div class="gs-wrap fallback"><h1>${esc(title)}</h1>${fallback}${kind==='hub'?'<p><a href="/signal/sales-lab/">해외영업 실습실 · 2일 16시간 과정 →</a></p>':''}<ol>${toc}</ol><noscript>계산과 프롬프트 실습은 JavaScript를 켜면 사용할 수 있습니다.</noscript></div>
 </main>
 <footer><div class="gs-wrap"><strong>KeepSignal</strong> · 강신조의 해외영업 실무 워크북
 <nav aria-label="하단 메뉴"><a href="./">워크북 홈</a><a href="./#gs-toc">전체 목차</a><a href="../ax/">AX 전환교육</a><a href="../">KeepSignal 홈</a></nav></div></footer>
 ${chapter?.no===6?'<script src="../assets/signal-ops.js"></script>':''}
-<script type="module" src="book.js"></script>
+<script type="module" src="book.js${kind==='hub'?'?v=20261216-saleslab':''}"></script>
 </body></html>
 `;
   fs.writeFileSync(path.join(dest,file),html);
