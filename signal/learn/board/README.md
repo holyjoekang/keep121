@@ -21,3 +21,14 @@
 2. [files](files/)에 파일을 두고 [downloads.js](downloads.js)의 이름, 바이트 수, SHA-256과 조각 순서를 맞춥니다. 개별 파일과 분할 파일 모두 브라우저가 길이와 해시를 검증한 뒤 저장합니다. HTML 예제는 이 사이트에서 스크립트로 실행하지 않습니다.
 3. [index.html](index.html) 카드 본문과 자료실 목록, 다운로드 인덱스, 숫자, [과정 안내](../index.html)를 함께 고칩니다. 기본 묶음을 바꿀 때는 `order`와 안내 문구도 대조합니다.
 4. [board.js](board.js) 검색과 유형·주제 필터, 본문 복사, 미리보기, 다운로드 실패 후 재시도를 확인합니다. 분할 교안은 압축을 풀어 PPTX 14개·6개·14개 구성을 대조합니다. HTTPS 또는 로컬 서버에서 실행합니다.
+
+<!-- keep121-menu-log:begin -->
+## 최근 메뉴 변경
+
+한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
+
+| 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
+|---|---|---|---|
+| 2026-12-17 07:41 | KeepSignal 강의 본문과 실습 파일을 자체 자료실로 이전 (#245) | board.css, board.js, downloads.js 외 130개 | [af4b47e5](https://github.com/holyjoekang/keep121/commit/af4b47e5a4e6a0e20aace88d33c1ec1faf46e0ad) |
+| 2026-12-17 06:53 | Unify KeepSignal learning and connect original workshop resources (#243) | board.css, board.js, downloads.js 외 29개 | [a86f8f2a](https://github.com/holyjoekang/keep121/commit/a86f8f2ac1a80a0730c5bcec3830834fcf402870) |
+<!-- keep121-menu-log:end -->

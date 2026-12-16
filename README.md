@@ -117,3 +117,18 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 이전 HTML 주소는 query/hash를 보존하며 새 주소로 이동합니다. 기존 자산 주소는 호환성을 위해 유지합니다. GitHub Pages 정적 호스팅이므로 HTTP 301 대신 HTML/JavaScript 리디렉션입니다.
 - `/home/`는 `/home/`으로, 기존 전문가 샘플·템플릿·개별 프로필은 `/expert/` 하위로 연결합니다.
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
+
+<!-- keep121-menu-log:begin -->
+<!-- keep121-menu-through: 985f739a8ea6a27bfe3a2b56335fa30f78fed21b -->
+## 최근 메뉴 변경
+
+한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
+
+| 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
+|---|---|---|---|
+| 2026-12-17 07:54 | Record verified 2026-12-17 cybersecurity solution deployment | signal/runs/2026-12-17-solutions-cyber.json | [985f739a](https://github.com/holyjoekang/keep121/commit/985f739a8ea6a27bfe3a2b56335fa30f78fed21b) |
+| 2026-12-17 07:51 | KeepSignal 사이버보안 솔루션 증분 · 2026-12-17 | signal/archive.json, signal/research/2026-12-17-solutions-cyber.json, signal/runs/2026-12-17-solutions-cyber.json 외 2개 | [4ffc9688](https://github.com/holyjoekang/keep121/commit/4ffc96883f47a8bc71bfab91685500bf38974ba9) |
+| 2026-12-17 07:42 | #244 KeepSignal export cases: first-export evidence audit (98/100) | signal/export-cases.json | [17cfca36](https://github.com/holyjoekang/keep121/commit/17cfca365224f55ab35e30aae7b3b71d7cedbfd0) |
+| 2026-12-17 07:41 | KeepSignal 강의 본문과 실습 파일을 자체 자료실로 이전 (#245) | signal/learn/board/board.css, signal/learn/board/board.js, signal/learn/board/downloads.js 외 133개 | [af4b47e5](https://github.com/holyjoekang/keep121/commit/af4b47e5a4e6a0e20aace88d33c1ec1faf46e0ad) |
+| 2026-12-17 06:53 | Unify KeepSignal learning and connect original workshop resources (#243) | scripts/build\_signal\_book.cjs, scripts/signal\_ax/build.py, scripts/signal\_commercial/build.py 외 55개 | [a86f8f2a](https://github.com/holyjoekang/keep121/commit/a86f8f2ac1a80a0730c5bcec3830834fcf402870) |
+<!-- keep121-menu-log:end -->

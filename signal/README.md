@@ -158,3 +158,17 @@
 - 월·목 브리프 검토 시 `scripts/smart_btu.json`의 출처·시설 상태·협의 상대·영업 질문·판단 조건과 평가 근거를 확인한다. 전체 확인일은 전건 재검토 후에만 바꾼다. 항목별 평가 입력은 demand, timing, access, value, evidence 순이며 등급별 점수와 근거는 rubric에 둔다. 점수는 구매 확률과 무관하다. 실명·비공개 교신은 올리지 않는다.
 - `python3 scripts/build_cases.py` (Node.js 필요)로 사례와 목록을 재생성한다. `scripts/build_btu_targets.cjs`가 10곳·역할 순서·공식 링크 형식과 접점 상한을 검사한다. `scripts/qa_signal_gtm.cjs`가 동기화, 정렬, 10개 브리프의 7개 역할, 첫 질문과 3개 실행 항목을 검사한다.
 - `#target-gmr` 같은 링크는 해당 고객의 분석을 직접 연다. 브라우저별 체크와 텍스트 내보내기만 지원한다. 정기 실행 피드와 분리된 사례용 대응안이며 연락과 바우처 증빙 제출은 자동화하지 않는다.
+
+<!-- keep121-menu-log:begin -->
+## 최근 메뉴 변경
+
+한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
+
+| 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
+|---|---|---|---|
+| 2026-12-17 07:54 | Record verified 2026-12-17 cybersecurity solution deployment | runs/2026-12-17-solutions-cyber.json | [985f739a](https://github.com/holyjoekang/keep121/commit/985f739a8ea6a27bfe3a2b56335fa30f78fed21b) |
+| 2026-12-17 07:51 | KeepSignal 사이버보안 솔루션 증분 · 2026-12-17 | archive.json, research/2026-12-17-solutions-cyber.json, runs/2026-12-17-solutions-cyber.json 외 2개 | [4ffc9688](https://github.com/holyjoekang/keep121/commit/4ffc96883f47a8bc71bfab91685500bf38974ba9) |
+| 2026-12-17 07:42 | #244 KeepSignal export cases: first-export evidence audit (98/100) | export-cases.json | [17cfca36](https://github.com/holyjoekang/keep121/commit/17cfca365224f55ab35e30aae7b3b71d7cedbfd0) |
+| 2026-12-17 07:41 | KeepSignal 강의 본문과 실습 파일을 자체 자료실로 이전 (#245) | learn/board/board.css, learn/board/board.js, learn/board/downloads.js 외 133개 | [af4b47e5](https://github.com/holyjoekang/keep121/commit/af4b47e5a4e6a0e20aace88d33c1ec1faf46e0ad) |
+| 2026-12-17 06:53 | Unify KeepSignal learning and connect original workshop resources (#243) | assets/signal-commercial.css, ax/index.html, book/ch01.html 외 55개 | [a86f8f2a](https://github.com/holyjoekang/keep121/commit/a86f8f2ac1a80a0730c5bcec3830834fcf402870) |
+<!-- keep121-menu-log:end -->
