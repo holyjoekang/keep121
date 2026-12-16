@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261217-selection72'
+V = '20261217-selection73'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -48,6 +48,10 @@ for c in D['cases']:
         if '정확한 체결일 미공개' in c['achievementDate'] and '현재 계약' in c['achievementDate']:
             assert '상한일' in c['reviewStatus'] and '미공개' in c['fact'], f"missing contract date uncertainty: {c['company']}"
             assert datetime.date.fromisoformat(c['achievementSort']) <= datetime.date.fromisoformat(c['date']), f"contract confirmation after source: {c['company']}"
+        if c['outcomeKind'] == '첫 간접 수출 및 후속 직접 수출계약·수출실적':
+            assert c['type'] == '첫 수출 성공' and all(w in c['fact'] for w in ('간접 수출', '직접 수출', '전체 수출실적', '국가별 수출액', '수금', 'MOU')), f"missing indirect/direct export distinction: {c['company']}"
+            assert all(w in c['reviewStatus'] for w in ('기간 종료일', '정확한 거래일 아님', '포상일', '자체 통관 수출액')), f"missing first-export award attribution: {c['company']}"
+            assert c['achievementSort'] <= c['date'], f"first export after award publication: {c['company']}"
         if c['outcomeKind'] == '첫 유료 서비스 수출 및 후속 구독 매출':
             assert c['type'] == '첫 수출 성공' and all(w in c['fact'] for w in ('유료 컨설팅', '본계약', '반복 매출', '입금', '독립 회계', 'LOI·MOU')), f"missing paid service export evidence: {c['company']}"
             assert all(w in c['reviewStatus'] for w in ('기간 종료일', '정확한 거래일 아님', '독립 회계')), f"missing service export date or evidence limits: {c['company']}"
