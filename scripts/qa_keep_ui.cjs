@@ -387,11 +387,41 @@ async function run() {
           await page.waitForFunction(()=>document.querySelector('.poster img')?.naturalWidth>0);
         }
         if (route === '/signal/learn/board/') {
-          assert.equal(await page.locator('#padlet').getAttribute('src'),'https://padlet.com/embed/s026elzrhmq0lt2psyn2');
+          assert.equal(await page.locator('iframe,object,embed').count(),0);
+          const offsite=await page.locator('main a[href]').evaluateAll(links=>links.filter(a=>a.origin!==location.origin).map(a=>a.hostname));
+          assert(offsite.every(site=>site==='code.visualstudio.com'),'course resources must be served directly');
+          assert.equal(await page.locator('.column').count(),20);
+          assert.equal(await page.locator('.item').count(),139);
+          assert.equal(await page.locator('.item[data-kind="수강생 예시"]').count(),32);
+          assert.equal(await page.locator('.column [data-file]').count(),49);
+          assert.equal(await page.locator('.download-row [data-file]').count(),49);
+          assert.equal(await page.locator('.item template').evaluateAll(ts=>ts.filter(t=>!t.content.textContent.trim()).length),0);
+          await page.locator('#promptLink').click();
+          assert.equal(await page.locator('.item:visible').count(),44);
+          await page.locator('#query').fill('지휘하는 순서를 표로');
+          const visible=page.locator('.item:visible');
+          assert.equal(await visible.count(),1);
+          await visible.locator('.inspect').click();
+          await page.locator('#reader[open]').waitFor();
+          assert((await page.locator('#paper').textContent()).includes('실행로그.md'));
+          await page.keyboard.press('Escape');
+          await page.locator('#reader[open]').waitFor({state:'detached'});
+          await page.locator('#reset').click();
+          await page.locator('#kind').selectOption({label:'XLSX'});
+          assert.equal(await visible.count(),7);
+          await page.locator('#col').selectOption('7');
+          assert.equal(await visible.count(),2);
+          await page.locator('#query').fill('근거표');
+          await page.locator('#card-7-9 .inspect').click();
+          assert((await page.locator('#paper').textContent()).includes('▣'));
+          await page.locator('#closeReader').click();
+          await page.locator('#reset').click();
+          await page.locator('.groups [data-group="two"]').click();
+          assert.equal(await page.locator('.column:visible').count(),5);
+          await page.locator('#reset').click();
+          await layout(page,route+' catalog');
           await page.locator('#downloadsLink').click();
           await page.locator('#downloads').waitFor();
-          assert.equal(await page.locator('.download-row [data-file]').count(),21);
-          assert.equal(await page.locator('.column [data-file]').count(),21);
           if(width===1440){
             const [download]=await Promise.all([
               page.waitForEvent('download',{timeout:60000}),
@@ -412,27 +442,7 @@ async function run() {
           await layout(page,route+' downloads');
           await page.locator('#catalogLink').click();
           await page.locator('#shelf').waitFor();
-          assert.equal(await page.locator('.column').count(),20);
-          assert.equal(await page.locator('.coltop span').evaluateAll(nodes=>nodes.reduce((n,a)=>n+Number(a.textContent),0)),133);
-          await page.locator('#kind').selectOption({label:'XLSX'});
-          assert.equal(await page.locator('.item:visible').count(),6);
-          await page.locator('#query').fill('근거표');
-          assert.equal(await page.locator('.item:visible').count(),1);
-          const originalFiles=await page.locator('.item .pad-file').evaluateAll(nodes=>nodes.map(a=>a.href));
-          assert.equal(new Set(originalFiles).size,32);
-          assert(originalFiles.every(url=>url.startsWith('https://padlet.com/fc2team/agent-_261216-17-s026elzrhmq0lt2psyn2/wish/')));
-          assert.equal(await page.locator('.item:visible a.pad-file').getAttribute('href'),'https://padlet.com/fc2team/agent-_261216-17-s026elzrhmq0lt2psyn2/wish/zV61Q6ED1GMBaO98');
-          await page.locator('#reset').click();
-          await page.locator('#query').fill('프롬프트2');
-          await page.locator('.item:visible a.source').click();
-          await page.locator('#notice').waitFor();
-          assert.equal(await page.locator('#keyword').textContent(),'프롬프트2');
-          await page.locator('#return').click();
-          await page.locator('#reset').click();
           assert.equal(await page.locator('.column:visible').count(),20);
-          await layout(page, route+' catalog');
-          await page.locator('#originalLink').click();
-          await page.locator('#padlet').waitFor();
         }
         if (route === '/signal/ax/') {
           assert(await page.locator('#lab a[href="/signal/sales-lab/"]').isVisible());
