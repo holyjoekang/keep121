@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-16",
-  "asOf": "2026-12-16T06:29:43+09:00",
+  "date": "2026-12-17",
+  "asOf": "2026-12-17T06:26:48+09:00",
   "edition": "개인 맞춤 정규판",
   "status": "regular",
   "targetMinutes": 10,
-  "note": "12월 15일 06:30~16일 06:30 KST 취재 기준. 직전 취재창 밖 12월 15일 06시 보도 및 최근 7일 내 관련 미반영 자료를 사용했다. 문서하·백하늘만 갱신하며 기존 동향의 최초 공개일은 유지한다. 일부 유지 원문의 재접속 제한 및 국토부 직접 원문 접근 제한으로 기존 검증 자료와 열람 가능한 전시 전문 보도를 사용했다. 시연 인물의 실행은 제안이다.",
+  "note": "12월 16일 06:30부터 17일 실행 시점까지 취재. Harry의 미발행 초안을 현행 main에 재기반화하고 당일 알키미스트 보도를 추가했다. 홍콩 12월 15일 및 컴업 12월 10일 공식 원문 재확인. 알키미스트 산업부 원문 검색 본문과 직접 열람한 12월 16일 22:29 보도를 대조했으며 정부 원문 직접 접근은 제한됐다. 기존 동향의 날짜와 타 인물 정상판 유지. 모든 행동은 제안이다.",
   "sources": {
     "water": {
       "date": "2026-12-06",
@@ -1046,6 +1046,56 @@
       "title": "DESIGN@HKG 2026",
       "url": "https://www.hkdesigncentre.org/uploads/page_file/2026-11/002960_Roi2qAbx.pdf",
       "date": "2026-11-10"
+    },
+    "harry-kang-2026-12-17-1": {
+      "title": "Korean Social Welfare Journal — Alchemist project results, December 16",
+      "url": "https://www.ksw-news.com/news/articleView.html?idxno=3077082",
+      "date": "2026-12-16"
+    },
+    "harry-kang-2026-12-17-2": {
+      "title": "Hong Kong Government — 2026 non-local company and startup surveys",
+      "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121400598.htm",
+      "date": "2026-12-15"
+    },
+    "harry-kang-2026-12-17-3": {
+      "title": "Ministry of SMEs and Startups — global startup ecosystem at COMEUP",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073220&cbIdx=86",
+      "date": "2026-12-10"
+    },
+    "harry-kang-2026-12-17-4": {
+      "title": "The Herald Business — K-Venture Investment Connect",
+      "url": "https://biz.heraldcorp.com/article/10960252",
+      "date": "2026-12-06"
+    },
+    "harry-kang-2026-12-17-5": {
+      "title": "Korean government policy news — 2027 SME budget",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977261",
+      "date": "2026-12-04"
+    },
+    "harry-kang-2026-12-17-6": {
+      "title": "Hong Kong ITIB — cross-boundary research flows",
+      "url": "https://www.itib.gov.hk/en/legislative_council_business/questions/2026/pr_20261202a.html",
+      "date": "2026-12-02"
+    },
+    "harry-kang-2026-12-17-7": {
+      "title": "Hong Kong Government — Advanced Packaging Developer Conference",
+      "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120200194.htm",
+      "date": "2026-12-03"
+    },
+    "harry-kang-2026-12-17-8": {
+      "title": "Korea University Global Service Center — OASIS-6",
+      "url": "https://gsc.korea.ac.kr/gsc/Life/Career/Career.do?article.offset=0&articleLimit=10&articleNo=1589654&mode=view&totalBoardNo=&totalNoticeYn=N",
+      "date": "2026-11-27"
+    },
+    "harry-kang-2026-12-17-9": {
+      "title": "Hong Kong ITIB — AI development",
+      "url": "https://www.itib.gov.hk/en/legislative_council_business/questions/2026/pr_20261202b.html",
+      "date": "2026-12-02"
+    },
+    "harry-kang-2026-12-17-10": {
+      "title": "Korean government — venture studio policy",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792234",
+      "date": "2026-12-03"
     }
   },
   "profiles": [
@@ -1839,133 +1889,134 @@
       "profileId": "harry-kang",
       "name": "Harry (BS) KANG",
       "language": "en",
-      "status": "preview",
+      "status": "regular",
       "role": "Global Business Team Manager · SCCEI",
       "anchor": "Global startup partnerships & open innovation",
       "anchorHref": "#expertise",
-      "headline": "From investor introductions to cross-border pilot opportunities",
+      "headline": "Match Hong Kong demand with Korean deep-tech evidence",
       "summary": {
-        "signal": "Seoul investor meetings and China-facing R&D initiatives offer new leads.",
-        "action": "Prioritize bilingual founder-to-partner matching and pilot readiness."
+        "signal": "Hong Kong counts 5,654 startups; Korea's Alchemist project reports nine spinouts.",
+        "action": "Map pilot-ready founders to verified buyers."
       },
       "sourceIds": [
-        "harry-1",
-        "harry-2",
-        "harry-3",
-        "harry-4",
-        "harry-5",
-        "harry-6",
-        "harry-7",
-        "harry-8",
-        "harry-9",
-        "harry-10"
+        "harry-kang-2026-12-17-1",
+        "harry-kang-2026-12-17-2",
+        "harry-kang-2026-12-17-3",
+        "harry-kang-2026-12-17-4",
+        "harry-kang-2026-12-17-5",
+        "harry-kang-2026-12-17-6",
+        "harry-kang-2026-12-17-7",
+        "harry-kang-2026-12-17-8",
+        "harry-kang-2026-12-17-9",
+        "harry-kang-2026-12-17-10"
       ],
       "sections": [
         {
-          "title": "Executive Summary",
-          "body": "The highest-priority signal is the reported K-Venture Investment Connect event in Seoul on December 8–9. Combine that opportunity with the Hong Kong–Shenzhen R&D policy update and Korean startup policy developments to identify potential partner conversations. The suggested action is to create a bilingual opportunity matrix before arranging any introductions. This is an editorial proposal, not an official SCCEI plan."
+          "title": "Executive Summary | Build a two-way partner pipeline",
+          "body": "The latest Hong Kong surveys and the December 10 COMEUP announcement suggest a practical way to connect the Greater Bay Area with Korea: separate technology founders seeking market validation from established companies that might own an operational problem. The survey counts are market context, not a list of prospects or proof that a particular company will buy Korean technology. COMEUP's announced sessions are useful for mapping institutions and follow-up channels, but attendance, introductions and agreements must be verified independently. For Harry's public profile, the most useful next step is a short bilingual opportunity matrix rather than another broad ecosystem presentation. His supplied engineering and cross-cultural communication background can inform questions about implementation constraints, technical readiness and the identity of the buyer. The actions below are editorial proposals; they are not evidence of Harry's personal participation in the events or commitments by SCCEI. Older items are retained for continuity and their original dates remain visible.\n\nA December 16 report on the Alchemist research program adds a timely Korean supply-side signal: nine spinouts and KRW 68.4 billion in cumulative private investment. The reporting describes distinct cooperation arrangements, not nine cross-border contracts. Check the ministry's original release when available and identify separately which technologies are ready for a repeatable demonstration."
         },
         {
-          "title": "Ten key developments",
-          "body": "The ten selected items distinguish recently published information from older context. The OASIS challenge is scheduled today, but its registration deadline has passed. Boston and the Greater Bay Area forum are historical benchmarks rather than live calls. The Hong Kong policy proposals still require implementation checks."
+          "title": "01 | Separate the two populations before screening",
+          "body": "The December 15 Hong Kong announcement reports a startup survey and a separate survey of companies with parent organizations outside Hong Kong. Their populations are not interchangeable. A startup may need customer discovery, funding or a laboratory; an established company's local office may be a potential buyer, channel partner or regional headquarters, but that role must be established. Use the official English and Chinese releases together to avoid confusing the terms for non-local companies and startups. Record the survey year, source date and definition in the research sheet rather than projecting a conversion rate from the aggregate numbers.\n\nThe Korean SME ministry's December 10 release describes the APEC Startup Alliance business meetup and related international founder sessions at COMEUP. The event dates are past, so shift the question from registration to follow-up. Ask which outcomes are publicly available and whether an organizer can identify a suitable program contact. The prior December 6 investor meeting announcement is also historical; do not use its planned consultation count as achieved results. Korea's budget and venture studio announcements are policy background, not evidence of specific awards. The earlier Hong Kong research data and microelectronics statements likewise describe policy or expected capacity that must be confirmed before making a pilot commitment."
         },
         {
-          "title": "Implications for global business",
-          "body": "For a manager with Korean, English and Mandarin communication strengths, technical understanding can bridge a founder's product description and a prospective partner's operational problem. US conversations should emphasize evidence of customer demand, market-entry assumptions and technical readiness. China-facing conversations should clarify local decision processes, data access and intellectual property boundaries. These are suggested role applications, not confirmed personal activities."
+          "title": "02 | Turn ecosystem information into a founder-to-partner match",
+          "body": "Start with two proposed founder archetypes, clearly labeled as hypothetical. A Korean industrial AI venture with a working visual inspection system might need access to a production line, sample images and a counterpart who can authorize a test. A Hong Kong or Southeast Asian logistics software venture exploring Korea might instead need a distributor, integration partner or local customer who can explain operating requirements. These two cases use the same ecosystem map but lead to different questions and evidence requirements.\n\nFor each proposed match, record the problem owner, actual use case, technical environment, required data, deployment language, procurement path and expected decision date. If the founder cannot specify which manual task or defect the solution addresses, do not rush to a technical demonstration. Ask for a baseline and a narrow comparison task. If a prospective partner is an innovation hub rather than a buyer, identify which introduction or testing service it can provide. A local subsidiary is not necessarily authorized to sign a procurement agreement. Verify the relationship between the operational team, purchasing organization and legal entity.\n\nFor the Hong Kong research corridor, distinguish a research partnership from commercial delivery. Ask whether a laboratory actually offers the needed capability and whether external startups can use it. Earlier statements about cross-boundary data and pilot lines are useful reasons to investigate, not proof of access. Document where data would be collected, processed and stored, which organization can authorize sharing, what information must remain within the original environment, and which technical or legal specialist must review the arrangement.\n\nFor a Korean research spinout, screen the specific asset that can be tested outside its original laboratory. Record the maturity of the prototype, ownership of the intellectual property, evidence of repeatability and any testing restrictions. A partnership announcement can justify a discovery call, but not a claim of readiness for overseas deployment."
         },
         {
-          "title": "Opportunities and risks",
-          "body": "Use public announcements to identify institutions and program models, then verify the current application status and official contact channels. An introduction is not a signed partnership; a demonstration is not evidence of paid deployment. For engineering-led startups, screen interoperability, testing capacity, export controls, data handling and pilot ownership before proposing cross-border collaboration."
+          "title": "03 | Opportunity and risk: prioritize evidence over introductions",
+          "body": "International founder events can lower the cost of finding a relevant contact, but a meeting is not equivalent to a qualified project. A useful pipeline distinguishes a public signal, a plausible match, a verified problem, permission to test, and a commercial decision. Advance a record only when evidence for its next stage exists. Keep unconfirmed statements in a hypothesis field. The same discipline applies to capital introductions: an investor's interest is not a corporate purchase order, and a grant announcement is not funding received by a founder.\n\nLanguage is another practical constraint. Prepare an English brief for the first introduction and a Mandarin version for Chinese-speaking counterparts, using the same metrics and assumptions. Avoid translating a planned capability as an existing service. Ask the founder to review any technical claim before external circulation. For regulated or sensitive deployments, do not offer assurances about cross-border data movement or product approval. Route those questions to the appropriate authorized specialists.\n\nConsider a small pilot before discussing market-wide expansion. Agree on a bounded use case, the evaluation dataset, acceptance criteria and the party responsible for stopping a test if results are unreliable. A proposed pilot may also reveal that a channel partner, rather than a direct customer, is the right first conversation. Do not contact organizations on Harry's behalf without authorization."
         },
         {
-          "title": "Action for today",
-          "body": "Build a short partner matrix with country, organization, demand area, founder fit, language, source, current status and next step. Draft one English and one Mandarin introduction template that asks for a concrete validation conversation. Mark whether each opportunity is an event, an active call, a policy announcement or background. Prioritize the December 8–9 investor meetings for research and verify participation rules."
+          "title": "04 | Today's action: prepare one bilingual matching sheet",
+          "body": "Prepare a one-page internal worksheet with five fields: company or institution, source and date, observed fact, proposed match, and next verification step. Create two shortlists, one for Korean founders testing demand abroad and one for foreign founders exploring Korea. Fill the sheets only with organizations whose public roles are verified. The Hong Kong survey provides a starting sector map; public company and program pages are needed for individual entries. Record the relevant market and distinguish possible buyers, accelerators, research facilities and capital providers.\n\nFor a first hypothetical industrial AI pilot, prepare a technical question list on image quality, production variability, integration and measurement. For an inbound software founder, prepare questions on localization, data interfaces, support obligations and procurement. Convert these questions into a small evidence checklist that a founder can answer before a meeting. If an introduction is appropriate, draft a short bilingual note explaining the problem and requesting a specific discovery discussion. Keep the draft internal until the relevant decision maker approves sending it.\n\nEnd the session with one proposed next action for each candidate, an owner field to be confirmed, and a reason for rejecting unsuitable matches. Do not invent the number of meetings, signed agreements or completed pilots."
         },
         {
-          "title": "Watchlist",
-          "body": "Watch for the official outcome of the OASIS challenge, follow-up notices from K-Venture Investment Connect, detailed 2027 Korean startup support calls, and operational updates on the Hong Kong research-data pilots and packaging facilities. For subsequent briefs, monitor official programs in the US, China, Japan, Singapore and Southeast Asia; avoid inferring Harry's personal activities from institutional news."
+          "title": "05 | Forward watch: qualify program rules and real outcomes",
+          "body": "Monitor public COMEUP follow-up results and the APEC alliance's next announced activities. Review the original Hong Kong survey definitions and any sector-level tables before treating a count as a market size. The official Techathon+ English and Chinese pages list a January 11, 2027 team formation and pitch submission deadline for local participants and teams; their publication dates are not established, so this is a planning reference rather than a new dated trend. Confirm international eligibility, host institution requirements and the actual application route before recommending it to Korean founders.\n\nFor the previously announced microelectronics and AI facilities, watch for operational notices rather than assume the expected start dates have been met. Track subsequent calls for Korea's funding and venture studio policies. Record the difference between an announced program, an open application, a closed event and an independently confirmed result. At the next review, update only the records with substantive new information and retain the dates of unchanged items. The useful outcome is a traceable set of next questions, not a claim that Harry or SCCEI has already entered any partnership."
         }
       ],
       "translations": {
         "ko": {
           "role": "서울창조경제혁신센터 글로벌사업팀 매니저",
           "anchor": "글로벌 스타트업 파트너십과 오픈이노베이션",
-          "headline": "투자자 소개에서 국경 간 실증 기회로",
+          "headline": "홍콩 수요와 한국 딥테크 검증 역량을 연결하다",
           "summary": {
-            "signal": "서울 투자 미팅과 중화권 연구개발 정책에서 새로운 협력 기회를 찾을 수 있습니다.",
-            "action": "다국어 창업자·파트너 매칭 및 실증 준비도를 우선 검토하세요."
+            "signal": "홍콩 스타트업은 5,654개, 한국 알키미스트 사업의 창업기업은 9곳으로 발표됐다.",
+            "action": "실증 준비 기업과 검증된 수요처를 연결하는 표를 작성하세요."
           },
           "sections": [
             {
-              "title": "핵심 요약",
-              "body": "가장 우선할 신호는 12월 8~9일 서울에서 예정된 K-Venture Investment Connect 행사 보도입니다. 홍콩·선전 연구개발 정책 및 한국 창업정책 변화와 함께 잠재적인 파트너 논의 기회를 찾을 수 있습니다. 소개에 앞서 이중언어 기회 매트릭스를 만드는 것을 제안합니다. 이는 편집상의 제안이며 센터의 공식 계획이 아닙니다."
+              "title": "핵심 요약 | 양방향 파트너 발굴 체계",
+              "body": "홍콩 최신 조사와 12월 10일 컴업 발표는 광둥·홍콩·마카오 대만구와 한국을 연결하는 실무적 방법을 시사한다. 시장 검증을 원하는 기술 창업기업과 실제 운영상의 문제를 가진 기존 기업을 구분하자. 조사 수치는 시장 배경이지 잠재고객 명단이나 개별 기업의 한국 기술 구매 증거가 아니다. 컴업 발표 세션은 기관과 후속 접촉 경로를 파악하는 데 유용하지만 참석·소개·계약은 독립적으로 확인해야 한다. Harry의 공개 프로필에는 광범위한 생태계 소개보다 짧은 이중언어 기회 매트릭스가 유용하다. 제공된 공학 및 문화 간 소통 경험은 구현 제약, 기술 준비도와 구매 주체를 확인하는 질문에 연결할 수 있다. 아래 행동은 편집 제안이며 Harry가 행사에 참석했거나 센터가 약속했다는 증거가 아니다. 기존 항목의 원문 날짜는 그대로 유지한다.\n\n12월 16일 알키미스트 연구사업 보도는 한국 공급 측의 최신 신호를 더한다. 창업기업 9곳과 누적 민간투자 684억 원이다. 보도된 협력은 서로 다른 형태이며 해외계약 9건을 뜻하지 않는다. 산업부 원문을 열람할 수 있게 되면 대조하고 반복 가능한 시연이 준비된 기술을 별도로 확인한다."
             },
             {
-              "title": "핵심 동향 10건",
-              "body": "선별한 10건은 최근 공개된 정보와 과거 맥락을 구별합니다. OASIS 행사는 오늘 예정되어 있지만 등록은 마감됐습니다. 보스턴 프로그램과 광둥·홍콩·마카오 대만구 포럼은 현재 모집이 아닌 과거 벤치마크입니다. 홍콩 정책은 시행 여부를 추가 확인해야 합니다."
+              "title": "01 | 선별 전에 두 모집단 구분",
+              "body": "12월 15일 홍콩 발표에는 스타트업 조사와 역외 모기업을 둔 기업 조사가 따로 포함됐다. 두 모집단을 서로 대체할 수 없다. 스타트업은 고객 탐색, 투자 또는 연구시설을 필요로 할 수 있다. 기존 기업의 현지 사무소는 구매자, 채널 파트너 또는 지역 본부일 가능성이 있으나 실제 역할을 확인해야 한다. 영문·중문 공식 발표를 함께 읽어 두 용어를 혼동하지 않는다. 조사 연도, 원문 날짜, 정의를 조사표에 기록하고 전체 수치에서 전환율을 추정하지 않는다.\n\n중기부의 12월 10일 자료는 컴업에서 APEC 스타트업 얼라이언스 기업 밋업과 해외 창업가 교류 세션을 소개한다. 행사 날짜가 지났으므로 등록이 아니라 후속 연락으로 질문을 전환한다. 공개 성과가 있는지, 주최기관이 적합한 담당자를 안내할 수 있는지 확인한다. 12월 6일 투자자 미팅 발표 역시 과거 계획이며 예정 상담 수를 실제 실적으로 사용하지 않는다. 한국 예산과 벤처스튜디오 발표는 정책 배경이지 기업별 지원 확정이 아니다. 기존 홍콩 연구 데이터 및 마이크로전자 정책 역시 실증 전에 확인할 계획이나 예상 역량을 설명한다."
             },
             {
-              "title": "글로벌 사업에 주는 의미",
-              "body": "한국어·영어·중국어 소통 역량을 갖춘 매니저에게 기술 이해는 창업자의 제품 설명과 잠재 파트너의 운영 문제를 연결하는 기반입니다. 미국과의 논의에서는 고객 수요 증거, 진출 가정, 기술 준비도를 중시하고, 중국과의 협력에서는 현지 의사결정 절차, 데이터 접근과 지식재산권의 범위를 명확히 해야 합니다. 이는 직무 활용 제안이지 개인의 확인된 활동이 아닙니다."
+              "title": "02 | 창업기업과 파트너를 실제로 연결하는 방법",
+              "body": "두 가지 가상 창업기업 유형을 명확히 표시한다. 작동하는 영상검사 시스템을 가진 한국 산업 AI 기업에는 생산라인, 샘플 이미지, 테스트 승인자가 필요할 수 있다. 한국 진출을 탐색하는 홍콩 또는 동남아 물류 소프트웨어 기업에는 유통사, 연계 파트너, 운영 요건을 설명할 현지 고객이 필요할 수 있다. 동일한 생태계 지도라도 질문과 필요한 증거는 다르다.\n\n각 매칭 후보에 문제 책임자, 활용 사례, 기술 환경, 데이터, 배포 언어, 구매 절차, 예상 결정일을 적는다. 창업기업이 대상 수작업이나 불량 문제를 설명할 수 없다면 바로 기술 시연을 진행하지 않고 기준선과 좁은 비교 과제를 요청한다. 잠재 파트너가 구매자가 아니라 혁신 허브라면 어떤 소개나 시험 서비스를 제공하는지 확인한다. 현지 법인이 구매계약 권한을 가진다고 가정하지 말고 운영팀, 구매조직, 법인의 관계를 확인한다.\n\n홍콩 연구 협력에서는 연구와 상업적 납품을 구분한다. 연구시설의 실제 역량과 외부 스타트업 이용 가능 여부를 묻는다. 국경 간 데이터와 실증라인 관련 기존 발표는 조사 근거이지 이용 권한의 증거가 아니다. 데이터 수집·처리·보관 위치, 공유 승인 기관, 원래 환경을 벗어나면 안 되는 정보, 검토해야 할 기술·법률 전문가를 기록한다.\n\n한국 연구 기반 창업기업은 원 연구실 밖에서 검증할 구체적 기술 자산을 선별한다. 시제품 성숙도, 지식재산권 소유권, 반복 재현 증거와 시험 제한을 기록한다. 협력 발표는 탐색 미팅의 근거가 될 수 있지만 해외 적용 준비를 증명하지 않는다."
             },
             {
-              "title": "기회와 위험",
-              "body": "공개 공고로 기관과 프로그램을 찾은 뒤 현재 신청 상태와 공식 연락 경로를 확인합니다. 소개는 계약이 아니며 시연은 유료 도입의 증거가 아닙니다. 기술 창업팀의 국제 협력을 제안하기 전 상호운용성, 시험 역량, 수출 통제, 데이터 처리, 실증 책임을 검토합니다."
+              "title": "03 | 기회와 위험: 소개보다 증거",
+              "body": "국제 창업 행사는 적합한 연락처를 찾는 비용을 낮출 수 있지만 미팅은 검증된 프로젝트와 같지 않다. 공개 신호, 매칭 가설, 확인된 문제, 시험 허락, 상업적 결정을 구분하고 다음 단계의 근거가 있을 때만 상태를 변경한다. 확인되지 않은 진술은 가설 항목에 남긴다. 투자자의 관심은 기업의 구매발주가 아니며 지원사업 발표는 창업자의 지원금 수령이 아니다.\n\n첫 소개에는 영문 자료, 중국어 사용 파트너에게는 동일 지표와 가정을 담은 중국어 자료를 준비한다. 예정 역량을 기존 서비스로 번역하지 않고 외부 배포 전 창업기업이 기술 주장을 확인하도록 한다. 규제 또는 민감한 배포의 국경 간 데이터 이동이나 제품 승인에 대해 보장하지 말고 권한 있는 전문가에게 확인한다.\n\n시장 확대 논의 전에 작은 실증을 검토한다. 범위가 정해진 사례, 평가 데이터, 합격 기준, 결과가 신뢰할 수 없을 때 중단할 책임자를 합의한다. 실증 준비 과정에서 직접 고객보다 채널 파트너가 먼저 필요하다는 점을 발견할 수도 있다. 허락 없이 Harry를 대신해 기관에 연락하지 않는다."
             },
             {
-              "title": "오늘의 실행",
-              "body": "국가·기관·수요 분야·창업팀 적합성·언어·출처·현황·다음 행동을 포함한 파트너 매트릭스를 작성합니다. 구체적인 검증 논의를 요청하는 영문 및 중국어 소개 문안 각 1개를 준비하고, 각 기회를 행사·모집·정책 발표·배경 자료로 구분합니다. 12월 8~9일 투자 미팅을 우선 조사하고 참가 조건을 확인하세요."
+              "title": "04 | 오늘의 실행: 이중언어 매칭표 한 장",
+              "body": "기업 또는 기관, 출처와 날짜, 관찰 사실, 매칭 가설, 다음 검증 단계의 다섯 항목으로 내부용 표를 만든다. 해외 수요를 검증하려는 한국 창업기업과 한국을 탐색하는 해외 창업기업의 두 후보 목록을 만든다. 공개된 역할을 확인한 기관만 입력한다. 홍콩 조사는 산업 지도 출발점이며 개별 기업에는 공개 홈페이지와 프로그램 자료가 필요하다. 시장과 구매자·액셀러레이터·연구시설·투자자를 구분해 기록한다.\n\n가상 산업 AI 실증의 첫 질문에는 이미지 품질, 생산 편차, 연계, 측정을 포함한다. 한국 진출 소프트웨어 기업에는 현지화, 데이터 인터페이스, 지원 의무, 구매 절차를 묻는다. 미팅 전 창업기업이 답할 수 있는 근거 점검표로 만든다. 소개가 적절하면 문제를 설명하고 구체적인 탐색 미팅을 요청하는 짧은 이중언어 메시지를 작성하되 발송 승인 전에는 내부에 보관한다.\n\n각 후보에 제안된 다음 행동, 확인 예정 책임자, 부적합 후보 제외 사유를 정리한다. 미팅 수, 계약, 완료 실증을 지어내지 않는다."
             },
             {
-              "title": "향후 관찰",
-              "body": "OASIS 결과, K-Venture Investment Connect 후속 발표, 2027년 한국 창업지원 세부 공고, 홍콩 연구 데이터 실증 및 패키징 시설 운영 소식을 관찰합니다. 이후 미국·중국·일본·싱가포르·동남아 공식 프로그램을 모니터링하되 기관 소식으로 Harry 개인의 활동을 추정하지 않습니다."
+              "title": "05 | 향후 관찰: 프로그램 규칙과 실제 결과",
+              "body": "공개 컴업 후속 성과와 APEC 얼라이언스의 다음 활동을 확인한다. 시장 규모를 판단하기 전 홍콩 조사 정의와 산업별 표를 검토한다. Techathon+ 공식 영문·중문 페이지는 현지 참가자와 팀의 팀 구성 및 제안서 제출 기한을 2027년 1월 11일로 안내하지만 페이지 발행일은 확인되지 않아 날짜가 있는 신규 뉴스가 아니라 계획 참고자료로 사용한다. 한국 창업기업에 추천하기 전에 국제 참가 자격, 소속기관 요건, 실제 신청 경로를 확인한다.\n\n기존 마이크로전자 및 AI 시설의 예정 개시일을 충족했다고 가정하지 않고 운영 공지를 관찰한다. 한국의 지원사업과 벤처스튜디오 후속 공고도 추적한다. 발표된 프로그램, 접수 중 공고, 종료 행사, 독립 확인 결과를 구별한다. 다음 검토에서는 실질적 새 정보가 있는 기록만 갱신하고 미변경 날짜는 유지한다. 목표는 추적 가능한 후속 질문이지 Harry나 센터가 이미 파트너십을 맺었다는 주장이 아니다."
             }
           ]
         },
         "zh": {
           "role": "首尔创造经济创新中心全球事业团队经理",
           "anchor": "全球初创企业合作与开放式创新",
-          "headline": "从投资者对接到跨境试点机会",
+          "headline": "将香港需求与韩国深科技验证能力相匹配",
           "summary": {
-            "signal": "首尔投资对接和面向中国的研发政策带来新的合作线索。",
-            "action": "优先开展双语创业者与伙伴匹配，并评估试点准备度。"
+            "signal": "香港初创企业达5654家，韩国Alchemist项目报告孵化九家公司。",
+            "action": "建立具备试点准备的创业者与已核实买方的匹配表。"
           },
           "sections": [
             {
-              "title": "执行摘要",
-              "body": "首要信号是据报道将于12月8日至9日在首尔举行的 K-Venture Investment Connect。结合香港—深圳研发政策更新及韩国创业政策动态，寻找潜在伙伴交流机会。建议在介绍双方之前建立双语机会矩阵。这是编辑建议，并非 SCCEI 官方计划。"
+              "title": "执行摘要 | 建立双向合作伙伴线索",
+              "body": "香港最新调查与12月10日COMEUP公告提示了一种连接粤港澳大湾区和韩国的实际方法：区分寻求市场验证的科技创业公司与可能拥有运营问题的成熟企业。调查数量属于市场背景，不是客户名单，也不能证明某家企业会购买韩国技术。COMEUP公布的活动有助于了解机构和跟进渠道，但参会、引荐和协议必须单独核实。对于Harry的公开档案，一张简短的双语机会矩阵比宽泛的生态介绍更有用。其已提供的工程和跨文化沟通背景可用于提出实施约束、技术准备程度及买方身份的问题。以下行动为编辑建议，不代表Harry本人参加活动或首尔创造经济创新中心作出承诺。保留旧条目的原始日期。\n\n12月16日Alchemist科研项目报道提供了韩国供给侧的新信号：九家创业公司及累计684亿韩元私人投资。报道所述合作类型各异，并非九份跨境合同。待产业部门原文可访问时复核，并单独确认哪些技术已准备好可重复的演示。"
             },
             {
-              "title": "十大动态",
-              "body": "十条信息区分近期发布内容与较早背景。OASIS 挑战赛计划今日举行，但报名已截止。波士顿加速计划和粤港澳大湾区论坛属于历史参考，而非当前开放申请。香港政策方案仍需核实实施进展。"
+              "title": "01 | 筛选前区分两类调查对象",
+              "body": "12月15日香港公告分别公布了初创企业调查和境外母公司驻港企业调查。两类对象不可互相替代。初创企业可能需要客户发现、资金或实验室；成熟企业的当地办公室可能是买方、渠道伙伴或区域总部，但须核实实际角色。对照官方英文和中文公告，避免混淆两个术语。在研究表中记录调查年份、来源日期及定义，不从总体数字推算转化率。\n\n韩国中小风险企业部12月10日公告介绍了COMEUP的APEC初创企业联盟商务对接及海外创业者交流。活动日期已过，因此重点由报名转为跟进。询问是否有公开成果、主办方能否确认合适的项目联系人。此前12月6日投资者会议公告也是历史计划，不把预计咨询次数当成实际成果。韩国预算与创业工作室公告是政策背景，不代表具体企业获得资助。此前香港研究数据和微电子相关声明同样描述须在试点承诺前确认的政策或预期能力。"
             },
             {
-              "title": "对全球业务的启示",
-              "body": "对于具备韩语、英语和普通话沟通优势的经理，技术理解可连接创业者的产品说明与潜在伙伴的运营问题。面向美国的交流应关注客户需求证据、市场进入假设和技术准备度；面向中国的交流应明确当地决策流程、数据访问及知识产权边界。这些是职责应用建议，并非已确认的个人活动。"
+              "title": "02 | 将生态信息转化为创业者与伙伴匹配",
+              "body": "先明确标注两个假设性的创业企业类型。拥有可运行视觉检测系统的韩国工业AI企业，可能需要生产线、样本图像及能够批准测试的负责人。探索韩国市场的香港或东南亚物流软件企业，可能需要分销商、集成伙伴或能够解释运营需求的本地客户。两个案例使用同一生态地图，但需要不同的问题和证据。\n\n为每个拟议匹配记录问题负责人、应用场景、技术环境、所需数据、部署语言、采购流程和预计决策日期。如果创业者无法说明解决的是哪项人工任务或缺陷，就不要急于演示，应要求提供基准和范围明确的对比任务。如果潜在伙伴是创新中心而非买方，应核实其能提供哪些引荐或测试服务。当地子公司不一定有权签署采购协议，应核实运营团队、采购组织与法人之间的关系。\n\n对于香港研究走廊，应区分科研合作与商业交付。询问实验室是否实际具备所需能力，以及外部初创企业能否使用。此前跨境数据与中试线声明是调查线索，不是使用权限的证明。记录数据采集、处理及存储地点、授权共享的组织、必须留在原环境的信息，以及需要参与审查的技术或法律专家。\n\n针对韩国科研衍生企业，筛选可在原实验室之外测试的具体技术资产。记录原型成熟度、知识产权归属、可重复性证据及测试限制。合作公告可作为探索性沟通的依据，但不能证明已具备海外部署条件。"
             },
             {
-              "title": "机会与风险",
-              "body": "通过公开公告识别机构和项目模式，再确认申请状态及官方联系渠道。介绍不等于签约，演示也不是付费部署的证据。在建议工程型初创企业开展跨境合作之前，评估互操作性、测试能力、出口管制、数据处理和试点责任。"
+              "title": "03 | 机会与风险：证据优先于引荐",
+              "body": "国际创业活动可以降低寻找相关联系人的成本，但会议不等同于合格项目。管道应区分公开信号、合理匹配假设、已验证问题、测试许可和商业决策。只有获得下一阶段证据时才推进状态。未确认的表述保留在假设字段。资本引荐同样如此：投资者的兴趣并不是企业采购订单，资助公告也不是创业者收到资金的证明。\n\n语言也是实际约束。首次引荐准备英文简报，为中文沟通伙伴准备使用同样指标与假设的中文版本。不要把计划中的能力翻译成现有服务。对外传播前请创业者审查技术表述。对受监管或敏感部署，不保证跨境数据流动或产品审批结果，应交给适当的授权专家确认。\n\n讨论全面市场拓展之前考虑小范围试点。协商有明确边界的用例、评估数据、验收标准及结果不可靠时负责停止测试的人员。试点准备也可能表明第一步应找渠道伙伴而非直接客户。未经授权，不代表Harry联系机构。"
             },
             {
-              "title": "今日行动",
-              "body": "建立包含国家、机构、需求领域、创业团队匹配度、语言、来源、当前状态及下一步的简明伙伴矩阵。分别准备英文和中文介绍模板，提出明确的验证交流请求。区分活动、开放申请、政策公告及背景资料。优先研究12月8日至9日的投资对接并核实参与规则。"
+              "title": "04 | 今日行动：制作一张双语匹配表",
+              "body": "制作内部单页工作表，包含企业或机构、来源与日期、观察事实、拟议匹配和下一验证步骤五个字段。建立两份候选名单，一份面向海外需求验证的韩国创业者，另一份面向探索韩国市场的海外创业者。仅纳入公开角色已核实的机构。香港调查是行业地图的起点；个别企业仍需查阅公开公司及项目页面。记录相关市场，区分潜在买方、加速器、研究设施与资本提供者。\n\n针对假设的工业AI试点，准备关于图像质量、生产差异、集成与测量的技术问题；针对进入韩国的软件创业者，准备本地化、数据接口、支持义务和采购问题。将问题转为创业者在会议前可回答的简短证据清单。如适合引荐，草拟简短双语说明，阐明问题并请求具体的需求探索讨论；获授权发送前仅供内部使用。\n\n为每个候选对象整理拟议下一步、待确认责任人和不合适候选的排除理由。不虚构会议数量、已签协议或完成的试点。"
             },
             {
-              "title": "后续观察",
-              "body": "关注 OASIS 挑战赛官方结果、K-Venture Investment Connect 后续公告、韩国2027年创业扶持细则，以及香港研发数据试点和先进封装设施运行更新。后续监测美国、中国、日本、新加坡及东南亚官方项目，不根据机构新闻推断 Harry 个人活动。"
+              "title": "05 | 后续观察：核实项目规则与实际成果",
+              "body": "关注公开的COMEUP后续成果与APEC联盟下一项公告活动。在将数量作为市场规模之前查阅香港调查定义及行业细分表。Techathon+官方英文与中文页面列出本地参与者和团队于2027年1月11日前组队并提交方案的期限，但页面发布日期未确认，因此仅作为计划参考，而非有日期的新动态。向韩国创业者推荐前核实国际参与资格、主办机构要求及实际申请渠道。\n\n继续关注此前公布的微电子和AI设施的实际运营通知，不假定已按预期日期启用。跟踪韩国资助与创业工作室政策的后续申报公告。区分已宣布项目、开放申请、已结束活动与独立确认结果。下次仅更新有实质新信息的条目，未变化日期保持不变。目标是一组可追溯的后续问题，而不是宣称Harry或首尔创造经济创新中心已建立合作关系。"
             }
           ]
         }
       },
-      "issueDate": "2026-12-07",
-      "asOf": "2026-12-07T07:00:00+09:00",
-      "targetMinutes": 19
+      "issueDate": "2026-12-17",
+      "asOf": "2026-12-17T06:26:48+09:00",
+      "targetMinutes": 10,
+      "newCount": 3,
+      "updatedCount": 0
     }
   ],
   "rolling": true,
   "updatedProfiles": [
-    "seoha-moon",
-    "haneul-baek"
+    "harry-kang"
   ]
 }
