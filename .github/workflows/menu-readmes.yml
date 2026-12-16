@@ -1,0 +1,69 @@
+name: Keep121 menu README
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - '.github/workflows/menu-readmes.yml'
+      - 'scripts/sync_menu_readmes.py'
+      - 'scripts/test_menu_readmes.py'
+  workflow_dispatch:
+  # Catch up on pushes from other workflows using GITHUB_TOKEN.
+  schedule:
+    - cron: '27 */6 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/sync_menu_readmes.py
+            /scripts/test_menu_readmes.py
+          persist-credentials: false
+      - run: python3 scripts/test_menu_readmes.py -v
+  sync:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    concurrency:
+      group: keep121-menu-readmes-main
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            **/README.md
+            /scripts/sync_menu_readmes.py
+            /scripts/test_menu_readmes.py
+      - run: python3 scripts/test_menu_readmes.py -v
+      - name: Record menu changes in the affected folders
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch --filter=blob:none --no-tags origin main
+            git checkout --detach FETCH_HEAD
+            python3 scripts/sync_menu_readmes.py --before e1103b61be700d54440e5b11f125ed77db9bd125 --stage
+            if git diff --cached --quiet; then exit 0; fi
+            python3 scripts/sync_menu_readmes.py --check
+            git diff --cached --name-only -z | python3 -c 'import sys; sys.exit(any(p and p.split(b"/")[-1] != b"README.md" for p in sys.stdin.buffer.read().split(b"\0")))'
+            git commit -m 'docs: 메뉴별 README 변경 이력 갱신'
+            if git push origin HEAD:refs/heads/main; then exit 0; fi
+            sleep 5
+          done
+          exit 1
