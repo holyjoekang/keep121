@@ -310,6 +310,7 @@ async function run() {
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('전체 판매량과 목적국별 수출 물량은 구분합니다.'),'domestic plus export sales volume versus destination shipment notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('계약 체결은 유상 도입·현지 출시 완료와 구분합니다. 정확한 성과일 미공개 시 확인 상한일을 명시합니다.'),'contract completion versus paid deployment and date uncertainty notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('특정 국가의 첫 수출은 법인 최초 수출과 구분합니다.'),'destination first export is not company first export');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('해외 거점의 지역 매출과 한국 법인의 실제 수출액은 구분합니다.'),'regional revenue versus Korean company export amount');
           const tabs=page.locator('#export-success [data-type]');
           assert.equal(await tabs.count(),10,'all export type filters');
           for(let i=0;i<await tabs.count();i++){
