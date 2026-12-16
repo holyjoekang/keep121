@@ -11,7 +11,31 @@
   },
   "count": 183,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "status": "verified",
+    "verifiedAt": "2026-12-17T07:55:00+09:00",
+    "commit": "4ffc96883f47a8bc71bfab91685500bf38974ba9",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/246",
+    "workflow": "https://github.com/holyjoekang/keep121/actions/runs/49925290599",
+    "url": "https://keep121.co.kr/signal/#solutions",
+    "radarUrl": "https://keep121.co.kr/signal/#radar-all",
+    "feedRunId": "2026-12-17-solutions-cyber",
+    "count": 183,
+    "activeCount": 172,
+    "solutionCount": 42,
+    "solutionActive": 28,
+    "middleEastCount": 21,
+    "middleEastActive": 13,
+    "recent7Count": 13,
+    "recent30Count": 40,
+    "checks": [
+      "KeepSignal data QA passed on PR and main",
+      "Keep family UI QA passed at 390, 768 and 1440 widths",
+      "Pages deployment succeeded",
+      "Production solutions page feed timestamp, counts, UAE, Qatar, Japan and NCS-2 cards verified",
+      "Production radar filter showed cybersecurity, 28 active opportunities and newly added UAE and Qatar records"
+    ]
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
