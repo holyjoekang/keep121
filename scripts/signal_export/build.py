@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261216-selection32'
+V = '20261216-selection33'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -48,6 +48,9 @@ for c in D['cases']:
         if '정확한 체결일 미공개' in c['achievementDate'] and '현재 계약' in c['achievementDate']:
             assert '상한일' in c['reviewStatus'] and '미공개' in c['fact'], f"missing contract date uncertainty: {c['company']}"
             assert datetime.date.fromisoformat(c['achievementSort']) <= datetime.date.fromisoformat(c['date']), f"contract confirmation after source: {c['company']}"
+        if c['outcomeKind'] == '첫 해외 기술 수출 계약 체결':
+            assert c['type'] == '첫 수출 성공' and all(w in c['fact'] for w in ('첫 해외 기술 수출', '확정 계약액', '선적', '유상 도입', '실현 매출', '수금', '미확인')), f"missing technology export contract stage: {c['company']}"
+            assert '독립' in c['reviewStatus'], f"missing first technology export evidence limits: {c['company']}"
         if c['outcomeKind'] == '법인 첫 해외 공급계약 체결':
             assert c['type'] == '첫 수출 성공' and all(w in c['fact'] for w in ('첫 해외 수출', '공급계약', '선적', '실현 매출', '수금', '미공개')), f"missing first supply contract stage: {c['company']}"
             assert '상한일' in c['reviewStatus'] and '독립' in c['reviewStatus'], f"missing first supply contract evidence limits: {c['company']}"
