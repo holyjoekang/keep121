@@ -9116,6 +9116,128 @@
    ]
   },
   {
+   "company": "서호랩",
+   "industry": "뷰티·소비재",
+   "country": "홍콩",
+   "type": "첫 수출 성공",
+   "product": "자체 개발 원료를 적용한 ODM 앰플",
+   "profile": "주식회사 서호랩(대표 이소희), 2023년 7월 설립, 경기 부천 소재 화장품 원료·완제품 개발 및 소량 OEM/ODM 제조 중소기업. 공식 회사소개와 NICE 제공 기업정보의 대표·주소 일치.",
+   "goal": "자체 원료 기술을 활용한 ODM 제품의 첫 해외 거래 확보 및 반복 발주 기반 구축",
+   "process": "2023년 7월 법인 설립 및 원료 개발 → 2024년 싱가포르 수출상담회에서 해외 바이어 접점 확보 → 2024년 12월 화장품 제조업 등록 → 2025년 2월 자체 브랜드 출시 및 3월 청년창업사관학교 사업 수행 → 기존 바이어와 지속 교류 및 제품 기능·안정성·디자인 평가 → 2025년 6월 홍콩 ODM 앰플 첫 수출 달성 → 2025년 10월 중국 및 11월 베트남 후속 진출",
+   "fact": "기업 공식 뉴스는 2025년 6월 자체 개발 원료 적용 ODM 앰플로 약 7천 달러 샘플링 규모 첫 해외 수출 및 계약 성사를 명시한다. 본문 작성일 2025-06-11, 게시판 등록 표시 2025-09-29. 회사 연혁도 2025년 6월 홍콩 첫 수출로 기록한다. 샘플링 규모 계약을 무상 샘플로 단정하지 않으며 유상 여부의 독립 증빙, 개별 선적일·통관 수출액·실현 매출·수금 및 바이어 실명은 미공개. 추가 발주 희망은 확정 주문이 아니다. 2025년 11월 베트남 정식 수출은 별도 후속 성과이며 홍콩과 합산하지 않음.",
+   "website": "https://seoholab.com/sub/greeting.php",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://seoholab.com/bsr/board.php?bo_table=news&page=9&wr_id=74",
+   "date": "2025-09-29",
+   "agent": "홍콩 화장품 ODM 바이어와 소량 발주 수요를 조사하고 원료·제형·포장·규제 적합성 및 공식 접점을 검증",
+   "human": "샘플링 규모 주문의 유상 조건·원료 및 제형 사양·인증·생산원가·MOQ·결제조건 승인 및 실제 수출·매출·수금·후속 발주 확인",
+   "output": "홍콩 ODM 바이어 검증 목록·원료 및 제형 소개서·샘플 주문 견적 및 규제 체크리스트·상담 후속 관리표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-17",
+   "outcomeKind": "첫 해외 샘플링 규모 수출 및 계약",
+   "successFactors": "싱가포르 상담회에서 확보한 바이어와 관계를 유지하고 자체 원료 기술과 디자인·기능성을 제품 제안으로 연결한 점. 기업 공식 발표 기반 분석이며 독립적 인과 검증은 아님.",
+   "research": {
+    "title": "The Uppsala internationalization process model revisited: From liability of foreignness to liability of outsidership",
+    "authors": "Jan Johanson & Jan-Erik Vahlne",
+    "year": 2009,
+    "url": "https://doi.org/10.1057/jibs.2009.24",
+    "scope": "일반 국제화 네트워크 연구: 관계 구축과 지식 축적. 출판사 서지 및 초록 확인; 기업 수출의 직접 증거 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "기업 공식 연혁: 2025년 6월 홍콩 첫 수출",
+     "url": "https://seoholab.com/sub/greeting.php"
+    },
+    {
+     "label": "NICE 제공 기업정보",
+     "url": "https://m.saramin.co.kr/job-search/company-info-view?csn=R3JPM3FUOEcxQkhacDh6d29IeFk4Zz09"
+    },
+    {
+     "label": "기업 공식 2025년 11월 베트남 후속 수출",
+     "url": "https://seoholab.com/bsr/board.php?bo_table=news&wr_id=111"
+    },
+    {
+     "label": "기업 공식 2026년 11월 후속 수출국",
+     "url": "https://seoholab.com/bsr/board.php?bo_table=news&wr_id=179"
+    },
+    {
+     "label": "기업 공식 부천시 중소기업 지원 선정",
+     "url": "https://seoholab.com/bsr/board.php?bo_table=news&wr_id=142"
+    }
+   ],
+   "reviewStatus": "2026-12-17 공식 홈페이지 본문 법인·대표·주소와 NICE 제공 정보 대조. 공식 원문은 첫 해외 수출 및 약 7천 달러 샘플링 규모 계약을 명시하며 2025-06-11 본문 작성일과 2025-09-29 게시판 등록 표시를 구분. 실제 거래일 미공개이므로 2025-06-11을 성과 확인 상한일로 정렬(실제 선적일 아님). 유상 여부·수출신고·매출 인식·수금 독립 증빙 없음. 2026년 후속 수출 확대는 최초 수출일로 재분류하지 않음. DOI 출판사 확인. 기존 쌤시크코스메틱 후보 기록은 이전 main 및 PR #239에 보존.",
+   "achievementDate": "2025년 6월 첫 홍콩 수출(본문 작성일 2025-06-11 확인 상한일; 정확한 거래일 미공개)",
+   "achievementSort": "2025-06-11",
+   "selectionStatus": "verified",
+   "selectionReason": "기업 공식 첫 해외 수출 성과 원문 및 연혁의 2025년 6월 기록, 실명 법인·중소기업 정보 일치. 샘플링 규모 수출·계약이라는 보고 성과로 선정하고 실제 매출·수금과 구분.",
+   "replacedCompany": "쌤시크코스메틱",
+   "steps": [
+    "2023년 7월 법인 설립 및 원료 개발",
+    "2024년 싱가포르 수출상담회에서 해외 바이어 접점 확보",
+    "2024년 12월 화장품 제조업 등록",
+    "2025년 2월 자체 브랜드 출시 및 3월 청년창업사관학교 사업 수행",
+    "기존 바이어와 지속 교류 및 제품 기능·안정성·디자인 평가",
+    "2025년 6월 홍콩 ODM 앰플 첫 수출 달성",
+    "2025년 10월 중국 및 11월 베트남 후속 진출"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "자체 개발 원료를 적용한 ODM 앰플 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "홍콩 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "홍콩 화장품 ODM 바이어와 소량 발주 수요를 조사하고 원료·제형·포장·규제 적합성 및 공식 접점을 검증",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "홍콩 1곳 진입 GTM: 가격대·유통 구조·경쟁제품 비교 후 첫 주문 시나리오 설계",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "홍콩 수입·유통사 후보 30곳의 공식 접촉 경로와 거래 이력 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "회사·제품 소개서와 첫 연락 메일 초안, 샘플 제안 조건표 작성",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "수출기반바우처 공고 확인, 해외시장조사·번역·홍보물 제작 증빙 정리",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "샘플링 규모 주문의 유상 조건·원료 및 제형 사양·인증·생산원가·MOQ·결제조건 승인 및 실제 수출·매출·수금·후속 발주 확인",
+    "진출국 1곳 최종 선택",
+    "샘플·첫 주문 가격과 결제조건 승인"
+   ]
+  },
+  {
    "company": "노을",
    "industry": "의료·바이오",
    "country": "멕시코",
@@ -11404,112 +11526,6 @@
    ]
   },
   {
-   "company": "쌤시크코스메틱",
-   "industry": "뷰티·소비재",
-   "country": "일본",
-   "type": "첫 수출 성공",
-   "product": "스킨케어 제품",
-   "profile": "SAM'U 브랜드를 운영하는 화장품 기업. 공식몰 사업자명 일치.",
-   "goal": "해외 첫 판매처 확보.",
-   "process": "중진공 온라인 수출 플랫폼 고비즈코리아의 거래알선으로 일본 유통업체와 연결되었다. 상세 협상 및 납품 일정은 미공개.",
-   "fact": "2021년 12월 중진공 발표에서 첫 수출 27만 달러로 소개. 주문·매출 인식의 상세 구분은 미공개.",
-   "website": "https://www.sam-u.com/",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.bizinfo.go.kr/biz/biza/selectBIZA200Detail.do?condition=&cpage=35&keyword=&policyNewsId=61084&rows=15",
-   "date": "2021-12-15",
-   "agent": "일본 화장품 유통사·경쟁품·표시 규정·공공 매칭사업 조사",
-   "human": "현지 화장품 규제·샘플·유통 마진·결제 및 계약 승인",
-   "output": "일본 유통사 후보와 첫 상담 체크리스트",
-   "sourceStatus": "기관 원문 확인",
-   "checkedAt": "2026-12-12",
-   "outcomeKind": "기관 발표 수출 성과",
-   "successFactors": "신뢰할 수 있는 현지 유통사와의 연결이 초기 수출의 핵심 접점으로 작용했다.",
-   "research": {
-    "title": "Export market orientation, marketing capabilities and export performance of SMEs in an emerging market: a resource-based approach",
-    "authors": "Acikdilli, Mintu-Wimsatt, Kara & Spillan",
-    "year": 2022,
-    "url": "https://doi.org/10.1080/10696679.2020.1809461",
-    "scope": "일반 전략 연구(튀르키예 중소 수출기업), 개별 기업의 성과 증거 아님"
-   },
-   "sourceLinks": [
-    {
-     "label": "고비즈코리아 기업 등록 연혁 · 일본 수출 및 입점",
-     "url": "https://samchiccos.gobizkorea.com/mini/site/companyProfile.do"
-    }
-   ],
-   "reviewStatus": "이번 회차 기관 성과 원문 재확인; 공식 홈페이지는 직전 회차 상태 유지 / 2026-12-13: 중진공 고비즈코리아 기업 자체 등록 연혁에 2020년 1월 일본 수출 시작, 2021년 8월 일본 LOFT 오프라인 입점 기재. 27만 달러의 실제 매출 인식과 LOFT 자체 발표는 미확인. / 2026-12-17 추가 후보: 제이와이스토리는 https://riceshow.or.kr/html/info/companyView_renew.php?lang=kor&no=395&year=2026 협회 프로필과 2025년 수출 6700만원 보도(https://www.newspim.com/news/view/20260609001335)를 확인했으나 자체 홈페이지 접근 실패, 개인사업자 자료 및 기존 일본 온라인 진출 이력으로 법인 최초 수출 미확인. 엠스푸드는 고령군 공식 2025-12-02 베트남 냉동피자 3.1만 달러 선적 원문(https://www.goryeong.go.kr/kor/boardView.do?BOARD_IDX=40023&BRD_ID=1062&IDX=157) 확인, 그룹 홈페이지 중국 수출 관련 내용(https://www.jaysgroup.co.kr/business/frozen.php)의 시점과 법인 최초 여부 미확인. 유베리는 논산시 2026-07-29 수출조직 출범 후 첫 수출로 법인 최초 아님. 농식품부 K-Food 수출 신인 포상(https://mafra.go.kr/bbs/home/792/579400/artclView.do)은 최근 2년 첫 수출 후보 발굴 경로이며 실명 성과 추가 확인 필요.",
-   "agentRoles": {
-    "diagnosis": "제품 경쟁력과 수출 준비도 확인",
-    "signal": "수입·구매·규제 공개자료 조사",
-    "matching": "제품과 국가·구매처의 적합성 비교",
-    "gtm": "일본 화장품 유통사·경쟁품·표시 규정·공공 매칭사업 조사",
-    "buyer": "공식 구매사·파트너 접점 확인",
-    "sales": "일본 유통사 후보와 첫 상담 체크리스트 초안",
-    "voucher": "현재 적용 가능한 지원사업 및 증빙 검토"
-   },
-   "selectionStatus": "pending",
-   "selectionReason": "최근 실제 성과 발생일 확인 필요; 과거 성과만 확인되면 동일 유형 교체",
-   "steps": [
-    "중진공 온라인 수출 플랫폼 고비즈코리아의 거래알선으로 일본 유통업체와 연결되었다. 상세 협상 및 납품 일정은 미공개."
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "스킨케어 제품 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "일본 뷰티·소비재 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "일본 화장품 유통사·경쟁품·표시 규정·공공 매칭사업 조사",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "일본 1곳 진입 GTM: 가격대·유통 구조·경쟁제품 비교 후 첫 주문 시나리오 설계",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "일본 수입·유통사 후보 30곳의 공식 접촉 경로와 거래 이력 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "회사·제품 소개서와 첫 연락 메일 초안, 샘플 제안 조건표 작성",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "수출기반바우처 공고 확인, 해외시장조사·번역·홍보물 제작 증빙 정리",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "현지 화장품 규제·샘플·유통 마진·결제 및 계약 승인",
-    "진출국 1곳 최종 선택",
-    "샘플·첫 주문 가격과 결제조건 승인"
-   ]
-  },
-  {
    "company": "파시",
    "industry": "뷰티·소비재",
    "country": "미국",
@@ -11555,7 +11571,7 @@
      "url": "https://www.meconomynews.com/news/articleView.html?idxno=56725"
     }
    ],
-   "reviewStatus": "2026-12-12 공개 원문 PDF 파싱 텍스트 검토(페이지 이미지 접근 실패); 해외 구매자 독립 증빙·법정 기업 규모 증명서는 별도 미확인. 독립 공식 홈페이지 미확인. / 2026-12-13: 파시랩 유사 브랜드 사이트는 2026년 제이에이치글로벌 운영으로 표시되어 2022년 사례 법인과 동일성 미확인; 공식 홈페이지로 채택하지 않음. 수출 원문 추가 확인 필요. / 2026-12-13: KITA 기업 프로필에 FASCY CO LTD, 2013년 설립, 미국 등 주요시장 기재. 중진공 사례 기업과 동일 법인인지 추가 근거 필요. 프로필에 기재된 영문 사이트 접속 실패; 상위 도메인은 무관한 내용으로 확인되어 링크 등록 금지. 기존 유사 브랜드 직접 링크를 삭제하고 법인 후보 기관 프로필만 남김. 거래 실적 합산 금지. / 2026-12-14: InterCHARM Korea 2026 및 KITA 상세 프로필에서 FASCY CO LTD의 대표자 표기와 브랜드 정보가 일치. 2021-08-10 보도에서 해당 브랜드의 전문무역상사 지정·미국 진출 언급 확인. 중진공 2022년 사례와 동일 법인인지 아직 미확인. 기존 기관에 기재된 fascy.com 상위 도메인이 무관한 도박 사이트로 표시되는 것을 재확인하여 직접 링크를 등록하지 않음. fascylab.co.kr 운영 법인이 제이에이치글로벌로 표시되므로 파시 자체 사이트로 채택하지 않음. 미국 17만 달러 주문의 이행 증거로 합산하지 않음.",
+   "reviewStatus": "2026-12-12 공개 원문 PDF 파싱 텍스트 검토(페이지 이미지 접근 실패); 해외 구매자 독립 증빙·법정 기업 규모 증명서는 별도 미확인. 독립 공식 홈페이지 미확인. / 2026-12-13: 파시랩 유사 브랜드 사이트는 2026년 제이에이치글로벌 운영으로 표시되어 2022년 사례 법인과 동일성 미확인; 공식 홈페이지로 채택하지 않음. 수출 원문 추가 확인 필요. / 2026-12-13: KITA 기업 프로필에 FASCY CO LTD, 2013년 설립, 미국 등 주요시장 기재. 중진공 사례 기업과 동일 법인인지 추가 근거 필요. 프로필에 기재된 영문 사이트 접속 실패; 상위 도메인은 무관한 내용으로 확인되어 링크 등록 금지. 기존 유사 브랜드 직접 링크를 삭제하고 법인 후보 기관 프로필만 남김. 거래 실적 합산 금지. / 2026-12-14: InterCHARM Korea 2026 및 KITA 상세 프로필에서 FASCY CO LTD의 대표자 표기와 브랜드 정보가 일치. 2021-08-10 보도에서 해당 브랜드의 전문무역상사 지정·미국 진출 언급 확인. 중진공 2022년 사례와 동일 법인인지 아직 미확인. 기존 기관에 기재된 fascy.com 상위 도메인이 무관한 도박 사이트로 표시되는 것을 재확인하여 직접 링크를 등록하지 않음. fascylab.co.kr 운영 법인이 제이에이치글로벌로 표시되므로 파시 자체 사이트로 채택하지 않음. 미국 17만 달러 주문의 이행 증거로 합산하지 않음. / 2026-12-17 추가 후보: 딥아이 공식 연혁(https://deep-ai.kr/ko/company/about) 2026년 4월 UAE 바라카 검사 용역 수행, 원자력생태계 기업정보(https://nisp.kr/?c=190&gbn=viewok&gp=11&gubun=recruit&ix=248&s=) 법인 및 소기업 확인, 강소특구 2026-09-04 보도 요약(https://innopolis.unist.ac.kr/innopolis/comunity/release.do?articleNo=307543&mode=view) 및 2026-09-03 보도(https://v.daum.net/v/20260903182246640) 작업완료 확인. 국내 원청 협력사로 참여하여 직접 서비스 수출·유상계약 귀속·최초 수출 범위 미확인. 디브이씨랩스 공식몰(https://dermelix.co.kr/)과 NICE 기업정보(https://www.saramin.co.kr/zf_user/company-info/view/csn/V0FZcWJCaVRDdUN0YmVsTlFkQkhodz09/company_nm/%28%EC%A3%BC%29%EB%94%94%EB%B8%8C%EC%9D%B4%EC%94%A8%EB%9E%A9%EC%8A%A4) 법인 확인, 2026년 6월 남아공 1500달러 첫 계약(https://www.newspim.com/news/view/20261028001502) 및 7월 첫 수출 보도(https://www.newsvalue.kr/news/articleView.html?idxno=25178) 확인. KOTRA 직접 성과 원문 미확보; 9~10월 MOU 제외.",
    "selectionStatus": "pending",
    "selectionReason": "공식 홈페이지·실명 법인 본문 확인 필요; 미충족 시 동일 유형 교체",
    "steps": [
