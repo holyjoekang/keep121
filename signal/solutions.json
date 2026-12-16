@@ -24,8 +24,12 @@
         "https://tenders.etimad.sa/",
         "https://www.tenderboard.gov.bh/",
         "https://www.wam.ae/",
+        "https://mof.gov.ae/en/public-finance/government-procurement/current-business-opportunities/",
+        "https://monaqasat.mof.gov.qa/TendersOnlineServices/SearchTenders/3",
+        "https://nca.gov.sa/en/regulatory-documents/frameworks-and-standard-list/ncs/",
         "https://www.jetro.go.jp/gov_procurement/",
         "https://www.p-portal.go.jp/",
+        "https://www.jfc.go.jp/n/supply/",
         "https://www.digitalpolicy.gov.hk/",
         "https://www.gebiz.gov.sg/",
         "https://sesami.online/mandai/businessOpportunities.jsp",
@@ -321,14 +325,24 @@
             "씨유온",
             "IT 자산관리"
           ],
-          "date": "2026-12-11",
+          "date": "2026-12-14",
           "deadline": null,
           "cutoff": null,
           "cutoffName": "",
-          "title": "일본 IT 자산관리 제품에 한국 화면보안 기능을 결합하는 공급 계약",
-          "evidence": "바이라인네트워크와 뉴스핌에 따르면 시선AI는 테크노블러드와 솔루션 공급 계약을 맺었다. 테크노블러드는 지속인증 기반 화면보안 제품 씨유온의 기능을 자사 IT 자산관리 제품에 결합할 계획이다.",
-          "stage": "공급 계약 보도 · 결합 판매 예정",
+          "title": "TechnoBlood, 시선AI 보안·AI 제품의 일본 독점판매권 확보",
+          "evidence": "TechnoBlood는 시선AI와 솔루션 공급·파트너십 계약을 체결하고 AI 얼굴인증 화면보안 SEEU ON과 폐쇄망 AI 코딩 에이전트 IntraGenX의 일본 독점판매권을 확보했다고 공식 발표했다.",
+          "stage": "일본 독점판매 계약 · 최종 고객 미공개",
           "sources": [
+            [
+              "TechnoBlood",
+              "시선AI와 일본 독점 파트너십 계약 공식 보도자료",
+              "https://jp.object.ncloudstorage.com/www.technoblood.com/archive/corp/upload/news/2026/20261214.pdf"
+            ],
+            [
+              "TechnoBlood",
+              "SEEU ON·IntraGenX 일본 독점판매권 발표",
+              "https://prtimes.jp/main/html/rd/p/000000085.000028813.html"
+            ],
             [
               "바이라인네트워크",
               "시선AI와 일본 테크노블러드의 공급 계약",
@@ -350,7 +364,7 @@
             "https://www.technoblood.com/contact"
           ],
           "target": "일본 IT 자산관리·업무용 PC 소프트웨어 기업의 제품기획팀",
-          "constraint": "계약 내용은 두 매체의 보도에 근거한다. 최종 고객의 구매 실적과 상용 출시 시점은 미확인이다.",
+          "constraint": "일본 독점판매 계약은 TechnoBlood 공식 원문으로 확인했다. 계약 기간, 최소 구매량, 최종 고객의 납품 시기와 계약액은 공개되지 않았다.",
           "proposal": "일본 소프트웨어사의 기존 관리 화면에서 인증 상태와 정보보호 정책을 확인하는 연동형 제품을 제안한다.",
           "firstQuestion": "기존 PC 관리 제품과 함께 판매할 수 있는 정보보호 기능 중 고객이 별도 도입을 꺼리는 기능은 무엇인가요?",
           "actions": [
@@ -359,12 +373,12 @@
             "현지 업체와 제품 결합 방식 및 고객지원 책임을 협의한다."
           ],
           "unknowns": [
-            "기존 계약의 독점 범위",
+            "독점 계약 기간과 최소 구매량",
             "기업 고객이 허용하는 인증 방식"
           ],
           "kind": "case",
           "region": "일본",
-          "checked": "2026-12-16"
+          "checked": "2026-12-17"
         },
         {
           "id": "stealien-indonesia-202612",
