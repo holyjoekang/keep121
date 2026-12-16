@@ -53,31 +53,31 @@
     "title": "Harry (BS) KANG | Global Startup Partnerships",
     "description": "Global Business Team Manager at SCCEI. Connecting startup ecosystems through engineering, open innovation, and cross-cultural communication.",
     "lang": "en",
-    "image": "harry/share-portrait-v2.jpg",
+    "image": "harry/share-portrait-v2.20261216.jpg",
     "alt": "Harry (BS) KANG profile portrait",
     "type": "profile",
-    "width": 240,
-    "height": 280
+    "width": 720,
+    "height": 840
   },
   "harry/ko.html": {
     "title": "Harry (BS) KANG | 글로벌 스타트업 파트너십",
     "description": "서울창조경제혁신센터 글로벌사업팀 매니저. 공학적 이해와 영어·중국어 역량으로 글로벌 창업 생태계를 연결합니다.",
     "lang": "ko",
-    "image": "harry/share-portrait-v2.jpg",
+    "image": "harry/share-portrait-v2.20261216.jpg",
     "alt": "Harry (BS) KANG 프로필 사진",
     "type": "profile",
-    "width": 240,
-    "height": 280
+    "width": 720,
+    "height": 840
   },
   "harry/zh.html": {
     "title": "Harry (BS) KANG | 全球初创企业合作",
     "description": "首尔创造经济创新中心全球事业团队经理。结合工程背景及英语、中文能力，连接全球创业生态与开放式创新。",
     "lang": "zh",
-    "image": "harry/share-portrait-v2.jpg",
+    "image": "harry/share-portrait-v2.20261216.jpg",
     "alt": "Harry (BS) KANG 个人头像",
     "type": "profile",
-    "width": 240,
-    "height": 280
+    "width": 720,
+    "height": 840
   },
   "harry/brief.html": {
     "title": "Daily Brief for Harry (BS) KANG | KeepExpert",
