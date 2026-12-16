@@ -1,0 +1,365 @@
+{
+  "signals": [
+    {
+      "id": "ae-moei-pqc-13439",
+      "projectKey": "13439",
+      "company": "UAE 에너지인프라부(MOEI)",
+      "region": "중동",
+      "title": "UAE 에너지인프라부, 양자내성 암호 전환 사업 공고",
+      "evidence": "UAE 재무부 연방 조달 목록에 Post Quantum Cryptography 사업이 12월 16일 개시돼 2027년 1월 6일 11시 마감으로 게시됐다. 공개 상세에는 BPM006528, IT Administration, Lot 1과 Round 1이 표시된다.",
+      "deadline": "2027-01-06T11:00:00+04:00",
+      "stage": "연방 공개입찰 · 상세 사양 확인 필요",
+      "type": "입찰·RFP",
+      "date": "2026-12-16",
+      "dateKind": "published",
+      "publishedAt": "2026-12-16",
+      "eventDate": "2026-12-16",
+      "industry": "cybersecurity",
+      "source": "UAE 재무부",
+      "url": "https://mof.gov.ae/en/public-finance/government-procurement/current-business-opportunities/",
+      "tags": ["사이버보안", "UAE", "공공", "양자내성 암호", "PQC", "암호 전환", "13439", "BPM006528"],
+      "verifiedAt": "2026-12-17T07:30:00+09:00",
+      "status": "active",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "UAE",
+        "sector": "공공·에너지·인프라",
+        "products": ["데이터 보호", "인증·접근"],
+        "target": "MOEI 조달 담당과 UAE 연방 공급사 등록을 마친 암호·보안 통합사업자",
+        "constraint": "해외 소재 기업도 연방 공급사 등록 대상이지만 자격심사에는 최대 30영업일이 안내돼 있다. 상세 사양과 기존 공급사, 필수 인증은 로그인 후 확인이 필요하다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity"
+      },
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "UAE 재무부 목록과 공개 상세에서 공고번호, BPM 코드, 담당부서, 개시일과 마감시각을 확인했다. 개별 자격과 기술 조건은 별도 확인해야 한다."
+      },
+      "sources": [
+        {"publisher": "UAE 재무부", "title": "Current Business Opportunities · RFQ 13439", "url": "https://mof.gov.ae/en/public-finance/government-procurement/current-business-opportunities/", "checkedAt": "2026-12-17T07:30:00+09:00"},
+        {"publisher": "UAE 정부조달플랫폼", "title": "BPM006528 · Post Quantum Cryptography", "url": "https://procurement.gov.ae/page.aspx/en/bpm/process_manage_extranet/13439", "checkedAt": "2026-12-17T07:30:00+09:00"},
+        {"publisher": "UAE 재무부", "title": "Federal Supplier Register", "url": "https://mof.gov.ae/en/public-finance/government-procurement/federal-supplier-register/", "checkedAt": "2026-12-17T07:30:00+09:00"}
+      ],
+      "contact": {"label": "UAE 연방 조달 공고와 공급사 등록", "url": "https://procurement.gov.ae/page.aspx/en/bpm/process_manage_extranet/13439", "status": "official-channel"},
+      "opportunity": {
+        "needHypothesis": "UAE 연방 등록 통합사업자에게 암호 자산 식별, 전환 계획, 양자내성 암호 모듈과 운영 교육을 묶어 제시할 여지가 있다.",
+        "proposal": "기존 암호 자산을 분류하고 우선순위를 정하는 진단표와 한국 보안 모듈의 연동 범위, 현지 지원 분담을 1페이지로 제시한다.",
+        "firstQuestion": "공고 13439의 범위가 암호 자산 진단, 전환 로드맵, 제품 공급 중 어디까지이며 해외 제조사 제품의 인증 조건은 무엇입니까?",
+        "nextActions": ["등록된 UAE 통합사업자가 공고 상세와 필수 인증을 확인한다.", "기존 UAE 주권형 암호 제품과 중복되지 않는 한국 제품 기능을 정리한다.", "1월 6일 마감 전 공동수급·하도급 허용 여부와 보증 조건을 판단한다."],
+        "unknowns": ["상세 과업과 수량", "기존 공급사와 지정 기술", "공동수급·하도급 및 보증 조건"],
+        "personas": ["it", "partner", "export", "strategy", "institution"]
+      },
+      "assessment": {
+        "demand": 18, "timing": 12, "access": 7, "value": 9, "evidence": 9,
+        "reasons": {
+          "demand": "연방 발주기관이 양자내성 암호 사업을 공개입찰로 게시했다.",
+          "timing": "2027년 1월 6일 11시 UAE 현지 마감이 공개됐다.",
+          "access": "외국기업 등록은 가능하지만 신규 자격심사 기간과 공고별 조건을 먼저 확인해야 한다.",
+          "value": "한국 암호·데이터보호 제품과 전환 진단 서비스를 구체적으로 대조할 수 있다.",
+          "evidence": "UAE 재무부 공식 목록과 정부조달 상세에서 번호와 일정을 확인했다."
+        }
+      }
+    },
+    {
+      "id": "qa-qu-6227-2026",
+      "projectKey": "6227/2026",
+      "company": "카타르대학교",
+      "region": "중동",
+      "title": "카타르대학교, 3년 사이버보안관제센터 서비스 발주",
+      "evidence": "카타르 정부 통합조달 포털은 카타르대학교가 3년간 사이버보안관제센터 서비스를 구매하는 공개입찰을 게시했다. 문서 가격 500카타르리얄, 입찰보증 2만4천카타르리얄, 2봉투 방식, 2027년 1월 13일 마감이다.",
+      "deadline": "2027-01-13",
+      "stage": "공개입찰 · 2봉투 · 현지 등록 확인",
+      "type": "입찰·RFP",
+      "date": "2026-12-10",
+      "dateKind": "published",
+      "publishedAt": "2026-12-10",
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "카타르 재무부 통합조달 포털",
+      "url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderDetails/662483",
+      "tags": ["사이버보안", "보안관제", "SOC", "MDR", "SIEM", "카타르", "대학교", "6227/2026", "59/2026"],
+      "verifiedAt": "2026-12-17T07:30:00+09:00",
+      "status": "active",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "카타르",
+        "sector": "연구·교육",
+        "products": ["보안관제", "단말·네트워크"],
+        "target": "카타르 정부조달 등록 보안관제 사업자와 대학 IT 보안 서비스 공급사",
+        "constraint": "공개 상세에는 공급자·서비스 제공자 분류, 문서 가격, 보증과 현지 부가가치 평가가 표시된다. 해외 단독 참가와 기존 운영사, 문서 구매 절차는 확인되지 않았다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity",
+        "dateOnly": true
+      },
+      "entryUntil": "2027-01-12T23:59:59+03:00",
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "카타르 정부 통합조달 상세와 목록에서 번호, 발주기관, 3년 서비스, 문서 가격, 보증과 마감일을 확인했다. 시각 미표시라 현지 마감일 시작 전에 신규 추천에서 제외한다."
+      },
+      "sources": [
+        {"publisher": "카타르 재무부 통합조달 포털", "title": "Tender 6227/2026 · Cyber Security Operations Center Services", "url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderDetails/662483", "checkedAt": "2026-12-17T07:30:00+09:00"},
+        {"publisher": "카타르 재무부 통합조달 포털", "title": "카타르대학교 공개입찰 목록", "url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/AvailableMinistriesTenders/2/6e3648cc-0b9e-45a5-9019-0bbb8c1f1407", "checkedAt": "2026-12-17T07:30:00+09:00"}
+      ],
+      "contact": {"label": "카타르 정부 통합조달 공고", "url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderDetails/662483", "status": "official-channel"},
+      "opportunity": {
+        "needHypothesis": "카타르 조달 등록 관제사업자에게 SIEM·EDR 연동, 탐지 규칙과 한국 보안 제품의 현지 운영 지원을 공동 제안할 여지가 있다.",
+        "proposal": "대학 환경의 계정·단말·클라우드 로그를 묶는 관제 범위와 현지 1차 대응, 한국 공급사의 고급 분석 역할을 분리한 운영안을 제시한다.",
+        "firstQuestion": "문서 6227/2026은 기존 SOC의 갱신입니까, 신규 구축입니까? 해외 보안 제품과 하도급 분석 서비스가 허용됩니까?",
+        "nextActions": ["현지 등록 사업자가 입찰문서를 구매해 기존 운영사와 필수 기술을 확인한다.", "3년 관제 인력·SLA·데이터 현지 보관 요구를 제품별로 대조한다.", "현지 부가가치와 보증 비용을 포함해 공동제안 가능성을 판단한다."],
+        "unknowns": ["기존 SOC 운영사", "해외 단독·공동수급 허용 범위", "데이터 현지 보관과 기술 사양"],
+        "personas": ["it", "partner", "export", "strategy", "institution"]
+      },
+      "assessment": {
+        "demand": 19, "timing": 12, "access": 7, "value": 9, "evidence": 8,
+        "reasons": {
+          "demand": "3년 사이버보안관제센터 서비스 구매가 공개입찰로 명시됐다.",
+          "timing": "2027년 1월 13일 마감일이 남아 있으나 현지 시각은 표시되지 않았다.",
+          "access": "현지 조달 등록, 문서 구매, 보증과 부가가치 평가를 확인해야 한다.",
+          "value": "한국 관제·단말·네트워크 보안 제품과 현지 운영 역할을 구체적으로 나눌 수 있다.",
+          "evidence": "카타르 재무부 공식 상세와 목록에서 핵심 조건을 확인했다."
+        }
+      }
+    },
+    {
+      "id": "jp-jfc-9-014",
+      "projectKey": "公第9-014号",
+      "company": "일본정책금융공고(JFC)",
+      "region": "일본",
+      "title": "일본정책금융공고, 금융 사이버보안 컨설팅 대체 수행사 공모",
+      "evidence": "일본정책금융공고는 기존 보안 대책과 운영 상태를 제3자 관점에서 개선·최적화하는 컨설팅 수행 가능 업체를 확인하는 공모를 게시했다. 12월 25일 15시까지 사양서 교부와 신청·자격·견적 접수를 마감한다.",
+      "deadline": "2026-12-25T15:00:00+09:00",
+      "stage": "대체 수행사 확인 공모 · 예산 성립 조건",
+      "type": "입찰·RFP",
+      "date": "2026-12-11",
+      "dateKind": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "일본정책금융공고",
+      "url": "https://www.jfc.go.jp/n/supply/pdf/bid261211c.pdf",
+      "tags": ["사이버보안", "금융", "보안 컨설팅", "보안 진단·감사", "CSIRT", "ISO 27001", "일본", "公第9-014号"],
+      "verifiedAt": "2026-12-17T07:30:00+09:00",
+      "status": "active",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "일본",
+        "sector": "금융",
+        "products": ["보안 진단·감사", "보안관제"],
+        "target": "일본 금융 보안 컨설팅사와 사고대응·포렌식 전문조직",
+        "constraint": "통합자격 용역 A 또는 동등, ISO/IEC 27001 등 인증, 대형 금융사 유사 실적, 10명 이상 전문인력과 보안대응 평가 3건 이상이 요구된다. 특정 기존 사업자 외 대체 수행사 확인 공모다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity"
+      },
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "공식 공모문에서 목적, 예산 조건, 참가 자격과 12월 25일 15시 마감을 확인했다. 특정 기존 사업자의 수행 가능성을 전제로 대체 업체 존재 여부를 확인하는 공모다."
+      },
+      "sources": [
+        {"publisher": "일본정책금융공고", "title": "公第9-014号 사이버보안 컨설팅 업무 조달", "url": "https://www.jfc.go.jp/n/supply/pdf/bid261211c.pdf", "checkedAt": "2026-12-17T07:30:00+09:00"},
+        {"publisher": "일본정책금융공고", "title": "2026년 공모 정보", "url": "https://www.jfc.go.jp/n/supply/bid_4.html", "checkedAt": "2026-12-17T07:30:00+09:00"}
+      ],
+      "contact": {"label": "JFC 관재부 계약과 공모문", "url": "https://www.jfc.go.jp/n/supply/pdf/bid261211c.pdf", "status": "official-channel"},
+      "opportunity": {
+        "needHypothesis": "엄격한 실적과 자격을 보유한 일본 금융보안 컨설팅사에 한국 위협분석·관제·감사보고 도구의 전문 하도급 또는 라이선스 공급을 제안할 여지가 있다.",
+        "proposal": "일본 금융 규제 대응을 맡는 현지 주사업자에게 한국 제품이 제공할 수 있는 위협분석, 증적관리와 보고 자동화 범위를 일본어로 정리한다.",
+        "firstQuestion": "공모 자격을 갖춘 일본 주사업자가 외부 분석 도구나 전문 하도급사를 포함할 수 있으며 사전 승인이 필요합니까?",
+        "nextActions": ["요구 실적과 전문인력 조건을 충족하는 일본 금융보안 사업자를 확인한다.", "12월 25일 전 사양서 교부와 대체 수행사 신청 가능성을 판단한다.", "기존 사업자 대비 보완할 수 있는 위협분석·감사증적 기능을 한 가지로 좁힌다."],
+        "unknowns": ["특정 기존 사업자와의 계약 구조", "하도급·외부 제품 허용 범위", "예산 성립과 실제 계약 일정"],
+        "personas": ["it", "partner", "export", "strategy", "institution"]
+      },
+      "assessment": {
+        "demand": 17, "timing": 10, "access": 5, "value": 7, "evidence": 9,
+        "reasons": {
+          "demand": "금융기관의 보안 컨설팅 업무 범위와 수행사 확인 절차가 공개됐다.",
+          "timing": "12월 25일 15시 신청 마감 전 준비 시간이 짧다.",
+          "access": "대형 금융사 실적과 다수 전문인력 등 참가 조건이 매우 높다.",
+          "value": "한국의 위협분석·감사 도구를 적격 현지 주사업자의 보완 제품으로 검토할 수 있다.",
+          "evidence": "공식 공모문에서 목적, 자격, 일정과 예산 조건을 확인했다."
+        }
+      }
+    },
+    {
+      "id": "ae-csc-quantumgate-cpx-202612",
+      "projectKey": "ae-csc-quantumgate-cpx-pqc-2026",
+      "company": "UAE 사이버보안위원회 · QuantumGate · CPX",
+      "region": "중동",
+      "title": "UAE, 정부·핵심 인프라의 양자내성 암호 전환 협력 발표",
+      "evidence": "UAE 사이버보안위원회는 QuantumGate와 CPX가 정부기관과 핵심 인프라의 암호 자산 식별, 위험평가, 규제 준비, 전환 계획·구현과 지속 관리에 협력한다고 발표했다.",
+      "deadline": null,
+      "stage": "전략 협력 · 양자내성 전환 수요 신호",
+      "type": "파트너십",
+      "date": "2026-12-14",
+      "dateKind": "published",
+      "publishedAt": "2026-12-14",
+      "eventDate": "2026-12-14",
+      "industry": "cybersecurity",
+      "source": "Emirates News Agency",
+      "url": "https://www.wam.ae/en/article/c3qxjrr-uae-cyber-security-council-quantumgate-cpx-join",
+      "tags": ["사이버보안", "UAE", "양자내성 암호", "PQC", "암호 자산", "핵심 인프라", "QuantumGate", "CPX"],
+      "verifiedAt": "2026-12-17T07:30:00+09:00",
+      "status": "active",
+      "opportunityKind": "announced-project",
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "UAE 국영통신 공식 발표에서 협력 주체와 전환 범위를 확인했다. 제3자 제품 구매, 예산, 일정이나 신규 파트너 모집은 공개되지 않았다."
+      },
+      "sources": [
+        {"publisher": "Emirates News Agency", "title": "UAE CSC, QuantumGate and CPX post-quantum migration collaboration", "url": "https://www.wam.ae/en/article/c3qxjrr-uae-cyber-security-council-quantumgate-cpx-join", "checkedAt": "2026-12-17T07:30:00+09:00"}
+      ],
+      "contact": {"label": "CPX 공식 문의", "url": "https://www.cpx.net/contact-us/", "status": "official-channel"},
+      "solution": {
+        "country": "UAE",
+        "sector": "공공·핵심 인프라",
+        "products": ["데이터 보호", "인증·접근", "보안 진단·감사"],
+        "target": "CPX 통합·자문 조직과 UAE 현지 암호 전환 사업자",
+        "constraint": "UAE 주권형 암호기술과 현지 통합사가 이미 협력한다. 한국 제품 구매나 추가 파트너 모집은 확인되지 않았다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity"
+      },
+      "opportunity": {
+        "needHypothesis": "기존 주권형 암호와 겹치지 않는 한국의 암호자산 인벤토리, 레거시 연동, 전환 검증·교육 기능을 현지 통합사에 보완 제안할 여지가 있다.",
+        "proposal": "UAE 현지 암호 라이브러리를 대체하지 않고 레거시 시스템 식별·전환 검증을 보완하는 기능과 기술지원 경계를 제시한다.",
+        "firstQuestion": "현재 협력 범위에서 외부 제품이나 전문도구가 필요한 레거시 자산 식별·연동·검증 구간이 있습니까?",
+        "nextActions": ["QuantumGate·CPX 제품과 한국 제품의 기능 중복을 확인한다.", "정부 데이터의 현지 보관과 암호 인증 조건을 먼저 정리한다.", "외부 파트너 수요가 확인될 때만 보완 기능 시연을 제안한다."],
+        "unknowns": ["추가 파트너 모집 여부", "사업 예산과 발주 일정", "외부 암호제품 인증 조건"],
+        "personas": ["it", "partner", "export", "strategy", "institution"]
+      },
+      "assessment": {
+        "demand": 12, "timing": 7, "access": 6, "value": 8, "evidence": 9,
+        "reasons": {
+          "demand": "정부·핵심 인프라의 양자내성 전환 범위가 공식 발표됐다.",
+          "timing": "협력은 시작됐지만 외부 조달 일정은 공개되지 않았다.",
+          "access": "현지 주권형 기술과 통합사가 선정돼 보완 제품의 제휴 창구부터 확인해야 한다.",
+          "value": "암호자산 인벤토리와 레거시 전환 검증 등 보완 기능을 구체적으로 대조할 수 있다.",
+          "evidence": "UAE 국영통신 공식 발표에서 참여기관과 범위를 확인했다."
+        }
+      }
+    },
+    {
+      "id": "ae-csc-proofpoint-202612",
+      "projectKey": "ae-csc-proofpoint-ai-resilience-2026",
+      "company": "UAE 사이버보안위원회 · Proofpoint",
+      "region": "중동",
+      "title": "UAE와 Proofpoint, AI 보안 공동개발·현지 파트너 육성 협력",
+      "evidence": "UAE 사이버보안위원회와 Proofpoint는 현지 위협탐지 역량, UAE 파트너 교육, AI 보안 공동개발, 현지 데이터 호스팅과 인재 양성을 검토하는 전략 협력을 발표했다.",
+      "deadline": null,
+      "stage": "전략 협력 · 현지 파트너 생태계 검토",
+      "type": "파트너십",
+      "date": "2026-12-12",
+      "dateKind": "published",
+      "publishedAt": "2026-12-12",
+      "eventDate": "2026-12-12",
+      "industry": "cybersecurity",
+      "source": "Emirates News Agency",
+      "url": "https://www.wam.ae/en/article/c3pqomd-uae-cyber-security-council-and-proofpoint-announce",
+      "tags": ["사이버보안", "UAE", "AI 보안", "위협정보", "데이터 보호", "파트너 교육", "Proofpoint"],
+      "verifiedAt": "2026-12-17T07:30:00+09:00",
+      "status": "active",
+      "opportunityKind": "announced-project",
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "UAE 국영통신 공식 발표에서 협력 검토 분야를 확인했다. 구체적인 구매, 디자인 파트너 모집, 예산과 일정은 향후 협의 대상으로 남아 있다."
+      },
+      "sources": [
+        {"publisher": "Emirates News Agency", "title": "UAE CSC and Proofpoint strategic collaboration", "url": "https://www.wam.ae/en/article/c3pqomd-uae-cyber-security-council-and-proofpoint-announce", "checkedAt": "2026-12-17T07:30:00+09:00"}
+      ],
+      "contact": {"label": "Proofpoint 기술 파트너 문의", "url": "https://www.proofpoint.com/us/learn-more/become-technology-partner", "status": "official-channel"},
+      "solution": {
+        "country": "UAE",
+        "sector": "공공·AI·보안 생태계",
+        "products": ["데이터 보호", "보안관제", "보안 진단·감사"],
+        "target": "Proofpoint UAE 파트너·제품 조직과 현지 AI 보안 사업자",
+        "constraint": "공동개발과 파트너 육성은 검토 단계다. 구체적인 디자인 파트너 모집과 한국 제품 채택은 확인되지 않았다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity"
+      },
+      "opportunity": {
+        "needHypothesis": "Proofpoint와 직접 중복되지 않는 한국의 AI 데이터 거버넌스, 현지화된 탐지·교육·보고 기능을 UAE 파트너 생태계에 보완 제안할 여지가 있다.",
+        "proposal": "기존 이메일·데이터보안 제품을 대체하지 않고 UAE 고객의 AI 사용 정책, 한국어·아랍어 교육과 감사보고를 보완하는 기능을 제시한다.",
+        "firstQuestion": "UAE 디자인 파트너 또는 기술 파트너가 참여할 수 있는 AI 보안 과제와 현지 데이터 호스팅 조건은 무엇입니까?",
+        "nextActions": ["Proofpoint 기존 기능과 한국 제품의 중복을 확인한다.", "UAE 현지 데이터 호스팅과 파트너 교육 요건을 정리한다.", "공식 디자인 파트너 모집이 열릴 때 보완 기능과 고객사례를 제출한다."],
+        "unknowns": ["디자인 파트너 모집 일정", "현지 데이터 호스팅 기준", "구매 예산과 대상 기관"],
+        "personas": ["it", "partner", "export", "strategy"]
+      },
+      "assessment": {
+        "demand": 11, "timing": 7, "access": 8, "value": 7, "evidence": 9,
+        "reasons": {
+          "demand": "현지 파트너 생태계와 AI 보안 공동개발 수요가 공식 협력 의제로 제시됐다.",
+          "timing": "구체적인 모집과 조달 일정은 아직 공개되지 않았다.",
+          "access": "공식 기술 파트너 문의 경로가 있으나 UAE 사업과의 연결은 별도 확인이 필요하다.",
+          "value": "데이터 거버넌스·교육·보고 같은 보완 기능을 기존 제품과 대조할 수 있다.",
+          "evidence": "UAE 국영통신 공식 발표에서 협력 분야를 확인했다."
+        }
+      }
+    },
+    {
+      "id": "sa-nca-ncs2-20261213",
+      "projectKey": "NCS-2:2026",
+      "company": "사우디 국가사이버보안청(NCA)",
+      "region": "중동",
+      "title": "사우디, 국가 암호표준 NCS-2:2026으로 갱신",
+      "evidence": "사우디 국가사이버보안청은 12월 13일 민간·상업용 데이터, 시스템과 네트워크 보호의 최소 암호 기준을 담은 NCS-2:2026을 공개하고 NCS-1:2020을 대체했다.",
+      "deadline": null,
+      "stage": "국가 표준 개정 · 제품 적합성 검토",
+      "type": "시장 확장",
+      "date": "2026-12-13",
+      "dateKind": "published",
+      "publishedAt": "2026-12-13",
+      "eventDate": "2026-12-13",
+      "industry": "cybersecurity",
+      "source": "사우디 국가사이버보안청",
+      "url": "https://nca.gov.sa/en/regulatory-documents/frameworks-and-standard-list/ncs/",
+      "tags": ["사이버보안", "사우디아라비아", "암호표준", "데이터 보호", "키 관리", "NCS-2:2026", "NCA"],
+      "verifiedAt": "2026-12-17T07:30:00+09:00",
+      "status": "active",
+      "opportunityKind": "ongoing-program",
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "NCA 공식 게시일과 영문 표준 원문에서 NCS-2:2026의 공개 및 NCS-1:2020 대체를 확인했다. 개별 제품의 의무 적용일과 인증 절차는 공개 페이지에서 확정하지 않았다."
+      },
+      "sources": [
+        {"publisher": "사우디 국가사이버보안청", "title": "National Cryptographic Standards NCS-2:2026", "url": "https://nca.gov.sa/en/regulatory-documents/frameworks-and-standard-list/ncs/", "checkedAt": "2026-12-17T07:30:00+09:00"},
+        {"publisher": "사우디 국가사이버보안청", "title": "NCS-2:2026 영문 표준", "url": "https://cdn.nca.gov.sa/api/public/cms/files/a97b87a7-6e9b-420b-b353-a2da2c0dedd0_NCS-2-en_13-12-2026-.pdf", "checkedAt": "2026-12-17T07:30:00+09:00"}
+      ],
+      "contact": {"label": "NCA 규제 문서와 서비스사업자 등록", "url": "https://nca.gov.sa/en/services/cybersecurity-services-providers-registration/", "status": "official-channel"},
+      "solution": {
+        "country": "사우디아라비아",
+        "sector": "공공·민간 규제",
+        "products": ["데이터 보호", "인증·접근"],
+        "target": "NCA 등록 현지 보안사업자와 사우디 공공·금융·핵심 인프라 제안조직",
+        "constraint": "국가표준 개정은 개별 발주나 파트너 모집이 아니다. 적용 시점, 현지 인증, 필수 품목과 사업별 NCA 등록·면허 범위를 확인해야 한다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity"
+      },
+      "opportunity": {
+        "needHypothesis": "한국 데이터보호·키관리 공급사가 NCA 등록 현지 사업자와 제품 적합성표, 구성 증적과 운영 교육을 갱신할 수요가 생겼다.",
+        "proposal": "NCS-2:2026 조항과 제품 기능·설정·증빙을 연결한 영문 적합성표를 만들고 현지 파트너의 기존 제안서에 반영한다.",
+        "firstQuestion": "NCS-2:2026의 의무 적용 시점과 해외 제품에 요구되는 현지 인증·시험·증빙은 무엇입니까?",
+        "nextActions": ["NCS-1 대비 변경 조항을 제품 기능과 대조한다.", "현지 NCA 등록 사업자와 적용 시점·인증 범위를 확인한다.", "실제 발주가 열릴 때 적합성표와 교육·기술지원 범위를 제안한다."],
+        "unknowns": ["의무 적용 시점", "해외 제품 인증 절차", "사업별 등록·면허와 현지 콘텐츠 요건"],
+        "personas": ["it", "partner", "export", "strategy", "institution"]
+      },
+      "assessment": {
+        "demand": 8, "timing": 6, "access": 8, "value": 8, "evidence": 9,
+        "reasons": {
+          "demand": "새 표준에 맞춘 제품·제안서 적합성 검토 수요를 추론할 수 있으나 개별 구매는 확인되지 않았다.",
+          "timing": "표준은 공개됐지만 의무 적용 일정과 발주는 미확인이다.",
+          "access": "공식 문서와 NCA 등록 안내가 공개돼 현지 등록사와 검증 질문을 구체화할 수 있다.",
+          "value": "한국 암호·키관리 제품의 규정 대응표와 증빙을 직접 개선할 수 있다.",
+          "evidence": "NCA 공식 게시물과 표준 PDF에서 개정 사실을 확인했다."
+        }
+      }
+    }
+  ]
+}
