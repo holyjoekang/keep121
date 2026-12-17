@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261218-audit92'
+V = '20261218-audit93'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -83,6 +83,9 @@ for c in D['cases']:
         if c['outcomeKind'] == '해외 전시회 현장 판매·준비 물량 완판':
             assert c['type'] == '전시회·상담회' and all(w in c['fact'] for w in ('판매 수량', '통관 수출액', '수금', 'MOU', '미공개')), f"missing exhibition sale attribution: {c['company']}"
             assert all(w in c['reviewStatus'] for w in ('기간 종료일', '독립', '게시판 등록일')), f"missing exhibition sale provenance: {c['company']}"
+        if c['outcomeKind'] == '반복 해외 B2B 공급계약 체결':
+            assert c['type'] == '글로벌 B2B 영업' and all(w in c['fact'] for w in ('중복 합산하지 않음', '최종 사용자는 미공개', '선적', '실현 매출', '수금')), f"missing repeated contract attribution: {c['company']}"
+            assert c['achievementSort'] <= c['date'], f"contract date after disclosure: {c['company']}"
         if '전시회 후 미국 실제 수출 개시' == c['outcomeKind']:
             assert all(w in c['fact'] for w in ('법인 최초 수출이 아님', '수금', '미공개')), f"missing first-destination export attribution: {c['company']}"
         if '전시회 후' in c['outcomeKind'] and '출고' in c['outcomeKind']:
