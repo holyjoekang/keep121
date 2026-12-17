@@ -11,8 +11,16 @@
 | 기회 발굴 | [홈](https://keep121.co.kr/signal/) · [기회](signals.json) · [공식 접점](contacts.json) | 회사와 지역, 발표일과 원문을 확인하고 다음 행동을 정합니다. 발행·보류·중복 판정은 [운영 기준](OPERATIONS.md)을 따릅니다. |
 | 시장과 솔루션 | [국가별 GTM](https://keep121.co.kr/signal/gtm/) · [솔루션](solutions.json) | 국가별 우선 후보와 기업 브리프를 검토합니다. [GTM 관리](gtm/README.md)에서 생성 방법을 확인합니다. |
 | 영업 전략 | [AI 글로벌 영업팀](https://keep121.co.kr/signal/agents/) · [사례](https://keep121.co.kr/signal/cases/) · [Smart BTU](https://keep121.co.kr/signal/cases/smart-btu/) | 기존 7개 역할의 산출물과 검토자를 구분합니다. Smart BTU에서는 고정 후보 10곳을 비교합니다. |
-| 수출 사례 | [수출 성공사례](https://keep121.co.kr/signal/#export-success) · [사례 데이터](export-cases.json) | 2026-12-18 90차: 100개 슬롯·10유형별 10개. 푸드웨어→한스바이오메드 동일 유형 교체(2025-10-01 일본 이지티콘 독점판매계약, KRX 및 기업 홈페이지 직접 확인), 선정 99·보류 1. 전수 독립검증 및 운영 확인 미완료. |
+| 수출 사례 | [수출 성공사례](https://keep121.co.kr/signal/#export-success) · [사례 데이터](export-cases.json) | 2026-12-18 95차: 100개 슬롯·10유형별 10개·데이터상 선정 100. 2024년 4개사 원문 재확인 및 후속 플랫폼 지표의 성과일 오인 방지. 전수 독립검증 및 운영 확인 미완료. |
 | 교육·실습 | [과정 안내](learn/README.md) · [실습실](sales-lab/README.md) · [자료실](learn/board/README.md) | 워크북에서 사례를 읽고, 교시별 실습과 자료를 연 뒤, AX 현업 적용으로 이어집니다. |
+
+### 수출 사례 95차 검증 기록 (2026-12-18)
+
+- PR #270 Data QA 50153633252·UI QA 50153633260 성공, 생성기 재현성과 세 화면 너비 검사 확인 후 병합(be0b23a89fe9151652e524f72db70e2979e275e4). 기존 100개/10유형 각 10개, 2026년 53·2025년 43·2024년 4개, 선정 상태 100 및 Agent 적용안 700 유지. 선정 상태는 전수 독립 검증 완료와 다름.
+- 2024년 잔여 그라스메디·효진이앤하이·유니유니·뷰티셀렉션 공식 홈페이지 및 개별 성과 원문 재열람. 그라스메디 [공식 연혁](https://www.grassmedi.com/company/history)의 2025년 아마존 베스트셀러 및 2026년 Chewy·Walmart Online 입점은 독립 판매·정산 증빙 미확보. 효진이앤하이는 [경기도 2024-12-06 원문](https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=64005)의 실제 선적·약 10억원 매출 유지. 유니유니 [경기도 신인왕 발표](https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72209)의 15만 달러 전체 수출과 최초 간접 수출 시점 구분. 뷰티셀렉션 [2024 실제 매출 인터뷰](https://shopee.kr/blog/detail.php?seq=618) 유지, [2026 KOL 소개](https://shopee.kr/blog/detail.php?seq=805)의 과거 행사 연도 상이 및 후속 순위 지표 미공개로 성과일 갱신 제외.
+- 신규 후보 코세스: 2026-07-10 미국 Bloom Energy 공급계약 약 1,504억원 KRX 원문·중소기업 공시 확인, 기업 홈페이지 직접 접근 실패로 공개 선정하지 않음. 메디바이오젠(에센시엘): [공식몰](https://essenciel.co.kr/about.html) 법인 및 [쇼피 2025-12-09](https://shopee.kr/blog/detail.php?seq=759) 베트남 상품 매출액 증가 관련 지표 확인, 중소·중견 규모 및 판매액 귀속 증빙 부족으로 교체 보류. 기존 실제 매출 증빙보다 약한 지표만으로 교체하지 않음.
+- 기존 7 Agent 및 생성기 플레이북 재사용, 독립 Agent 실행 0회. 일반 연구 DOI 10.1108/RIBS-02-2021-0027 및 10.1057/jibs.2009.24 재확인. 생성기·UI·회귀시험 및 캐시 버전 동기화. 운영 주소 직접 열람 실패; 전체 독립 검증 미완료.
+- 추가 데이터 점검에서 와이제이비앤(월 종료일과 보조 기사일 차이)·엘피텍(후속 독일 수출 시점과 최초 계약 발표일 차이)의 단일 date 필드 해석에 주의가 필요함을 확인. 서로 다른 사건/출처이므로 자동 날짜 보정하지 않음.
 
 ### 수출 사례 90차 검증 기록 (2026-12-18)
 
