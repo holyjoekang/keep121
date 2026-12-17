@@ -155,6 +155,16 @@
 - 씨이에스: [KOTRA 참가기업 후기](https://president.globalwindow.org/em.bsnsReview.BsnsReviewDetail.do?entr_post_seq=351)에서 2026-09-16 우즈베키스탄 공급계약 확인. 공식 홈페이지 cescom.co.kr 및 ces-beauty.com 직접 접근 실패로 미선정. 해담은은 공식 성과 발표와 검색된 기업 홈페이지의 법인이 불일치해 미선정. 제키스는 공식 개별 계약 원문 미확보로 미선정.
 - PR #262는 두 QA가 통과했으나 최신 main과 충돌하므로 그 기록을 이 PR에 보존하고 최신 main 기반으로 재검증. 데이터상 선정 100개와 전수 필수조건 독립 검증 및 운영 검증은 별개.
 
+### 88차 전수검증 보강 (2026-12-17)
+
+- PR #263의 Data QA(50067334838), 생성기 재현성, Keep Family UI QA(50067334892), 3개 화면 너비 검사 성공 확인 후 main 병합(8d083459266b3824d5dd56627ddf7c3791369fcc). 병합 후 main 데이터 100개 슬롯·10 유형별 10개·선정 100개·700 계획 재조회. 전체 실질 적격성 및 운영 배포 확인은 별개.
+- 지수씨: [공식몰](https://www.zisuc.com/), [KOTRA](https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=398), [NICE 기반 법인정보](https://www.saramin.co.kr/zf_user/company-info/view?csn=bGJaSDZrNlhIL3VLak1NUEdIek9xZz09) 직접 재열람. 설립일·대표·법인·중소기업 분류 보강, 베트남 독점계약 및 실제 1차 수출·현지화 과정 확인. 대표 직책 표기 차이 및 법정 확인서 미확보 명시.
+- 섬진강의 봄: [광양시 원문](https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=310305&mid=a11007000000&tag=) 10월 19일 홍콩 판촉용 항공 수출 본문 재확인, [관세청 발표](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792155) 9월 독일 첫 수출 확인, 공식 사이트 법인명 재대조. 홍콩 유상 여부·매출·수금 미확인, 후속 예정과 구분.
+- 기가비스: 공식 기업 소개 및 기존 KRX 대만 계약 원문 재열람, 12월 14일 신규 중국 계약 DART/KIND 상세 직접 접근 실패. 선정 성과일 유지.
+- 담꽃: 식품진흥원 공식 발표 본문·법인 공식 홈페이지·기업 인터뷰 재열람. 미국 시장과 개별 계약의 최종 국가·이행·매출 구분 유지.
+- 신규 후보 나래나노텍: [KRX 2026-05-15 분기보고서](https://kind.krx.co.kr/external/2026/05/15/000646/20260515001352/11013.htm) 1분기 수출 155.32억원·직접 기술영업 과정 확인. [12월 15일 재전재](https://www.bosoop.com/disclosures/20261215900918/) 대만 AUO 71.901억원 발주(12월 14일) 후보. DART/KIND 개별 계약 상세와 기업 공식 홈페이지 본문 직접 열람 실패로 미선정. 기존 2024년 B2B 사례의 1:1 교체 후보로만 관리. DOI는 일반 연구로만 사용.
+- 기존 7 Agent 플레이북 재사용, 독립 실행 0회. 이번 변경은 증빙·프로파일 보강이며 기존 파생 계획·생성기·UI를 변경하지 않음. 신규 QA 통과 전 병합 금지. 운영 URL 및 운영 JSON 접근 실패로 최종 완료 아님.
+
 - 데이터: `scripts/signal_export/playbooks.json`(10개 유형 플레이북·7개 Agent 템플릿·사례 보강) + `signal/export-cases.json`(사례 원본).
 - 빌드: `python3 scripts/signal_export/build.py` → `signal/export-cases.json`(유형·Agent 적용안 포함)과 `#export-success` 섹션 컨테이너 갱신.
 - 렌더: `signal/assets/signal-export.js` / `.css` (유형 플레이북, 검색·필터·닮은 순 정렬, 사례 상세 팝업: 원문 사실 A / KeepSignal 적용안 B).
