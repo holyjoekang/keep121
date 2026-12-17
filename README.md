@@ -119,16 +119,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 7488e0a02072de82dd23b3e6033d8a89e14897ac -->
+<!-- keep121-menu-through: 79763b538ddf894eff2f08c66b913a36bcd94a62 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-17 19:37 | #259 KeepSignal export evidence audit 83: complete first review pass, gate missing evidence | signal/export-cases.json | [79763b53](https://github.com/holyjoekang/keep121/commit/79763b538ddf894eff2f08c66b913a36bcd94a62) |
 | 2026-12-17 18:45 | #258 KeepSignal export evidence audit 82: restore Bixolon and verify destination | signal/export-cases.json | [7488e0a0](https://github.com/holyjoekang/keep121/commit/7488e0a02072de82dd23b3e6033d8a89e14897ac) |
 | 2026-12-17 17:42 | #257 KeepSignal export evidence audit 81: Aktobe deployment and country gate | signal/export-cases.json | [df4cb489](https://github.com/holyjoekang/keep121/commit/df4cb489a19a15ddfe306c249b1d48200ea57561) |
 | 2026-12-17 16:37 | #256 KeepSignal export cases: seventh source audit; withhold two unconfirmed websites | signal/export-cases.json | [187dba38](https://github.com/holyjoekang/keep121/commit/187dba385067655a083c0c116989705e4d6cc53e) |
 | 2026-12-17 15:38 | #255 KeepSignal export cases: sixth source audit (60 reviewed) and realized-sales date correction | signal/export-cases.json | [8dbda9e4](https://github.com/holyjoekang/keep121/commit/8dbda9e4da1b835f046d373b2040ecb7e9c4c29b) |
-| 2026-12-17 14:38 | #254 KeepSignal export cases: fifth post-selection source audit (50 of 100 reviewed) | signal/export-cases.json | [8354d8e0](https://github.com/holyjoekang/keep121/commit/8354d8e0c7a9f801383a04afc18f660971e8097c) |
 <!-- keep121-menu-log:end -->

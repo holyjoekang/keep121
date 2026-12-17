@@ -166,9 +166,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-17 19:37 | #259 KeepSignal export evidence audit 83: complete first review pass, gate missing evidence | export-cases.json | [79763b53](https://github.com/holyjoekang/keep121/commit/79763b538ddf894eff2f08c66b913a36bcd94a62) |
 | 2026-12-17 18:45 | #258 KeepSignal export evidence audit 82: restore Bixolon and verify destination | export-cases.json | [7488e0a0](https://github.com/holyjoekang/keep121/commit/7488e0a02072de82dd23b3e6033d8a89e14897ac) |
 | 2026-12-17 17:42 | #257 KeepSignal export evidence audit 81: Aktobe deployment and country gate | export-cases.json | [df4cb489](https://github.com/holyjoekang/keep121/commit/df4cb489a19a15ddfe306c249b1d48200ea57561) |
 | 2026-12-17 16:37 | #256 KeepSignal export cases: seventh source audit; withhold two unconfirmed websites | export-cases.json | [187dba38](https://github.com/holyjoekang/keep121/commit/187dba385067655a083c0c116989705e4d6cc53e) |
 | 2026-12-17 15:38 | #255 KeepSignal export cases: sixth source audit (60 reviewed) and realized-sales date correction | export-cases.json | [8dbda9e4](https://github.com/holyjoekang/keep121/commit/8dbda9e4da1b835f046d373b2040ecb7e9c4c29b) |
-| 2026-12-17 14:38 | #254 KeepSignal export cases: fifth post-selection source audit (50 of 100 reviewed) | export-cases.json | [8354d8e0](https://github.com/holyjoekang/keep121/commit/8354d8e0c7a9f801383a04afc18f660971e8097c) |
 <!-- keep121-menu-log:end -->
