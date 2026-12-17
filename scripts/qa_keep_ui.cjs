@@ -307,6 +307,7 @@ async function run() {
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('납품 완료는 수금 완료와 구분'),'delivery versus payment notice');
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('첫 수출은 법인 최초 수출 기준'),'first export legal entity scope notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('해외 전시회 현장 판매량은 한국 법인의 통관 수출액 및 수금 완료와 구분합니다.'),'exhibition on-site sales versus customs export and collection notice');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('동일 구매자와의 반복 계약은 개별 계약별로 구분하며 최종 사용자가 공개되지 않으면 추정하지 않습니다.'),'repeat contracts and undisclosed end user attribution');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('인증·MOU만으로는 선정하지 않습니다.'),'MOU and certification alone not eligible');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('공동 계약액은 개별 기업 실적과 구분합니다.'),'consortium amount attribution notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('정부 기술이전·실증 지원은 실제 해외 계약 및 이행과 구분합니다.'),'government technology transfer versus commercial outcome notice');
