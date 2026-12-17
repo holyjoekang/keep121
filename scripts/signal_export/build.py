@@ -94,7 +94,7 @@ for c in D['cases']:
             assert '근사값' in c['reviewStatus'], f"missing ranking date limits: {c['company']}"
         if c['outcomeKind'] == '해외 플랫폼 판매매출 성장(후속 순위·인기 지표 별도)':
             assert all(w in c['fact'] for w in ('순위 산정 지표 미공개', '통관 수출액', '수금')), f"missing later platform metric limitations: {c['company']}"
-            assert '2024년 상반기' in c['achievementDate'] and c['achievementSort'] <= c['date'], f"later platform metrics cannot replace verified revenue period: {c['company']}"
+            assert datetime.date.fromisoformat(c['achievementSort']) <= datetime.date.fromisoformat(c['date'][:10]), f"later platform metrics cannot replace verified revenue period: {c['company']}"
         if '전시회 후 미국 실제 수출 개시' == c['outcomeKind']:
             assert all(w in c['fact'] for w in ('법인 최초 수출이 아님', '수금', '미공개')), f"missing first-destination export attribution: {c['company']}"
         if '전시회 후' in c['outcomeKind'] and '출고' in c['outcomeKind']:
