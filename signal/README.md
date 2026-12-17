@@ -166,9 +166,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-17 16:37 | #256 KeepSignal export cases: seventh source audit; withhold two unconfirmed websites | export-cases.json | [187dba38](https://github.com/holyjoekang/keep121/commit/187dba385067655a083c0c116989705e4d6cc53e) |
 | 2026-12-17 15:38 | #255 KeepSignal export cases: sixth source audit (60 reviewed) and realized-sales date correction | export-cases.json | [8dbda9e4](https://github.com/holyjoekang/keep121/commit/8dbda9e4da1b835f046d373b2040ecb7e9c4c29b) |
 | 2026-12-17 14:38 | #254 KeepSignal export cases: fifth post-selection source audit (50 of 100 reviewed) | export-cases.json | [8354d8e0](https://github.com/holyjoekang/keep121/commit/8354d8e0c7a9f801383a04afc18f660971e8097c) |
 | 2026-12-17 13:41 | #253 KeepSignal export cases: fourth post-selection source audit (40 of 100 reviewed) | export-cases.json | [37665657](https://github.com/holyjoekang/keep121/commit/376656577e2178c6d91d2a2f2851c869472eb67f) |
 | 2026-12-17 12:42 | #252 KeepSignal export cases: third post-selection source audit (30 of 100 reviewed) | export-cases.json | [a9aa31ee](https://github.com/holyjoekang/keep121/commit/a9aa31ee6cae782e5fdcca043b226b5772e2323a) |
-| 2026-12-17 11:38 | #251 KeepSignal export cases: second post-selection source audit (20 of 100 reviewed) | export-cases.json | [a4691f59](https://github.com/holyjoekang/keep121/commit/a4691f59dee9a75449f5eb1ba3ff6283b7b43f80) |
 <!-- keep121-menu-log:end -->
