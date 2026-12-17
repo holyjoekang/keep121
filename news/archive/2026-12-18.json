@@ -1,0 +1,210 @@
+{
+  "edition": "2026-12-18",
+  "updatedAt": "2026-12-18T06:06:35.550+09:00",
+  "windowStart": "2026-12-17T06:00:00+09:00",
+  "windowEnd": "2026-12-18T06:00:00+09:00",
+  "note": "축소 정규판 · 일반 뉴스 11건, GoodNews 3건. Reuters·AP·Guardian·FT·Al Jazeera·연합뉴스·Google News 및 공식기관 헤드라인 조사. BBC·Nikkei Asia·네이버 접근 제한, 일부 기사 최초 발행 시각 미확인으로 제외. Reuters 전재의 명시된 시간대와 ECB 공식 발표 일정에 근거하여 KST 환산. 일반 뉴스 분야·건수 및 GoodNews 지역 다양성·건수 목표 미달. 검증된 개별 조회 순위를 확보하지 못해 popularity는 모두 null이며 중요도·교차보도·최신성 위주로 편집.",
+  "articles": [
+    {
+      "id": "20261218-1",
+      "category": "economy",
+      "title": "ECB, 예금금리 2.75%로 인상",
+      "summary": "유럽중앙은행이 17일 통화정책회의에서 세 가지 정책금리를 각각 0.25%포인트 올리기로 했다. 23일부터 예금금리는 2.75%, 주요 재융자금리는 2.90%, 한계대출금리는 3.15%가 되며, 유로시스템은 올해와 내년의 연평균 물가상승률을 각각 3.1%로 전망했다. 에너지 충격의 장기화를 우려한 결정으로 추가 금리 경로는 미리 확정하지 않았다.",
+      "why": "유럽 거래선의 자금조달 비용과 소비 수요에 영향을 줄 수 있어 수출기업도 금융 여건을 살필 필요가 있다.",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "publishedAt": "2026-12-17T22:15:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "ECB 발표 일정",
+          "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.de.html"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.marketscreener.com/news/instant-view-ecb-raises-rates-for-third-time-this-year-ce7850ddd88ff725"
+        }
+      ]
+    },
+    {
+      "id": "20261218-2",
+      "category": "world",
+      "title": "필리핀 상원, 사라 두테르테 부통령 파면",
+      "summary": "필리핀 상원이 17일 탄핵심판에서 사라 두테르테 부통령의 설명되지 않은 재산 축적 혐의를 유죄로 판단하고 공직에서 물러나도록 했다. AP에 따르면 유죄 판단은 15표, 무죄는 4표였으며 향후 공직 취임도 금지됐다. 두테르테는 혐의를 부인해 왔고, 마르코스 대통령은 후임 부통령을 지명할 예정이라고 밝혔다.",
+      "why": "2028년 대선을 앞두고 기존 정치 연합의 붕괴가 필리핀의 정책 연속성에 어떤 영향을 미칠지 주목된다.",
+      "source": "Reuters / MarketScreener",
+      "url": "https://www.marketscreener.com/news/philippine-senate-convicts-vp-duterte-disqualifies-her-from-future-office-ce7850dcd180f321",
+      "publishedAt": "2026-12-17T18:24:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/3e24aae8219f869dcdb1104a45ee12f8"
+        }
+      ]
+    },
+    {
+      "id": "20261218-3",
+      "category": "tech",
+      "title": "EU, 틱톡에 19억1천만 유로 과징금 부과",
+      "summary": "유럽연합 집행위원회는 17일 틱톡의 서비스 설계가 이용자의 과도한 사용을 유도한다며 디지털서비스법에 따라 19억1천만 유로의 과징금을 부과했다. 당국은 미성년자 등의 보호를 위해 자동 재생과 무한 스크롤 등을 개선하고 실효성 있는 사용 제한 조치를 마련하도록 요구했다. 틱톡은 결정에 동의하지 않으며 법적 대응에 나서겠다고 밝혔다.",
+      "why": "플랫폼의 체류시간을 높이는 기능도 이용자 안전과 건강에 대한 규제 평가 대상이 되고 있다.",
+      "source": "Reuters / MarketScreener",
+      "url": "https://www.marketscreener.com/news/tiktok-fined-eur1-91-billion-by-eu-over-harmful-addictive-designs-ce7850dcd081f62d",
+      "publishedAt": "2026-12-17T20:08:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "EU 집행위",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
+        }
+      ]
+    },
+    {
+      "id": "20261218-4",
+      "category": "industry",
+      "title": "미국 의회, 중국 자동차 제한 법안 통과",
+      "summary": "미국 하원은 17일 중국 자동차의 미국 시장 진입을 최소 2042년까지 제한하는 법안을 찬성 405표, 반대 7표로 통과시켰다. 전날 상원도 만장일치로 승인했으며 법안에는 2032년부터 중국 대형 트럭과 버스에도 제한을 확대하는 내용이 담겼다. 대통령에게 법안이 넘어간 단계로 아직 서명에 따른 최종 발효가 확인된 것은 아니다.",
+      "why": "차량 소프트웨어와 부품의 공급망 원산지, 투자 구조가 북미 자동차 사업의 중요한 검토 요소가 될 수 있다.",
+      "source": "Reuters / Yahoo News",
+      "url": "https://malaysia.news.yahoo.com/us-house-votes-overwhelmingly-approve-172311194.html",
+      "publishedAt": "2026-12-18T02:23:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "FT",
+          "url": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1"
+        }
+      ]
+    },
+    {
+      "id": "20261218-5",
+      "category": "economy",
+      "title": "우리은행 제휴 시스템 개인정보 유출 확인",
+      "summary": "우리은행의 외부 제휴서비스 신청 시스템에서 신청인 738건과 직원 1만3437건 등 개인정보 1만4175건이 유출된 것으로 17일 파악됐다. 이름과 연락처 등이 노출됐으나 주민등록번호와 금융정보는 유출되지 않은 것으로 확인됐다. 은행은 해당 시스템을 닫고 외부 접속 환경을 점검하고 있으며 피해 당사자 안내와 보상을 추진할 예정이다.",
+      "why": "핵심 금융 시스템뿐 아니라 제휴사와 연결되는 외부 업무 시스템도 보안 관리 범위에 포함해야 한다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261217100151002",
+      "publishedAt": "2026-12-17T13:05:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261218-6",
+      "category": "industry",
+      "title": "통합 대한항공 출범, 항공 네트워크 재편",
+      "summary": "대한항공이 아시아나항공과 통합 절차를 마무리하고 17일 인천공항에서 출범 기념식을 개최했다. 2020년 11월 인수 결정 이후 약 6년 만으로, 전날 국토교통부의 통합사 운항증명을 승인받아 단일 안전관리 체계 아래 운항에 들어갔다. 기념 도장을 적용한 항공기는 미국 애틀랜타행 첫 운항에 투입됐다.",
+      "why": "여객과 항공화물 노선 운영이 재편되는 만큼 운송 선택권과 경쟁 여건의 변화를 지켜볼 필요가 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217079600003",
+      "publishedAt": "2026-12-17T11:14:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "대한항공 뉴스룸",
+          "url": "https://news.koreanair.com/?p=34478"
+        }
+      ]
+    },
+    {
+      "id": "20261218-7",
+      "category": "tech",
+      "title": "산업부, 기업용 양자컴퓨팅 플랫폼 공개",
+      "summary": "산업통상부가 17일 기업의 양자컴퓨팅 활용을 지원하는 큐브릿지 서비스를 공개했다. 기업은 자체 양자컴퓨터를 구매하지 않고도 플랫폼을 통해 네 종류의 양자컴퓨터에 접근해 산업 현장에서 풀기 어려운 문제에 적용할 수 있다. 정부는 기업과의 공동 연구도 확대할 방침으로, 개별 산업 과제의 실제 성능 개선은 향후 검증 대상이다.",
+      "why": "고가의 연구 장비를 직접 보유하지 않아도 실험할 수 있는 환경은 기업의 기술 검증 비용을 줄이는 데 도움이 된다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217038300003",
+      "publishedAt": "2026-12-17T11:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261218-8",
+      "category": "science",
+      "title": "영국 기상청, 올해 역대 최고 연평균 기온 전망",
+      "summary": "영국 기상청은 17일 2026년이 1884년 관측 시작 이후 가장 더운 해가 될 가능성이 크다고 전망했다. 연말까지 전국 평균기온이 약 10.25도에 이르면 지난해 세운 10.10도 기록을 넘어선다. 올해 남부를 중심으로 고온 현상이 두드러졌으며, 연간 평균은 아직 연말 관측이 끝나지 않아 확정된 수치가 아니다.",
+      "why": "평균기온 변화는 에너지 수요, 도시 인프라 및 농업의 기후 적응 계획에 반영할 장기 지표다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+      "publishedAt": "2026-12-17T09:01:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261218-9",
+      "category": "health",
+      "title": "중증 독감 환자의 항바이러스 치료 효과 연구 발표",
+      "summary": "집중치료실의 중증 독감 환자에게 오셀타미비르를 투여했을 때 생존율이 개선되지 않았다는 임상시험 결과가 보도됐다. 연구진은 특히 가장 위중한 환자 집단을 대상으로 효과를 평가했으며 위해 가능성도 제기했다. 기존에 증상 초기 환자를 대상으로 확인된 치료 효과와는 연구 대상이 달라 이 결과를 모든 독감 환자에게 그대로 적용할 수는 없다.",
+      "why": "환자의 중증도와 치료 시점별 근거를 구분해야 하며 기존 처방을 임의로 중단할 근거로 받아들여서는 안 된다.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
+      "publishedAt": "2026-12-17T08:30:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261218-10",
+      "category": "industry",
+      "title": "울산, 미래차 산업단지 착공 계획 발표",
+      "summary": "울산시는 동구 서부동과 염포동 일대에 자동차 일반산업단지를 조성하는 공사의 착공식을 18일 열기로 했다. 17일 발표된 계획에 따르면 조성 면적은 약 52만㎡이며 투입 사업비는 2660억원 규모다. 주택 1448세대 공급도 함께 추진할 예정으로, 친환경 자동차 산업의 전환 거점 마련과 생활 여건 개선을 목표로 한다.",
+      "why": "산업단지 조성은 자동차 부품사와 관련 물류·설비 기업의 중장기 사업기회 발굴에 참고할 수 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217125700057",
+      "publishedAt": "2026-12-17T14:55:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261218-11",
+      "category": "korea",
+      "title": "해수부·전남광주, 연안경제 협력 논의 예고",
+      "summary": "해양수산부는 전남광주통합특별시와 18일 목포 수산식품 수출단지에서 연안 경제 활성화 정책협의회를 열겠다고 17일 밝혔다. 회의에서는 수산물 생산부터 가공과 해외 판매까지 이어지는 산업 구조를 발전시키는 방안과 AI 기반 스마트 수산업, 해양 관광권 조성 등을 논의할 예정이다. 구체적인 사업 확정은 이번 협의와 구별해야 한다.",
+      "why": "수산물 수출과 연안 산업의 경쟁력을 높이려면 생산기술뿐 아니라 보관·가공·운송 인프라의 연계가 중요하다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261217054100051",
+      "publishedAt": "2026-12-17T11:00:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261218-good-01",
+      "category": "goodnews",
+      "title": "진천 학부모 바자회 수익금, 청소년 장학금으로",
+      "summary": "충북 진천군 학교학부모연합회가 17일 지역 학생들의 학업을 돕기 위해 바자회에서 마련한 766만원을 교육지원청에 전달했다. 전날에는 전직 학교운영위원장과 학부모회장 등이 참여하는 교육 봉사 모임이 초중고 학생과 학교 밖 청소년 33명에게 총 1000만원의 장학금을 지급했다. 두 활동 모두 지역 교육 공동체의 자발적인 참여로 이뤄졌다.",
+      "why": "학부모와 지역 봉사자들이 학교 밖 청소년까지 지원해 교육 기회의 사각지대를 좁히는 사례다.",
+      "source": "충청일보",
+      "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2457237",
+      "publishedAt": "2026-12-17T13:54:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261218-good-02",
+      "category": "goodnews",
+      "title": "동국대 청년 자원봉사자 30명에게 장학금",
+      "summary": "동국대학교에서 16일 열린 장학증서 수여식에서 동국전법단이 청년 자원봉사자들을 위해 3000만원을 기탁했다. 영캠프에 참여한 학생 봉사자 30명에게 각각 100만원의 장학금이 전달됐으며, 관련 내용은 17일 보도됐다. 지역 미래 인재를 지원하기 위한 장학사업의 하나로 진행된 행사다.",
+      "why": "청년들이 학업과 봉사활동을 병행하는 데 필요한 경제적 여유를 마련해 주는 지원이다.",
+      "source": "불교신문",
+      "url": "https://www.ibulgyo.com/news/articleView.html?idxno=445225",
+      "publishedAt": "2026-12-17T11:05:00+09:00",
+      "popularity": null,
+      "related": []
+    },
+    {
+      "id": "20261218-good-03",
+      "category": "goodnews",
+      "title": "어르신 디지털 교육을 마친 대학생들의 나눔",
+      "summary": "한라대학교 사회복지학과 동아리 학생 10명이 지역 어르신을 대상으로 디지털 교육 봉사를 진행한 뒤 받은 장학금 일부를 복지관에 기부하기로 했다. 17일 보도에 따르면 학생들이 참여한 교육 프로그램은 9~11월 전국 5개 대학을 통해 60대 이상 약 600명에게 제공됐다. 기부금은 원주종합사회복지관의 어르신 복지에 쓰일 예정이며 기부 완료와는 구분된다.",
+      "why": "젊은 세대의 디지털 역량을 고령층의 생활 편의와 연결하고 봉사 경험을 다시 지역에 환원하는 사례다.",
+      "source": "베리타스알파",
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=643736",
+      "publishedAt": "2026-12-17T12:04:00+09:00",
+      "popularity": null,
+      "related": []
+    }
+  ]
+}
