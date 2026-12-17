@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261218-audit93'
+V = '20261218-audit94'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -86,6 +86,12 @@ for c in D['cases']:
         if c['outcomeKind'] == '반복 해외 B2B 공급계약 체결':
             assert c['type'] == '글로벌 B2B 영업' and all(w in c['fact'] for w in ('중복 합산하지 않음', '최종 사용자는 미공개', '선적', '실현 매출', '수금')), f"missing repeated contract attribution: {c['company']}"
             assert c['achievementSort'] <= c['date'], f"contract date after disclosure: {c['company']}"
+        if c['outcomeKind'] == '해외 플랫폼 상품별 매출 순위':
+            assert all(w in c['fact'] for w in ('상품별 매출 순위', '법인 전체 매출', '통관 수출액', '수금', '법인 귀속 불명')), f"missing platform attribution: {c['company']}"
+            assert '기간 종료일' in c['reviewStatus'], f"missing monthly rank period: {c['company']}"
+        if c['outcomeKind'] == '해외 플랫폼 현지화 상품 판매·매출 순위':
+            assert c['type'] == '제품 현지화' and all(w in c['fact'] for w in ('집계 기간 미공개', '통관 수출액', '수금', '사양 변경은 미확인')), f"missing localization rank scope: {c['company']}"
+            assert '근사값' in c['reviewStatus'], f"missing ranking date limits: {c['company']}"
         if '전시회 후 미국 실제 수출 개시' == c['outcomeKind']:
             assert all(w in c['fact'] for w in ('법인 최초 수출이 아님', '수금', '미공개')), f"missing first-destination export attribution: {c['company']}"
         if '전시회 후' in c['outcomeKind'] and '출고' in c['outcomeKind']:
