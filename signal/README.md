@@ -224,11 +224,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-18 07:49 | KeepSignal cybersecurity opportunities: 2026-12-18 incremental update | archive.json, research/2026-12-18-solutions-cyber.json, runs/2026-12-18-solutions-cyber.json 외 2개 | [8ddd1060](https://github.com/holyjoekang/keep121/commit/8ddd106094046b9c5d558de5247a3ca42dee381c) |
 | 2026-12-18 07:36 | #272 KeepSignal export audit 95: recheck four cases and preserve revenue period | assets/signal-export.js, export-cases.json, index.html 외 1개 | [2664b565](https://github.com/holyjoekang/keep121/commit/2664b565d2bdfec6d94910ac564eadbb2c9bc911) |
 | 2026-12-18 06:39 | #270 KeepSignal export audit 94: 2025–26 platform sales and localization evidence | assets/signal-export.js, export-cases.json, index.html 외 1개 | [be0b23a8](https://github.com/holyjoekang/keep121/commit/be0b23a89fe9151652e524f72db70e2979e275e4) |
 | 2026-12-18 05:41 | #269 KeepSignal export audit 93: Taiwan repeat B2B contract and attribution QA | assets/signal-export.js, export-cases.json, index.html 외 1개 | [1fe483ac](https://github.com/holyjoekang/keep121/commit/1fe483ac59cadcc9c509d912a27b5842e396d8dc) |
 | 2026-12-18 04:43 | #268 KeepSignal export audit 92: replace exhibition case with SHMD on-site sales | assets/signal-export.js, export-cases.json, index.html 외 1개 | [1d3205ed](https://github.com/holyjoekang/keep121/commit/1d3205ed7cd9ce981cff4b6605145dc5c3cfeee9) |
-| 2026-12-18 03:43 | #267 KeepSignal export audit 91: verify exhibition candidates and preserve eligibility gate | export-cases.json | [00a1ce4a](https://github.com/holyjoekang/keep121/commit/00a1ce4a1173d2a76b94ee147de5f4fc3219699a) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
