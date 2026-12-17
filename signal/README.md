@@ -182,6 +182,16 @@
 - 빌드: `python3 scripts/signal_export/build.py` → `signal/export-cases.json`(유형·Agent 적용안 포함)과 `#export-success` 섹션 컨테이너 갱신.
 - 렌더: `signal/assets/signal-export.js` / `.css` (유형 플레이북, 검색·필터·닮은 순 정렬, 사례 상세 팝업: 원문 사실 A / KeepSignal 적용안 B).
 
+### 91차 전시회·상담회 사례 집중 재검증 (2026-12-18)
+
+- PR #266의 [Data QA](https://github.com/holyjoekang/keep121/actions/runs/50103805231)와 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50103805256), 생성기 재현성 및 3개 너비 검사 성공 확인 후 main 병합(619bcaf879bfd2a808a91dfb4be0d04413567741). main 데이터 100 슬롯, 선정 99, 전시회·상담회 9/10, 기타 유형 10/10, 700 계획, 2024/2025/2026년 8/42/50개, 성과일 내림차순 확인.
+- 피에스비바이오: [법인 공식 홈페이지](https://psbbio.imweb.me/head-office) 재확인, 기존 전북도 개별 계약 원문 직접 접근 실패로 pending 유지. 동일 유형 신규 후보 확보 전 공개 제외.
+- 케이씨테크놀러지: [경북도 2026-07-07 공식 원문](https://www.gb.go.kr/Main/economy/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=509569701&B_STEP=509569700&Start=150&V_NUM=14521&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=) 7월 1~3일 중국 S사 2.2만 달러 계약, [수출기업협회](https://www.geea.kr/member/companyDetail.tc?compNo=1053&mn=5060) 법인 및 홈페이지 주소 확인. 공식 홈페이지는 www/non-www 모두 본문 없음으로 미선정.
+- 담을: 동일 경북도 원문 홍콩 Y사 2만 달러 계약 확인. [공식 사이트](https://thedameul.co.kr/)와 [K-Work 기업정보](https://k-work.or.kr/cmmn/jopblanc/view.do?jopblancIdx=202410) 대조 시 개인기업으로 확인, 실명 법인 기준 불충족.
+- 씨앤에스메디칼: [경기도 2026-06-09 공식 원문](https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=70550)에서 6월 4~6일 베트남 전시회 추가 100만 달러 계약 확인. 기업 홈페이지 cnsmed.co.kr 403으로 미선정.
+- 비엠코스: [공식 브랜드몰](https://www.brmudkorea.com/) 재열람 및 [2026-12-10 보도](https://www.todaychungnam.net/news/articleView.html?idxno=482823) 12월 1일 튀르키예 30만·4일 말레이시아 20만 달러 계약 재확인. 지자체/기업 성과 원문 미확보로 미선정. MOU 및 매출과 구분.
+- [Springer 일반 연구](https://link.springer.com/article/10.1007/s11575-020-00421-y) 본문 및 DOI 확인. 기존 7개 Agent 역할·플레이북 재사용, 독립 실행 0회. 데이터의 보류 검증 기록 및 README만 변경, 생성기·UI의 기존 계약 유지. 신규 QA 및 운영 확인 전 완료 선언 금지. 운영 도메인·JSON·GitHub Pages 직접 접근 실패.
+
 ## V1.3 글로벌 B2B 벤치마킹 홈 전환 레이어 (2026-12-12)
 - 홈: 히어로 → 신뢰 지표·추적 기업 로고 → 결과물 미리보기(4탭) → 한눈에 보기 → 역할별 활용 → 무료 진단 → 4주 파일럿·요금 요약 → 마지막 CTA. 30분 데모 예약 대화상자(메일 초안), 모바일 고정 CTA. 도입 신청 폼에 해외영업 인원·희망 일정 추가.
 - 원본: `scripts/signal_home/{home.json,signal-home.js,signal-home.css}` → `python3 scripts/signal_home/build.py` (재실행 안전, signal_commercial 빌드 뒤에 실행). 벤치마킹·매출 모델: `docs/signal-benchmark-2026-12.md`.
