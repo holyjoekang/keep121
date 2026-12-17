@@ -222,3 +222,10 @@
 | 2026-12-18 00:38 | #264 KeepSignal export audit 88: strengthen legal identity and source evidence | export-cases.json | [3cab8fb5](https://github.com/holyjoekang/keep121/commit/3cab8fb5fd68c3a65c935ea6d6376bcbd0e94e03) |
 | 2026-12-17 23:42 | KeepSignal export audit 87: Damccot replacement and synchronized cache (#263) | assets/signal-export.js, export-cases.json, index.html 외 1개 | [8d083459](https://github.com/holyjoekang/keep121/commit/8d083459266b3824d5dd56627ddf7c3791369fcc) |
 <!-- keep121-menu-log:end -->
+
+### 92차 전시회·상담회 교체 검증 (2026-12-18)
+
+- #267 Data QA(50115951803, 생성기 재현성 포함), UI QA(50115951662, 3개 너비) 통과 후 main 병합 `00a1ce4a1173d2a76b94ee147de5f4fc3219699a`.
+- 피에스비바이오의 공식 본사 확인 및 전북도 개별 성과 직접 열람 실패 재확인. 동일 유형 에스에이치엠디(SHMD)로 1:1 교체. 기업 공식 소개·공식 뉴스룸의 2026-08-27~29 베트남 전시회 현장 판매 확인, 2026-08-31 본문 작성일·2026-09-28 게시판 등록일 구분. 법인·대표자 투자재단 대조, NICE 기반 중소기업 분류 확인. 공식 게시 내용은 언론 인용 기업 자체 발표이며 독립 통관/회계·법정 중소기업 확인서는 미확보. 판매 수량·금액·수금 미공개. 독일 MEDICA 계약 언론 보도와 4건 MOU는 성과에서 제외. [기업 원문](https://shmd.io/shmd-%EB%B2%A0%ED%8A%B8%EB%82%A8-mega-us-expo-2026-mou-%EC%B2%B4%EA%B2%B0/) · [일반 연구 DOI](https://doi.org/10.1007/s11575-020-00421-y).
+- 후보 포스콤: 공식 법인 소개 확인, 독일 계약 공식 개별 발표 미확보. 씨앤에스메디칼: 경기도 2026-06-09 베트남 계약 및 기업마당 재게시 확인, 공식 홈페이지 403. 예스바이오테크: 계약 추진액과 확정 계약 구분 불명확. 랩오투원: CES 계약 구매국·공식 성과 원문 직접 확인 미완료. KHIDI 카자흐스탄 3건은 개별 기업 귀속 불명. 후보는 공개 등록하지 않음.
+- 목표 100개, 각 유형 10개, 선정 100개(독립 전수 검증 완료 수 아님), 700 Agent 적용안. 독립 Agent 실행 0회. 기존 플레이북 재사용. 생성기 및 UI에 해외 현장 판매와 통관·수금 구분 추가, 회귀 검사 추가. 운영 URL 접근 실패. 신규 PR 필수 QA 전 병합 금지.
