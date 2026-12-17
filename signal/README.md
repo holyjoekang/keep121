@@ -224,11 +224,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-18 08:36 | #273 KeepSignal export audit 96: verify GigaVis cross-market repeat orders | assets/signal-export.js, export-cases.json, index.html 외 1개 | [7a4d19fe](https://github.com/holyjoekang/keep121/commit/7a4d19fe8a4f320f94f45d989df9410736fb7a4a) |
 | 2026-12-18 07:52 | Record verified KeepSignal solutions deployment 2026-12-18 | runs/2026-12-18-solutions-cyber.json | [5d72415d](https://github.com/holyjoekang/keep121/commit/5d72415d04c778d152de677246a8e7727e564f46) |
 | 2026-12-18 07:49 | KeepSignal cybersecurity opportunities: 2026-12-18 incremental update | archive.json, research/2026-12-18-solutions-cyber.json, runs/2026-12-18-solutions-cyber.json 외 2개 | [8ddd1060](https://github.com/holyjoekang/keep121/commit/8ddd106094046b9c5d558de5247a3ca42dee381c) |
 | 2026-12-18 07:36 | #272 KeepSignal export audit 95: recheck four cases and preserve revenue period | assets/signal-export.js, export-cases.json, index.html 외 1개 | [2664b565](https://github.com/holyjoekang/keep121/commit/2664b565d2bdfec6d94910ac564eadbb2c9bc911) |
 | 2026-12-18 06:39 | #270 KeepSignal export audit 94: 2025–26 platform sales and localization evidence | assets/signal-export.js, export-cases.json, index.html 외 1개 | [be0b23a8](https://github.com/holyjoekang/keep121/commit/be0b23a89fe9151652e524f72db70e2979e275e4) |
-| 2026-12-18 05:41 | #269 KeepSignal export audit 93: Taiwan repeat B2B contract and attribution QA | assets/signal-export.js, export-cases.json, index.html 외 1개 | [1fe483ac](https://github.com/holyjoekang/keep121/commit/1fe483ac59cadcc9c509d912a27b5842e396d8dc) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
