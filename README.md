@@ -119,16 +119,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: f88baf56ff588b7b292f48463b3f01f3fd814f5e -->
+<!-- keep121-menu-through: 8d083459266b3824d5dd56627ddf7c3791369fcc -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-17 23:42 | KeepSignal export audit 87: Damccot replacement and synchronized cache (#263) | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [8d083459](https://github.com/holyjoekang/keep121/commit/8d083459266b3824d5dd56627ddf7c3791369fcc) |
 | 2026-12-17 21:54 | chore(trend): refresh daily joke cache for 2026-12-18 | trend/jokes/index.html | [f88baf56](https://github.com/holyjoekang/keep121/commit/f88baf56ff588b7b292f48463b3f01f3fd814f5e) |
 | 2026-12-17 21:34 | #261 KeepSignal export audit 85: CNR restoration and PharmaResearch replacement | signal/export-cases.json | [b9da17eb](https://github.com/holyjoekang/keep121/commit/b9da17eb822cf80c164327cf369a867792616f47) |
 | 2026-12-17 20:42 | #260 KeepSignal export audit 84: Mojeon replacement and DYM evidence restoration | signal/export-cases.json | [8d4a260a](https://github.com/holyjoekang/keep121/commit/8d4a260a7ff6c85b50252708860918e9ef810de3) |
 | 2026-12-17 19:37 | #259 KeepSignal export evidence audit 83: complete first review pass, gate missing evidence | signal/export-cases.json | [79763b53](https://github.com/holyjoekang/keep121/commit/79763b538ddf894eff2f08c66b913a36bcd94a62) |
-| 2026-12-17 18:45 | #258 KeepSignal export evidence audit 82: restore Bixolon and verify destination | signal/export-cases.json | [7488e0a0](https://github.com/holyjoekang/keep121/commit/7488e0a02072de82dd23b3e6033d8a89e14897ac) |
 <!-- keep121-menu-log:end -->
