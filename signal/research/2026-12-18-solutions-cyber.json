@@ -1,0 +1,1158 @@
+{
+  "signals": [
+    {
+      "id": "qa-mecc-6099-2026",
+      "projectKey": "6099/2026",
+      "company": "카타르 환경·기후변화부",
+      "region": "중동",
+      "title": "카타르 환경부, 3년 사이버보안 시스템·관제 통합운영 발주",
+      "evidence": "카타르 정부 통합조달 포털은 사이버보안 시스템과 라이선스 공급뿐 아니라 구축·통합·운영·유지보수·기술지원·상시 관제·사고대응을 포함한 3년 공개입찰을 게시했다. 문서 가격은 6,000카타르리얄, 입찰보증은 600,000카타르리얄이다.",
+      "deadline": "2027-01-05",
+      "stage": "공개입찰 · 1봉투 · 현지 분류계정 필요",
+      "type": "입찰·RFP",
+      "date": "2026-12-16",
+      "dateKind": "published",
+      "publishedAt": "2026-12-16",
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "카타르 재무부 통합조달 포털",
+      "url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderDetails/662354",
+      "tags": [
+        "사이버보안",
+        "카타르",
+        "환경",
+        "보안관제",
+        "사고대응",
+        "SIEM",
+        "MDR",
+        "6099/2026",
+        "46/2026"
+      ],
+      "verifiedAt": "2026-12-18T07:36:00+09:00",
+      "status": "active",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "카타르",
+        "sector": "공공·환경",
+        "products": [
+          "보안관제",
+          "단말·네트워크",
+          "데이터 보호"
+        ],
+        "target": "카타르 정부조달 분류계정을 보유한 보안 통합운영 사업자",
+        "constraint": "문서 구매 6,000 QAR, 입찰보증 600,000 QAR, 현지 부가가치 평가와 1봉투 제출이 표시된다. 해외 법인 단독 참가, 기존 운영사, 필수 설명회와 정확한 마감시각은 공개 화면에서 확인되지 않았다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity",
+        "dateOnly": true
+      },
+      "entryUntil": "2027-01-04T23:59:59+03:00",
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "공식 아랍어 상세와 기관별 목록에서 공고번호, 3년 범위, 문서 가격, 보증, 분류와 마감일을 확인했다. 시각 미표시라 현지 마감일 시작 전에 신규 추천에서 제외한다."
+      },
+      "sources": [
+        {
+          "publisher": "카타르 재무부 통합조달 포털",
+          "title": "6099/2026 · 사이버보안 시스템 공급·운영과 보안관제",
+          "url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderDetails/662354",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        },
+        {
+          "publisher": "카타르 재무부 통합조달 포털",
+          "title": "환경·기후변화부 공개입찰 목록",
+          "url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/AvailableMinistriesTenders/1/6e3648cc-0b9e-45a5-9019-0bbb8c1f1407",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        }
+      ],
+      "contact": {
+        "label": "카타르 정부 통합조달 공고",
+        "url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderDetails/662354",
+        "status": "official-channel"
+      },
+      "opportunity": {
+        "needHypothesis": "현지 관제사업자에게 한국 보안제품의 로그 연동, 탐지규칙, 사고분석과 운영 자동화를 보완 모듈로 제시할 여지가 있다.",
+        "proposal": "기존 시스템 인수인계와 서비스 연속성을 전제로 현지 1차 대응과 한국 공급사의 고급 분석·제품 지원을 나눈 3년 운영안을 제시한다.",
+        "firstQuestion": "공고 6099/2026의 기존 운영사는 누구이며 해외 보안제품과 하도급 분석 서비스가 허용됩니까?",
+        "nextActions": [
+          "분류계정 보유 현지사가 입찰문서를 구매해 기존 제품과 인수인계 조건을 확인한다.",
+          "데이터 현지 보관, SLA, 사고대응 인력과 라이선스 수량을 제품별로 대조한다.",
+          "현지 부가가치와 보증 비용을 포함한 공동제안 가능성을 판단한다."
+        ],
+        "unknowns": [
+          "기존 공급사와 세부 기술사양",
+          "해외 단독·공동수급 허용 범위",
+          "정확한 마감시각"
+        ],
+        "personas": [
+          "it",
+          "partner",
+          "export",
+          "strategy",
+          "institution"
+        ]
+      },
+      "assessment": {
+        "demand": 19,
+        "timing": 12,
+        "access": 6,
+        "value": 9,
+        "evidence": 9,
+        "reasons": {
+          "demand": "3년 사이버보안 시스템·관제 통합운영 구매가 공개입찰로 명시됐다.",
+          "timing": "2027년 1월 5일 마감일이 남아 있으나 현지 시각은 표시되지 않았다.",
+          "access": "분류계정, 문서 구매, 보증과 현지 부가가치 조건을 먼저 확인해야 한다.",
+          "value": "한국 관제·단말·데이터보호 제품과 운영 역할을 구체적으로 나눌 수 있다.",
+          "evidence": "카타르 재무부 공식 상세와 목록에서 핵심 조건을 확인했다."
+        }
+      }
+    },
+    {
+      "id": "jp-nict-cyber-platform-411502",
+      "projectKey": "JETRO-411502",
+      "company": "일본 정보통신연구기구(NICT)",
+      "region": "일본",
+      "title": "일본 NICT, 2026~2027 사이버보안 통합시스템 기반 구축 발주",
+      "evidence": "NICT가 사이버보안 통합시스템 기반 구축 일식을 일반경쟁입찰로 공고했다. 2027년 2월 5일 정오까지 자격증명 제출, 3월 2일 정오 투찰, 9월 30일 납품 일정이다.",
+      "deadline": "2027-03-02T12:00:00+09:00",
+      "stage": "일반경쟁입찰 · 자격증명 선행",
+      "type": "입찰·RFP",
+      "date": "2026-12-17",
+      "dateKind": "published",
+      "publishedAt": "2026-12-17",
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "JETRO 정부조달 데이터베이스",
+      "url": "https://www.jetro.go.jp/gov_procurement/national/articles/411502/2026121700090001.html",
+      "tags": [
+        "사이버보안",
+        "일본",
+        "NICT",
+        "통합보안",
+        "보안관제",
+        "네트워크 보안",
+        "JETRO 411502"
+      ],
+      "verifiedAt": "2026-12-18T07:36:00+09:00",
+      "status": "active",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "일본",
+        "sector": "연구·공공",
+        "products": [
+          "단말·네트워크",
+          "보안관제",
+          "데이터 보호"
+        ],
+        "target": "일본 전 부처 통합자격 또는 NICT 인정자격을 보유한 보안 통합사업자",
+        "constraint": "일본 전 부처 통합자격 또는 NICT 인정자격, 전자입찰 IC카드, 일본어·엔화 절차가 필요하다. 온라인 설명회는 1월 8일이며 참석 희망자는 1월 7일 17시까지 신청한다.",
+        "cutoff": "2027-02-05T12:00:00+09:00",
+        "cutoffName": "경쟁참가 자격증명",
+        "category": "cybersecurity"
+      },
+      "entryUntil": "2027-02-05T12:00:00+09:00",
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "JETRO 공식 공고 전문에서 WTO 적용, 자격, 설명회, 서류교부, 증명서, 투찰·개찰과 납품 일정을 확인했다. 한국 기업의 자동 참가자격은 확인되지 않았다."
+      },
+      "sources": [
+        {
+          "publisher": "JETRO 정부조달 데이터베이스",
+          "title": "2026―2027年度サイバーセキュリティ統合システム基盤の構築",
+          "url": "https://www.jetro.go.jp/gov_procurement/national/articles/411502/2026121700090001.html",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        }
+      ],
+      "contact": {
+        "label": "NICT 전자입찰과 공식 공고",
+        "url": "https://www.jetro.go.jp/gov_procurement/national/articles/411502/2026121700090001.html",
+        "status": "official-channel"
+      },
+      "opportunity": {
+        "needHypothesis": "적격 일본 주사업자에게 한국의 통합보안·관제·데이터보호 제품을 세부 사양 충족 모듈로 공급할 여지가 있다.",
+        "proposal": "일본어 기능대조표, 현지 유지보수 분담, 납품 후 검수 지원을 1페이지로 정리해 적격 주사업자의 설계 검토에 활용한다.",
+        "firstQuestion": "통합시스템 사양 중 해외 제조사 제품이 허용되는 영역과 필수 일본 인증·유지보수 조건은 무엇입니까?",
+        "nextActions": [
+          "1월 7일 전 적격 일본 사업자가 설명회 참석 필요성을 판단한다.",
+          "2월 5일 전 자격증명과 기술사양 대조표를 준비한다.",
+          "현지 유지보수와 한국 제조사 지원의 책임 경계를 문서화한다."
+        ],
+        "unknowns": [
+          "상세 제품·성능 사양",
+          "기존 공급사와 해외 제품 허용 범위"
+        ],
+        "personas": [
+          "it",
+          "partner",
+          "export",
+          "strategy",
+          "institution"
+        ]
+      },
+      "assessment": {
+        "demand": 19,
+        "timing": 15,
+        "access": 6,
+        "value": 9,
+        "evidence": 10,
+        "reasons": {
+          "demand": "사이버보안 통합시스템 기반 구축 일식이 일반경쟁입찰로 공고됐다.",
+          "timing": "자격증명과 투찰까지 준비기간이 공개돼 있다.",
+          "access": "일본 공공조달 자격과 일본어·전자입찰 절차가 필요하다.",
+          "value": "한국 보안제품을 통합시스템의 세부 모듈로 대조할 수 있다.",
+          "evidence": "JETRO 공식 공고 전문에서 전체 일정과 참가조건을 확인했다."
+        }
+      }
+    },
+    {
+      "id": "jp-ipa-jcstar-20261217",
+      "projectKey": "IPA-JC-STAR-20261217",
+      "company": "일본 정보처리추진기구(IPA)",
+      "region": "일본",
+      "title": "일본 IPA, IoT 보안 라벨 적합기준 수립 지원 용역 발주",
+      "evidence": "IPA가 JC-STAR 보안요건 적합평가·라벨링 제도의 적합기준 작성 지원 등을 종합평가 방식으로 발주했다. 입찰서는 2027년 1월 22일부터 25일 17시까지 제출한다.",
+      "deadline": "2027-01-25T17:00:00+09:00",
+      "stage": "일반경쟁입찰 · 종합평가",
+      "type": "입찰·RFP",
+      "date": "2026-12-17",
+      "dateKind": "published",
+      "publishedAt": "2026-12-17",
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "일본 정보처리추진기구",
+      "url": "https://www.ipa.go.jp/choutatsu/nyusatsu/2026/nyusatsu20261217.html",
+      "tags": [
+        "사이버보안",
+        "일본",
+        "IoT",
+        "JC-STAR",
+        "보안인증",
+        "적합성평가",
+        "IPA"
+      ],
+      "verifiedAt": "2026-12-18T07:36:00+09:00",
+      "status": "active",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "일본",
+        "sector": "공공·IoT 인증",
+        "products": [
+          "보안 진단·감사"
+        ],
+        "target": "전 부처 통합자격 A·B등급의 일본 보안평가·인증 컨설팅 사업자",
+        "constraint": "2025~2027년 전 부처 통합자격의 용역 A 또는 B등급과 간토·고신에쓰 자격이 필요하다. 설명회는 12월 24일 14시, 희망자 신청은 12월 22일 17시까지다. 한국 기업 단독 참가자격과 외부 전문사 활용 범위는 확인되지 않았다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity"
+      },
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "IPA 공식 공고에서 과업명, 자격등급, 제출기간, 개찰과 공식 문의 경로를 확인했다. 설명회는 선택사항이므로 참여 종료시점으로 처리하지 않았다."
+      },
+      "sources": [
+        {
+          "publisher": "일본 정보처리추진기구",
+          "title": "JC-STAR 적합기준 작성 지원 업무 입찰공고",
+          "url": "https://www.ipa.go.jp/choutatsu/nyusatsu/2026/nyusatsu20261217.html",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        }
+      ],
+      "contact": {
+        "label": "IPA 기술평가부 평가제도·관리그룹",
+        "url": "https://www.ipa.go.jp/choutatsu/nyusatsu/2026/nyusatsu20261217.html",
+        "status": "official-channel"
+      },
+      "opportunity": {
+        "needHypothesis": "적격 일본 평가사업자가 국제 IoT 보안기준 비교와 한국 인증제도 대조에 외부 전문성을 활용할 가능성이 있다.",
+        "proposal": "JC-STAR와 한국·EU·미국 IoT 보안기준의 요구사항 비교표와 일본어 검수지원 범위를 적격 주사업자용 자료로 준비한다.",
+        "firstQuestion": "한국 시험·인증기관의 기준 비교 지원을 일부 활용할 수 있으며 필요한 승인과 재위탁 제한은 무엇입니까?",
+        "nextActions": [
+          "12월 22일 전 적격 일본 파트너가 설명회 참석 여부를 결정한다.",
+          "입찰설명서의 재위탁·보안관리 조건과 평가배점을 확인한다.",
+          "일문 기준 비교표 견본과 검수 책임범위를 준비한다."
+        ],
+        "unknowns": [
+          "외부 전문사·재위탁 허용 범위",
+          "상세 평가기준과 산출물 분량"
+        ],
+        "personas": [
+          "it",
+          "partner",
+          "export",
+          "strategy",
+          "institution"
+        ]
+      },
+      "assessment": {
+        "demand": 17,
+        "timing": 13,
+        "access": 5,
+        "value": 7,
+        "evidence": 10,
+        "reasons": {
+          "demand": "국가 IoT 보안 라벨 기준 수립 지원 용역이 공식 발주됐다.",
+          "timing": "1월 25일 투찰 마감과 설명회 일정이 공개됐다.",
+          "access": "일본 통합자격 A·B등급이 필요해 적격 현지 주사업자 경로가 사실상 필요하다.",
+          "value": "한국 보안평가·인증 경험을 비교·검수 업무에 연결할 수 있다.",
+          "evidence": "IPA 공식 공고에서 과업·자격·제출일정을 확인했다."
+        }
+      }
+    },
+    {
+      "id": "jp-ndl-ai-security-648897",
+      "projectKey": "P-PORTAL-648897",
+      "company": "일본 국립국회도서관",
+      "region": "일본",
+      "title": "일본 국립국회도서관, AI 활용 국회 시스템 보안진단 발주",
+      "evidence": "국립국회도서관은 AI를 활용한 국회 관련 시스템 취약성 진단 일식을 일반경쟁입찰로 공고했다. 2027년 1월 12일 정오까지 자격증명, 1월 25일 정오까지 입찰서를 제출한다.",
+      "deadline": "2027-01-25T12:00:00+09:00",
+      "stage": "일반경쟁입찰 · 자격증명 선행",
+      "type": "입찰·RFP",
+      "date": "2026-12-11",
+      "dateKind": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "일본 정부조달 포털",
+      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?procurementItemInfoId=648897",
+      "tags": [
+        "사이버보안",
+        "일본",
+        "국회",
+        "AI",
+        "취약성 진단",
+        "보안 진단·감사",
+        "648897"
+      ],
+      "verifiedAt": "2026-12-18T07:36:00+09:00",
+      "status": "active",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "일본",
+        "sector": "공공·입법정보",
+        "products": [
+          "보안 진단·감사",
+          "웹·앱"
+        ],
+        "target": "전 부처 통합자격 B·C등급의 일본 보안진단 사업자",
+        "constraint": "전 부처 통합자격 용역 B 또는 C등급과 간토·고신에쓰 자격, 일본어·엔화 제출이 필요하다. 설명서는 이메일 신청 후 전화로 수신을 확인해야 한다. 해외 전문사의 하도급 허용 범위는 공개 공고에서 확인되지 않았다.",
+        "cutoff": "2027-01-12T12:00:00+09:00",
+        "cutoffName": "경쟁참가 자격증명",
+        "category": "cybersecurity"
+      },
+      "entryUntil": "2027-01-12T12:00:00+09:00",
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "정부조달 포털과 국립국회도서관 직접 PDF에서 과업, 자격, 증명서, 투찰·개찰 일정을 확인했다. 포털 ID는 조달 식별자로 사용하며 별도 공고번호로 단정하지 않았다."
+      },
+      "sources": [
+        {
+          "publisher": "일본 정부조달 포털",
+          "title": "AIを活用した国会関連システムの脆弱性診断作業",
+          "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?procurementItemInfoId=648897",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        },
+        {
+          "publisher": "일본 국립국회도서관",
+          "title": "AI 활용 국회 시스템 취약성 진단 입찰공고 PDF",
+          "url": "https://www.ndl.go.jp/file/supply/nyuusatsu/ippan/AIshindan_20261211.pdf",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        }
+      ],
+      "contact": {
+        "label": "국립국회도서관 회계과 조달계 공고",
+        "url": "https://www.ndl.go.jp/file/supply/nyuusatsu/ippan/AIshindan_20261211.pdf",
+        "status": "official-channel"
+      },
+      "opportunity": {
+        "needHypothesis": "적격 일본 보안진단사가 AI 기반 분석도구와 일본어 결과보고 품질관리에 한국 전문사의 제품을 보완적으로 활용할 여지가 있다.",
+        "proposal": "AI 진단 결과의 오탐 검증, 위험도 우선순위와 일본어 보고서 품질관리 범위를 적격 주사업자용으로 정리한다.",
+        "firstQuestion": "외부 전문사의 진단도구 활용과 일본 내 보고서 검수 지원은 허용되며 필요한 승인은 무엇입니까?",
+        "nextActions": [
+          "1월 12일 전 일본 파트너의 참가자격과 증명서 제출 가능성을 확인한다.",
+          "설명서를 수령해 대상 시스템·데이터 반출·재위탁 제한을 확인한다.",
+          "일문 결과보고 샘플과 오탐 검증 역할을 준비한다."
+        ],
+        "unknowns": [
+          "진단 대상과 데이터 반출 제한",
+          "외부 전문사·도구 허용 범위"
+        ],
+        "personas": [
+          "it",
+          "partner",
+          "export",
+          "strategy",
+          "institution"
+        ]
+      },
+      "assessment": {
+        "demand": 18,
+        "timing": 12,
+        "access": 5,
+        "value": 8,
+        "evidence": 10,
+        "reasons": {
+          "demand": "AI 활용 시스템 취약성 진단 일식이 공식 발주됐다.",
+          "timing": "1월 12일 자격증명과 1월 25일 투찰 일정이 공개됐다.",
+          "access": "일본 공공조달 자격과 일본어 절차가 필요하다.",
+          "value": "한국 AI 보안진단 도구와 분석 경험을 보완 역할로 대조할 수 있다.",
+          "evidence": "정부조달 포털과 발주처 PDF에서 동일 조건을 확인했다."
+        }
+      }
+    },
+    {
+      "id": "ph-psdbm-apc-026-26",
+      "projectKey": "APC-026-26",
+      "company": "필리핀 예산관리부 조달청(PS-DBM)",
+      "region": "동남아",
+      "title": "필리핀 조달청, 웹·API 보안 점검 소프트웨어 재공고",
+      "evidence": "PS-DBM은 기존 APC-025-26과 같은 애플리케이션 보안 도구 2개, 예산 상한 220,984.47필리핀페소 조건을 APC-026-26으로 다시 게시했다. 새 제출 마감은 12월 21일 13시 필리핀 현지시간이다.",
+      "deadline": "2026-12-21T13:00:00+08:00",
+      "stage": "소액조달 · 새 공고번호 견적요청",
+      "type": "입찰·RFP",
+      "date": "2026-12-17",
+      "dateKind": "published",
+      "publishedAt": "2026-12-17",
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "필리핀 예산관리부 조달청",
+      "url": "https://ps-philgeps.gov.ph/home/index.php/bid-opportunities/invitation-to-bid/9055-request-for-quotation-under-apc-026-26-svp-procurement-of-application-level-cybersecurity-tool-for-the-procurement-service-department-of-budget-and-management-ps-dbm",
+      "tags": [
+        "사이버보안",
+        "필리핀",
+        "공공",
+        "웹·앱",
+        "API 보안",
+        "보안 진단·감사",
+        "APC-026-26",
+        "PhilGEPS"
+      ],
+      "verifiedAt": "2026-12-18T07:36:00+09:00",
+      "status": "active",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "필리핀",
+        "sector": "공공",
+        "products": [
+          "웹·앱",
+          "보안 진단·감사"
+        ],
+        "target": "PS-DBM 행정조달위원회와 PhilGEPS 등록 소프트웨어 공급사",
+        "constraint": "2026년 영업허가, PhilGEPS 증빙 또는 갱신된 Platinum, 공증 선서서와 서명 가격표가 필요하다. 외국기업 영문 동등서류 조항은 있으나 한국 기업 단독 자격은 확인되지 않았다. 착수통지 후 15일 내 공급과 최소 1일 교육이 요구된다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity"
+      },
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "공식 게시물과 첨부 RFQ에서 별도 공고번호 APC-026-26, 동일 품목·예산, 새 마감과 필수서류를 확인했다. APC-025-26의 단순 연장이나 취소로 단정하지 않고 별도 사업 단위로 기록했다."
+      },
+      "sources": [
+        {
+          "publisher": "필리핀 예산관리부 조달청",
+          "title": "APC-026-26 응용프로그램 보안 도구 견적요청",
+          "url": "https://ps-philgeps.gov.ph/home/index.php/bid-opportunities/invitation-to-bid/9055-request-for-quotation-under-apc-026-26-svp-procurement-of-application-level-cybersecurity-tool-for-the-procurement-service-department-of-budget-and-management-ps-dbm",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        },
+        {
+          "publisher": "필리핀 예산관리부 조달청",
+          "title": "APC-026-26 견적요청서 PDF",
+          "url": "https://ps-philgeps.gov.ph/home/images/BAC/Postings/ITB/2026/RFQ%20-%20APC-026-26%20%28SVP%29%20-%20Cybersecurity%20Tools.docx%20-%20Google%20Docs.pdf",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        }
+      ],
+      "contact": {
+        "label": "PS-DBM 공식 조달 공고",
+        "url": "https://ps-philgeps.gov.ph/home/index.php/bid-opportunities/invitation-to-bid/9055-request-for-quotation-under-apc-026-26-svp-procurement-of-application-level-cybersecurity-tool-for-the-procurement-service-department-of-budget-and-management-ps-dbm",
+        "status": "official-channel"
+      },
+      "opportunity": {
+        "needHypothesis": "PhilGEPS 자격을 갖춘 현지 공급사가 한국산 웹·API 보안점검 도구를 교육·지원과 묶어 예산 내 제안할 여지가 있다.",
+        "proposal": "2개 라이선스, 1년 이상 지원, 최소 하루 교육과 세금을 포함한 총액 및 동등성 자료를 현지 공급사용으로 준비한다.",
+        "firstQuestion": "APC-026-26에서 해외 제조사 제품의 동등성 증빙과 현지 교육 제공을 어떤 형식으로 인정합니까?",
+        "nextActions": [
+          "현지 파트너의 PhilGEPS·영업허가·선서서 유효성을 확인한다.",
+          "구독·세금·교육비를 합해 예산 상한 내 견적 가능성을 판단한다.",
+          "12월 21일 13시 필리핀 현지 마감 전 서명·제출 형식을 재확인한다."
+        ],
+        "unknowns": [
+          "한국 기업 단독 또는 현지 파트너 필수 여부",
+          "대체 제품 동등성 판단 기준"
+        ],
+        "personas": [
+          "it",
+          "partner",
+          "export",
+          "strategy"
+        ]
+      },
+      "assessment": {
+        "demand": 17,
+        "timing": 4,
+        "access": 8,
+        "value": 7,
+        "evidence": 10,
+        "reasons": {
+          "demand": "동일 품목의 새 공식 견적요청이 별도 번호로 게시됐다.",
+          "timing": "12월 21일 14시 한국시간 마감으로 준비기간이 매우 짧다.",
+          "access": "필리핀 등록·허가·공증서류와 현지 교육 준비가 필요하다.",
+          "value": "한국 웹·API 보안제품을 구체적 수량과 예산에 대조할 수 있다.",
+          "evidence": "PS-DBM 공식 게시물과 RFQ에서 번호·품목·기한을 확인했다."
+        }
+      }
+    },
+    {
+      "id": "pillsang-jp-antiphishing-poc-20261217",
+      "projectKey": "pillsang-japan-finance-telecom-poc",
+      "company": "필상(PILLSANG)",
+      "region": "일본",
+      "title": "한국 필상, 일본 금융·통신사와 AI 피싱 차단 공동실증 파트너 모집",
+      "evidence": "한국 AI 보안기업 필상은 일본 금융기관과 통신사업자를 대상으로 사칭사이트 탐지·폐쇄, 스팸메일 차단과 가입자용 피싱 방지 부가서비스의 공동실증·도입·판매제휴 파트너를 모집한다고 일본어로 발표했다.",
+      "stage": "현지 공동실증·판매제휴 파트너 모집 · 기한 미공개",
+      "type": "파트너십",
+      "date": "2026-12-17",
+      "dateKind": "published",
+      "publishedAt": "2026-12-17",
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "필상(PILLSANG)",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000195836.html",
+      "tags": [
+        "사이버보안",
+        "일본",
+        "한국기업",
+        "피싱",
+        "사칭사이트",
+        "금융",
+        "통신",
+        "AI 보안",
+        "공동실증"
+      ],
+      "verifiedAt": "2026-12-18T07:36:00+09:00",
+      "status": "active",
+      "opportunityKind": "announced-project",
+      "solution": {
+        "country": "일본",
+        "sector": "금융·통신",
+        "products": [
+          "웹·앱",
+          "보안관제"
+        ],
+        "target": "일본 금융기관 브랜드보호 조직, 통신사 부가서비스·보안사업 조직과 현지 판매 파트너",
+        "constraint": "공동실증·도입·판매제휴 의향은 공식 발표됐지만 참여기관, 예산, 실증 기간과 모집 마감은 공개되지 않았다. 한국 실적은 확인되나 일본 수주나 실증 완료로 해석하면 안 된다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity"
+      },
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "필상 명의 일본어 발표와 회사 공식 문의 경로에서 일본 공동실증·도입·판매제휴 모집을 확인했다. 발주나 계약 확정이 아닌 파트너 모집 단계로 구분했다."
+      },
+      "sources": [
+        {
+          "publisher": "필상(PILLSANG)",
+          "title": "일본 금융기관·통신사업자 피싱 방지 공동실증 모집",
+          "url": "https://prtimes.jp/main/html/rd/p/000000001.000195836.html",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        },
+        {
+          "publisher": "필상(PILLSANG)",
+          "title": "공식 제품·도입 문의",
+          "url": "https://pillsang.com/inquire/en/",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        }
+      ],
+      "contact": {
+        "label": "필상 공식 솔루션 문의",
+        "url": "https://pillsang.com/inquire/en/",
+        "status": "official-channel"
+      },
+      "opportunity": {
+        "needHypothesis": "일본 금융사는 브랜드 사칭 탐지 효과를 기존 체계와 비교하고 통신사는 가입자 선택형 부가서비스로 검증할 수 있다.",
+        "proposal": "일본 금융사에는 자사 브랜드 사칭 탐지율 비교 PoC, 통신사에는 가입자용 선택형 피싱 방지 서비스와 고객지원 분담안을 제안한다.",
+        "firstQuestion": "일본 현지 PoC에서 우선 검증할 대상은 브랜드 사칭사이트 탐지입니까, 가입자용 링크 차단 부가서비스입니까?",
+        "nextActions": [
+          "일본어 PoC 범위·성공지표·개인정보 처리표를 준비한다.",
+          "금융과 통신 사용례를 나눠 현지 실증 파트너 요건을 정의한다.",
+          "실증 후 판매·운영·고객지원 책임분담 조건을 정리한다."
+        ],
+        "unknowns": [
+          "참여기관과 예산",
+          "실증 기간·데이터 처리 위치",
+          "현지 판매·지원 책임"
+        ],
+        "personas": [
+          "export",
+          "partner",
+          "it",
+          "strategy"
+        ]
+      },
+      "assessment": {
+        "demand": 11,
+        "timing": 8,
+        "access": 10,
+        "value": 8,
+        "evidence": 9,
+        "reasons": {
+          "demand": "일본 금융·통신사를 대상으로 공동실증·도입·판매제휴 모집이 공식 발표됐다.",
+          "timing": "모집은 시작됐으나 마감과 실증 일정은 미공개다.",
+          "access": "한국기업의 공식 문의 경로와 대상 고객군이 공개돼 있다.",
+          "value": "한국 AI 피싱 차단 제품의 일본 수출·채널 실증으로 직접 연결된다.",
+          "evidence": "회사 명의 일본어 발표와 공식 문의 경로를 확인했다."
+        }
+      }
+    },
+    {
+      "id": "ph-psdbm-apc-025-26",
+      "projectKey": "APC-025-26",
+      "company": "필리핀 예산관리부 조달청(PS-DBM)",
+      "region": "동남아",
+      "title": "필리핀 조달청, 웹·API 보안 품질 점검 소프트웨어 2개 구매",
+      "evidence": "APC-025-26은 12월 17일 10시 필리핀 현지시간에 마감됐다. 동일 품목은 APC-026-26으로 별도 게시됐으므로 기존 ID는 종료하고 새 번호를 독립 기회로 추적한다.",
+      "deadline": "2026-12-17T10:00:00+08:00",
+      "stage": "마감 종료 · APC-026-26 별도 공고 확인",
+      "type": "입찰·RFP",
+      "date": "2026-12-10",
+      "dateKind": "published",
+      "publishedAt": "2026-12-10",
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "필리핀 예산관리부 조달청",
+      "url": "https://ps-philgeps.gov.ph/home/index.php/bid-opportunities/invitation-to-bid/9043-request-for-quotation-under-apc-025-26-svp-procurement-of-application-level-cybersecurity-tool-for-the-procurement-service-department-of-budget-and-management-ps-dbm",
+      "tags": [
+        "사이버보안",
+        "정보보안",
+        "인터넷 보안",
+        "필리핀",
+        "공공",
+        "웹·앱",
+        "보안 진단·감사",
+        "애플리케이션 보안",
+        "API 보안",
+        "소프트웨어 품질",
+        "PhilGEPS"
+      ],
+      "verifiedAt": "2026-12-18T07:36:00+09:00",
+      "status": "closed",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "필리핀",
+        "sector": "공공",
+        "products": [
+          "웹·앱",
+          "보안 진단·감사"
+        ],
+        "target": "PS-DBM 행정조달위원회 · 필리핀 소프트웨어 공급사",
+        "constraint": "PhilGEPS 등록과 영업허가, 선서 서류를 확인해야 한다. 착수통지 수령 후 15일 이내 공급과 최소 하루 교육이 요구된다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity"
+      },
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "PhilGEPS 등록과 영업허가, 선서 서류를 확인해야 한다. 착수통지 수령 후 15일 이내 공급과 최소 하루 교육이 요구된다. 2026년 12월 18일 확인 시 공식 연장 공지는 없었다."
+      },
+      "sources": [
+        {
+          "publisher": "필리핀 예산관리부 조달청",
+          "title": "APC-025-26 응용프로그램 보안 소프트웨어 견적요청서",
+          "url": "https://ps-philgeps.gov.ph/home/index.php/bid-opportunities/invitation-to-bid/9043-request-for-quotation-under-apc-025-26-svp-procurement-of-application-level-cybersecurity-tool-for-the-procurement-service-department-of-budget-and-management-ps-dbm",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        },
+        {
+          "publisher": "필리핀 예산관리부 조달청",
+          "title": "조달 공고 목록 및 발행일",
+          "url": "https://ps-philgeps.gov.ph/home/index.php/bid-opportunities/invitation-to-bid",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        },
+        {
+          "url": "https://ps-philgeps.gov.ph/home/images/BAC/Postings/ITB/2026/RFQ%20-%20APC-025-26%20%28SVP%29%20-%20Cybersecurity%20Tools.docx.pdf",
+          "title": "PS-DBM · APC-025-26 견적요청서",
+          "publisher": "PS-DBM",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        },
+        {
+          "publisher": "필리핀 예산관리부 조달청",
+          "title": "후속 별도 공고 APC-026-26",
+          "url": "https://ps-philgeps.gov.ph/home/index.php/bid-opportunities/invitation-to-bid/9055-request-for-quotation-under-apc-026-26-svp-procurement-of-application-level-cybersecurity-tool-for-the-procurement-service-department-of-budget-and-management-ps-dbm",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        }
+      ],
+      "contact": {
+        "label": "조달 공고·참가 조건",
+        "url": "https://ps-philgeps.gov.ph/home/index.php/bid-opportunities/invitation-to-bid/9043-request-for-quotation-under-apc-025-26-svp-procurement-of-application-level-cybersecurity-tool-for-the-procurement-service-department-of-budget-and-management-ps-dbm",
+        "status": "official-channel"
+      },
+      "opportunity": {
+        "needHypothesis": "PS-DBM 행정조달위원회 · 필리핀 소프트웨어 공급사 측에 웹·앱·보안 진단·감사 분야의 공급·현지 지원을 함께 제시할 여지가 있다.",
+        "proposal": "현지 유통사와 2개 라이선스, 사용자 교육, 1년 이상 지원비를 합산해 예산 내 납품 가능성을 검토한다.",
+        "firstQuestion": "공급사가 국내 제품의 동등성 증빙과 교육·납품 일정을 포함한 견적서를 기한 내 준비할 수 있습니까?",
+        "nextActions": [
+          "이번 공고는 신규 응찰 대상에서 제외한다.",
+          "공식 낙찰 결과와 재공고 여부를 확인한다.",
+          "동일 발주처의 차기 갱신 시점을 추적한다."
+        ],
+        "unknowns": [
+          "대체 제품의 동등성 인정 여부",
+          "현지 교육 인력 확보 여부"
+        ],
+        "personas": [
+          "it",
+          "partner",
+          "export",
+          "strategy"
+        ]
+      },
+      "assessment": {
+        "demand": 17,
+        "timing": 0,
+        "access": 8,
+        "value": 7,
+        "evidence": 9,
+        "reasons": {
+          "demand": "발주기관의 구매 대상이 공고에 명시됐다.",
+          "timing": "12월 17일 11시 한국시간에 마감됐으며 공식 연장 근거는 없다.",
+          "access": "PhilGEPS 등록과 영업허가, 선서 서류를 확인해야 한다. 착수통지 수령 후 15일 이내 공급과 최소 하루 교육이 요구된다.",
+          "value": "한국 공급사의 제품 또는 서비스 범위를 구체적으로 대조할 수 있다.",
+          "evidence": "공개 원문에서 발표일과 범위를 확인했다."
+        }
+      }
+    },
+    {
+      "id": "my-mida-25-2026",
+      "projectKey": "SH MIDA 25/2026",
+      "company": "말레이시아 투자개발청(MIDA)",
+      "region": "동남아",
+      "title": "말레이시아 투자개발청, 사이버보안 격차 분석과 감사 용역 견적 요청",
+      "evidence": "MIDA SH 25/2026은 12월 17일 정오 말레이시아 현지시간에 마감됐다. 12월 18일 공식 조달 목록에서 연장 공지는 확인되지 않았다.",
+      "deadline": "2026-12-17T12:00:00+08:00",
+      "stage": "마감 종료 · 연장 미확인",
+      "type": "입찰·RFP",
+      "date": "2026-12-10",
+      "dateKind": "published",
+      "publishedAt": "2026-12-10",
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "말레이시아 투자개발청",
+      "url": "https://www.mida.gov.my/wp-content/uploads/2026/12/SH.25.2026-IklanSebutharga.pdf",
+      "tags": [
+        "사이버보안",
+        "정보보안",
+        "인터넷 보안",
+        "말레이시아",
+        "공공",
+        "보안 진단·감사",
+        "격차 분석",
+        "사이버보안 감사",
+        "보안 컨설팅",
+        "SSM",
+        "MOF"
+      ],
+      "verifiedAt": "2026-12-18T07:36:00+09:00",
+      "status": "closed",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "말레이시아",
+        "sector": "공공",
+        "products": [
+          "보안 진단·감사"
+        ],
+        "target": "MIDA 경영관리부 · 말레이시아 등록 보안 감사업체",
+        "constraint": "SSM과 재무부 등록, 업종 코드 210111·210107, 유효한 납세 준수 증명서(TCC)를 확인해야 한다. 소프트웨어 구매 확정 건은 아니다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity"
+      },
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "SSM과 재무부 등록, 업종 코드 210111·210107, 유효한 납세 준수 증명서(TCC)를 확인해야 한다. 소프트웨어 구매 확정 건은 아니다. 2026년 12월 18일 확인 시 공식 연장 공지는 없었다."
+      },
+      "sources": [
+        {
+          "publisher": "말레이시아 투자개발청",
+          "title": "사이버보안 감사 용역 공고 SH MIDA 25/2026",
+          "url": "https://www.mida.gov.my/wp-content/uploads/2026/12/SH.25.2026-IklanSebutharga.pdf",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        },
+        {
+          "publisher": "말레이시아 투자개발청",
+          "title": "견적 제출 안내 및 세부 조건",
+          "url": "https://www.mida.gov.my/wp-content/uploads/2026/12/Notis-SH-Bil.-25-2026.pdf",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        },
+        {
+          "url": "https://www.mida.gov.my/about-mida/procurement/",
+          "title": "MIDA Procurement · 25/2026",
+          "publisher": "MIDA",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        }
+      ],
+      "contact": {
+        "label": "조달 공고·참가 조건",
+        "url": "https://www.mida.gov.my/wp-content/uploads/2026/12/SH.25.2026-IklanSebutharga.pdf",
+        "status": "official-channel"
+      },
+      "opportunity": {
+        "needHypothesis": "MIDA 경영관리부 · 말레이시아 등록 보안 감사업체 측에 보안 진단·감사 분야의 공급·현지 지원을 함께 제시할 여지가 있다.",
+        "proposal": "서류를 이미 갖춘 현지 감사업체에 보안 진단 보고서 작성과 결과 관리 도구의 공급 가능성을 타진한다.",
+        "firstQuestion": "제출 자격을 갖춘 현지 감사업체가 외부 소프트웨어를 활용할 수 있으며 별도 승인이 필요합니까?",
+        "nextActions": [
+          "이번 공고는 신규 응찰 대상에서 제외한다.",
+          "공식 낙찰 결과와 재공고 여부를 확인한다.",
+          "동일 발주처의 차기 갱신 시점을 추적한다."
+        ],
+        "unknowns": [
+          "협력사 참여 및 외부 도구 사용 허용 범위",
+          "후속 솔루션 구매 계획"
+        ],
+        "personas": [
+          "it",
+          "partner",
+          "export",
+          "strategy"
+        ]
+      },
+      "assessment": {
+        "demand": 17,
+        "timing": 0,
+        "access": 8,
+        "value": 7,
+        "evidence": 9,
+        "reasons": {
+          "demand": "발주기관의 구매 대상이 공고에 명시됐다.",
+          "timing": "12월 17일 13시 한국시간에 마감됐으며 공식 연장 근거는 없다.",
+          "access": "SSM과 재무부 등록, 업종 코드 210111·210107, 유효한 납세 준수 증명서(TCC)를 확인해야 한다. 소프트웨어 구매 확정 건은 아니다.",
+          "value": "한국 공급사의 제품 또는 서비스 범위를 구체적으로 대조할 수 있다.",
+          "evidence": "공개 원문에서 발표일과 범위를 확인했다."
+        }
+      }
+    },
+    {
+      "id": "sa-geosa-48-419-6",
+      "projectKey": "48/419/6",
+      "company": "사우디 측량·공간정보청(GEOSA)",
+      "region": "중동",
+      "title": "사우디 공간정보청, 보안 관리 용역과 기존 라이선스 갱신",
+      "evidence": "Etimad 원문은 24개월 기존 Tenable 사용권 갱신과 보안 관리 용역의 투찰 마감을 12월 20일 15시 사우디 현지시간, 개찰을 21일 10시로 표시한다. 질의는 12월 14일 종료됐다.",
+      "deadline": "2026-12-20T15:00:00+03:00",
+      "stage": "질의 종료 · 현지 수행 조건",
+      "type": "입찰·RFP",
+      "date": "2026-12-17",
+      "dateKind": "verified",
+      "publishedAt": null,
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "GEOSA",
+      "url": "https://www.geosa.gov.sa/ar/Pages/Tenders.aspx",
+      "tags": [
+        "사이버보안",
+        "정보보안",
+        "인터넷 보안",
+        "사우디아라비아",
+        "공공·공간정보",
+        "보안 진단·감사",
+        "261239000305",
+        "보안 관리",
+        "Tenable",
+        "Etimad"
+      ],
+      "verifiedAt": "2026-12-18T07:36:00+09:00",
+      "status": "active",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "사우디아라비아",
+        "sector": "공공·공간정보",
+        "products": [
+          "보안 진단·감사"
+        ],
+        "target": "사우디 공공조달 등록 시스템통합사와 기존 제품 공급사",
+        "constraint": "리야드·제다 내 수행, ICT 업종, 기술·가격 단일파일과 입찰보증 조건이 표시된다. 기존 Tenable 갱신이 포함되며 국적·설명회·문서구매 마감은 공개 화면에서 확인되지 않았다.",
+        "cutoff": null,
+        "cutoffName": "",
+        "category": "cybersecurity"
+      },
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "GEOSA 목록과 Etimad 상세에서 공고 48/419/6, 참조 261239000305, 24개월 범위, 질의·투찰·개찰 시각을 확인했다."
+      },
+      "sources": [
+        {
+          "publisher": "GEOSA",
+          "title": "공식 입찰 목록 16번 · 48/419/6",
+          "url": "https://www.geosa.gov.sa/ar/Pages/Tenders.aspx",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        },
+        {
+          "publisher": "사우디 Etimad",
+          "title": "48/419/6 · 261239000305 상세",
+          "url": "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=zTK8ID9lRt8Erd%2A%40%40%2A%2A0T0ygWQ%3D%3D",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        }
+      ],
+      "contact": {
+        "label": "Etimad 공식 공고 상세",
+        "url": "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=zTK8ID9lRt8Erd%2A%40%40%2A%2A0T0ygWQ%3D%3D",
+        "status": "official-channel"
+      },
+      "opportunity": {
+        "needHypothesis": "사우디 공공조달 등록 시스템통합사와 기존 제품 공급사 측에 보안 진단·감사 분야의 공급·현지 지원을 함께 제시할 여지가 있다.",
+        "proposal": "입찰을 준비 중인 현지 주사업자에게 기존 제품을 보완하는 운영 보고·교육 지원 범위와 아랍어 지원 비용을 제시한다.",
+        "firstQuestion": "기존 제품 갱신과 구분해 외부 솔루션사가 맡을 수 있는 서비스 항목이 있습니까?",
+        "nextActions": [
+          "Etimad에서 번호 261239000305와 변경 공지를 확인한다.",
+          "현지 수행 및 기존 제품 공급 자격을 갖춘 원청을 확인한다.",
+          "외부 협력이 허용될 때만 지원 항목별 가격을 제안한다."
+        ],
+        "unknowns": [
+          "정확한 마감 시각과 해외 업체 자격",
+          "대체 제품 또는 하도급 허용 범위"
+        ],
+        "personas": [
+          "it",
+          "partner",
+          "export",
+          "strategy"
+        ]
+      },
+      "assessment": {
+        "demand": 17,
+        "timing": 4,
+        "access": 8,
+        "value": 7,
+        "evidence": 9,
+        "reasons": {
+          "demand": "발주기관의 구매 대상이 공고에 명시됐다.",
+          "timing": "12월 20일 21시 한국시간 마감이며 질의 기한은 끝났다.",
+          "access": "사우디 내 수행이 필요하다. 발주처 일정표에는 공고일과 제출 마감 시각이 없다. Etimad에서 시각과 자격을 먼저 확인한다.",
+          "value": "한국 공급사의 제품 또는 서비스 범위를 구체적으로 대조할 수 있다.",
+          "evidence": "GEOSA 목록과 Etimad 상세에서 범위와 정확한 시각을 확인했다."
+        }
+      }
+    },
+    {
+      "id": "bh-gh-15-2026",
+      "projectKey": "15/2026/GH",
+      "company": "바레인 정부병원",
+      "region": "중동",
+      "title": "바레인 정부병원, 방화벽 유지보수와 웹 프록시 36개월 계약 추진",
+      "evidence": "바레인 입찰위원회는 기존 Palo Alto 방화벽의 유지보수와 웹 프록시 사용권을 공고했다. 계약 중 장비 수명이 끝나면 교체하는 조건이며 대안 입찰을 허용한다.",
+      "deadline": "2026-12-27T13:30:00+03:00",
+      "stage": "지역 제한 입찰",
+      "type": "입찰·RFP",
+      "date": "2026-12-07",
+      "dateKind": "published",
+      "publishedAt": "2026-12-07",
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "바레인 입찰위원회",
+      "url": "https://www.tenderboard.gov.bh/TenderDetails/?id=15%2F2026%2FGH+%28GH26-ET-175%28TB%29%29",
+      "tags": [
+        "사이버보안",
+        "정보보안",
+        "인터넷 보안",
+        "바레인",
+        "의료",
+        "단말·네트워크",
+        "웹·앱",
+        "Government Hospitals",
+        "GH26-ET-175(TB)",
+        "방화벽",
+        "웹 프록시",
+        "Palo Alto",
+        "GCC"
+      ],
+      "verifiedAt": "2026-12-18T07:36:00+09:00",
+      "status": "active",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "바레인",
+        "sector": "의료",
+        "products": [
+          "단말·네트워크",
+          "웹·앱"
+        ],
+        "target": "정부병원 조달 담당부서와 걸프협력회의(GCC) 지역 유지보수 사업자",
+        "constraint": "참가 범위는 LOCAL GCC다. 대안을 허용해도 타사 제품의 전면 교체가 가능하다는 뜻은 아니다. 문서 구매 기한이 투찰보다 일주일 빠르다.",
+        "cutoff": "2026-12-20",
+        "cutoffName": "입찰문서 구매",
+        "category": "cybersecurity"
+      },
+      "entryUntil": "2026-12-19T23:59:59+03:00",
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "참가 범위는 LOCAL GCC다. 대안을 허용해도 타사 제품의 전면 교체가 가능하다는 뜻은 아니다. 문서 구매 기한이 투찰보다 일주일 빠르다. 바레인 입찰위원회 공개 대시보드에서 투찰 마감 13시 30분 AST를 추가 확인했다."
+      },
+      "sources": [
+        {
+          "publisher": "바레인 입찰위원회",
+          "title": "Palo Alto Firewall AMC & Web Proxy Service License",
+          "url": "https://www.tenderboard.gov.bh/TenderDetails/?id=15%2F2026%2FGH+%28GH26-ET-175%28TB%29%29",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        },
+        {
+          "publisher": "바레인 입찰위원회",
+          "title": "Public Dashboard · 제출 마감시각",
+          "url": "https://etendering.tenderboard.gov.bh/Tenders/publicDash?CTRL_STRDIRECTION=LTR&encparam=viewFlag&viewFlag=NewTenders",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        }
+      ],
+      "contact": {
+        "label": "조달 공고·참가 조건",
+        "url": "https://www.tenderboard.gov.bh/TenderDetails/?id=15%2F2026%2FGH+%28GH26-ET-175%28TB%29%29",
+        "status": "official-channel"
+      },
+      "opportunity": {
+        "needHypothesis": "정부병원 조달 담당부서와 걸프협력회의(GCC) 지역 유지보수 사업자 측에 단말·네트워크·웹·앱 분야의 공급·현지 지원을 함께 제시할 여지가 있다.",
+        "proposal": "현지 유지보수 사업자에게 기존 계약과 함께 제공할 수 있는 웹 보안 기능, 기술지원 범위, 3년 비용을 제시한다.",
+        "firstQuestion": "대안 입찰에서 별도 웹 보안 제품을 제안할 수 있는 범위와 필요한 제조사 증빙은 무엇입니까?",
+        "nextActions": [
+          "GCC 입찰 자격과 문서 구매 여부 확인",
+          "공식 질의로 대체 가능한 품목과 보증 조건 확인",
+          "현지 지원과 한국 제조사 지원을 나눈 3년 견적 제출 여부 결정"
+        ],
+        "unknowns": [
+          "대체 제품 허용 범위",
+          "기존 제조사 인증 필요 여부"
+        ],
+        "personas": [
+          "it",
+          "partner",
+          "export",
+          "strategy"
+        ]
+      },
+      "assessment": {
+        "demand": 17,
+        "timing": 5,
+        "access": 8,
+        "value": 7,
+        "evidence": 9,
+        "reasons": {
+          "demand": "발주기관의 구매 대상이 공고에 명시됐다.",
+          "timing": "공식 대시보드상 12월 27일 19시 30분 한국시간 투찰 마감이며 문서구매 기한은 더 빠르다.",
+          "access": "참가 범위는 LOCAL GCC다. 대안을 허용해도 타사 제품의 전면 교체가 가능하다는 뜻은 아니다. 문서 구매 기한이 투찰보다 일주일 빠르다.",
+          "value": "한국 공급사의 제품 또는 서비스 범위를 구체적으로 대조할 수 있다.",
+          "evidence": "공개 원문에서 발표일과 범위를 확인했다."
+        }
+      }
+    },
+    {
+      "id": "bh-pp-615-2026",
+      "projectKey": "615/2026/BTB",
+      "company": "바레인 검찰청",
+      "region": "중동",
+      "title": "바레인 검찰청, 디지털 증거 보관용 백업·재해복구 인프라 발주",
+      "evidence": "검찰청은 디지털 증거 관리 시설에 서버와 저장장치, 백업·재해복구 시스템 등을 공급하고 설치하는 3년 계약을 공고했다.",
+      "deadline": "2027-01-20T13:30:00+03:00",
+      "stage": "지역 제한 입찰",
+      "type": "입찰·RFP",
+      "date": "2026-12-09",
+      "dateKind": "published",
+      "publishedAt": "2026-12-09",
+      "eventDate": null,
+      "industry": "cybersecurity",
+      "source": "바레인 입찰위원회",
+      "url": "https://www.tenderboard.gov.bh/tenderdetails/?id=615%2F2026%2FBTB+%28PP%2F2026%2F06%29",
+      "tags": [
+        "사이버보안",
+        "정보보안",
+        "인터넷 보안",
+        "바레인",
+        "공공",
+        "데이터 보호",
+        "Public Prosecution",
+        "PP/2026/06",
+        "백업",
+        "재해복구",
+        "DR",
+        "증거 보존",
+        "GCC"
+      ],
+      "verifiedAt": "2026-12-18T07:36:00+09:00",
+      "status": "active",
+      "opportunityKind": "open-call",
+      "solution": {
+        "country": "바레인",
+        "sector": "공공",
+        "products": [
+          "데이터 보호"
+        ],
+        "target": "검찰청 조달부서와 GCC 지역 인프라 통합사업자",
+        "constraint": "참가 범위는 LOCAL GCC이며 대안 입찰은 허용하지 않는다. 백업 소프트웨어만으로 단독 응찰할 수 있는지는 확인되지 않았다.",
+        "cutoff": "2027-01-10",
+        "cutoffName": "입찰문서 구매",
+        "category": "cybersecurity"
+      },
+      "entryUntil": "2027-01-09T23:59:59+03:00",
+      "verification": {
+        "method": "official-page-read",
+        "scope": "public-facts",
+        "notes": "참가 범위는 LOCAL GCC이며 대안 입찰은 허용하지 않는다. 백업 소프트웨어만으로 단독 응찰할 수 있는지는 확인되지 않았다. 바레인 입찰위원회 공개 대시보드에서 투찰 마감 13시 30분 AST를 추가 확인했다."
+      },
+      "sources": [
+        {
+          "publisher": "바레인 입찰위원회",
+          "title": "Digital Forensic Laboratory Infrastructure Implementation",
+          "url": "https://www.tenderboard.gov.bh/tenderdetails/?id=615%2F2026%2FBTB+%28PP%2F2026%2F06%29",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        },
+        {
+          "publisher": "바레인 입찰위원회",
+          "title": "Public Dashboard · 제출 마감시각",
+          "url": "https://etendering.tenderboard.gov.bh/Tenders/publicDash?CTRL_STRDIRECTION=LTR&encparam=viewFlag&viewFlag=NewTenders",
+          "checkedAt": "2026-12-18T07:36:00+09:00"
+        }
+      ],
+      "contact": {
+        "label": "조달 공고·참가 조건",
+        "url": "https://www.tenderboard.gov.bh/tenderdetails/?id=615%2F2026%2FBTB+%28PP%2F2026%2F06%29",
+        "status": "official-channel"
+      },
+      "opportunity": {
+        "needHypothesis": "검찰청 조달부서와 GCC 지역 인프라 통합사업자 측에 데이터 보호 분야의 공급·현지 지원을 함께 제시할 여지가 있다.",
+        "proposal": "주사업자가 통합 견적에 넣을 수 있도록 백업 사용권과 3년 유지보수, 복구 검수 지원 조건을 제시한다.",
+        "firstQuestion": "원청의 통합 제안에 한국산 백업 소프트웨어를 포함하려면 어떤 납품 실적과 기술지원 증빙이 필요합니까?",
+        "nextActions": [
+          "지역 조달 자격을 갖춘 통합사업자 선정",
+          "문서 구매 후 품목별 필수 규격과 외부 공급사 허용 조건 확인",
+          "보관용량별 견적과 현지 유지보수 분담안 작성"
+        ],
+        "unknowns": [
+          "외부 소프트웨어 공급사 허용 조건",
+          "보관 용량과 검수 기준"
+        ],
+        "personas": [
+          "it",
+          "partner",
+          "export",
+          "strategy"
+        ]
+      },
+      "assessment": {
+        "demand": 17,
+        "timing": 11,
+        "access": 8,
+        "value": 7,
+        "evidence": 9,
+        "reasons": {
+          "demand": "발주기관의 구매 대상이 공고에 명시됐다.",
+          "timing": "공식 대시보드상 1월 20일 19시 30분 한국시간 투찰 마감이며 문서구매 기한은 더 빠르다.",
+          "access": "참가 범위는 LOCAL GCC이며 대안 입찰은 허용하지 않는다. 백업 소프트웨어만으로 단독 응찰할 수 있는지는 확인되지 않았다.",
+          "value": "한국 공급사의 제품 또는 서비스 범위를 구체적으로 대조할 수 있다.",
+          "evidence": "공개 원문에서 발표일과 범위를 확인했다."
+        }
+      }
+    }
+  ]
+}

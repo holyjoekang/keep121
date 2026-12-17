@@ -17,7 +17,8 @@
         "필리핀",
         "말레이시아",
         "인도네시아",
-        "남아프리카공화국"
+        "남아프리카공화국",
+        "태국"
       ],
       "sources": [
         "https://www.geosa.gov.sa/ar/Pages/Tenders.aspx",
@@ -35,7 +36,9 @@
         "https://sesami.online/mandai/businessOpportunities.jsp",
         "https://www.etenders.gov.za/",
         "https://www.kisa.or.kr/",
-        "https://company.ahnlab.com/"
+        "https://company.ahnlab.com/",
+        "https://www.netand.io/en/",
+        "https://pillsang.com/en/"
       ],
       "products": {
         "단말·네트워크": [
@@ -114,7 +117,7 @@
           "cutoff": "2026-12-10T23:59:00+04:00",
           "cutoffName": "입찰서류 판매",
           "title": "오만 ASYAD 관리형 보안서비스 갱신 공고",
-          "evidence": "ASYAD가 관리형 보안서비스 갱신을 위해 현지 업체 대상 공고 43/2026/ASYAD를 게시했다. 입찰서류 판매는 12월 10일에 끝났다.",
+          "evidence": "ASYAD의 관리형 보안서비스 갱신 공고는 입찰서류 판매가 12월 10일 끝났고, 질의 마감은 정정 후 12월 17일 10시 오만 현지시간에 종료됐다. 투찰은 12월 20일 23시 59분까지지만 신규 참여는 재개되지 않았다.",
           "stage": "신규 참여 마감",
           "sources": [
             [
@@ -124,7 +127,7 @@
             ]
           ],
           "target": "오만 현지 보안관제 사업자 제휴 담당",
-          "constraint": "현지 업체 한정으로 대안 입찰은 허용되지 않는다. 이번 공고에는 신규 참여할 수 없다.",
+          "constraint": "현지 업체 한정이며 입찰서류 판매 기한이 끝났다. 질의 기한 정정은 신규 참여 재개가 아니므로 이번 공고에는 새로 응찰할 수 없다.",
           "proposal": "물류 고객을 지원하는 현지 관제 사업자를 대상으로 향후 갱신과 신규 고객 제안에 쓸 다국어 보고 자동화 시연을 준비한다.",
           "firstQuestion": "차기 물류 고객 제안 때 함께 검토할 보안관제 솔루션에 어떤 현지 지원 조건이 필요합니까?",
           "actions": [
@@ -138,7 +141,7 @@
           ],
           "kind": "closed",
           "region": "중동",
-          "checked": "2026-12-16"
+          "checked": "2026-12-18"
         },
         {
           "id": "bh-bourse-falcon-202612",
@@ -834,6 +837,65 @@
           "kind": "closed",
           "region": "아프리카",
           "checked": "2026-12-17"
+        },
+        {
+          "id": "netand-hiware-thailand-202612",
+          "projectKey": "netand-hiware-thailand",
+          "company": "넷앤드(NETAND)",
+          "country": "태국",
+          "sector": "의료·부동산·숙박",
+          "products": [
+            "인증·접근",
+            "데이터 보호"
+          ],
+          "keywords": [
+            "HIWARE",
+            "IAM",
+            "PAM",
+            "특권계정",
+            "접근통제",
+            "데이터 마스킹",
+            "태국"
+          ],
+          "date": "2026-12-16",
+          "deadline": null,
+          "cutoff": null,
+          "cutoffName": "",
+          "title": "넷앤드, 태국 의료·부동산·숙박 기업에 HIWARE 구축",
+          "evidence": "넷앤드는 태국의 대형 의료기관, 부동산·숙박그룹과 헬스케어 기업에 IAM·PAM 플랫폼 HIWARE를 구축했다고 공식 발표했다. 고객명, 구축일, 수량과 계약금액은 공개되지 않았다.",
+          "stage": "태국 구축 사례 · 고객명·계약조건 미공개",
+          "sources": [
+            [
+              "넷앤드",
+              "HIWARE 태국 주요 산업 구축 발표",
+              "https://www.prnewswire.com/apac/news-releases/netand-expands-in-thailand-with-hiware-deployments-across-key-enterprise-sectors-302968529.html"
+            ],
+            [
+              "넷앤드",
+              "HIWARE 제품·회사 공식 정보",
+              "https://www.netand.io/en/main/"
+            ]
+          ],
+          "channel": [
+            "넷앤드 공식 파트너 문의",
+            "https://www.netand.io/en/contact/becomePartner/"
+          ],
+          "target": "태국 의료·숙박·부동산 분야의 IAM·PAM 유통·통합사업자",
+          "constraint": "회사 명의 발표로 구축 사실은 확인됐지만 최종 고객명, 계약일, 수량, 금액과 현지 파트너는 공개되지 않았다. 2027년 파트너 확대 계획은 향후 계획이며 신규 입찰로 해석하지 않는다.",
+          "proposal": "태국 PDPA 대응과 하이브리드 환경의 특권계정·DB 접근통제를 묶어 의료·숙박 업종별 현지 도입사례 자료로 활용한다.",
+          "firstQuestion": "태국 고객의 다음 확장 단계에서 현지 운영 파트너가 맡아야 할 구축·지원 범위는 무엇입니까?",
+          "actions": [
+            "공개되지 않은 고객명을 추정하지 않고 업종별 요구사항만 정리한다.",
+            "태국 파트너 확대 시 필요한 인증·언어·현지 지원조건을 확인한다.",
+            "추가 고객 또는 공식 현지 파트너 발표가 나오면 독립 기회 여부를 재검증한다."
+          ],
+          "unknowns": [
+            "최종 고객과 현지 파트너",
+            "계약 규모·기간과 구축 시점"
+          ],
+          "kind": "case",
+          "region": "동남아",
+          "checked": "2026-12-18"
         }
       ]
     }
