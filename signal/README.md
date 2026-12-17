@@ -11,8 +11,15 @@
 | 기회 발굴 | [홈](https://keep121.co.kr/signal/) · [기회](signals.json) · [공식 접점](contacts.json) | 회사와 지역, 발표일과 원문을 확인하고 다음 행동을 정합니다. 발행·보류·중복 판정은 [운영 기준](OPERATIONS.md)을 따릅니다. |
 | 시장과 솔루션 | [국가별 GTM](https://keep121.co.kr/signal/gtm/) · [솔루션](solutions.json) | 국가별 우선 후보와 기업 브리프를 검토합니다. [GTM 관리](gtm/README.md)에서 생성 방법을 확인합니다. |
 | 영업 전략 | [AI 글로벌 영업팀](https://keep121.co.kr/signal/agents/) · [사례](https://keep121.co.kr/signal/cases/) · [Smart BTU](https://keep121.co.kr/signal/cases/smart-btu/) | 기존 7개 역할의 산출물과 검토자를 구분합니다. Smart BTU에서는 고정 후보 10곳을 비교합니다. |
-| 수출 사례 | [수출 성공사례](https://keep121.co.kr/signal/#export-success) · [사례 데이터](export-cases.json) | 2026-12-18 89차: 100개 슬롯·10유형별 10개 유지. 피에스비바이오·푸드웨어 개별 공식 성과 원문 직접 열람 실패로 공개 보류, 선정 98개·보류 2개. 신규 후보 씨앤에스메디칼·KC테크놀러지의 공식 홈페이지 본문 미확보로 교체하지 않음. 전수 독립검증 및 운영 확인 미완료. |
+| 수출 사례 | [수출 성공사례](https://keep121.co.kr/signal/#export-success) · [사례 데이터](export-cases.json) | 2026-12-18 90차: 100개 슬롯·10유형별 10개. 푸드웨어→한스바이오메드 동일 유형 교체(2025-10-01 일본 이지티콘 독점판매계약, KRX 및 기업 홈페이지 직접 확인), 선정 99·보류 1. 전수 독립검증 및 운영 확인 미완료. |
 | 교육·실습 | [과정 안내](learn/README.md) · [실습실](sales-lab/README.md) · [자료실](learn/board/README.md) | 워크북에서 사례를 읽고, 교시별 실습과 자료를 연 뒤, AX 현업 적용으로 이어집니다. |
+
+### 수출 사례 90차 검증 기록 (2026-12-18)
+
+- PR #265 Data QA(50091951122) 및 UI QA(50091951118) 성공 확인 후 병합(8826547488cd38ed6d2d96e6b504b05ccf4f8d12). 푸드웨어의 개별 원문 접근 실패 슬롯을 한스바이오메드로 교체. [KRX 반기보고서](https://kind.krx.co.kr/external/2026/05/14/000560/20260514001271/11012.htm) 본문에서 중소기업·법인·2025-10-01 SOLROS K.K. 일본 이지티콘 독점판매계약 확인, [공식 기업 소개](https://www.hansbiomed.com/about/introduction) 직접 열람. 계약액·발주·이행 미공개; 2026년 게시일을 성과일로 사용하지 않음. DOI 출판사 확인.
+- 피에스비바이오: 공식 홈페이지 확인, 전북도 원문 및 단축 URL 직접 접근 실패. pending 유지. 씨앤에스메디칼: [경기도 공식 발표](https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=70550) 2026년 6월 베트남 100만 달러 추가 계약 확인, 공식 도메인 HTTP/HTTPS 403으로 미선정.
+- 신규 후보 비엠코스: [공식몰](https://www.brmudkorea.com/) 법인 확인; [2026-12-10 보도](https://www.todaychungnam.net/news/articleView.html?idxno=482823) 12/1 튀르키예 30만 달러, 12/4 말레이시아 20만 달러 계약. 지자체 직접 원문 미확보로 전시회·상담회 유형 후보 유지. 리센스메디컬: [공식몰](https://cooloa600.com/) 법인 확인, [9/17 보도](https://view.asiae.co.kr/article/2026091615104961992) 일본 INFIX 독점계약, 기업/구매자 공식 개별 계약 원문 미확보로 미선정.
+- 기존 7 Agent 플레이북으로 신규 사례 계획 재산출, 독립 실행 0회. 100개 슬롯/99 선정/1 보류/700 적용안 유지. 운영 사이트 직접 접근 실패. 필수 QA 성공 전 병합 금지.
 
 ### 수출 사례 89차 검증 기록 (2026-12-18)
 
