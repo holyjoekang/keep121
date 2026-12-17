@@ -166,9 +166,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-17 13:41 | #253 KeepSignal export cases: fourth post-selection source audit (40 of 100 reviewed) | export-cases.json | [37665657](https://github.com/holyjoekang/keep121/commit/376656577e2178c6d91d2a2f2851c869472eb67f) |
 | 2026-12-17 12:42 | #252 KeepSignal export cases: third post-selection source audit (30 of 100 reviewed) | export-cases.json | [a9aa31ee](https://github.com/holyjoekang/keep121/commit/a9aa31ee6cae782e5fdcca043b226b5772e2323a) |
 | 2026-12-17 11:38 | #251 KeepSignal export cases: second post-selection source audit (20 of 100 reviewed) | export-cases.json | [a4691f59](https://github.com/holyjoekang/keep121/commit/a4691f59dee9a75449f5eb1ba3ff6283b7b43f80) |
 | 2026-12-17 10:43 | #250 KeepSignal export cases: post-merge source audit (10 of 100) | export-cases.json | [b94a3c6d](https://github.com/holyjoekang/keep121/commit/b94a3c6d27c1b64ebbc622e42d53ebeee20fa39f) |
 | 2026-12-17 09:39 | #249 KeepSignal export cases: UNIUNI indirect to direct export (100/100 data selection) | assets/signal-export.js, export-cases.json, index.html 외 1개 | [b8fe3ac4](https://github.com/holyjoekang/keep121/commit/b8fe3ac4c171d343b9431ce42f892caabb14cc11) |
-| 2026-12-17 08:44 | #247 KeepSignal export cases: SeniorVibe first paid service export (99/100) | assets/signal-export.js, export-cases.json, index.html 외 1개 | [d3bd7218](https://github.com/holyjoekang/keep121/commit/d3bd72180cbdbdf2f0d8cb38f53e705a466b1dba) |
 <!-- keep121-menu-log:end -->
