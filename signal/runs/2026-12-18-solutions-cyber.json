@@ -11,7 +11,30 @@
   },
   "count": 189,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "status": "verified",
+    "verifiedAt": "2026-12-18T07:52:00+09:00",
+    "commit": "8ddd106094046b9c5d558de5247a3ca42dee381c",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/274",
+    "dataWorkflow": "https://github.com/holyjoekang/keep121/actions/runs/50175626372",
+    "uiWorkflow": "https://github.com/holyjoekang/keep121/actions/runs/50175626422",
+    "url": "https://keep121.co.kr/signal/#solutions",
+    "radarUrl": "https://keep121.co.kr/signal/#radar-all",
+    "feedRunId": "2026-12-18-solutions-cyber",
+    "count": 189,
+    "activeCount": 175,
+    "solutionCount": 49,
+    "solutionActive": 32,
+    "recent7Count": 18,
+    "recent30Count": 46,
+    "checks": [
+      "KeepSignal data QA passed on PR",
+      "Keep family UI QA passed on PR at required widths",
+      "Production solutions page showed 2026-12-18 07:36 KST, 49 records and 32 active opportunities",
+      "Production radar showed 175 active opportunities, new 6, updated 5 and held/closed 3",
+      "Production radar contained Qatar MECC, Japan NICT, Philippines APC-026-26 and Pillsang Japan records"
+    ]
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
