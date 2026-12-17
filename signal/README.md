@@ -11,7 +11,7 @@
 | 기회 발굴 | [홈](https://keep121.co.kr/signal/) · [기회](signals.json) · [공식 접점](contacts.json) | 회사와 지역, 발표일과 원문을 확인하고 다음 행동을 정합니다. 발행·보류·중복 판정은 [운영 기준](OPERATIONS.md)을 따릅니다. |
 | 시장과 솔루션 | [국가별 GTM](https://keep121.co.kr/signal/gtm/) · [솔루션](solutions.json) | 국가별 우선 후보와 기업 브리프를 검토합니다. [GTM 관리](gtm/README.md)에서 생성 방법을 확인합니다. |
 | 영업 전략 | [AI 글로벌 영업팀](https://keep121.co.kr/signal/agents/) · [사례](https://keep121.co.kr/signal/cases/) · [Smart BTU](https://keep121.co.kr/signal/cases/smart-btu/) | 기존 7개 역할의 산출물과 검토자를 구분합니다. Smart BTU에서는 고정 후보 10곳을 비교합니다. |
-| 수출 사례 | [수출 성공사례](https://keep121.co.kr/signal/#export-success) · [사례 데이터](export-cases.json) | 2026-12-17 85차: 100개 슬롯(10개 유형별 10개) 유지. 창의씨앤알 공식 회사소개·NICE 분류·기업이 게시한 aT 사례집 PDF 본문 직접 재확인으로 선정 복원(예상 수출액 제외). 우양의 구매국 미확인 슬롯을 파마리서치(브라질 DermaDream, 2026년 1월 독점 공급계약, KRX 중견기업 공시)로 1:1 교체. 계약액·허가 후 이행·매출·수금 미확인. 데이웰즈 영천시 상세 원문 직접 접근 실패로 공개·검색·추천 제외 유지. 데이터상 선정 99, 보류 1, 700개 Agent 적용안. 전수 필수조건 독립 검증 및 운영 반영 미완료. 독립 Agent 실행 없음. |
+| 수출 사례 | [수출 성공사례](https://keep121.co.kr/signal/#export-success) · [사례 데이터](export-cases.json) | 2026-12-17 87차: 100개 슬롯(10개 유형별 10개). 데이웰즈→담꽃 1:1 교체(2025 뉴욕 팬시푸드쇼 15만 달러 계약, 식품진흥원 공식 원문·기업 홈페이지 직접 확인). 미국 시장·계약별 최종 수출국·실현 매출을 구분. 데이터상 선정 100, 보류 0, 700개 적용안. 모든 필수조건 독립 검증 및 운영 반영 미완료. 독립 Agent 실행 없음. |
 | 교육·실습 | [과정 안내](learn/README.md) · [실습실](sales-lab/README.md) · [자료실](learn/board/README.md) | 워크북에서 사례를 읽고, 교시별 실습과 자료를 연 뒤, AX 현업 적용으로 이어집니다. |
 
 ## 교육·실습 개편
@@ -138,6 +138,23 @@
 - 회사 소개(#about): 만든 계기 · 전문성 · 효과 · Keep Family 연계.
 
 ## 수출 성공사례 라이브러리 (#export-success, V1.2)
+### 86차 정부지원 활용 교체 후보 검증 기록 (2026-12-17)
+
+- 데이웰즈: [공식 회사소개](https://daywellz.com/en/about) 직접 확인, [영천시 공식 상세](https://www.yc.go.kr/news/ycNews/view.do?mId=0200000000&newsEpctNo=27385&searchCategory=1) 직접 접근 실패. 2025-09-18 캐나다 선적식 34,000달러 상당, 검색 색인과 [2025-09-19 교차 보도](https://www.newsro.kr/articles/1300597)만 확인. pending 유지 및 sourceStatus 정정.
+- 더미스: [공식 회사소개](https://www.dermis.co.kr/shopinfo/company.html), [중기부 2026-11-10 공식 발표](https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072352&cbIdx=86&parentSeq=1072352) 직접 열람. 2024년 약 3.8만 달러 → 2026년 약 27만 달러 수출실적. 개별 실현 수출국·집계 종료일 미확인, 보류.
+- 랩오투원: [공식 뉴스룸](https://home.vessellink.com/resource/newsroom) 및 [회사소개](https://home.vessellink.com/company) 직접 열람. [부산시 2025-01-09 공식 발표](https://www.busan.go.kr/nbtnewsBU/1663371) 검색 색인상 ABB 3년 공급계약 12만 달러; 상세 원문 직접 접근 실패, 실제 공급국·제품별 계약 이행 미확인, 보류.
+- 아일랜드(감자아일랜드): [기업 홈페이지](https://www.gamjaisland.com/) 및 [KOTRA 2026-09-18 공식 영상 안내](https://president.globalwindow.org/kz.video.VideoBoardDetail.do?noti_seq=886) 직접 열람. 중국 진출 언급은 확인되나 기업 개별 계약의 공식 상세 원문과 성과일 근거 미확보, 보류.
+- 달스팜·유베리: 지자체 발표 검색 색인상 선적 후보. 기업 공식 홈페이지 본문 및 상세 성과 원문 직접 확인 미완료, 보류.
+
+후보는 공개 사례 100개 슬롯 외부의 검증 대기 목록이며 선정 건수에 산입하지 않는다. 계약·발주·선적·매출·수금은 구분하고, DOI는 일반 연구로만 취급한다.
+
+### 87차 정부지원 활용 1:1 교체 (2026-12-17)
+
+- 데이웰즈: 공식 회사소개 재열람, 영천시 상세 원문 재접근 실패. 기존 검증 보류 상태에서 교체(과거 근거는 86차 기록 및 PR #262에 보존).
+- 담꽃: [공식 회사소개](https://www.damccot.com/shopinfo/company.html), [식품진흥원 공식 원문(2025-07-09)](https://www.foodpolis.kr/web/Board/3806/detailView.do), [기업 전시 기록](https://damccot.com/article/archive-%EB%8B%B4%EA%BD%83-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/13/5565/), [중소기업 분류](https://www.jobkorea.co.kr/Recruit/Co_Read/C/39538260) 본문 직접 확인. 2025-06-29~07-01 15만 달러 수출계약, 정확한 일자 미공개. 공동관 전체 25만 달러와 구분. [2026-10-29 기업 인터뷰](https://m.kr.aving.net/news/articleView.html?idxno=1816399)로 미국 유통 확인; 계약별 최종 수출국·이행·수금 미공개. 일반 연구 [DOI](https://doi.org/10.3390/economies9030127) 별도.
+- 씨이에스: [KOTRA 참가기업 후기](https://president.globalwindow.org/em.bsnsReview.BsnsReviewDetail.do?entr_post_seq=351)에서 2026-09-16 우즈베키스탄 공급계약 확인. 공식 홈페이지 cescom.co.kr 및 ces-beauty.com 직접 접근 실패로 미선정. 해담은은 공식 성과 발표와 검색된 기업 홈페이지의 법인이 불일치해 미선정. 제키스는 공식 개별 계약 원문 미확보로 미선정.
+- PR #262는 두 QA가 통과했으나 최신 main과 충돌하므로 그 기록을 이 PR에 보존하고 최신 main 기반으로 재검증. 데이터상 선정 100개와 전수 필수조건 독립 검증 및 운영 검증은 별개.
+
 - 데이터: `scripts/signal_export/playbooks.json`(10개 유형 플레이북·7개 Agent 템플릿·사례 보강) + `signal/export-cases.json`(사례 원본).
 - 빌드: `python3 scripts/signal_export/build.py` → `signal/export-cases.json`(유형·Agent 적용안 포함)과 `#export-success` 섹션 컨테이너 갱신.
 - 렌더: `signal/assets/signal-export.js` / `.css` (유형 플레이북, 검색·필터·닮은 순 정렬, 사례 상세 팝업: 원문 사실 A / KeepSignal 적용안 B).
