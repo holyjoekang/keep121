@@ -193,9 +193,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-18 00:38 | #264 KeepSignal export audit 88: strengthen legal identity and source evidence | export-cases.json | [3cab8fb5](https://github.com/holyjoekang/keep121/commit/3cab8fb5fd68c3a65c935ea6d6376bcbd0e94e03) |
 | 2026-12-17 23:42 | KeepSignal export audit 87: Damccot replacement and synchronized cache (#263) | assets/signal-export.js, export-cases.json, index.html 외 1개 | [8d083459](https://github.com/holyjoekang/keep121/commit/8d083459266b3824d5dd56627ddf7c3791369fcc) |
 | 2026-12-17 21:34 | #261 KeepSignal export audit 85: CNR restoration and PharmaResearch replacement | export-cases.json | [b9da17eb](https://github.com/holyjoekang/keep121/commit/b9da17eb822cf80c164327cf369a867792616f47) |
 | 2026-12-17 20:42 | #260 KeepSignal export audit 84: Mojeon replacement and DYM evidence restoration | export-cases.json | [8d4a260a](https://github.com/holyjoekang/keep121/commit/8d4a260a7ff6c85b50252708860918e9ef810de3) |
 | 2026-12-17 19:37 | #259 KeepSignal export evidence audit 83: complete first review pass, gate missing evidence | export-cases.json | [79763b53](https://github.com/holyjoekang/keep121/commit/79763b538ddf894eff2f08c66b913a36bcd94a62) |
-| 2026-12-17 18:45 | #258 KeepSignal export evidence audit 82: restore Bixolon and verify destination | export-cases.json | [7488e0a0](https://github.com/holyjoekang/keep121/commit/7488e0a02072de82dd23b3e6033d8a89e14897ac) |
 <!-- keep121-menu-log:end -->
