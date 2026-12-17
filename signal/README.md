@@ -216,9 +216,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-18 03:43 | #267 KeepSignal export audit 91: verify exhibition candidates and preserve eligibility gate | export-cases.json | [00a1ce4a](https://github.com/holyjoekang/keep121/commit/00a1ce4a1173d2a76b94ee147de5f4fc3219699a) |
 | 2026-12-18 02:35 | #266 KeepSignal export audit 90: verified Japan distributor replacement | export-cases.json | [619bcaf8](https://github.com/holyjoekang/keep121/commit/619bcaf879bfd2a808a91dfb4be0d04413567741) |
 | 2026-12-18 01:37 | #265 KeepSignal export audit 89: enforce individual source eligibility | assets/signal-export.js, export-cases.json, index.html 외 1개 | [88265474](https://github.com/holyjoekang/keep121/commit/8826547488cd38ed6d2d96e6b504b05ccf4f8d12) |
 | 2026-12-18 00:38 | #264 KeepSignal export audit 88: strengthen legal identity and source evidence | export-cases.json | [3cab8fb5](https://github.com/holyjoekang/keep121/commit/3cab8fb5fd68c3a65c935ea6d6376bcbd0e94e03) |
 | 2026-12-17 23:42 | KeepSignal export audit 87: Damccot replacement and synchronized cache (#263) | assets/signal-export.js, export-cases.json, index.html 외 1개 | [8d083459](https://github.com/holyjoekang/keep121/commit/8d083459266b3824d5dd56627ddf7c3791369fcc) |
-| 2026-12-17 21:34 | #261 KeepSignal export audit 85: CNR restoration and PharmaResearch replacement | export-cases.json | [b9da17eb](https://github.com/holyjoekang/keep121/commit/b9da17eb822cf80c164327cf369a867792616f47) |
 <!-- keep121-menu-log:end -->
