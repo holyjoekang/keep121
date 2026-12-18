@@ -949,139 +949,6 @@
    ]
   },
   {
-   "company": "미러로이드",
-   "industry": "IT·AI",
-   "country": "일본",
-   "type": "디지털·서비스 수출",
-   "product": "AI 스마트미러 솔루션",
-   "profile": "주식회사 미러로이드(대표 정지혜), 2019년 설립 AI 스마트미러·디지털 콘텐츠 기업. 경기도 일자리 플랫폼에서 중소기업 확인.",
-   "goal": "일본 디지털 서비스 판로 확대",
-   "process": "일본 대리점 및 현지 납품 기반 구축(기존 판교 기업 인터뷰) → 2026년 10월 28~29일 NIPA 도쿄 비즈니스 매칭 행사 → 수출계약 체결",
-   "fact": "NIPA 2026-10-29 공식 발표: 10월 28~29일 한일 디지털 비즈니스 파트너십에서 미러로이드의 수출계약 체결 확인. 다른 5개사의 MOU와 구분. 계약 상대방, 제품 세부 모델, 금액, 납품·매출 미공개. 행사 전체 458억원 상담액은 개별 실적 아님.",
-   "website": "https://www.mirrorroid.co.kr/en/page/greetings.php",
-   "websiteStatus": "공식 사이트 확인",
-   "url": "https://www.nipa.kr/home/4-4-1/16981",
-   "date": "2026-10-29",
-   "agent": "일본 미용 서비스 DX 수요 및 설치·운영 환경 비교",
-   "human": "현지 계약·데이터 처리·유지보수 범위 승인",
-   "output": "일본 솔루션 제안 및 운영 조건표",
-   "sourceStatus": "공개 원문 확인",
-   "checkedAt": "2026-12-18",
-   "outcomeKind": "수출계약(금액·실현 매출 미확인)",
-   "successFactors": "기존 현지 공급경험과 공식 비즈니스 매칭 활용(공개자료 기반 분석); 이번 계약의 구체적인 협상 과정 및 요인 미공개.",
-   "research": {
-    "title": "The Uppsala internationalization process model revisited: From liability of foreignness to liability of outsidership",
-    "authors": "Jan Johanson, Jan-Erik Vahlne",
-    "year": 2009,
-    "url": "https://doi.org/10.1057/jibs.2009.24",
-    "scope": "일반 국제화 네트워크 이론: 신뢰 형성과 관계 기반 지식 창출; 미러로이드 개별 계약의 직접 근거 아님."
-   },
-   "sourceLinks": [
-    {
-     "label": "판교테크노밸리 기업 인터뷰(일본 납품 및 대리점 사업)",
-     "url": "https://www.pangyotechnovalley.org/base/board/read?boardManagementNo=16&boardNo=1618&menuLevel=2&menuNo=53"
-    },
-    {
-     "label": "일본 Mirart 공식 제품·도입 소개(현지 판매 근거, 구매자 독립 증빙 아님)",
-     "url": "https://mirart.jp/mirror/"
-    },
-    {
-     "label": "국내 미러로이드 공식 브랜드 기업소개",
-     "url": "https://dboard.mirartstudio.co.kr/bbs/content.php?co_id=company"
-    },
-    {
-     "label": "경기도 일자리 플랫폼 기업정보",
-     "url": "https://job.gg.go.kr/empmn/desEntDtl.do?bizrno=4818601309"
-    },
-    {
-     "label": "2026년 DIPS 기업 소개(별도 일본 계약)",
-     "url": "https://dips1000.net/com_contents_gall/7"
-    },
-    {
-     "label": "국내 브랜드 사이트 후보(검색 색인만 확인, 본문 직접 열람 실패)",
-     "url": "https://www.mirart.kr/"
-    },
-    {
-     "label": "미러로이드 공식 영문 홈페이지(본문 직접 열람)",
-     "url": "https://www.mirrorroid.co.kr/en/"
-    },
-    {
-     "label": "미라트뷰티 공식 브랜드 사이트(대표·사업자번호 확인)",
-     "url": "https://mirart.co.kr/intro"
-    },
-    {
-     "label": "미러로이드 공식 대표 인사말(법인명 확인)",
-     "url": "https://www.mirrorroid.co.kr/en/page/greetings.php"
-    }
-   ],
-   "reviewStatus": "2026-12-14 NIPA 원문 직접 열람 및 공식 브랜드 기업소개 검색 색인 본문 확인. 브랜드 사이트 직접 재열람 실패. 경기도 일자리 플랫폼·NICE 중소기업 분류 확인, 별도 확인서 미확보. 2026-05-19 DIPS 소개의 일본 유통·호텔 계약은 10월 계약과 동일 여부 미확인. DOI 출판사 원문 확인. / 2026-12-14 재조회에서도 직접 본문 미반환으로 엄격한 기준에 따라 공개 보류. / 2026-12-15 NIPA 실제 수출계약 공식 원문 재열람; 국내 브랜드 후보 mirart.kr 및 기존 dboard 공식 소개 본문 직접 접근 실패. 검색 색인 법인명은 직접 확인으로 계산하지 않음. / 2026-12-15 NIPA 2026-10-29 원문 재열람: 수출계약과 MOU 구분 재확인. 국내 공식 홈페이지 본문 직접 확인 실패; 공개 제외 유지. / 2026-12-15 공식 영문 홈페이지 및 대표 인사말 본문 직접 열람 성공. 공식 브랜드 사이트 미라트뷰티 /intro의 대표 정지혜·사업자번호 481-86-01309·기업 메일 도메인 일치 확인. 경기도 일자리 플랫폼 검색 색인에서 동일 사업자번호 및 중소기업 분류 확인(직접 재열람 실패, 확인서 미확보). NIPA 공식 원문 308행 수출계약 재확인. 계약 제품 상세 미공개로 제품란은 기업 대표 솔루션이며 이번 계약 품목으로 단정하지 않음. 일반 국제화 네트워크 연구 DOI 출판사 초록 직접 확인. / 2026-12-17 사후 재조회: NIPA 원문 308행 실제 수출계약 직접 확인. 공식 영문 홈페이지 및 국내 브랜드·자료실 페이지는 직접 본문 재추출 실패; 공식 도메인 검색 색인의 회사소개·법인번호 481-86-01309 및 경기도 일자리 플랫폼 중소기업 색인 확인. 12/15 직접 열람 기록과 별개로 이번 직접 홈페이지 재검증 미완료. 계약 세부 품목·이행 미공개. / 112차 NIPA 수출계약 본문 직접 확인. 기업 공식 영문·브랜드 사이트 직접 본문 재열람 실패(검색 색인 법인정보만 확인). 적격 홈페이지 재확인 또는 동일 유형 교체 전 공개 제외.",
-   "achievementDate": "2026-10-28~29 (행사 기간, 개별 서명일 미공개)",
-   "achievementSort": "2026-10-29",
-   "selectionStatus": "pending",
-   "selectionReason": "112차 NIPA 수출계약 본문 직접 확인. 기업 공식 영문·브랜드 사이트 직접 본문 재열람 실패(검색 색인 법인정보만 확인). 적격 홈페이지 재확인 또는 동일 유형 교체 전 공개 제외.",
-   "steps": [
-    "일본 대리점 및 현지 납품 기반 구축(기존 판교 기업 인터뷰)",
-    "2026년 10월 28~29일 NIPA 도쿄 비즈니스 매칭 행사",
-    "수출계약 체결"
-   ],
-   "plan": [
-    {
-     "id": "diagnosis",
-     "no": 1,
-     "name": "수출진단 Agent",
-     "task": "AI 스마트미러 솔루션 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
-     "output": "수출역량 진단서 · 유망국 3개"
-    },
-    {
-     "id": "signal",
-     "no": 2,
-     "name": "글로벌 신호 Agent",
-     "task": "일본 IT·AI 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
-     "output": "검증된 기회 피드"
-    },
-    {
-     "id": "matching",
-     "no": 3,
-     "name": "매칭 Agent",
-     "task": "일본 미용 서비스 DX 수요 및 설치·운영 환경 비교",
-     "output": "Top 10 브리프"
-    },
-    {
-     "id": "gtm",
-     "no": 4,
-     "name": "GTM Agent",
-     "task": "일본 산업별 도입 수요·규제·경쟁 솔루션 비교와 PoC 대상 선정",
-     "output": "GTM 전략서 · 90일 로드맵"
-    },
-    {
-     "id": "buyer",
-     "no": 5,
-     "name": "바이어 Agent",
-     "task": "일본 도입 후보 기관·기업의 IT·현업 담당 조직 확인",
-     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
-    },
-    {
-     "id": "sales",
-     "no": 6,
-     "name": "영업 Agent",
-     "task": "PoC 제안서·사례 자료·데모 시나리오 초안, 단계별 파이프라인 관리",
-     "output": "제안서·메일 초안 · 파이프라인"
-    },
-    {
-     "id": "voucher",
-     "no": 7,
-     "name": "바우처 Agent",
-     "task": "SW·서비스 수출 지원사업과 바우처 활용 가능성 확인",
-     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
-    }
-   ],
-   "decide": [
-    "현지 계약·데이터 처리·유지보수 범위 승인",
-    "PoC 범위·비용 승인",
-    "현지 파트너 계약 결정"
-   ]
-  },
-  {
    "company": "지에프씨생명과학",
    "industry": "뷰티·소비재",
    "country": "베트남·이탈리아",
@@ -3688,6 +3555,122 @@
     "검사 사양·샘플 검증·가격·납기·검수 책임·대금지급 일정과 고객 신용 승인; 선적·수금 증빙 확보",
     "실증 범위·보증 조건 승인",
     "가격·납기·계약 협상"
+   ]
+  },
+  {
+   "company": "에이셉익스프레스",
+   "industry": "IT·AI·물류",
+   "country": "미국",
+   "type": "디지털·서비스 수출",
+   "product": "ASAP C AI 무역규제 분석 플랫폼",
+   "profile": "주식회사 에이셉익스프레스(대표 안용진), 2022년 설립. AI 무역·물류 소프트웨어 기업. 공식 회사·제품 홈페이지에서 법인명 및 사업자번호 확인, K-Global 기업 소개와 THE VC 중소기업 분류 대조(법정 확인서 미확보).",
+   "goal": "미국 기업의 복수 품목·무역 경로별 수입규제 분석과 플랫폼 사용 수요를 유료 계약으로 전환",
+   "process": "무역·물류 현업 경험 기반 ASAP C 개발 → 미국 고객의 품목별 수입규제 분석 수요 확인 → 2026년 6월 11개 품목·6개 무역 경로의 규제·인증 설정 및 1년 플랫폼 라이선스 서비스 계약 체결",
+   "fact": "기업·Gravity Ventures 공동 공식 보도자료(2026-12-10)에 2026년 6월 미국 소재 고객과 66,500달러 서비스 계약 체결 명시. 11개 품목·6개 무역 경로의 규제·인증 요건 설정 및 1년 플랫폼 라이선스 포함. 고객 실명·정확한 계약일·실제 서비스 이행·실현 매출·수금 미공개. 별도 4건 협상 및 싱가포르·일본 미팅은 성과에 합산하지 않음.",
+   "website": "https://about.asapx.ai/",
+   "websiteStatus": "공식 사이트 확인",
+   "url": "https://www.prnewswire.com/news-releases/asap-c-supports-exporters-from-customs-and-shipping-preparation-through-execution-302963270.html",
+   "date": "2026-12-10",
+   "agent": "미국 수입규제 분석·품목별 HS 코드 검토 수요와 무역기업 DX 구매 조건을 비교하고 전문가 검토가 필요한 항목 식별",
+   "human": "품목·경로별 서비스 범위, 초기 설정비와 라이선스 가격, 데이터 책임·관세사 검토·계약 조건 승인",
+   "output": "미국 고객별 규제 분석 요구사항표·라이선스 제안서·이행 및 수금 추적표",
+   "sourceStatus": "공개 원문 확인",
+   "checkedAt": "2026-12-18",
+   "outcomeKind": "서비스 및 플랫폼 라이선스 계약(실현 매출 미확인)",
+   "successFactors": "품목별 규제 설정과 연간 플랫폼 라이선스를 결합한 과금 구조, 현업 물류 경험과 규제 분석 기능의 연결(공식 발표에 근거한 분석). 계약 협상 세부 과정은 미공개.",
+   "research": {
+    "title": "The Uppsala internationalization process model revisited: From liability of foreignness to liability of outsidership",
+    "authors": "Jan Johanson, Jan-Erik Vahlne",
+    "year": 2009,
+    "url": "https://doi.org/10.1057/jibs.2009.24",
+    "scope": "일반 국제화 네트워크 이론: 해외 관계 형성과 신뢰 기반 지식 획득의 중요성. 이 기업의 계약 성과를 직접 증명하는 연구 아님."
+   },
+   "sourceLinks": [
+    {
+     "label": "공식 제품·운영 법인 정보",
+     "url": "https://comp.asapx.ai/"
+    },
+    {
+     "label": "K-Global 기업 소개(기업 제출 정보)",
+     "url": "https://k-global.kr/ict/ictcorpView.do?corp_id=CP_202208014944"
+    },
+    {
+     "label": "THE VC 중소기업 분류(보조)",
+     "url": "https://thevc.kr/asapexpress"
+    }
+   ],
+   "reviewStatus": "112차 공식 회사 소개 및 제품 페이지 본문 법인·대표·사업자번호 일치 확인. 12월 10일 기업 및 Gravity Ventures 공동 발표 원문에서 6월 계약, 금액과 범위 확인. 법정 중소기업 확인서·계약서·실제 이행·수금 독립 증빙 미확보. 6월 말일은 기간 종료일이며 실제 체결일 아님. DOI 출판사 서지·초록 확인.",
+   "achievementDate": "2026년 6월(개별 체결일 미공개; 기간 종료일 정렬)",
+   "achievementSort": "2026-06-30",
+   "selectionStatus": "verified",
+   "selectionReason": "공식 회사·제품 홈페이지 법인 일치 및 기업 공동 공식 성과 원문 직접 확인. 미국 서비스·라이선스 확정 계약이며 계획과 구분. 동일 유형 미러로이드의 공식 홈페이지 본문 재접근 실패에 따라 교체.",
+   "replacedCompany": "미러로이드",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://about.asapx.ai/",
+    "source": "https://www.prnewswire.com/news-releases/asap-c-supports-exporters-from-customs-and-shipping-preparation-through-execution-302963270.html",
+    "note": "112차: 공식 회사·제품 본문 법인 일치. 기업·Gravity Ventures 공동 발표 12/10 원문 499~503행에 6월 미국 66,500달러 계약, 11개 품목·6개 경로·1년 라이선스 명시. 실제 이행·매출·수금 및 법정 규모 확인서 미확보."
+   },
+   "steps": [
+    "무역·물류 현업 경험 기반 ASAP C 개발",
+    "미국 고객의 품목별 수입규제 분석 수요 확인",
+    "2026년 6월 11개 품목·6개 무역 경로의 규제·인증 설정 및 1년 플랫폼 라이선스 서비스 계약 체결"
+   ],
+   "plan": [
+    {
+     "id": "diagnosis",
+     "no": 1,
+     "name": "수출진단 Agent",
+     "task": "ASAP C AI 무역규제 분석 플랫폼 수출 준비도 진단: 생산능력·가격·인증·담당 인력·자금 점검과 유망국 3곳 비교",
+     "output": "수출역량 진단서 · 유망국 3개"
+    },
+    {
+     "id": "signal",
+     "no": 2,
+     "name": "글로벌 신호 Agent",
+     "task": "미국 IT·AI·물류 공개 신호(입찰·투자·증설·전시회·수입 동향)를 매일 수집하고 출처를 검증",
+     "output": "검증된 기회 피드"
+    },
+    {
+     "id": "matching",
+     "no": 3,
+     "name": "매칭 Agent",
+     "task": "미국 수입규제 분석·품목별 HS 코드 검토 수요와 무역기업 DX 구매 조건을 비교하고 전문가 검토가 필요한 항목 식별",
+     "output": "Top 10 브리프"
+    },
+    {
+     "id": "gtm",
+     "no": 4,
+     "name": "GTM Agent",
+     "task": "미국 산업별 도입 수요·규제·경쟁 솔루션 비교와 PoC 대상 선정",
+     "output": "GTM 전략서 · 90일 로드맵"
+    },
+    {
+     "id": "buyer",
+     "no": 5,
+     "name": "바이어 Agent",
+     "task": "미국 도입 후보 기관·기업의 IT·현업 담당 조직 확인",
+     "output": "검증된 잠재 고객·파트너 목록 (Start 30개사·Growth 100개사 목표)"
+    },
+    {
+     "id": "sales",
+     "no": 6,
+     "name": "영업 Agent",
+     "task": "PoC 제안서·사례 자료·데모 시나리오 초안, 단계별 파이프라인 관리",
+     "output": "제안서·메일 초안 · 파이프라인"
+    },
+    {
+     "id": "voucher",
+     "no": 7,
+     "name": "바우처 Agent",
+     "task": "SW·서비스 수출 지원사업과 바우처 활용 가능성 확인",
+     "output": "공고 알림 · 수행 기록 · 증빙 패키지"
+    }
+   ],
+   "decide": [
+    "품목·경로별 서비스 범위, 초기 설정비와 라이선스 가격, 데이터 책임·관세사 검토·계약 조건 승인",
+    "PoC 범위·비용 승인",
+    "현지 파트너 계약 결정"
    ]
   },
   {
