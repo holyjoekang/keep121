@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261218-audit107'
+V = '20261218-audit108'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -41,6 +41,11 @@ for c in D['cases']:
     if c['company'] == '동양메탈공업' and c['selectionStatus'] == 'pending':
         assert '본문' in c['selectionReason'] and '공개 제외' in c['selectionReason'], 'localization source body audit must retain reason'
         assert 'sourcePairAudit' not in c, 'failed direct source access cannot count as paired audit'
+    if c['company'] == '코어라인소프트' and 'sourcePairAudit' in c:
+        assert c['achievementSort'] == '2026-09-30' and c['date'] == '2026-11-13', 'IR period versus later institution counts'
+        assert all(w in c['fact'] for w in ('8.5억원', '142곳', '50곳', '소급하지 않음')), 'IR attribution and cutoff'
+    if c['company'] == '동양메탈공업' and c.get('sourcePairAudit'):
+        assert all(w in c['fact'] for w in ('컨소시엄 전체', '개별 배분액', '수금')), 'restored consortium evidence attribution'
     if c['company'] == '영인바이오' and 'sourcePairAudit' in c:
         assert all(w in c['fact'] for w in ('미국 수출', '일본', '홍콩', '실현 매출')), 'localization mixed shipment and contract attribution'
     if c['company'] == '부스터스' and c.get('sourcePairAudit', {}).get('note', '').startswith('공식 브랜든 몰'):

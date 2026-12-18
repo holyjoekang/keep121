@@ -307,6 +307,11 @@ async function run() {
           const pairCount=exportData.cases.filter(c=>c.sourcePairAudit).length;
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('원문 재접근이 실패한 최신 성과는 이전 기록으로 보존하되, 직접 재확인한 성과 기간으로 정렬합니다.'),'accessible evidence period notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('현지화 제품의 실증용 선적은 유상 판매나 실증 성공과 구분합니다. 제품별 매출과 법인 전체 수출액, 공동 계약의 개별 기업 배분액도 구분합니다.'),'localization shipment, sales and consortium attribution');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('108차 기술·인증 수출 원문 재검증: 해외 연결매출과 개별 국가·제품 실적, 인허가와 실제 출하를 구분합니다.'),'technical export attribution notice');
+          const coreline=exportData.cases.find(c=>c.company==='코어라인소프트');
+          if(coreline?.sourcePairAudit){assert.equal(coreline.achievementSort,'2026-09-30'); assert(coreline.fact.includes('소급하지 않음'));}
+          const dymRestored=exportData.cases.find(c=>c.company==='동양메탈공업' && c.selectionStatus==='verified' && c.sourcePairAudit);
+          if(dymRestored){await query.fill('동양메탈공업'); assert.equal(await cards.count(),1,'restored consortium case searchable'); await page.locator('#esReset').click();}
           const dym=exportData.cases.find(c=>c.company==='동양메탈공업' && c.selectionStatus==='pending');
           if(dym){assert(dym.selectionReason.includes('공개 제외') && !dym.sourcePairAudit,'localization pending audit rationale'); await query.fill('동양메탈공업'); assert.equal(await cards.count(),0,'pending localization search exclusion'); await page.locator('#esReset').click();}
           const sui=exportData.cases.find(c=>c.company==='수이스포츠(수이골프)' && c.selectionStatus==='pending');
