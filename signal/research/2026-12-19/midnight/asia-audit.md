@@ -1,0 +1,61 @@
+# 일본·동남아 등 12월 19일 자정 회차
+
+한국시간 06시 33분 이후 현지 원문을 확인했다. 기존 활성 50건 중 45건의 근거를 재확인하고 5건은 이번에 본문을 받지 못해 이전 기록을 보존했다. 기존 보류 1건의 추천 제외를 유지했다. 신규 5건은 모두 싱가포르 조달 건이다. 아래 기한은 발주처 현지 시각이다.
+
+- [통합 입찰 목록](https://sesami.online/bizopps/businessOpportunities.jsp)에서 TP Utilities 40008324 재킷·방염복 납품 24개월, [GTP 공개 목록](https://sesami.online/BO/businessOpportunities.aspx)까지 대조한 TLL ITQ-CP-1612-667-KX 식물 관측 장비 1대와 Vanguard Healthcare VANVHPLRFP26007 재고관리 2년을 확인했다. 12월 18일은 접수 개시일이고 게시일은 미표시다. 뱅가드는 서면 제출처 확인이 필요하며 3년 연장은 선택 사항이다.
+- [창이공항 구매자별 공고](https://sesami.online/cag/rfqTenderListing.jsp?hubID=CAG)에서 00837 주방 배관과 00831 탑승교 CCTV·네트워크 구축을 확인했다. 후자는 17일 게시, 18일 개시로 분리했다. 00828 고객관리 시스템의 18일 게시일도 확인했다. 세부 입찰서의 사전 등록·현장 방문 의무와 해외 업체 자격은 미확인이다. 00815는 구매자 목록과 통합 목록 모두에 나타나지 않아 추천 보류를 유지했다. 취소 확정 근거는 없다.
+- PSA 4019555·4019546의 현행 마감은 각각 23일과 28일 정오다. 두 건 모두 관련 실적이 필요하며 전기차 정비는 bizSAFE 3 이상도 필요하다. SATS X103·W104와 슈나이더 투아스 자료는 접근 거절, SIT TO2026034·TO2026027은 오류 화면으로 확인일을 유지했다. W104는 종전 21일 정오 사전등록 기한을 우선한다.
+- 도시바·윙아크의 납품 전표 실증 모집은 2월 말까지다. 도쿄 SusHi Tech는 21일 17시 연장, Space Data는 20일 마감, 히타치는 22일 조기 및 1월 25일 최종을 대조했다. VSIP 확대와 미요시 조호르 공장 개장은 사업 발표다. SIA·Keppel·PETRONAS 공급사 등록은 개별 발주와 구별했다.
+
+## 재확인한 기존 및 신규 기회
+
+- [panstar-phx-route-20261203](https://www.panstar.co.kr/media/press/?idx=408&type=view)
+- [hyundai-cradle-oi-hiring-20261203](https://careers-americas.hyundai.com/hatci/job/Mountain-View-OI-Advanced-Automotive-Technologies-Open-Innovation-Manager-CA-94043/1399583100/)
+- [toshiba-wingarc-delivery-slip-poc-20261204](https://www.global.toshiba/jp/news/digitalsolution/2026/12/news-20261204-01.html)
+- [dnp-kuki-tgv-20261203](https://www.dnp.co.jp/news/detail/20178844_1587.html)
+- [izumi-chouei-logistics-acquisition-20261202](https://www.daiseihd.co.jp/news/detail/post-6243/)
+- [toadkk-iwate-factory-20261202](https://www.toadkk.co.jp/news/2026/20261202.html)
+- [mec-humanoid-cargo-poc-20261202](https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot)
+- [proterial-aircraft-materials-20261202](https://www.proterial.com/press/2026/n1202.html)
+- [passlogy-4login-partners-20261120](https://www.passlogy.com/info/20261120)
+- [renesas-partner-program](https://www.renesas.com/en/design-resources/partners?language=en)
+- [baycosmetics-kaizuka-20261201](https://prtimes.jp/main/html/rd/p/000000048.000143494.html)
+- [spacedata-ai-native-20261119](https://prtimes.jp/main/html/rd/p/000000281.000080352.html)
+- [sushitech-challenge-2027](https://sushitech-startup.metro.tokyo.lg.jp/recruiting-pitch/)
+- [ai-picasso-3dgs-poc-20261124](https://fs2.magicalir.net/tdnet/2026/6867/20261124585176.pdf)
+- [vsip-vietnam-network-expansion-20261204](https://www.logistics.gov.vn/viet-nam-singapore-thong-nhat-dua-cac-khu-cong-nghiep-vsip-hien-dien-tai-toan-bo-34-tinh-thanh-pho/)
+- [starmason-hcmc-datacenter-20261203](https://tphcm.chinhphu.vn/dong-tho-du-an-trung-tam-du-lieu-quy-mo-sieu-lon-101261203172201341.htm)
+- [miyoshi-johor-plant-20261201](https://www.mida.gov.my/media-release/miyoshi-oil-fat-co-ltd-launches-first-overseas-manufacturing-facility-in-johor-strengthening-malaysia-japan-oleochemical-partnership/)
+- [sia-supplier-network](https://www.singaporeair.com/it_IT/it/about-us/supplier-portal/)
+- [keppel-infrastructure-supplier](https://www.keppel.com/infrastructure/contact/)
+- [petronas-malaysia-vendor-licensing](https://www.petronas.com/suppliers/licensing-procurement-malaysia)
+- [psa-operator-seats-4019555](https://www.singaporepsa.com/tender_uri/term-contract-for-supply-and-delivery-of-prime-mover-and-yard-crane-operator-seats-until-27-aug-2029/)
+- [psa-ev-maintenance-4019546](https://www.singaporepsa.com/tender_uri/term-contract-for-servicing-maintenance-and-repair-of-electric-vehicles/)
+- [cag-smart-lighting-2026-00787](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [actris-humidity-rfq-26-094](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [actris-testing-rfp-26-096](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [sach-rfid-r13y2026](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [tuas-ccp6-esia-40008313r1](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [hitachi-builmirai-open-innovation-20261208](https://prtimes.jp/main/html/rd/p/000001046.000037194.html)
+- [cag-smoke-control-2026-00808](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [cag-ups-2026-00803](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [tll-fish-sperm-analyzer-itq-cp-0912-665-kx](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [mandai-hornbill-playground-mpd-wlc-t26-12-02205](https://sesami.online/mandai/businessOpportunities.jsp)
+- [cag-smart-manhole-trial-2026-00814](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [ageai-care-conversation-monitor-20261210](https://prtimes.jp/main/html/rd/p/000000012.000190347.html)
+- [mandai-ultrafiltration-membranes-wrs-fm-t26-12-02206](https://sesami.online/mandai/businessOpportunities.jsp)
+- [cag-scent-products-2026-00820](https://sesami.online/cag/rfqTenderListing.jsp?hubID=CAG)
+- [cag-floodlights-foundations-2026-00819](https://sesami.online/cag/rfqTenderListing.jsp?hubID=CAG)
+- [cag-mma-apron-field-trial-2026-00825](https://sesami.online/cag/rfqTenderListing.jsp?hubID=CAG)
+- [mandai-night-safari-live-camera-wrs-shw-q26-12-02209](https://sesami.online/mandai/businessOpportunities.jsp)
+- [cag-t1-roof-waterproofing-2026-00827](https://sesami.online/cag/rfqTenderListing.jsp?hubID=CAG)
+- [cag-themed-photo-activity-2026-00809](https://sesami.online/cag/rfqTenderListing.jsp?hubID=CAG)
+- [cag-sports-lounge-furniture-2026-00830](https://sesami.online/cag/rfqTenderListing.jsp?hubID=CAG)
+- [sg-simplygo-workstations-tdr-26-00000025](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [cag-crm-ballroom-2026-00828](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [jewel-led-downlights-2026-q027](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [cag-t1-kitchen-pipe-2026-00837](https://sesami.online/cag/rfqTenderListing.jsp?hubID=CAG)
+- [tll-plant-phenotyping-itq-cp-1612-667-kx](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [cag-pbb-cctv-network-2026-00831](https://sesami.online/cag/rfqTenderListing.jsp?hubID=CAG)
+- [vanguard-vmi-vanvhplrfp26007](https://sesami.online/bizopps/businessOpportunities.jsp)
+- [tp-utilities-coveralls-40008324](https://sesami.online/bizopps/businessOpportunities.jsp)
