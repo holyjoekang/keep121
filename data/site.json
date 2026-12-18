@@ -165,6 +165,10 @@
           {
             "href": "signal/",
             "label": "KeepSignal · B2B 영업기회"
+          },
+          {
+            "href": "rosha/",
+            "label": "KeepRosha · 로샤 마음 노트"
           }
         ]
       },
@@ -408,6 +412,10 @@
         {
           "href": "signal/",
           "label": "KeepSignal · B2B 영업기회"
+        },
+        {
+          "href": "rosha/",
+          "label": "KeepRosha · 로샤 마음 노트"
         }
       ]
     },
