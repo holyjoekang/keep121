@@ -1,4 +1,5 @@
 import {paint} from './ink.js';
+import {setupGame} from './game.js?v=1';
 const endpoint='https://vdzcaatkqszqmrlcowwl.supabase.co/functions/v1/rosha';
 const $=s=>document.querySelector(s), main=$('#main');
 const menu=$('.menu-toggle');
@@ -21,7 +22,7 @@ const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
 let step=0,editing=false,voice=null,seconds=0,running=false,dirty=false,request=null;
 const key=()=>step<10?'first':'detail';
 const current=()=>cards[step%10];
-paint($('canvas'),10);
+const clearGame=setupGame({render,esc,markDirty:()=>{dirty=true}});
 $('#start').onclick=()=>{dirty=true;showCard()};
 function clock(){return num(Math.floor(seconds/60))+':'+num(seconds%60)}
 setInterval(()=>{if(running && !document.hidden && $('time')){seconds++;$('time').textContent=clock()}},1000);
@@ -30,6 +31,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)stopVoice()
 window.addEventListener('pagehide',()=>{stopVoice();request?.abort();if(dirty){clearData();main.replaceChildren()}});
 window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
 function clearData(){
+  clearGame();
   dirty=running=editing=false;
   for(const c of cards){c.first=c.detail='';c.point=null}
 }

@@ -41,12 +41,66 @@ const base=process.env.QA_BASE_URL||'http://127.0.0.1:4173';
           getComputedStyle(el).gridTemplateColumns.split(' ').length===2 &&
           [...el.children].every(a=>a.offsetHeight>=44)));
         await page.keyboard.press('Escape');
+        assert(await page.locator('.menu-toggle').evaluate(b=>document.activeElement===b));
         assert(!await page.isVisible('#links'));
         await page.click('.menu-toggle');
         await page.click('a[href="#privacy"]');
         assert(!await page.isVisible('#links'));
         assert(await page.locator('#privacy').evaluate(el=>el.open));
       }else assert(await page.isVisible('#links'));
+      await page.click('.examples');
+      assert(page.url().endsWith('#cases'));
+      await page.click('#next-case');
+      assert.equal(await page.innerText('#page'),'04 / 10');
+      await page.click('#back-case');
+      assert.equal(await page.locator('#gallery article').count(),3);
+      await page.click('#play');await layout();
+      assert(await page.isDisabled('#forward'));
+      await page.click('#rotate');
+      await page.click('[data-choice="0"]');
+      assert.match(await page.innerText('#hint'),/하은/);
+      await page.click('[data-mode="write"]');
+      await page.fill('#write textarea','  ');
+      await page.click('[data-mood="편안해요"]');
+      assert(await page.isDisabled('#forward'));
+      const custom='구름 <b>사이</b>의 별';
+      await page.fill('#write textarea',custom);
+      await page.click('[data-cue="여백"]');
+      await page.click('[data-mode="pick"]');
+      await page.click('[data-mode="write"]');
+      assert.equal(await page.inputValue('#write textarea'),custom);
+      assert.equal(await page.getAttribute('[data-cue="여백"]','aria-pressed'),'true');
+      await page.click('.peek summary');await layout();
+      await page.click('#forward');
+      await page.click('#previous');
+      assert.equal(await page.inputValue('#write textarea'),custom);
+      assert.equal(await page.locator('.plate canvas').evaluate(c=>c.style.transform),'rotate(90deg)');
+      await page.click('#forward');
+      for(let i=1;i<5;i++){
+        await page.click('[data-choice="3"]');
+        await page.click('[data-mood="편안해요"]');
+        await page.click('#forward');
+      }
+      await layout();
+      assert.equal(await page.innerText('h1'),'잔잔한 호수');
+      assert.match(await page.innerText('.record'),/구름 <b>사이/);
+      assert.equal(await page.locator('.record article').count(),5);
+      await page.click('#review');await page.click('[data-return="4"]');
+      await page.click('[data-mood="쓸쓸해요"]');await page.click('#forward');
+      assert.match(await page.innerText('.reading'),/4장/);
+      if(width===390){
+        await page.click('#again');
+        for(const mood of ['설레요','설레요','쓸쓸해요','쓸쓸해요','긴장돼요']){
+          await page.click('[data-choice="3"]');
+          await page.click('[data-mood="'+mood+'"]');
+          await page.click('#forward');
+        }
+        assert.equal(await page.innerText('h1'),'다채로운 오로라');
+        assert.match(await page.innerText('.reading'),/자유로운 관찰자/);
+        assert(!(await page.innerText('main')).includes(custom));
+      }
+      assert.equal(posts.length,0);
+      await page.click('#clear');await page.waitForSelector('#play');
       await page.click('#start');await layout();
       await page.click('#next');assert(await page.isVisible('#answer'));
       await page.click('#mic');await page.click('#mic');
