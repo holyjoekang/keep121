@@ -27,6 +27,9 @@ def shared_navigation():
         elif isinstance(value, list):
             for child in list(value):
                 visit(child)
+            if any(isinstance(x, dict) and x.get("href") == "signal/" for x in value):
+                if not any(isinstance(x, dict) and x.get("href") == "rosha/" for x in value):
+                    value.append({"href": "rosha/", "label": "KeepRosha · 로샤 마음 노트"})
             home = next((x for x in value if isinstance(x, dict) and x.get("href") == "home/"), None)
             if home and not any(isinstance(x, dict) and x.get("href") == "expert/" for x in value):
                 value.insert(value.index(home) + 1, {"href": "expert/", "label": "KeepExpert · 전문가 홈페이지"})
