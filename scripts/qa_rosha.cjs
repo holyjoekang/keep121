@@ -4,7 +4,7 @@ const base=process.env.QA_BASE_URL||'http://127.0.0.1:4173';
 (async()=>{
   const browser=await chromium.launch(process.env.QA_CHROME?{executablePath:process.env.QA_CHROME}:{channel:'chrome'});
   try{
-    const page=await browser.newPage(), errors=[], posts=[];
+    const page=await browser.newPage(), errors=[], posts=[], calls=[];
     page.setDefaultTimeout(6000);
     page.on('pageerror',e=>errors.push(e.message));
     page.on('dialog',d=>d.accept());
@@ -12,6 +12,7 @@ const base=process.env.QA_BASE_URL||'http://127.0.0.1:4173';
       const u=new URL(r.request().url());
       if(u.origin===base)return r.continue();
       if(u.pathname!=='/functions/v1/rosha')return r.abort();
+      calls.push(r.request().method());
       const post=r.request().method()==='POST';
       if(post)posts.push(r.request().postDataJSON());
       return r.fulfill({headers:{'access-control-allow-origin':base,'access-control-allow-headers':'content-type,x-rosha-code'},
@@ -48,6 +49,7 @@ const base=process.env.QA_BASE_URL||'http://127.0.0.1:4173';
         assert(!await page.isVisible('#links'));
         assert(await page.locator('#privacy').evaluate(el=>el.open));
       }else assert(await page.isVisible('#links'));
+      const callsBeforeGame=calls.length;
       await page.click('.examples');
       assert(page.url().endsWith('#cases'));
       await page.click('#next-case');
@@ -99,7 +101,7 @@ const base=process.env.QA_BASE_URL||'http://127.0.0.1:4173';
         assert.match(await page.innerText('.reading'),/자유로운 관찰자/);
         assert(!(await page.innerText('main')).includes(custom));
       }
-      assert.equal(posts.length,0);
+      assert.equal(calls.length,callsBeforeGame,'game must not contact the AI endpoint');
       await page.click('#clear');await page.waitForSelector('#play');
       await page.click('#start');await layout();
       await page.click('#next');assert(await page.isVisible('#answer'));
