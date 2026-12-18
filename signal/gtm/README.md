@@ -46,3 +46,13 @@ CSV는 UTF-8, 따옴표 없는 7열 집계 형식이다. 브라우저 메모리�
 - 기업 페이지: 로고·회사 소개, 공식 홈페이지·원문·접수 경로 버튼, 6요소 평가 레이더, 관련 뉴스, 거점 도시 Google 지도.
 - 로고·홈페이지는 `scripts/gtm/add_media_sources.py`로 `scripts/signal_media/sources.json`에 등록하고, `signal-media.yml` 워크플로가 검증해 `media.json`에 씁니다. 확인되지 않은 기업은 이니셜 배지로 표시합니다.
 - 연결: `python scripts/gtm/add_visual.py` (build.py 이후, 재실행 안전). 오프라인 브리프에는 포함하지 않습니다.
+
+<!-- keep121-menu-log:begin -->
+## 최근 메뉴 변경
+
+한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
+
+| 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
+|---|---|---|---|
+| 2026-12-18 09:11 | KeepSignal 12월 18일 자정 · 7건 신규, 162건 재확인, 보류 및 마감 갱신 (#276) | vietnam/data.json | [b1f799f5](https://github.com/holyjoekang/keep121/commit/b1f799f5f8668e50c2cfd56fa1d82d81b0ebbcfd) |
+<!-- keep121-menu-log:end -->
