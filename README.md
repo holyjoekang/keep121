@@ -120,16 +120,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 10bad8adfd30d2c5095d95999ff5f0d191ec20b7 -->
+<!-- keep121-menu-through: 281e1b8c34ce81cb7f3b7c3352dee69017235121 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-18 13:38 | #280 KeepSignal export audit 101: SuNAM repeat US orders and delivery | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [281e1b8c](https://github.com/holyjoekang/keep121/commit/281e1b8c34ce81cb7f3b7c3352dee69017235121) |
 | 2026-12-18 13:12 | KeepRosha · 로샤 마음 노트, 음성 입력과 Astra 시범 연동 (#281) | assets/brand/keep-family.svg, content/pages/related.html, data/site.json 외 5개 | [10bad8ad](https://github.com/holyjoekang/keep121/commit/10bad8adfd30d2c5095d95999ff5f0d191ec20b7) |
 | 2026-12-18 12:35 | #279 KeepSignal export audit 100: replace Grassmedi with Boosters verified 2026 Amazon sales | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [94a911eb](https://github.com/holyjoekang/keep121/commit/94a911eb10b3ac2d22f1ef09e6d331a0c4212b3e) |
 | 2026-12-18 11:38 | #278 KeepSignal export audit 99: Biodance 2026 interim platform sales volume evidence | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [5fa043c5](https://github.com/holyjoekang/keep121/commit/5fa043c5f6314d6b101d3758717ea294b7b76e7f) |
 | 2026-12-18 10:40 | #277 KeepSignal export audit 98: verify HT TECH event and separate mixed-company evidence | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [6a999610](https://github.com/holyjoekang/keep121/commit/6a999610cd68dbbf869c4fd9f5a1aa4ac8872275) |
-| 2026-12-18 09:41 | #275 KeepSignal export audit 97: verify ARTBOX contract date and separate republication | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [4dd1835e](https://github.com/holyjoekang/keep121/commit/4dd1835e833b987fbc6d1d77f35617448a10e1b5) |
 <!-- keep121-menu-log:end -->
