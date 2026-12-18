@@ -338,6 +338,7 @@ async function run() {
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('첫 유료 컨설팅 수출과 후속 구독 매출의 발생 시점은 구분하고, 기관 발표의 입금 기록은 독립 회계·은행 증빙과 구분합니다.'),'first paid service export versus recurring revenue and independent collection proof');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('첫 간접 수출과 첫 직접 수출계약은 구분하며, 수출 신인왕 포상일은 최초 거래일이 아닙니다.'),'indirect/direct first export and award date distinction');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('행사 중간 판매량 증가율은 최종 집계·실현 매출·통관 수출액과 구분합니다.'),'interim sales volume versus final revenue');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('행사별 매출 증가율과 별도 기간 전체 수출실적은 합산하지 않으며, 포상일은 수출실적 발생일이 아닙니다.'),'campaign revenue versus separate export period');
           const uniuni=visibleCases.find(c=>c.company==='유니유니');
           if(uniuni){await query.fill(uniuni.company);assert((await cards.locator('h4').allTextContents()).includes(uniuni.company),'UNIUNI searchable');await page.locator('#esReset').click();}
           const tabs=page.locator('#export-success [data-type]');
