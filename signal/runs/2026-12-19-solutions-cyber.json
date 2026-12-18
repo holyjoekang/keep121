@@ -11,7 +11,30 @@
   },
   "count": 220,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "status": "verified",
+    "verifiedAt": "2026-12-19T07:53:00+09:00",
+    "commit": "a5dc14431669bf0c2ebaa1cbdb9237249562e4a3",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/309",
+    "dataWorkflow": "https://github.com/holyjoekang/keep121/actions/runs/50404556518",
+    "uiWorkflow": "https://github.com/holyjoekang/keep121/actions/runs/50404556382",
+    "url": "https://keep121.co.kr/signal/#solutions",
+    "radarUrl": "https://keep121.co.kr/signal/#radar-all",
+    "feedRunId": "2026-12-19-solutions-cyber",
+    "count": 220,
+    "activeCount": 194,
+    "solutionCount": 60,
+    "solutionActive": 43,
+    "recent7Count": 20,
+    "recent30Count": 56,
+    "checks": [
+      "KeepSignal data QA passed on PR",
+      "Keep family UI QA passed on PR at required widths",
+      "Production solutions page showed 2026-12-19 07:45 KST, 60 records and 43 business opportunities",
+      "Production radar showed 194 active opportunities and the University of Hail record",
+      "Production solutions search showed the ETEC Tier 1 and 62 percent local-content conditions"
+    ]
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
