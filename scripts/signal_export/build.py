@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261218-audit108'
+V = '20261218-audit109'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -51,6 +51,10 @@ for c in D['cases']:
     if c['company'] == '부스터스' and c.get('sourcePairAudit', {}).get('note', '').startswith('공식 브랜든 몰'):
         assert c['achievementSort'] == '2026-10-07' and c['date'] == '2026-10-15', 'sort by directly rechecked event'
         assert '106차 직접 접근 실패' in c['fact'], 'preserve prior source access limitation'
+    if c['type'] == '전시회·상담회' and c['selectionStatus'] == 'pending':
+        assert '공개 제외' in c['selectionReason'] and 'sourcePairAudit' not in c, 'exhibition pending audit provenance'
+    if c['company'] in ('휴먼피아코스텍', '에니에스') and c.get('sourcePairAudit'):
+        assert '40만 달러' in c['fact'] and '합계' in c['fact'], 'joint event amount must not be counted per company'
     if 'sourcePairAudit' in c:
         a = c['sourcePairAudit']
         assert a['website'] == c['website'] and a['source'] == c['url'], f"source-pair audit URL mismatch: {c['company']}"
