@@ -11,5 +11,6 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-18 21:55 | KeepMoney · 50+ 생애 설계와 일상 점검, 자산·돌봄 시나리오 (#292) | related.html | [0f725603](https://github.com/holyjoekang/keep121/commit/0f7256034fddf050fbf2ae7231eff1664c6e41fc) |
 | 2026-12-18 13:12 | KeepRosha · 로샤 마음 노트, 음성 입력과 Astra 시범 연동 (#281) | related.html | [10bad8ad](https://github.com/holyjoekang/keep121/commit/10bad8adfd30d2c5095d95999ff5f0d191ec20b7) |
 <!-- keep121-menu-log:end -->
