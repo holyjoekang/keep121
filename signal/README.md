@@ -1,5 +1,12 @@
 # KeepSignal · 해외영업 기회 발굴과 실무 교육
 
+## 2026-12-19 · 수출 사례 117차 검증
+
+- PR #298 최종 HEAD Data QA(생성기 재현성 포함) 및 Keep Family UI QA 세 너비 성공 확인 후 main 병합 `1d11a1f5f13bdab0c187735ad4c9ec1516f24b62`. 병합 후 Data QA 및 메뉴 README 성공, UI QA 진행 상태 확인.
+- 제이앤코슈 → 랩오투원 동일 전시회·상담회 유형 1:1 교체. [공식 이용약관](https://home.vessellink.com/policy?condition=terms), [공식 뉴스룸 법인·대표](https://home.vessellink.com/resource/newsroom), [NICE 중소기업](https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=CC3263), [부산시 2025-01-09 원문](https://www.busan.go.kr/nbtnewsBU/1663371?curPage=&srchBeginDt=&srchEndDt=&srchKey=&srchText=), [부산테크노파크 2025년 1월호 공식 상세 본문](https://www.btp.or.kr/webzine/CMS/WebzineMgr/view.do?category_seq=2&content_seq=9579542&mCode=MN019&month=01&year=2025) 직접 확인. 2025-01-07 미국 CES 현지 ABB 그룹 3년 공급계약 12만 달러, 별도 Deckhouse 3년 파트너십 6.5만 달러. 기대 수출 효과 32만 달러는 합산 제외. 계약일은 연합뉴스 보조 대조, 부산시 PDF 첨부 접근 실패(기관 웹진 상세 본문 확보). 실제 공급지역·선적·유상 도입·실현 매출·수금·법정 확인서 미확보. DOI 10.1007/s11575-020-00421-y 출판사 본문 확인(일반 연구).
+- 미진화장품·제이앤코슈 기존 기업 홈페이지 및 NICE 본문 재확인. 경북도 기존 URL 및 대체 주소 직접 열람 실패·점검 화면 이동으로 검색 색인만으로 공개 복구하지 않음. 미진화장품 보류 유지. 화성시 나노웰텍코리아 11/23~28 현장 수출계약 6.5만 달러 원문 확인, 자체 공식 홈페이지 법인 미확보; 씨앤에스메디칼 정부 원문 확인, 기업 공식 홈페이지 403; 중기부 제주 행사 7개사 16억원 계약 합계는 개별 귀속 미확인. 2026년 적격 후보 미확보로 2025년 검증 공급계약 우선 선정.
+- 관리 100·10유형 각 10·공개 및 원문쌍 99·잔여 전시회 1·Agent 계획 700(독립 실행 0). 전체 필수조건 독립 검증 및 운영 주소/JSON 직접 접근 미완료. 신규 Data/UI QA 성공 전 병합 금지. 변경 URL https://keep121.co.kr/signal/#export-success.
+
 ## 2026-12-19 · 수출 사례 116차 검증
 
 - PR #297 최종 HEAD Data QA(생성기 재현성 포함)와 Keep Family UI QA 세 너비 통과 확인 후 main 병합 `9dc66fc34aff325aec269c0772096cd11c1fc4f4`. 병합 후 Data QA 및 메뉴 README 성공, UI QA 진행 상태 확인.
