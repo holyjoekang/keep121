@@ -36,3 +36,13 @@ Harry (BS) KANG의 수영 선수(중고등 시절), 베이스 기타 밴드 및 
 
 ## 다국어 상세판 회귀 확인
 중문 상세판의 긴 영문 기술명·출처명과 날짜 메타데이터는 모바일 너비에서 줄바꿈되어야 한다. Harry의 현지화 UI 변경은 기존 390·768·1440px 전체 Keep family UI QA를 반드시 통과한 뒤 발행한다.
+
+<!-- keep121-menu-log:begin -->
+## 최근 메뉴 변경
+
+한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
+
+| 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
+|---|---|---|---|
+| 2026-12-19 06:29 | #271 KeepExpert 2026-12-18 — five rolling briefs and Harry zh reader wrapping | archive/2026-12-18.json, latest.json, trends/2026-12-18/boo-yun-cho.json 외 4개 | [0850f9ab](https://github.com/holyjoekang/keep121/commit/0850f9ab58ce8fe3e892729aba57a7128958add0) |
+<!-- keep121-menu-log:end -->
