@@ -311,6 +311,7 @@ async function run() {
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('상품별 매출 순위와 법인 실현 수출액을 구분하고, 법인 등록 이전의 브랜드 성장률은 별도 귀속 근거 없이는 산입하지 않습니다.'),'product rank and legal entity attribution');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('현지 매장 개점일과 후속 공급계약 체결일 및 재발표일을 구분합니다.'),'store opening versus contract and republication');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('후속 입점·인기 지표·순위 산정 기준이 불명확한 자료만으로 기존 실현 매출 성과일을 갱신하지 않습니다.'),'later platform evidence must not redate verified revenue');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('공식 기관 원문에 타사 문구가 섞이면 해당 법인의 본문만 근거로 사용하며 행사 기간 종료일은 개별 계약일이 아닙니다.'),'mixed company text and event period attribution');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('인증·MOU만으로는 선정하지 않습니다.'),'MOU and certification alone not eligible');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('공동 계약액은 개별 기업 실적과 구분합니다.'),'consortium amount attribution notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('정부 기술이전·실증 지원은 실제 해외 계약 및 이행과 구분합니다.'),'government technology transfer versus commercial outcome notice');
