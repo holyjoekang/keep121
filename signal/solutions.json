@@ -630,60 +630,6 @@
           "checked": "2026-12-16"
         },
         {
-          "id": "sa-etimad-261239000974",
-          "projectKey": "261239000974",
-          "company": "하일대학교",
-          "country": "사우디아라비아",
-          "sector": "교육·연구",
-          "products": [
-            "보안관제"
-          ],
-          "keywords": [
-            "University of Hail",
-            "MSOC",
-            "SIEM",
-            "0111/26"
-          ],
-          "date": "2026-12-08",
-          "deadline": "2027-01-07",
-          "cutoff": null,
-          "cutoffName": "",
-          "timeZone": "Asia/Riyadh",
-          "title": "사우디 하일대, 대학 소유 SIEM과 3년 보안관제 도입 추진",
-          "evidence": "하일대가 대학 데이터센터에 자체 소유 보안정보·이벤트 관리 시스템(SIEM)을 도입하고 3년간 관제를 맡길 사업자를 모집한다. Etimad 공개 색인에서 사업 범위와 기간을 확인했다. 게시·마감 일시는 보조 자료 기준이며 원문 재확인이 필요하다.",
-          "stage": "현지 관제사 협력 · 일정 재확인",
-          "sources": [
-            [
-              "사우디 Etimad",
-              "하일대학교 공식 공고 261239000974",
-              "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=9q7XbLha8feHTBtJwtTWVg%3D%3D"
-            ],
-            [
-              "Daall 입찰정보",
-              "게시일·질의·제출 기한 대조용 261239000974",
-              "https://mnaqasat.daall.sa/tender/261239000974"
-            ]
-          ],
-          "target": "하일대 계약부서와 사우디 관제 서비스 사업자",
-          "constraint": "기술·가격 제안서 분리와 입찰보증이 필요하다. 질의 기한은 보조 자료상 1월 2일이다.",
-          "proposal": "대학 소유로 공급할 수 있는 설치형 SIEM과 현지 관제 운영비를 구분해 산출한다.",
-          "firstQuestion": "대학이 소유권을 갖는 조건에서 허용되는 사용권 유형과 현장 지원 요건은 무엇입니까?",
-          "actions": [
-            "Etimad 공고 0111/26의 정정 내용 확인",
-            "현지 관제사와 상주 요건 및 제품 공급 범위 협의",
-            "대학 소유 모델의 3년 비용과 교육 계획 비교"
-          ],
-          "unknowns": [
-            "사용권 귀속 조건",
-            "현지 상주 인력의 세부 요건",
-            "공식 마감 시각과 정정 공고 여부"
-          ],
-          "kind": "watch",
-          "region": "중동",
-          "checked": "2026-12-16",
-          "dateLabel": "보조 자료"
-        },
-        {
           "id": "sa-etimad-261139006126",
           "projectKey": "261139006126",
           "company": "사우디 통신정보기술부",
@@ -700,27 +646,27 @@
             "10688"
           ],
           "date": "2026-11-23",
-          "deadline": "2026-12-23",
+          "deadline": "2026-12-23T09:59:00+03:00",
           "cutoff": null,
           "cutoffName": "",
           "timeZone": "Asia/Riyadh",
           "title": "사우디 통신정보기술부, 파일 무결성 관리와 보안 교육 통합 조달",
-          "evidence": "통신정보기술부는 파일 무결성 관리, 설정 검토, 보안 인식 제고를 포함한 36개월 보안 소프트웨어·구독 사업을 공고했다. Etimad 공개 색인에서 사업 범위와 기간을 확인했다. 게시·마감 일시는 보조 자료 기준이며 원문 재확인이 필요하다.",
+          "evidence": "통신정보기술부는 파일 무결성 관리, 설정 점검, 보안 인식·컴플라이언스 소프트웨어를 36개월 조달한다. Etimad 공식 상세·목록에서 11월 23일 게시, 12월 3일 질의 종료, 12월 23일 09:59 AST 투찰과 24일 10:00 개찰을 확인했다.",
           "stage": "통합사업자 공급 검토 · 일정 재확인",
           "sources": [
             [
               "사우디 Etimad",
-              "사우디 통신정보기술부 공식 공고 261139006126",
+              "통신정보기술부 공고 261139006126",
               "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=NEQGAtK01MXgBRfGMStQcg%3D%3D"
             ],
             [
-              "Daall 입찰정보",
-              "게시일·질의·제출 기한 대조용 261139006126",
-              "https://mnaqasat.daall.sa/tender/261139006126"
+              "사우디 Etimad",
+              "261139006126 공고별 목록",
+              "https://tenders.etimad.sa/Tender/AllTendersForVisitor?ReferenceNumber=261139006126"
             ]
           ],
           "target": "통신정보기술부 조달부서와 공공사업 참여 SI",
-          "constraint": "기술·가격 제안서 분리와 입찰보증이 필요하다. 보조 자료상 12월 3일 질의가 끝나 기존 참여사의 요구사항 확인이 우선이다.",
+          "constraint": "기술·가격 제안서 분리, 입찰·최종보증, ICT 시공업체 분류와 현지 이행이 필요하다. 질의가 끝났고 기존 제품·OEM과 외국사 참여는 공개요약에 없다.",
           "proposal": "파일 무결성 관리 제품과 교육 서비스를 별도 항목으로 나누고 현지 SI의 제안 범위와 대조한다.",
           "firstQuestion": "이미 확보하신 제안요청서에서 외부 공급사의 파일 무결성 관리 제품을 포함할 수 있습니까?",
           "actions": [
@@ -729,14 +675,14 @@
             "36개월 기술지원 견적과 아랍어 교육 비용 확인"
           ],
           "unknowns": [
-            "신규 공급사 편입 가능 여부",
-            "현지 지원 언어 기준",
-            "공식 마감 시각과 정정 공고 여부"
+            "기존 OEM과 신규 공급사 편입",
+            "외국사·하도급 허용",
+            "현지 지원 언어 기준"
           ],
           "kind": "watch",
           "region": "중동",
-          "checked": "2026-12-16",
-          "dateLabel": "보조 자료"
+          "checked": "2026-12-19",
+          "dateLabel": "Etimad 공식 게시"
         },
         {
           "id": "sa-etimad-261239000779",
@@ -755,27 +701,27 @@
             "761"
           ],
           "date": "2026-12-03",
-          "deadline": "2027-01-02",
+          "deadline": "2027-01-02T09:59:00+03:00",
           "cutoff": null,
           "cutoffName": "",
           "timeZone": "Asia/Riyadh",
           "title": "사우디 미디어부, 자산 보호와 보안 관리 소프트웨어 사용권 갱신",
-          "evidence": "미디어부는 문서·데이터 보호와 자산 보안 관리를 위해 1년간 보안 제품 사용권을 갱신하는 사업을 공고했다. Etimad 공개 색인에서 사업 범위와 기간을 확인했다. 게시·마감 일시는 보조 자료 기준이며 원문 재확인이 필요하다.",
+          "evidence": "미디어부는 리야드·제다·메디나·담맘의 보안장비 라이선스·소프트웨어 갱신과 자산·취약점 통합관리를 1년 조달한다. Etimad 공식 상세·목록에서 12월 3일 게시, 12월 13일 질의 종료, 1월 2일 09:59 AST 투찰을 확인했다.",
           "stage": "갱신 수요 관찰 · 일정 재확인",
           "sources": [
             [
               "사우디 Etimad",
-              "사우디 미디어부 공식 공고 261239000779",
+              "미디어부 공고 261239000779",
               "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=L72ImIFGosHiOzjWupLHaQ%3D%3D"
             ],
             [
-              "Daall 입찰정보",
-              "게시일·질의·제출 기한 대조용 261239000779",
-              "https://mnaqasat.daall.sa/tender/261239000779"
+              "사우디 Etimad",
+              "261239000779 공고별 목록",
+              "https://tenders.etimad.sa/Tender/AllTendersForVisitor?ReferenceNumber=261239000779"
             ]
           ],
           "target": "미디어부 조달 담당부서와 기존 라이선스 공급사",
-          "constraint": "보조 자료상 질의 마감은 12월 13일이었다. 기존 제품의 갱신이므로 다른 제품으로 교체할 수 있는지는 불확실하다.",
+          "constraint": "기술·가격 제안서 분리, 입찰·최종보증과 4개 거점 지원이 필요하다. 기존 라이선스 갱신이므로 OEM 승인과 대체품 허용은 공개요약에 없다.",
           "proposal": "기존 제품과 함께 도입할 수 있는 보안 관리·보고 기능의 범위를 확인한 뒤 차기 갱신 제안을 준비한다.",
           "firstQuestion": "갱신 품목에 기존 제품 외의 보완 솔루션을 별도로 포함할 수 있습니까?",
           "actions": [
@@ -784,14 +730,14 @@
             "신규 채택 여지가 없으면 차기 예산 편성 시점만 추적"
           ],
           "unknowns": [
-            "기존 제조사 지정 유무",
-            "추가 제품 제안 가능 여부",
-            "공식 마감 시각과 정정 공고 여부"
+            "기존 OEM 지정",
+            "대체·추가 제품 허용",
+            "4개 거점 지원 요건"
           ],
           "kind": "watch",
           "region": "중동",
-          "checked": "2026-12-16",
-          "dateLabel": "보조 자료"
+          "checked": "2026-12-19",
+          "dateLabel": "Etimad 공식 게시"
         },
         {
           "id": "za-idc-t71-11-26",
@@ -896,6 +842,61 @@
           "kind": "case",
           "region": "동남아",
           "checked": "2026-12-18"
+        },
+        {
+          "id": "plainbit-nova-japan-poc-20261127",
+          "projectKey": "plainbit-nova-japan-poc",
+          "company": "플레인비트 · Ibex Japan",
+          "country": "일본",
+          "sector": "기업·보안관제·사고대응",
+          "products": [
+            "보안관제",
+            "보안 진단·감사"
+          ],
+          "keywords": [
+            "Plainbit",
+            "Nova",
+            "AI 침해사고 조사",
+            "일본 PoC"
+          ],
+          "date": "2026-11-27",
+          "deadline": null,
+          "cutoff": null,
+          "cutoffName": "",
+          "timeZone": "Asia/Tokyo",
+          "title": "플레인비트, 일본 Nova 실증 논의를 위한 개별 면담 창구 공개",
+          "evidence": "Ibex Japan 공식 발표는 플레인비트의 AI 침해사고 조사·보고 플랫폼 Nova가 일본 관심기업과 PoC를 통해 진출 방향을 정할 계획이라고 밝혔다. 12월 19일 현재 후속 개별면담 양식에는 Plainbit/Nova 선택과 협업 주제 입력란이 열려 있다.",
+          "stage": "일본 후속 면담 가능 · PoC·계약 미확정",
+          "sources": [
+            [
+              "Ibex Japan",
+              "K-Startup 일본 진출 프로그램 · Plainbit Nova",
+              "https://prtimes.jp/main/html/rd/p/000000005.000173464.html"
+            ],
+            [
+              "Ibex Japan",
+              "개별 면담 신청 양식",
+              "https://forms.gle/GtFQ6zVdSohWjwTA7"
+            ]
+          ],
+          "target": "일본 기업 보안관제·사고대응 조직과 현지 보안서비스사",
+          "constraint": "12월 2일 행사는 종료됐다. 양식 제출은 면담·PoC 확정을 의미하지 않고 실증기업, 예산, 일정과 접수마감은 공개되지 않았다.",
+          "proposal": "일본어 조사보고서, 데이터 보관과 현지 1차·한국 2차 지원을 포함한 제한된 PoC 범위를 제시한다.",
+          "firstQuestion": "일본 기업과 후속 실증을 아직 논의할 수 있으며 일본어 조사보고서와 현지 데이터 보관 조건은 어떻게 검증합니까?",
+          "actions": [
+            "공개 면담 창구의 접수상태와 대상 업종을 확인",
+            "일본어 보고서·데이터보관·지원분담 표 작성",
+            "면담 성립 후에만 PoC 범위·기간·성공지표 협의"
+          ],
+          "unknowns": [
+            "실증 대상기업",
+            "PoC 일정·예산",
+            "면담 접수마감"
+          ],
+          "kind": "case",
+          "region": "일본",
+          "checked": "2026-12-19",
+          "dateLabel": "Ibex Japan 발표"
         }
       ]
     }
