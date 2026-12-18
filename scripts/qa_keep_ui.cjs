@@ -327,6 +327,9 @@ async function run() {
           if(dym){assert(dym.selectionReason.includes('공개 제외') && !dym.sourcePairAudit,'localization pending audit rationale'); await query.fill('동양메탈공업'); assert.equal(await cards.count(),0,'pending localization search exclusion'); await page.locator('#esReset').click();}
           const sui=exportData.cases.find(c=>c.company==='수이스포츠(수이골프)' && c.selectionStatus==='pending');
           if(sui){assert(sui.selectionReason.includes('공개 제외'),'seller pending homepage rationale');}
+          const anua=exportData.cases.find(c=>c.company==='더파운더즈(아누아)' && c.selectionStatus==='verified');
+          if(anua){assert(anua.sourcePairAudit && anua.replacedCompany==='수이스포츠(수이골프)' && anua.type==='글로벌 전자상거래','same type seller replacement provenance'); assert.equal(anua.achievementSort,'2026-11-30'); await query.fill('더파운더즈'); assert.equal(await cards.count(),1,'replacement ecommerce case searchable'); await page.locator('#esReset').click(); await query.fill('수이스포츠'); assert(!(await cards.locator('h4').allTextContents()).includes('수이스포츠(수이골프)'),'retired seller excluded'); await page.locator('#esReset').click();}
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('국가별 행사 매출 증가율은 절대 매출액·법인 전체 수출실적과 구분하며, 중소·중견 규모 분류가 서로 다르면 근거와 한계를 표시합니다.'),'campaign and size classification evidence notice');
           const laserssel=exportData.cases.find(c=>c.company==='레이저쎌' && c.selectionStatus==='verified');
           if(laserssel){assert(laserssel.sourcePairAudit && laserssel.replacedCompany==='서남','B2B replacement source-pair provenance');}
           const rokit=exportData.cases.find(c=>c.company==='로킷헬스케어' && c.selectionStatus==='pending');
