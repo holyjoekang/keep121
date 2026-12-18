@@ -232,11 +232,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-18 12:35 | #279 KeepSignal export audit 100: replace Grassmedi with Boosters verified 2026 Amazon sales | assets/signal-export.js, export-cases.json, index.html 외 1개 | [94a911eb](https://github.com/holyjoekang/keep121/commit/94a911eb10b3ac2d22f1ef09e6d331a0c4212b3e) |
 | 2026-12-18 11:38 | #278 KeepSignal export audit 99: Biodance 2026 interim platform sales volume evidence | assets/signal-export.js, export-cases.json, index.html 외 1개 | [5fa043c5](https://github.com/holyjoekang/keep121/commit/5fa043c5f6314d6b101d3758717ea294b7b76e7f) |
 | 2026-12-18 10:40 | #277 KeepSignal export audit 98: verify HT TECH event and separate mixed-company evidence | assets/signal-export.js, export-cases.json, index.html 외 1개 | [6a999610](https://github.com/holyjoekang/keep121/commit/6a999610cd68dbbf869c4fd9f5a1aa4ac8872275) |
 | 2026-12-18 09:41 | #275 KeepSignal export audit 97: verify ARTBOX contract date and separate republication | assets/signal-export.js, export-cases.json, index.html 외 1개 | [4dd1835e](https://github.com/holyjoekang/keep121/commit/4dd1835e833b987fbc6d1d77f35617448a10e1b5) |
 | 2026-12-18 09:13 | 12월 18일 자정 KeepSignal 배포 커밋·운영 응답 대조 및 화면 검증 기록 | runs/2026-12-18-0000-kst.json | [0d090b13](https://github.com/holyjoekang/keep121/commit/0d090b13e85c4a16876e2937fbf595d48acc13d9) |
-| 2026-12-18 09:11 | KeepSignal 12월 18일 자정 · 7건 신규, 162건 재확인, 보류 및 마감 갱신 (#276) | archive.json, gtm/vietnam/data.json, research/2026-12-18/midnight/asia-audit.md 외 6개 | [b1f799f5](https://github.com/holyjoekang/keep121/commit/b1f799f5f8668e50c2cfd56fa1d82d81b0ebbcfd) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
