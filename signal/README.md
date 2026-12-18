@@ -253,11 +253,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-18 16:36 | #284 KeepSignal export audit 104: B2B source pairs and pending homepage recheck | assets/signal-export.js, export-cases.json, index.html 외 1개 | [5b9e29e0](https://github.com/holyjoekang/keep121/commit/5b9e29e08537b63d18584c9b1f8fad8488ec2e1b) |
 | 2026-12-18 15:41 | #283 KeepSignal export success 103: track ten source-pair rechecks | assets/signal-export.js, export-cases.json, index.html 외 1개 | [bf6c7d8d](https://github.com/holyjoekang/keep121/commit/bf6c7d8d6ffce46b525f731970fcd0b3b3d0c248) |
 | 2026-12-18 14:43 | #282 KeepSignal export audit 102: distinguish first-export and later quantity evidence | assets/signal-export.js, export-cases.json, index.html 외 1개 | [b79b6234](https://github.com/holyjoekang/keep121/commit/b79b6234617155bff138a1cbd2604465d6283791) |
 | 2026-12-18 13:38 | #280 KeepSignal export audit 101: SuNAM repeat US orders and delivery | assets/signal-export.js, export-cases.json, index.html 외 1개 | [281e1b8c](https://github.com/holyjoekang/keep121/commit/281e1b8c34ce81cb7f3b7c3352dee69017235121) |
 | 2026-12-18 12:35 | #279 KeepSignal export audit 100: replace Grassmedi with Boosters verified 2026 Amazon sales | assets/signal-export.js, export-cases.json, index.html 외 1개 | [94a911eb](https://github.com/holyjoekang/keep121/commit/94a911eb10b3ac2d22f1ef09e6d331a0c4212b3e) |
-| 2026-12-18 11:38 | #278 KeepSignal export audit 99: Biodance 2026 interim platform sales volume evidence | assets/signal-export.js, export-cases.json, index.html 외 1개 | [5fa043c5](https://github.com/holyjoekang/keep121/commit/5fa043c5f6314d6b101d3758717ea294b7b76e7f) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
