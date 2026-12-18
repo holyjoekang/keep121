@@ -120,16 +120,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 4f78dd99d4eb90810d3c9086aa23290ddcdd5f20 -->
+<!-- keep121-menu-through: fec211c4dfd6798517e940e258f296e5bedb1a98 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-18 20:40 | #288 KeepSignal export audit 108: technical export evidence and DYM restoration | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [fec211c4](https://github.com/holyjoekang/keep121/commit/fec211c4dfd6798517e940e258f296e5bedb1a98) |
 | 2026-12-18 19:37 | #287 KeepSignal export audit 107: localization evidence rechecks | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [4f78dd99](https://github.com/holyjoekang/keep121/commit/4f78dd99d4eb90810d3c9086aa23290ddcdd5f20) |
 | 2026-12-18 18:43 | #286 KeepSignal export audit 106: e-commerce evidence rechecks and source fallback | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [79bde386](https://github.com/holyjoekang/keep121/commit/79bde386f962965820f3bcbb600237ed5dd8afdc) |
 | 2026-12-18 17:35 | #285 KeepSignal export audit 105: partner evidence and B2B replacement | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [37504c0b](https://github.com/holyjoekang/keep121/commit/37504c0b09a529e71ae0141dfec50bdf98b23ecd) |
 | 2026-12-18 16:36 | #284 KeepSignal export audit 104: B2B source pairs and pending homepage recheck | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [5b9e29e0](https://github.com/holyjoekang/keep121/commit/5b9e29e08537b63d18584c9b1f8fad8488ec2e1b) |
-| 2026-12-18 15:41 | #283 KeepSignal export success 103: track ten source-pair rechecks | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [bf6c7d8d](https://github.com/holyjoekang/keep121/commit/bf6c7d8d6ffce46b525f731970fcd0b3b3d0c248) |
 <!-- keep121-menu-log:end -->
