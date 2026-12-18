@@ -71,6 +71,10 @@ for c in D['cases']:
         assert '공개 제외' in c['selectionReason'] and 'sourcePairAudit' not in c, 'digital service pending evidence'
     if c['company'] == '우리엘소프트' and c.get('sourcePairAudit', {}).get('note', '').startswith('112차'):
         assert c['achievementSort'] == '2026-04-30' and '선정 기준에서 제외' in c['fact'], 'use reopened contract rather than inaccessible deployment claim'
+    if c['company'] == '에이셉익스프레스':
+        assert c['type'] == '디지털·서비스 수출' and c['replacedCompany'] == '미러로이드', 'same-type digital replacement'
+        assert c['achievementSort'] == '2026-06-30' and c['date'] == '2026-12-10', 'contract month versus publication'
+        assert all(w in c['fact'] for w in ('66,500달러', '11개 품목', '6개 무역 경로', '1년 플랫폼 라이선스', '실현 매출', '수금')), 'service contract scope and limits'
     if 'sourcePairAudit' in c:
         a = c['sourcePairAudit']
         assert a['website'] == c['website'] and a['source'] == c['url'], f"source-pair audit URL mismatch: {c['company']}"
