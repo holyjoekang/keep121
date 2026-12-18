@@ -1,5 +1,11 @@
 # KeepSignal · 해외영업 기회 발굴과 실무 교육
 
+## 2026-12-19 수출 사례 검증 119차
+
+- PR #300 Data/UI QA 및 생성기 재현성 성공 확인 후 main 병합(51aeac21b025fe104d3efd00edff4c5660d09293). 이노하스 [공식몰](https://www.innohas.com/)·[농식품부 12/17 수출탑 PDF](https://www.mafra.go.kr/bbs/home/792/612255/download.do#page=5) 최신 성과 확인: 2025.10~2026.9 1천만 달러 구간, 전년 대비 약 두 배. 정확액·국가별 배분·수금 미확인. 섬진강의 봄 [광양시 공식 원문](https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=310305&mid=a11007000000&tag=) 홍콩 10/19 판촉 선적 직접 복구, 유상 여부 미확인으로 9월 독일 상업 수출 정렬 유지.
+- 교체 후보 해유: [공식 연혁](https://haeyou.co.kr/?menu_code=466), [충남 수출기업 DB](https://cntrade.chungnam.go.kr/home/kor/M383329345/export/collabo/view.do?idx=cb00d1a0008a85e71a41b8741facbffe1fe0ece6c82ef0e9382bfd31b2abcbd5), [농식품부 12/17 발표](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794316). 신인상과 2025년 수출업력 확인, 2024년 해외 사이트 판매 진행과 최초 실제 수출 시점 관계 불명, DB 수출액 헤더·본문 단위 충돌로 교체 보류. 유니유니 2024 최초 간접수출 유지.
+- 관리 100·유형별 10·공개 선정 및 누적 원문쌍 100·기존 기업 유지 100·교체 0·7 Agent/700 적용안(독립 실행 0). 전체 독립 검증 미완료. 신규 QA 통과 전 병합 금지. 운영 URL/JSON 직접 확인 실패. 변경 URL https://keep121.co.kr/signal/#export-success.
+
 ## 2026-12-19 · 수출 사례 118차 검증
 
 - PR #299 [Data QA](https://github.com/holyjoekang/keep121/actions/runs/50375319976) 생성기 재현성 포함 및 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50375320156) 세 너비 검사 성공 확인 후 main 병합 `27c58ef80672cfa89c86d049b22f0bcc1a6891f0`. 병합 후 Data QA [50376152733](https://github.com/holyjoekang/keep121/actions/runs/50376152733) 및 메뉴 README 성공, UI는 재조회 시 진행 중.
