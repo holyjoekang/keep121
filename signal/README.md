@@ -260,11 +260,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-18 21:03 | 12월 18일 정오 KeepSignal 배포본·운영 응답 대조 및 화면 검증 기록 | runs/2026-12-18-1200-kst.json | [4110e800](https://github.com/holyjoekang/keep121/commit/4110e80037b9e92f6e928bb9d510348e8a7191eb) |
 | 2026-12-18 21:00 | KeepSignal 12월 18일 정오 · 신규 7건과 기한 연장 4건, 보류·마감 반영 (#290) | archive.json, gtm/vietnam/data.json, research/2026-12-18/noon/asia-audit.md 외 6개 | [d1aa9faf](https://github.com/holyjoekang/keep121/commit/d1aa9faf74d3f3fd513c9947e2ac5464bfe440a1) |
 | 2026-12-18 20:40 | #288 KeepSignal export audit 108: technical export evidence and DYM restoration | assets/signal-export.js, export-cases.json, index.html 외 1개 | [fec211c4](https://github.com/holyjoekang/keep121/commit/fec211c4dfd6798517e940e258f296e5bedb1a98) |
 | 2026-12-18 19:37 | #287 KeepSignal export audit 107: localization evidence rechecks | assets/signal-export.js, export-cases.json, index.html 외 1개 | [4f78dd99](https://github.com/holyjoekang/keep121/commit/4f78dd99d4eb90810d3c9086aa23290ddcdd5f20) |
 | 2026-12-18 18:43 | #286 KeepSignal export audit 106: e-commerce evidence rechecks and source fallback | assets/signal-export.js, export-cases.json, index.html 외 1개 | [79bde386](https://github.com/holyjoekang/keep121/commit/79bde386f962965820f3bcbb600237ed5dd8afdc) |
-| 2026-12-18 17:35 | #285 KeepSignal export audit 105: partner evidence and B2B replacement | assets/signal-export.js, export-cases.json, index.html 외 1개 | [37504c0b](https://github.com/holyjoekang/keep121/commit/37504c0b09a529e71ae0141dfec50bdf98b23ecd) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
