@@ -1478,11 +1478,11 @@
      "url": "https://veir.com/news/veir-the-u.s.-based-developer-of-high-power-densit"
     }
    ],
-   "reviewStatus": "2026-12-18 공식 www 홈페이지 제목의 실명 법인과 본문 사업 소개 확인, KRX 반기보고서의 주소·공식 URL·중소기업 해당 및 확인서 첨부 문구 대조(확인서 이미지 자체는 미열람). www 없는 URL 및 회사소개 하위 페이지는 재접근 시 읽을 수 있는 본문 없음. 7월 및 10월 계약 공식 원문과 11월 분기보고서의 실제 10월 납품 완료를 직접 확인. 10월 24일 후속 발주서 수령일을 최신 성과일로 사용. 11월 13일 입금 예정은 입금 완료가 아님. 9월 말 집계의 진행률 기반 장비 매출 및 선금은 별도 계약. 구매자 12월 발표는 추가 수주 증빙 아님. 독립 통관·은행 자료 미확보. DOI 서지·초록 직접 열람.",
+   "reviewStatus": "2026-12-18 공식 www 홈페이지 제목의 실명 법인과 본문 사업 소개 확인, KRX 반기보고서의 주소·공식 URL·중소기업 해당 및 확인서 첨부 문구 대조(확인서 이미지 자체는 미열람). www 없는 URL 및 회사소개 하위 페이지는 재접근 시 읽을 수 있는 본문 없음. 7월 및 10월 계약 공식 원문과 11월 분기보고서의 실제 10월 납품 완료를 직접 확인. 10월 24일 후속 발주서 수령일을 최신 성과일로 사용. 11월 13일 입금 예정은 입금 완료가 아님. 9월 말 집계의 진행률 기반 장비 매출 및 선금은 별도 계약. 구매자 12월 발표는 추가 수주 증빙 아님. 독립 통관·은행 자료 미확보. DOI 서지·초록 직접 열람. / 104차: KRX 계약 원문 재확인, 홈페이지 직접 열람 실패(검색 색인에 제품 정보 존재). 일시적 접근 문제 가능성으로 기존 자료 보존, 공개 제외 및 재확인 대상. 이번 sourcePairAudit 미등록.",
    "achievementDate": "2026년 10월 24일 후속 발주서 접수 (선행 7월 계약은 10월 13일 납품 완료)",
    "achievementSort": "2026-10-24",
-   "selectionStatus": "verified",
-   "selectionReason": "공식 법인 홈페이지 본문 및 KRX 중소기업 분류, 미국 계약 원문 2건과 실제 납품 완료를 명시한 분기보고서 직접 확인. 동일 B2B 유형에서 2024년 효진이앤하이 사례를 2026년 반복 수주·납품 사례로 교체.",
+   "selectionStatus": "pending",
+   "selectionReason": "2026-12-18 등록 공식 홈페이지 및 대체 제품 페이지 본문 직접 열람 실패로 원문쌍 재검증 보류·공개 제외. KRX 2026-10-26 미국 VEIR 확정 발주 원문은 재확인. 기존 납품 기록은 보존하며 공식 사이트 본문 재확인 또는 적격 동일 유형 교체 필요.",
    "replacedCompany": "효진이앤하이",
    "steps": [
     "독자적인 고온초전도 선재 제조기술 및 생산라인 확보",
@@ -2058,6 +2058,12 @@
    "selectionStatus": "verified",
    "selectionReason": "공식 홈페이지의 법인·수주연혁 및 KRX 공식 분기공시의 중소기업 여부·프랑스 실제 계약 체결·별도 계약 공급 및 수령 확인.",
    "replacedCompany": "한울생약",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://www.mobiis.com/about-us/",
+    "source": "https://kind.krx.co.kr/external/2026/11/13/001526/20261113003271/11013.htm",
+    "note": "공식 회사소개에서 (주)모비스·판교 주소와 ITER 수주 연혁, KRX 2026-11-13 분기보고서에서 9/29 프랑스 ITER DMS 14.386억원 계약(분기말 공급·수령 없음) 확인. 이전 계약과 별개이며 조건부 부분은 별도 원문 미확인."
+   },
    "steps": [
     "기초과학 특수정밀 제어 기술 개발",
     "2012년 ITER 중앙제어시스템 Phase 1 국제입찰 수주",
@@ -3018,6 +3024,12 @@
    "selectionStatus": "verified",
    "selectionReason": "실명 법인 공식 홈페이지, KRX 중소기업 확인, 실제 수출용 발주 원문 및 중국 공급지역·수주일·금액 확인. 구체적인 거래 경위 미공개는 명시. 더 최신 12월 성과는 직접 원문 확보 전 제외.",
    "replacedCompany": "그린웨일글로벌",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://mirae.co.kr/ko/page/overview",
+    "source": "https://kind.krx.co.kr/external/2026/07/29/000496/20260729000793/91370.htm",
+    "note": "공식 회사개요와 천안 소재 및 반도체 장비 사업, KRX 2026-07-29 YILING TRADING 중국향 3건 USD 7,177,500 발주서 접수 확인. 납품·검수·수금 및 후속 정정 원문 미확인."
+   },
    "steps": [
     "정밀 반도체 검사 장비 개발·제조",
     "중국 쑤저우 현지 네트워크 운영(기업 공식 소개)",
@@ -3174,6 +3186,12 @@
    "selectionStatus": "verified",
    "selectionReason": "법인명·중소기업 정보 및 중국 확정 수출계약의 KRX 원문 직접 확인. 별도 대만·일본 계약과 최근 3년 동종계약 이행 이력으로 반복 수주 벤치마킹에 적합. 최종 사용·이행은 별도 미확인.",
    "replacedCompany": "리셋컴퍼니",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://www.gigavis.com/kr/company/philosophy/contents",
+    "source": "https://kind.krx.co.kr/external/2026/07/29/000255/20260728001353/70370.htm",
+    "note": "공식 CEO 본문의 기가비스 주식회사 및 대표자와 KRX 2026-07-29 중국 구매자 USD 4,410,000 확정 계약, 7/28 발주서 서명 완료 확인. 최종 사용자·실현 매출·수금 미확인."
+   },
    "steps": [
     "광학 검사·수리 기술 연구개발 및 글로벌 기판 제조사와 기술 교류",
     "최근 3년 동종계약 이행 이력 확인",
@@ -3640,6 +3658,12 @@
    "selectionStatus": "verified",
    "selectionReason": "공식 기업 본문과 KRX 분기보고서상 실명 법인 및 중견기업 해당 확인, KRX 7월 2일 공시상 대만 확정 공급계약 확인. 동일 유형 2024년 사례 최신화; 계약 단계이며 선적·수금 미확인.",
    "replacedCompany": "동양호이스트크레인",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://www.intekplus.com/kr/sub/company/summary.asp?menu=About+us",
+    "source": "https://kind.krx.co.kr/external/2026/07/02/000638/20260702001527/70012.htm",
+    "note": "공식 기업개요 및 검사장비 제품군, KRX 2026-07-02 대만 takewin USD 5,510,000 확정 공급계약, 7/1 수주일 확인. 지급 조건은 예정이며 최종 사용자·수금 미확인."
+   },
    "steps": [
     "2026-03-03 takewin International Ltd와 대만 검사장비 계약",
     "2026-06-25 동일 상대방과 대만 추가 계약(ZDT 설치 예정)",
@@ -4890,6 +4914,12 @@
    "selectionStatus": "verified",
    "selectionReason": "공식 법인 홈페이지와 중소기업 확인 공시, 대만 구매자 실명·계약 및 납품 완료 원문 확인.",
    "replacedCompany": "이앤켐솔루션",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://www.imt-c.co.kr/kor/sub1_1.php",
+    "source": "https://kind.krx.co.kr/external/2026/05/08/000236/20260508000599/11013.htm",
+    "note": "공식 회사개요·제품군과 KRX 2026-05-08 분기보고서의 동일 법인 및 대만 Micron HBM 세정장비 USD 1,280,000 계약과 5/8 현재 납품 완료 확인. 수금은 당시 예정, 정확한 납품일은 미공개."
+   },
    "steps": [
     "HBM 웨이퍼 건식세정 기술 개발",
     "2024년 미국 Micron 공급·대금 수령 및 2025년 싱가포르 공급 레퍼런스 확보",
@@ -8238,6 +8268,12 @@
    "achievementSort": "2025-12-31",
    "selectionStatus": "verified",
    "selectionReason": "기업 공식 영문 사이트 법인명·제품과 사업보고서 법정 중소기업 및 2025년 수출매출을 직접 확인. 과거 거래국·과정을 최신 성과와 분리.",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://www.daemo.co.kr/eng/",
+    "source": "https://kind.krx.co.kr/external/2026/03/19/000516/20260319002454/11011.htm",
+    "note": "기업 공식 사이트 건설장비 제품군과 KRX 2026-03-19 사업보고서 법인명·홈페이지 일치. 매출실적 표 2025년 수출 34,716,992천원, 2024년 33,501,380천원 확인. 국가별 금액·수금은 미공개."
+   },
    "steps": [
     "기존 카타르 바이어와 장기간 거래 유지",
     "중동 기후에 맞는 기술 보강 및 KOTRA 사전 바이어 리스트 활용",
@@ -9940,6 +9976,12 @@
    "achievementSort": "2025-09-25",
    "selectionStatus": "verified",
    "selectionReason": "기업 공식 홈페이지 및 KOTRA 2026-01-20 개별 원문, 2025-09-24~25 공식 행사 결과 대조. 20만 달러 계약 단계만 인정.",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://www.httechbest.co.kr/",
+    "source": "https://president.globalwindow.org/kz.examp.ExampDetail.do?examp_seq=391",
+    "note": "공식 홈페이지 김진석 대표·양산 주소와 KOTRA 개별 사례 일치, 2025 APEC 비즈니스 파트너십 20만 달러 계약 확인. 본문 일부 프라임 표기는 혼입 가능성으로 제외하며 개별 계약일·실현 매출·수금 미확인."
+   },
    "steps": [
     "2023년 경제사절단으로 바이어와 재연결",
     "2025년 APEC 행사와 국내 공장 방문으로 품질 신뢰를 확보"
@@ -10734,6 +10776,12 @@
    "selectionStatus": "verified",
    "selectionReason": "기업 홈페이지 본문·법인과 최근 실제 계약 원문 대조; 미공개 세부 사항은 별도 표시",
    "replacedCompany": "한주라이트메탈(구 한주금속)",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://www.vinatech.com/kr/",
+    "source": "https://www.vinatech.com/kr/sub/pr/news.php?bid=16&idx=3365&mode=view",
+    "note": "공식 사이트 및 기업 뉴스 2025-12-18 본문의 미국 Bloom Energy 슈퍼커패시터 공급계약 재확인. 기업 뉴스에 게재된 매체 기사이며 개별 계약액·이행·수금 및 5/21 계약일의 별도 계약 원문은 이번 재열람에서 확인하지 못함."
+   },
    "steps": [
     "슈퍼커패시터 생산 역량 축적",
     "완주 2공장 2024년 준공",
@@ -11262,6 +11310,12 @@
    "achievementSort": "2025-03-21",
    "selectionStatus": "verified",
    "selectionReason": "2026-12-14 기업 홈페이지 및 실제 성과 발표 원문 재대조",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://www.healcerion.com/",
+    "source": "https://www.khidi.or.kr/board/view?linkId=48926825&menuId=MENU00100",
+    "note": "공식 사이트 하단 (주)힐세리온·류정원 대표 및 SONON 제품과 보건산업진흥원 2025-03-26 공식 발표의 A2A Integrated Logistics와 북미·푸에르토리코 150만 달러 2년 공급계약 확인. 실제 납품·수금 및 법정 규모 확인서 미확보."
+   },
    "steps": [
     "휴대용 초음파 제품 개발",
     "2025년 3월 메디컬코리아 수출상담회 참여",
