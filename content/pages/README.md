@@ -2,6 +2,8 @@
 
 [운영 화면](https://keep121.co.kr/content/pages/)
 
+[관련 사이트](https://keep121.co.kr/related.html#keepmoney)에서 KeepMoney 50+ 생애 설계로 이동합니다. 카드는 `related.html`, 메뉴와 푸터는 `data/site.json`에서 수정합니다.
+
 <!-- keep121-menu-log:begin -->
 ## 최근 메뉴 변경
 

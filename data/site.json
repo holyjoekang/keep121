@@ -167,6 +167,10 @@
             "label": "KeepSignal · B2B 영업기회"
           },
           {
+            "href": "money/",
+            "label": "KeepMoney · 50+ 생애 설계"
+          },
+          {
             "href": "rosha/",
             "label": "KeepRosha · 로샤 마음 노트"
           }
@@ -412,6 +416,10 @@
         {
           "href": "signal/",
           "label": "KeepSignal · B2B 영업기회"
+        },
+        {
+          "href": "money/",
+          "label": "KeepMoney · 50+ 생애 설계"
         },
         {
           "href": "rosha/",
