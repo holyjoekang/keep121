@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261218-audit109'
+V = '20261218-audit110'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -55,6 +55,11 @@ for c in D['cases']:
         assert '공개 제외' in c['selectionReason'] and 'sourcePairAudit' not in c, 'exhibition pending audit provenance'
     if c['company'] in ('휴먼피아코스텍', '에니에스') and c.get('sourcePairAudit'):
         assert '40만 달러' in c['fact'] and '합계' in c['fact'], 'joint event amount must not be counted per company'
+    if c['company'] == '파크시스템스' and c.get('sourcePairAudit', {}).get('note', '').startswith('110차'):
+        assert c['achievementSort'] == '2026-09-30' and c['date'] == '2026-11-13', 'Park Systems performance period versus disclosure date'
+        assert all(w in c['fact'] for w in ('1,183.43억원', '53.52억원', '순손실', '합산하지 않음')), 'overseas subsidiary revenue attribution'
+    if c['company'] == '실리콘투' and c.get('sourcePairAudit', {}).get('note', '').startswith('110차'):
+        assert c['achievementSort'] == '2026-06-30' and c['date'] == '2026-12-08', 'Silicon2 export period versus announcement date'
     if 'sourcePairAudit' in c:
         a = c['sourcePairAudit']
         assert a['website'] == c['website'] and a['source'] == c['url'], f"source-pair audit URL mismatch: {c['company']}"
