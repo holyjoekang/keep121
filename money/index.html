@@ -19,11 +19,13 @@
 <meta property="og:image:alt" content="남색 아치 안에서 황금색 새싹이 자라는 KeepMoney 로고">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://keep121.co.kr/money/share.png">
 <link rel="stylesheet" href="../assets/css/keep-family-ci.css">
-<link rel="stylesheet" href="money.css">
+<link rel="stylesheet" href="money.css?v=20261219">
+<link rel="stylesheet" href="access.css?v=20261219">
 <link rel="icon" href="icon.svg">
 <script defer src="library.js"></script>
-<script defer src="plan.js"></script>
-<script defer src="money.js"></script>
+<script defer src="plan.js?v=20261219"></script>
+<script defer src="support.js?v=20261219"></script>
+<script defer src="money.js?v=20261219"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -32,31 +34,33 @@
 <svg class="keep-ci-mark" aria-hidden="true"><use href="../assets/brand/keep-family.svg#Money-mark"/></svg>
 <svg class="keep-ci-word" aria-hidden="true"><use href="../assets/brand/keep-family.svg#Money-word"/></svg>
 </a>
-<button class="menu-toggle" aria-label="메뉴" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+<button class="menu-toggle" aria-label="메뉴" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i><span>메뉴</span></button>
 <nav id="nav" aria-label="주요 메뉴">
-<a href="#top" aria-current="location">한눈에 보기</a><a href="#balance" data-act="quiz">생애 진단</a><a href="#tasks">실천 목록</a><a href="#budget">자산·연금</a><a href="#guide">생활 가이드</a><a href="../" class="compact">Keep121 ↗</a>
+<a href="#top" aria-current="page">홈</a><a href="#balance" data-act="quiz">생애 진단</a><a href="#tasks">나의 할 일</a><a href="#budget">생활비·연금</a><a href="#guide">생활 가이드</a><a href="#support">상담처 찾기</a><a href="#faq" class="compact">이용 도움말</a><a href="../" class="compact">Keep121 ↗</a>
 </nav>
-<div class="tools"><button id="font" aria-pressed="false"><b>가<span>+</span></b> <span>글자 크게</span></button><a href="../">Keep121 <i data-icon="external"></i></a></div>
+<div class="tools"><button id="font" aria-pressed="false"><b>가<span>+</span></b> <span>글자 크게</span></button><a href="#faq" aria-label="이용 도움말"><i data-icon="question"></i> 도움말</a></div>
 </div></header>
 <main id="main" class="wrap">
+<div id="homeView">
 <section class="hero">
 <div class="intro">
 <div class="eyebrow"><i data-icon="sprout"></i> 50+ 생애 설계</div>
-<h1>앞으로의 <em>30년,</em><br>어떻게 살고 싶으세요?</h1>
-<p>자산과 연금부터 건강, 가족, 일까지<br>삶의 일곱 영역을 살피고 오늘 할 일을 찾아보세요.</p>
+<h1 id="welcome">앞으로의 <em>30년,</em><br>어떻게 살고 싶으세요?</h1>
+<p id="welcomeCopy">건강, 가족, 일과 돈까지 함께 살펴보세요.</p>
 <div class="actions"><button class="primary" id="start" data-act="quiz">생애 진단 시작하기 <i data-icon="arrow"></i></button><span id="duration"><i data-icon="clock"></i> 약 3분 · 14문항</span></div>
 </div>
 </section>
 <noscript>생애 진단과 실천 목록을 이용하려면 자바스크립트를 켜 주세요. <a href="https://csa.nps.or.kr/">국민연금공단 노후준비지원센터</a>에서도 생활 준비 정보를 확인할 수 있습니다.</noscript>
+<div class="shortcuts" id="shortcuts" aria-label="자주 찾는 메뉴"></div>
 <div class="overview">
 <section id="balance" class="card" tabindex="-1">
 <div class="row"><h2><i data-icon="radar"></i>생애 균형표 <small id="sample">예시</small></h2><button class="text" data-act="report">상세 보기 <i data-icon="right"></i></button></div>
 <div id="summary"></div>
 </section>
 <section id="tasks" class="card" tabindex="-1">
-<div class="row"><h2><i data-icon="check"></i>실천 목록</h2><span id="done" aria-live="polite"></span></div>
+<div class="row"><h2><i data-icon="check"></i>나의 할 일</h2><span id="done" aria-live="polite"></span></div>
 <div id="periods" class="segments" role="group" aria-label="점검 주기"></div>
-<div id="list"></div>
+<div id="list"></div><div id="congrats" role="status"></div>
 <div class="row taskbar"><span id="range"></span><button id="expand" class="text"></button></div>
 </section>
 </div>
@@ -64,28 +68,44 @@
 <button data-act="privacy" id="storage"><i data-icon="lock"></i> 현재 화면에서만 사용</button>
 <button data-act="print"><i data-icon="print"></i> 계획표 인쇄</button>
 </div>
+<div class="home-extras" id="homeExtras"></div>
+</div>
+<div id="viewTop" hidden><a href="#top"><i data-icon="left"></i> 홈으로</a><span id="currentTitle"></span></div>
+<section id="budget" class="view chapter" tabindex="-1" hidden>
+<div class="row"><h1>생활비와 연금 <small id="demo"></small></h1><button class="outline" id="edit" data-act="edit"></button></div>
+<div id="numbers"></div><div class="next-actions"><a href="#guide" data-topic="0">연금 가이드 읽기 <i data-icon="right"></i></a><a href="#support" data-need="0">연금 상담처 찾기 <i data-icon="right"></i></a></div>
+</section>
+<section id="guide" class="view chapter" tabindex="-1" hidden>
+<h1>생활 가이드</h1>
 <section id="situations" class="chapter"><h2>지금 어떤 변화를 앞두고 있나요?</h2><div id="routes"></div></section>
-<section id="budget" class="chapter" tabindex="-1">
-<div class="row"><h2>자산과 연금 한눈에 보기 <small id="demo"></small></h2><button class="outline" id="edit" data-act="edit"></button></div>
-<div id="numbers"></div>
-</section>
-<section id="guide" class="chapter" tabindex="-1">
-<div class="row"><h2>생활 가이드</h2><label class="search"><i data-icon="search"></i><input id="search" type="search" aria-label="가이드 검색" placeholder="연금, 간병, 재취업 등"></label></div>
+
+<div class="row"><h2>주제별 안내</h2><label class="search"><i data-icon="search"></i><input id="search" type="search" aria-label="가이드 검색" placeholder="연금, 간병, 재취업 등"></label></div>
 <div class="filters" id="filters" role="group" aria-label="분야별로 찾기"></div>
-<div class="articles" id="articles"></div>
+<p id="count" role="status"></p><div class="articles" id="articles"></div>
 </section>
-<section class="chapter help"><h2>자주 묻는 질문</h2>
+<section id="support" class="view chapter" tabindex="-1" hidden>
+<h1>상담처 찾기</h1>
+<p class="view-lead">궁금한 주제를 골라 보세요. 여러 개를 함께 고를 수 있습니다.</p>
+<div id="needs" class="filters" role="group" aria-label="상담할 주제"></div>
+<div class="row service-count"><span id="matches" role="status"></span><button class="text" id="personalHelp">진단 결과로 찾기</button></div>
+<div id="offices"></div>
+<p class="minor">상담을 위한 기관 안내입니다. 지원 대상과 신청 조건은 해당 기관에 확인하세요. 전화 버튼은 기기의 통화 앱을 엽니다. 통화료가 발생할 수 있습니다.</p>
+</section>
+<section id="faq" class="view chapter help" tabindex="-1" hidden><h1>이용 도움말</h1>
+<details open><summary>처음이에요. 어디부터 볼까요?</summary><p>① <button class="inline" data-act="quiz">생애 진단</button>으로 지금 내게 중요한 일부터 찾으세요.<br>② <a href="#tasks">나의 할 일</a>에서 오늘 실천한 항목을 눌러 표시하세요.<br>③ <a href="#budget">생활비·연금</a>에서 퇴직 후 매달 필요한 돈을 알아보세요.<br>④ <a href="#support">상담처 찾기</a>에서 기관 전화번호와 문의할 내용을 확인하세요.</p></details>
+<details><summary>글씨를 키우거나 인쇄하려면 어떻게 하나요?</summary><p>화면 위쪽의 ‘가+’를 누르면 글자가 커집니다. ‘가−’를 누르면 원래 크기로 돌아옵니다. <button class="inline" data-act="print">내 계획표 인쇄</button>를 누르면 오늘부터 올해까지 할 일을 함께 인쇄할 수 있습니다. 이 기기에서 인쇄 기능을 지원해야 합니다.</p></details>
 <details><summary>생애 진단 결과를 어떻게 읽나요?</summary><p>영역별 두 질문에 대해 아직 계획이 없으면 0점, 준비 중이면 1점, 실천 중이면 2점을 부여합니다. 해당 없는 문항은 뺍니다. 점수가 낮은 영역과 직접 고른 관심사를 먼저 보여 드립니다. 생활 계획을 위한 자체 점검이며, 의학적 검사나 재무 건전성 등급이 아닙니다.</p></details>
 <details><summary>실제 연금액은 어디에서 확인하나요?</summary><p>국민연금공단 <a href="https://csa.nps.or.kr/" target="_blank" rel="noopener noreferrer">중앙노후준비지원센터 ↗</a>의 ‘내연금 알아보기’에서 예상 금액과 시작 시점을 확인하세요. 공적연금과 직장·개인 연금의 수령 기간이 다를 수 있습니다. KeepMoney는 직접 입력한 숫자로 계산하며 금융 계좌에 접근하지 않습니다.</p></details>
 <details><summary>다음 방문에도 기록을 볼 수 있나요?</summary><p>기본적으로 새로고침하면 입력이 사라집니다. 개인 기기에서만 <button class="inline" data-act="privacy">기록 설정</button>을 열어 저장을 선택하세요. 기기 간 동기화는 지원하지 않습니다. 할 일은 한국 시간 기준 매일, 월요일, 매월 1일, 1월 1일에 각각 새로 시작합니다.</p></details>
 </section>
 </main>
+<nav class="dock" aria-label="화면 하단 바로가기"><a href="#top"><i data-icon="home"></i>홈</a><a href="#tasks"><i data-icon="check"></i>할 일</a><a href="#budget"><i data-icon="wallet"></i>생활비</a><a href="#guide"><i data-icon="book"></i>가이드</a><a href="#support"><i data-icon="phone"></i>상담처</a></nav>
 <footer><div class="wrap">
-<div class="row"><strong>KeepMoney</strong><div><button data-act="privacy">기록 설정·삭제</button><a href="../related.html#keepmoney">관련 사이트</a><a href="#top">맨 위로 ↑</a></div></div>
-<p>생활 계획을 위한 참고 정보입니다. 실제 연금 수급, 건강 관리와 금융 결정은 해당 기관 또는 전문가에게 확인하세요.<br>© Keep121 · 가이드 검토 2026년 12월 18일</p>
+<div class="row"><strong>KeepMoney</strong><div><button data-act="privacy">기록 설정·삭제</button><a href="../related.html#keepmoney">관련 사이트</a><a href="../">Keep121 ↗</a><a href="#faq">이용 도움말</a><a href="#top">홈으로 ↑</a></div></div>
+<p>생활 계획을 위한 참고 정보입니다. 실제 연금 수급, 건강 관리와 금융 결정은 해당 기관 또는 전문가에게 확인하세요.<br>© Keep121 · 정보 검토 2026년 12월 19일</p>
 </div></footer>
 <dialog aria-labelledby="dialogTitle">
-<div class="dialog-head row"><h2 id="dialogTitle" tabindex="-1"></h2><button aria-label="닫기" data-act="close"><i data-icon="close"></i></button></div>
+<div class="dialog-head row"><h2 id="dialogTitle" tabindex="-1"></h2><button aria-label="닫기" data-act="close">닫기 <i data-icon="close"></i></button></div>
 <div id="dialogBody"></div>
 </dialog>
 <section id="paper"></section>
