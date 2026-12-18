@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261218-audit97'
+V = '20261218-audit98'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -83,6 +83,11 @@ for c in D['cases']:
         if c['outcomeKind'] == '해외 전시회 현장 판매·준비 물량 완판':
             assert c['type'] == '전시회·상담회' and all(w in c['fact'] for w in ('판매 수량', '통관 수출액', '수금', 'MOU', '미공개')), f"missing exhibition sale attribution: {c['company']}"
             assert all(w in c['reviewStatus'] for w in ('기간 종료일', '독립', '게시판 등록일')), f"missing exhibition sale provenance: {c['company']}"
+        if c['company'] == '에이치티테크':
+            assert c['achievementSort'] == '2025-09-25' and '개별 체결일 미공개' in c['achievementDate'], 'HT TECH: confirmed event period, not year end'
+            assert all(w in c['fact'] for w in ('20만 달러', '선적', '실현 매출', '수금')), 'HT TECH: contract stages'
+        if c['company'] == '지수씨':
+            assert all(w in c['fact'] for w in ('에이치티테크', '20만 달러', '지수씨 성과에 미산입')), 'ZISUC: exclude other company amount'
         if c['company'] == '아트박스':
             assert c['type'] == '해외 거점 구축' and c['achievementSort'] == c['date'] == '2026-09-16', 'ARTBOX: use dated contract, not store opening or republication'
             assert all(w in c['fact'] for w in ('300만 달러', '11-02', '중복 산입하지 않음', '선적', '실현 매출', '수금')), 'ARTBOX: separate follow-up and commercial stages'
