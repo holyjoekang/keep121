@@ -21,3 +21,9 @@ html{scroll-behavior:smooth;scroll-padding-top:95px}.harry-hero{background:#1425
 .harry-lightbox-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.harry-lightbox button{min-width:42px;min-height:42px;border:1px solid #b8c7d4;border-radius:5px;background:#f2f6f9;color:#142538;font-size:22px;cursor:pointer}.harry-lightbox a{font-size:13px;color:#23306b;text-decoration:underline;margin-left:auto}.harry-lightbox button:focus-visible,.harry-lightbox a:focus-visible{outline:2px solid #23306b;outline-offset:2px}.harry-lightbox [data-position]{font-size:13px}
 @media(min-width:1100px){.harry-thumb{width:116px}}@media(max-width:560px){.harry-thumb{width:96px;margin-left:10px}.harry-lightbox a{margin-left:0}}
 @media(prefers-reduced-motion:reduce){.harry-thumb img{transition:none}}
+
+/* Localized reader: allow mixed Latin/CJK text and metadata to wrap within its grid or flex cell. */
+html[lang=zh] body[data-person=harry-kang] .reader-paper,html[lang=zh] body[data-person=harry-kang] .reader-paper :is(h2,h3,h4,p,a,li,.trend-source,.reader-toc,.trend-updated){min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:normal;white-space:normal}
+html[lang=zh] body[data-person=harry-kang] .reader-section p{white-space:pre-wrap}
+html[lang=zh] body[data-person=harry-kang] .trend-source>*{min-width:0;max-width:100%;flex-shrink:1}
+html[lang=zh] body[data-person=harry-kang] .reader-top>div{min-width:0;overflow-wrap:anywhere}

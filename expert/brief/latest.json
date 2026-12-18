@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-16",
-  "asOf": "2026-12-16T06:29:43+09:00",
+  "date": "2026-12-18",
+  "asOf": "2026-12-18T06:34:44+09:00",
   "edition": "개인 맞춤 정규판",
   "status": "regular",
   "targetMinutes": 10,
-  "note": "12월 15일 06:30~16일 06:30 KST 취재 기준. 직전 취재창 밖 12월 15일 06시 보도 및 최근 7일 내 관련 미반영 자료를 사용했다. 문서하·백하늘만 갱신하며 기존 동향의 최초 공개일은 유지한다. 일부 유지 원문의 재접속 제한 및 국토부 직접 원문 접근 제한으로 기존 검증 자료와 열람 가능한 전시 전문 보도를 사용했다. 시연 인물의 실행은 제안이다.",
+  "note": "12월 17일 06:30~18일 06:30 KST 취재 및 06:34:44 기준. 최근 7일의 확인 가능한 원문 보완. 신규 동향은 18일자 후보로 기록하고 이전 정상판의 업데이트 날짜를 유지한다. 일부 기존 원문은 직전 검증 자료를 활용하며, 시연 인물의 행동은 제안이다. Harry는 이전 미병합 초안을 재편집하여 산업부 원문 접근이 제한된 항목 대신 직접 열람한 서울대 보도자료를 사용했다.",
   "sources": {
     "water": {
       "date": "2026-12-06",
@@ -1046,6 +1046,256 @@
       "title": "DESIGN@HKG 2026",
       "url": "https://www.hkdesigncentre.org/uploads/page_file/2026-11/002960_Roi2qAbx.pdf",
       "date": "2026-11-10"
+    },
+    "boo-yun-cho-2026-12-18-1": {
+      "title": "제주관광공사 — 제주관광 비수기, 고부가가치 마이스로 돌파구 찾는다",
+      "url": "https://ijto.or.kr/korean/Bd/view.php?bno=2921&btable=report_info&lcate=&p=1",
+      "date": "2026-12-16"
+    },
+    "boo-yun-cho-2026-12-18-2": {
+      "title": "제주관광공사 · 제주관광빅데이터플랫폼 일일 잠정통계(12월 12일 기준)",
+      "url": "https://data.ijto.or.kr/bigdata/index.do",
+      "date": "2026-12-13"
+    },
+    "boo-yun-cho-2026-12-18-3": {
+      "title": "제주관광공사 · 제주 관광객 방문 패턴 분석 보고서 2026년 12월호",
+      "url": "https://data.ijto.or.kr/prog/rpstr/bigdata/sub04_01/view.do?regSn=489",
+      "date": "2026-12-11"
+    },
+    "boo-yun-cho-2026-12-18-4": {
+      "title": "제주 강풍에 간판 떨어지고 나무 쓰러져…52편 결항(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261206004451056?section=society%2Fall",
+      "date": "2026-12-06"
+    },
+    "boo-yun-cho-2026-12-18-5": {
+      "title": "농식품부, 겨울철 호우·우박 등 피해 및 대비상황 긴급점검 추진",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792445&pageIndex=1&repCode=nts",
+      "date": "2026-12-06"
+    },
+    "boo-yun-cho-2026-12-18-6": {
+      "title": "2026년 12월 5일(토) 관광객 내도현황",
+      "url": "https://visitjeju.or.kr/issue/stats/daily.htm?act=view&seq=59856",
+      "date": "2026-12-06"
+    },
+    "boo-yun-cho-2026-12-18-7": {
+      "title": "하루 더 머무는 제주…관광업계와 야간·미식관광 놓고 대화",
+      "url": "https://www.culturejeju.kr/news/articleView.html?idxno=85767",
+      "date": "2026-12-05"
+    },
+    "boo-yun-cho-2026-12-18-8": {
+      "title": "[게시판] 동원홈푸드, 제주도와 제주산 농산물 소비 확대 협약",
+      "url": "https://www.yna.co.kr/view/AKR20261204025500030?section=industry%2Fall",
+      "date": "2026-12-04"
+    },
+    "boo-yun-cho-2026-12-18-9": {
+      "title": "제주도, 2026년 3차 노지감귤 관측조사 결과 발표",
+      "url": "https://www.jigeumjeju.com/news/articleView.html?idxno=118666",
+      "date": "2026-12-02"
+    },
+    "boo-yun-cho-2026-12-18-10": {
+      "title": "겨울 제주, 바다가 크리스마스 축제장으로 변신한다",
+      "url": "https://www.ijto.or.kr/korean/Bd/view.php?bno=2905&btable=report_info&lcate=&p=1",
+      "date": "2026-12-02"
+    },
+    "dahyun-jung-2026-12-18-1": {
+      "title": "교육부 정책브리핑 — 교육현장 AI 윤리원칙 개정",
+      "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978135&pWiseMinistry=ministryNews&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&repCode_P=A00002",
+      "date": "2026-12-16"
+    },
+    "dahyun-jung-2026-12-18-2": {
+      "title": "과학기술정보통신부 · 전국민 AI 페스티벌 개막",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977806&pWise=main&pWiseMain=R2",
+      "date": "2026-12-11"
+    },
+    "dahyun-jung-2026-12-18-3": {
+      "title": "교육부 발표 · 대학생, 내년부터 구독료 부담 없이 인공지능 활용",
+      "url": "https://www.yna.co.kr/view/AKR20261204155200530",
+      "date": "2026-12-06"
+    },
+    "dahyun-jung-2026-12-18-4": {
+      "title": "교육부·과기정통부 · 학교에서 대학까지 인공지능 인재양성",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792347",
+      "date": "2026-12-04"
+    },
+    "dahyun-jung-2026-12-18-5": {
+      "title": "OECD · Adopting artificial intelligence: From technological promise to economic gains",
+      "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+      "date": "2026-12-04"
+    },
+    "dahyun-jung-2026-12-18-6": {
+      "title": "국립특수교육원 · 모두를 위한 인공지능 특수교육 발표회",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792289",
+      "date": "2026-12-04"
+    },
+    "dahyun-jung-2026-12-18-7": {
+      "title": "Frontiers in Psychology · Xie·Zhao 교사 기술 스트레스 연구",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1945994/full",
+      "date": "2026-12-03"
+    },
+    "dahyun-jung-2026-12-18-8": {
+      "title": "Frontiers in Psychology · Huang 외 예비교사 AI 리터러시 연구",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2013477/full",
+      "date": "2026-12-03"
+    },
+    "dahyun-jung-2026-12-18-9": {
+      "title": "국립종자원 · 공직 AI 실무인재 AI챔피언 4명 배출",
+      "url": "https://www.mafra.go.kr/bbs/home/792/611878/download.do",
+      "date": "2026-12-01"
+    },
+    "dahyun-jung-2026-12-18-10": {
+      "title": "Journal of Computer Assisted Learning · What Do We Know About AI Literacy?",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcal.70378",
+      "date": "2026-12-01"
+    },
+    "onseok-kim-2026-12-18-1": {
+      "title": "교육부 정책브리핑 — 교육현장 AI 윤리원칙 개정",
+      "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978135&pWiseMinistry=ministryNews&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&repCode_P=A00002",
+      "date": "2026-12-16"
+    },
+    "onseok-kim-2026-12-18-2": {
+      "title": "과학기술정보통신부 · 전국민 AI 페스티벌 개막",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977806&pWise=main&pWiseMain=R2",
+      "date": "2026-12-11"
+    },
+    "onseok-kim-2026-12-18-3": {
+      "title": "보건복지부 · 주거복지사, 공인중개사도 이웃 지키는 복지 안전망 역할 수행한다",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793321&pWiseMinistry=ministryNews&repCode=A00012&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "date": "2026-12-11"
+    },
+    "onseok-kim-2026-12-18-4": {
+      "title": "서울시 발표 · 중장년 가치동행일자리 성과공유회",
+      "url": "https://www.yna.co.kr/view/AKR20261205025000004",
+      "date": "2026-12-06"
+    },
+    "onseok-kim-2026-12-18-5": {
+      "title": "강남구 · 코엑스서 교통정보 키오스크 실증",
+      "url": "https://www.gangnam.go.kr/board/B_000031/1075670/view.do?mid=ID01_0313",
+      "date": "2026-12-04"
+    },
+    "onseok-kim-2026-12-18-6": {
+      "title": "산업통상부 · K-뉴딜 아카데미 간담회 개최",
+      "url": "https://www.motir.go.kr/kor/article/ATCLb41cda0c5/29420/view",
+      "date": "2026-12-04"
+    },
+    "onseok-kim-2026-12-18-7": {
+      "title": "금천50플러스센터 · 디지털 금융사기 예방, 대응법 쉽게 따라하기",
+      "url": "https://scc.50plus.or.kr/education-detail.do?educationKind=centerEducation&id=79016757",
+      "date": "2026-12-04"
+    },
+    "onseok-kim-2026-12-18-8": {
+      "title": "서울청년센터 성동 · 2026 청년이슈실험실 성과공유회",
+      "url": "https://youth.seoul.go.kr/infoData/sprtInfo/view.do?key=2309130006&sprtInfoId=76344",
+      "date": "2026-12-03"
+    },
+    "onseok-kim-2026-12-18-9": {
+      "title": "서대문구 · 2027년 노인일자리 및 사회활동지원사업 참여자 모집 안내",
+      "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardConfSeq=106&sdmBoardSeq=318024",
+      "date": "2026-11-27"
+    },
+    "onseok-kim-2026-12-18-10": {
+      "title": "금천50플러스센터 · 세대통합프로젝트 보드게임 무료체험교실",
+      "url": "https://scc.50plus.or.kr/education-detail.do?educationKind=centerEducation&id=78851676",
+      "date": "2026-11-26"
+    },
+    "yurim-han-2026-12-18-1": {
+      "title": "서울대학교 공과대학 보도자료 — 휴머노이드 AI 로봇 센터 개소",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1049698",
+      "date": "2026-12-17"
+    },
+    "yurim-han-2026-12-18-2": {
+      "title": "산업통상부·중소벤처기업부 · 미래차 전환 산업 생태계 상생협력 방안",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977783",
+      "date": "2026-12-11"
+    },
+    "yurim-han-2026-12-18-3": {
+      "title": "’27년 스마트공장 구축지원사업 참여기업 모집",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072668&cbIdx=86",
+      "date": "2026-11-23"
+    },
+    "yurim-han-2026-12-18-4": {
+      "title": "공장에 AI 심는 ‘현장 주치의(K-FDE)’ 2만 명 키운다… ’30년까지 1만 명 배치",
+      "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/16b27dae71da49a46f97314ea5a4834e#page=1",
+      "date": "2026-12-03"
+    },
+    "yurim-han-2026-12-18-5": {
+      "title": "Korea’s Exports Soar 100.2% to Record High in November",
+      "url": "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view?bbsCdN=2&pageIndex=1",
+      "date": "2026-12-01"
+    },
+    "yurim-han-2026-12-18-6": {
+      "title": "ISM PMI Reports Roundup: November Manufacturing",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-12/ism-pmi-reports-roundup-november-2026-manufacturing/",
+      "date": "2026-12-01"
+    },
+    "yurim-han-2026-12-18-7": {
+      "title": "2026년 10월 산업활동동향",
+      "url": "https://m.korea.kr/briefing/policyBriefingView.do?endDate=2026-11-30&gubun=policyBriefing&newsId=156791370&pageIndex=1&srchType=&srchWord=&startDate=2026-05-30",
+      "date": "2026-11-30"
+    },
+    "yurim-han-2026-12-18-8": {
+      "title": "MicelioData GX becomes a Gaia-X Qualified Project!",
+      "url": "https://gaia-x.eu/miceliodata-gx-becomes-a-gaia-x-qualified-project/",
+      "date": "2026-11-30"
+    },
+    "yurim-han-2026-12-18-9": {
+      "title": "OPC UA FX Extends Unified Industrial Communication from Controllers to Field Devices",
+      "url": "https://opcfoundation.org/news/press-releases/opc-ua-fx-extends-unified-industrial-communication-from-controllers-to-field-devices/",
+      "date": "2026-11-25"
+    },
+    "yurim-han-2026-12-18-10": {
+      "title": "Siemens brings agentic AI to process industry engineering",
+      "url": "https://press.siemens.com/global/en/pressrelease/siemens-brings-agentic-ai-process-industry-engineering",
+      "date": "2026-11-24"
+    },
+    "harry-kang-2026-12-18-1": {
+      "title": "Seoul National University College of Engineering — Humanoid AI Robotics Center opening",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1049698",
+      "date": "2026-12-17"
+    },
+    "harry-kang-2026-12-18-2": {
+      "title": "Hong Kong Government — 2026 non-local company and startup surveys",
+      "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121400598.htm",
+      "date": "2026-12-15"
+    },
+    "harry-kang-2026-12-18-3": {
+      "title": "Ministry of SMEs and Startups — global startup ecosystem at COMEUP",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073220&cbIdx=86",
+      "date": "2026-12-10"
+    },
+    "harry-kang-2026-12-18-4": {
+      "title": "The Herald Business — K-Venture Investment Connect",
+      "url": "https://biz.heraldcorp.com/article/10960252",
+      "date": "2026-12-06"
+    },
+    "harry-kang-2026-12-18-5": {
+      "title": "Korean government policy news — 2027 SME budget",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977261",
+      "date": "2026-12-04"
+    },
+    "harry-kang-2026-12-18-6": {
+      "title": "Hong Kong ITIB — cross-boundary research flows",
+      "url": "https://www.itib.gov.hk/en/legislative_council_business/questions/2026/pr_20261202a.html",
+      "date": "2026-12-02"
+    },
+    "harry-kang-2026-12-18-7": {
+      "title": "Hong Kong Government — Advanced Packaging Developer Conference",
+      "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120200194.htm",
+      "date": "2026-12-03"
+    },
+    "harry-kang-2026-12-18-8": {
+      "title": "Korea University Global Service Center — OASIS-6",
+      "url": "https://gsc.korea.ac.kr/gsc/Life/Career/Career.do?article.offset=0&articleLimit=10&articleNo=1589654&mode=view&totalBoardNo=&totalNoticeYn=N",
+      "date": "2026-11-27"
+    },
+    "harry-kang-2026-12-18-9": {
+      "title": "Hong Kong ITIB — AI development",
+      "url": "https://www.itib.gov.hk/en/legislative_council_business/questions/2026/pr_20261202b.html",
+      "date": "2026-12-02"
+    },
+    "harry-kang-2026-12-18-10": {
+      "title": "Korean government — venture studio policy",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792234",
+      "date": "2026-12-03"
     }
   },
   "profiles": [
@@ -1111,53 +1361,55 @@
       "role": "스타트업 성장 전략 멘토",
       "anchor": "제조 SaaS 고객 검증 프로그램",
       "anchorHref": "#activity-1",
-      "headline": "미래차 전환 현장에서 제조 SaaS 첫 유료 고객 검증하기",
+      "headline": "휴머노이드 연구거점 개소를 제조 SaaS의 유료 실증 검증 질문으로",
       "summary": {
-        "signal": "협력사 전환 지원은 제조 SaaS의 잠재 고객군을 구체화할 신호이지만 발주 확정은 아닙니다.",
-        "action": "오늘 품질·생산·구매 담당자별 인터뷰와 유료 실증 승인 조건을 작성하세요."
+        "signal": "서울대 휴머노이드 AI 로봇 센터가 개소하고 로봇산업진흥원과 협력 협약을 맺었다.",
+        "action": "제조 SaaS 팀의 실증 데이터 접근과 구매 승인 조건을 확인한다."
       },
       "sourceIds": [
-        "dohyun-kang-2026-12-12-1",
-        "d1213_yurim_han_2",
-        "d1213_yurim_han_3",
-        "d1213_yurim_han_4",
-        "d1213_yurim_han_5",
-        "d1213_yurim_han_6",
-        "d1213_yurim_han_7",
-        "d1213_yurim_han_8",
-        "d1213_yurim_han_9",
-        "d1213_yurim_han_10"
+        "yurim-han-2026-12-18-1",
+        "yurim-han-2026-12-18-2",
+        "yurim-han-2026-12-18-3",
+        "yurim-han-2026-12-18-4",
+        "yurim-han-2026-12-18-5",
+        "yurim-han-2026-12-18-6",
+        "yurim-han-2026-12-18-7",
+        "yurim-han-2026-12-18-8",
+        "yurim-han-2026-12-18-9",
+        "yurim-han-2026-12-18-10"
       ],
       "sections": [
         {
           "title": "Executive Summary",
-          "body": "가상 제조 SaaS 고객 검증 프로그램에 적용할 오늘의 질문은 지원 정책과 실제 고객의 구매 문제를 어떻게 분리하는가이다. 12월 11일 공개된 미래차 전환 계획은 기존 자동차 부품기업이 새로운 품목과 공정에 적응할 필요를 드러낸다. 그러나 정책에 이름이 등장한 기업이 소프트웨어 구입 의사를 밝혔다는 의미는 아니다. 멘토링은 공고 신청보다 현장 문제와 구매 의사결정의 증거를 먼저 확보하도록 돕는다."
+          "body": "제조 스타트업에게 연구시설의 개소는 고객 검증에 활용할 수 있는 새로운 기관 접점이 될 수 있다. 그러나 실증 인프라 협약과 개별 기업이 이용할 수 있는 서비스, 실제 구매는 별개다. 이번 발표를 가상의 제조 SaaS 고객 검증 프로그램의 질문으로 전환한다. 오늘 목표는 로봇 시장 자체에 진입하라는 조언이 아니라 현장 실증을 첫 유료 고객 확보의 증거로 바꾸는 방법을 찾는 것이다."
         },
         {
           "title": "01 | 주요 동향",
-          "body": "새로 추가한 상생협력 발표에는 금융뿐 아니라 기술개발과 공정혁신 지원 방향이 포함된다. 이전 목록의 스마트공장 통합 모집과 공장 파견형 AI 인력 정책, 제조 재고 변화, 구매 담당자의 가격 변동 인식은 현장에서 확인할 별도 신호다. 장치 연결 표준과 공정 제어 AI, 데이터 접근권한 사례는 제품 설계에 참고할 기술 근거로 남겨 둔다. 기존 자료의 발표일을 바꾸지 않았으며 아직 개별 고객의 구매 의향은 확인되지 않았다."
+          "body": "기존 미래차 전환 지원, 스마트공장 모집, AI 인력 계획은 잠재 고객이 제조 공정을 전환할 배경을 설명한다. 새로 공개된 서울대 연구센터는 실증 인프라와 안전·성능평가 연계의 방향을 제시했다. 기술 시연은 제품이 실제 공정에서 문제를 해결했다는 증거는 아니다. 현장 장치 연결 사양과 공정 제어 도구 사례 등 기존 동향은 통합 조건을 검증하는 데 활용한다. 제조업 재고와 수출 지표는 산업 수요의 배경이지 초기 팀의 지불 의사에 대한 직접 증거가 아니다."
         },
         {
           "title": "02 | 심층 분석",
-          "body": "인터뷰는 세 역할로 나눈다. 현장 사용자는 어느 작업에서 시간을 잃는지, 어떤 파일이나 설비에서 데이터를 다시 입력하는지 설명한다. 생산·품질 관리자는 현재의 불량 처리, 승인 지연, 개선 목표를 확인한다. 구매 또는 재무 담당자는 비용 한도, 계약 기간, 정보보안 심사와 설치 승인 조건을 설명한다. 질문은 솔루션 소개보다 최근 발생한 구체적 사건을 먼저 묻는다. 답변자가 직접 기록한 작업 사례를 받아 가설을 수정하며 특정 기업의 수요가 있다고 추정하지 않는다."
+          "body": "멘토링의 첫 질문은 현장 사용자가 매주 어떤 작업에서 얼마나 많은 시간을 쓰는지다. 로봇 운용 데이터나 설비 모니터링을 다룬다면 실제 문제의 단위가 작업 횟수인지 장애 건수인지, 데이터를 제공할 주체가 누구인지 확인한다. 두 번째로 공장 생산관리자에게 기존 대안의 비용과 도입 중단 기준을 묻는다. 구매 승인자에게는 실증 비용을 어떤 예산에서 낼 수 있는지, 보안·안전 검토를 누가 수행하는지 확인한다. 외부 연구시설에 접근하는 경우 참여 자격, 이용료, 데이터 반출 조건과 장비 사용 일정을 주관기관에서 확인한다. 고객 인터뷰의 결과로 기술 가설과 구매 가설을 따로 기록하고, 다음 회차에서 어느 증거가 부족한지 검토한다."
         },
         {
           "title": "03 | 기회와 위험",
-          "body": "좋은 유료 실증은 지원금의 존재가 아니라 고객의 시간과 예산 투입을 보여준다. 제안서에 현장 데이터의 범위, 접속 권한, 기존 설비 연계 책임, 검증 시작일과 종료일을 명확히 넣는다. 지원 프로그램 선정 전에는 무료 시연과 고객 부담이 있는 시험 계약을 분리한다. 작업자가 사용하지 않는 대시보드를 완성한 경우에도 판매 실적이 된 것은 아니다. 데이터 반출이 금지된 공장은 모의 자료와 현장 내부에서 수행할 시험 절차를 제안하되 보안 승인을 우회하지 않는다."
+          "body": "공동 연구와 지원사업은 초기 팀이 고객과 대화할 기회를 넓힐 수 있다. 반면 무료 테스트를 반복하느라 제품 가격이나 구매 프로세스를 확인하지 못할 위험도 있다. 생산 데이터를 다루는 SaaS는 고객의 실데이터를 받기 전에 비식별 샘플로 인터페이스와 오류 처리를 검증한다. 실증이 필요하다면 기능을 좁히고 운영자 승인과 안전 기준을 문서화한다. 연구기관은 실증 파트너일 수 있으나 고객의 구매 권한을 대신하지 않는다. 초기 사업계획에는 공정별 절감액을 가설로 표시하고 검증된 수치만 성과로 구분한다."
         },
         {
           "title": "04 | 오늘의 실행",
-          "body": "오늘 작성할 고객 검증표에는 기업 유형, 현장 문제, 현재 해결 방식, 지출 책임자, 대체 솔루션, 다음 행동을 넣는다. 예를 들어 품질 추적 문제를 제기한 공장은 최근 생산품의 이력 확인 시간을 기준으로 잡고 시험 기간의 변화량을 비교한다. 고객 인터뷰 세 건을 가정해 역할별 응답이 서로 충돌하는 경우 무엇을 추가 확인할지 팀과 토론한다. 실제 영업에서는 인터뷰 동의와 기밀 유지 범위를 먼저 정한다. 오늘의 목표는 첫 유료 실증의 전제조건을 구체화하는 것이다."
+          "body": "오늘의 멘토링 과제는 사용·운영·구매 세 역할의 질문지를 만든 뒤 3건의 인터뷰를 계획하는 것이다. 첫 인터뷰에서 문제 발생 빈도와 현재 대안, 두 번째에서 시스템 연결 제약과 중단 조건, 세 번째에서 비용 승인과 유료 전환 시점을 묻는다. 팀에게 테스트 계획서에 샘플 데이터, 평가 단위, 담당자, 일정, 검증비용과 결과 소유권을 기입하게 한다. 가격 제안은 인터뷰를 통해 확인한 사용 가치와 실제 의사결정 단계에 연결한다. 아직 계약·투자·기관 참여는 성과로 기록하지 않는다."
         },
         {
           "title": "05 | 향후 관찰",
-          "body": "이후 세부 지원 공고에서 공급기업 등록과 수요기업 신청 자격, 인정되는 비용, 실증 기간을 확인한다. 지원금 지급 일정과 기업의 직접 구매 절차를 구분해 멘토링 기록에 남긴다. 고객이 실제 비용 부담과 데이터 제공을 승인하는 증거가 생기면 가설 검증 단계를 높인다. 지원 규모, 인터뷰 수, 제안서 수, 계약 수를 별도 지표로 유지하고 발표된 지원금 전체를 서비스 시장 규모로 계산하지 않는다."
+          "body": "향후 센터의 기업 지원 및 시설 활용 조건이 공개되는지 확인한다. 협약에 담긴 평가·데이터셋 연계가 실제 이용 가능한 자원으로 전환되는지 별도 확인한다. 스마트공장과 미래차 전환 관련 공고는 팀의 대상 산업과 지원자격에 맞춰 선별한다. 다음 멘토링에서는 유료 실증 제안서가 구매자의 문제와 기준을 구체적으로 반영하는지 확인하고, 실증을 시작하지 못했다면 중단 이유를 다음 고객 탐색에 반영한다."
         }
       ],
-      "issueDate": "2026-12-13",
-      "asOf": "2026-12-13T06:30:00+09:00",
+      "issueDate": "2026-12-18",
+      "asOf": "2026-12-18T06:34:44+09:00",
       "targetMinutes": 10,
-      "status": "regular"
+      "status": "regular",
+      "newCount": 1,
+      "updatedCount": 0
     },
     {
       "slug": "executive",
@@ -1335,53 +1587,55 @@
       "role": "AI 실무교육 및 리더십 코치",
       "anchor": "업무에 바로 쓰는 AI 4주 과정",
       "anchorHref": "#activity-1",
-      "headline": "AI 경진대회의 참여 열기를 4주 실무교육 성과로 전환",
+      "headline": "교육 AI 윤리원칙 시안을 4주 실무교육 평가에 연결",
       "summary": {
-        "signal": "전국민 AI 경진대회의 성과 발표와 에이전트 대회 신설 계획은 실무 과제의 재설계 기회입니다.",
-        "action": "오늘 업무 결과와 근거 검증, 승인·복구를 함께 채점하는 4주 평가표를 만드세요."
+        "signal": "교육부가 AI 활용 윤리원칙 개정 시안과 주체별 역할을 발표했다.",
+        "action": "4주 교육에서 출처 검증, 개인정보 보호와 실행 승인 과제를 평가한다."
       },
       "sourceIds": [
-        "d1213_dahyun_jung_1",
-        "d1213_dahyun_jung_2",
-        "d1213_dahyun_jung_3",
-        "d1213_dahyun_jung_4",
-        "d1213_dahyun_jung_5",
-        "d1213_dahyun_jung_6",
-        "d1213_dahyun_jung_7",
-        "d1213_dahyun_jung_8",
-        "d1213_dahyun_jung_9",
-        "d1213_dahyun_jung_10"
+        "dahyun-jung-2026-12-18-1",
+        "dahyun-jung-2026-12-18-2",
+        "dahyun-jung-2026-12-18-3",
+        "dahyun-jung-2026-12-18-4",
+        "dahyun-jung-2026-12-18-5",
+        "dahyun-jung-2026-12-18-6",
+        "dahyun-jung-2026-12-18-7",
+        "dahyun-jung-2026-12-18-8",
+        "dahyun-jung-2026-12-18-9",
+        "dahyun-jung-2026-12-18-10"
       ],
       "sections": [
         {
           "title": "Executive Summary",
-          "body": "시연 프로필의 업무에 바로 쓰는 AI 4주 과정은 문서 작성과 데이터 정리, 회의 기록을 다룬다. 12월 11일 전국민 AI 페스티벌 발표를 계기로 도구를 사용해 보는 활동에서 실제 업무 결과를 안전하게 검증하는 활동으로 학습 목표를 확대할 수 있다. 경진대회의 참여 규모는 사회적 관심의 지표이지만 개별 수강생의 직무 수행 능력이나 교육 효과를 입증하는 수치는 아니다."
+          "body": "AI 실무교육에서 도구 사용의 속도만 측정하면 학습자가 결과를 스스로 검증하는 역량을 놓치기 쉽다. 교육부의 새 시안은 학습자와 교수자, 공급자가 각각 해야 할 일을 제시한다. 아직 확정본은 아니므로 이를 법적 의무로 단정하지 말고 기존 4주 교육 평가표의 보완 자료로 사용한다. 다음 제안은 시연 인물의 교육 활동에 적용할 설계안이다."
         },
         {
           "title": "01 | 주요 동향",
-          "body": "공식 발표는 올해의 여러 AI 경진대회와 수상 사례를 소개하고, 내년 에이전트 및 피지컬 AI 대회를 계획한다고 밝혔다. 아직 새 대회 모집 조건은 별도 확인이 필요하다. 기존 동향의 대학생 구독 지원과 학교 생성형 AI 지침 마련은 도구 접근 환경의 변화를, OECD 직무 분석과 교사 기술 스트레스 연구는 현업 전이와 교육 부담을 검토할 근거를 제공한다. 장애 유형에 맞춘 교육 사례와 실무 처리시간 단축 사례를 별도로 활용하되 각 대상의 조건과 업무 범위를 혼동하지 않는다."
+          "body": "이전 AI 경진대회 성과는 참여 열기와 내년 확대 방향을 보여주었고 대학생 구독 지원은 실습환경의 접근성을 다루었다. 이번 시안은 도구가 실제 수업에 들어올 때 판단권과 책임을 어떻게 남길지에 관한 별도 변화다. 학교의 활용 지침, 장애 유형별 수업 사례, 교사의 기술 스트레스, OECD의 직무 변화 연구는 기존 배경으로 활용한다. 기존 국립종자원 사례의 처리시간 개선 수치는 학습자 성취 점수가 아니므로 그대로 목표치로 사용하지 않는다."
         },
         {
           "title": "02 | 심층 분석",
-          "body": "4주 과정의 제안 구조는 문제 정의, 근거 확인, 단계별 실행, 현업 전이다. 첫 주에는 기존 방식으로 가상 업무를 수행해 기준 시간을 기록하고 어떤 문장이 사실이며 무엇이 가설인지 구분한다. 두 번째 주에는 원문과 작성 결과를 대조하여 잘못된 수치와 누락을 찾는다. 세 번째 주에는 이메일 발송이나 자료 공유를 모의 환경에서만 수행하고 사람의 승인 여부와 중단·복구 절차를 기록한다. 네 번째 주에는 다른 업무에 같은 방법을 적용하고 동료가 결과를 재현할 수 있는지 점검한다. 실제 고객 개인정보는 실습 자료에 사용하지 않는다."
+          "body": "4주 수업에서는 1주차 문서 작성, 2주차 데이터 정리, 3주차 회의 기록, 4주차 업무 흐름 개선이라는 과제별 위험을 구분한다. 예를 들어 문서 작성 시 인용 표시가 사실과 맞는지, 데이터 정리 시 샘플에 민감정보가 없는지, 회의 기록은 참석자의 동의와 원문 대조를 했는지 확인한다. 마지막 주에는 에이전트가 제안한 작업과 외부 시스템에 실제 실행한 작업을 나누어 표시하게 한다. 평가자는 과제 결과 외에 오류 발견 과정과 수정 전후의 증거를 확인한다. 같은 난이도의 사전·사후 과제를 사용하고, 실무 적용 여부는 교육 종료 후 별도 설문 또는 관찰로 평가한다."
         },
         {
           "title": "03 | 기회와 위험",
-          "body": "평가 기회는 수강생의 발표 능력뿐 아니라 수행 과정의 증거를 모으는 데 있다. 멋진 결과물이 나와도 근거가 틀리거나 수신 대상이 잘못된 경우 감점한다. 반대로 과제를 안전하게 중단하고 오류 원인을 설명할 수 있다면 중요한 학습 성과로 평가할 수 있다. 교육 효과를 측정할 때 AI 도구 이용 경험, 직무, 난이도 차이를 고려하고 과정 전후에 동일 수준의 과제를 사용한다. 참가 수나 과제 제출 수와 실제 현업의 시간 절감, 정확도 개선은 분리한다."
+          "body": "윤리 원칙을 금지 항목으로만 설명하면 학습자가 AI를 회피하거나 검증 없이 제출할 수 있다. 업무 위험 수준에 따라 예시 데이터만으로 연습할 수 있는 과제, 사람이 마지막 승인하는 과제, 외부 전송을 금지하는 과제로 나누는 것이 좋다. 장애인 접근성 등 포용성은 사용 가능 여부와 학습성과를 분리해 살펴야 한다. 평가 결과는 익명화한 증거로 남기고 실습시간 단축이 실제 업무 품질을 높였는지 독립적으로 관찰한다. 평가표는 수강자의 도구 접근 환경 차이를 반영한다."
         },
         {
           "title": "04 | 오늘의 실행",
-          "body": "오늘 평가표에 문제 정의, 근거 정확성, 결과물 유용성, 승인·중단 통제, 재현성 항목을 넣고 각 항목에 관찰 가능한 행동을 기술한다. 예를 들어 회의록 작성에서는 결정사항과 논의사항 구별, 원문에 없는 약속의 표시, 담당자 확인 여부를 채점한다. 중간관리자용 피드백에서는 결과물을 직접 고치기 전에 어떤 검증 단계에서 오류가 발생했는지 묻는다. 실제 수업 도입 전 가상 답안 두 개를 서로 다른 평가자가 채점해 평가 기준의 일관성을 점검한다."
+          "body": "다음 수업용으로 4개 평가 항목을 각 0~2점으로 구성한다. 출처 확인은 주장과 근거의 일치, 개인정보는 입력 전 가림 처리, 승인 절차는 사람의 결정 기록, 오류 복구는 문제와 수정 내용의 기록을 본다. 학습자에게 동일한 가상 업무 사례와 최소 자료를 제공하고 점수 기준을 먼저 설명한다. 교수자는 과제 평가자 간 점수 차이를 비교해 모호한 기준을 수정한다. 도구 공급자가 변경된 경우 사용 가능한 기능과 데이터 보관 정책을 수업 전에 확인한다."
         },
         {
           "title": "05 | 향후 관찰",
-          "body": "다음 관찰은 2027년 경진대회의 실제 운영 기준, 에이전트 과제의 평가 방법과 수강생 지원 조건이다. 교육부 지원의 상세 범위가 확인되면 대상과 적용 조건을 별도로 반영한다. AI 기능의 변경이 잦으므로 특정 도구의 메뉴 위치보다 검증 방법과 승인 절차를 공통 학습 자료로 만든다. 다음 편집에서도 참여율, 과제 수행률, 업무 전이율을 서로 다른 지표로 유지한다."
+          "body": "신학기 이전 최종 윤리원칙의 확정 및 현장 의견수렴 결과를 관찰한다. 최종 문서에 원칙별 사례나 주체 역할이 달라지면 평가표의 버전과 변경 이유를 남긴다. 경진대회의 참여 규모와 실습 수료율은 교육 성과의 보조지표로만 사용하고 실제 현업에서 반복 적용되는 행동을 확인한다. 기관별 보안규정과 학습환경의 차이는 별도 조건으로 기록해 수업 효과를 과대해석하지 않는다."
         }
       ],
-      "issueDate": "2026-12-13",
-      "asOf": "2026-12-13T06:30:00+09:00",
+      "issueDate": "2026-12-18",
+      "asOf": "2026-12-18T06:34:44+09:00",
       "targetMinutes": 10,
-      "status": "regular"
+      "status": "regular",
+      "newCount": 1,
+      "updatedCount": 0
     },
     {
       "slug": "creative",
@@ -1614,53 +1868,55 @@
       "role": "전직 산업기술 임원 · 지역사회 멘토",
       "anchor": "중장년 디지털 생활 교실",
       "anchorHref": "#activity-3",
-      "headline": "세대 간 AI 배움과 생활 안전망을 한 차시로 연결",
+      "headline": "중장년 AI 교실에 생활 속 판단권과 개인정보 실습을 도입",
       "summary": {
-        "signal": "AI 페스티벌의 세대별 사례와 주거 복지 연계 협약은 생활 문제 중심의 배움을 확장할 계기입니다.",
-        "action": "오늘 청년과 중장년이 역할을 교대하는 안내 검색·가족 기록 실습을 준비하세요."
+        "signal": "교육부의 AI 윤리원칙 개정 시안은 평생교육에도 적용될 방향을 제시한다.",
+        "action": "청년 멘토와 중장년이 함께 출처 확인과 안전한 입력 실습을 진행한다."
       },
       "sourceIds": [
-        "d1213_dahyun_jung_1",
-        "d1213_onseok_kim_2",
-        "d1213_onseok_kim_3",
-        "d1213_onseok_kim_4",
-        "d1213_onseok_kim_5",
-        "d1213_onseok_kim_6",
-        "d1213_onseok_kim_7",
-        "d1213_onseok_kim_8",
-        "d1213_onseok_kim_9",
-        "d1213_onseok_kim_10"
+        "onseok-kim-2026-12-18-1",
+        "onseok-kim-2026-12-18-2",
+        "onseok-kim-2026-12-18-3",
+        "onseok-kim-2026-12-18-4",
+        "onseok-kim-2026-12-18-5",
+        "onseok-kim-2026-12-18-6",
+        "onseok-kim-2026-12-18-7",
+        "onseok-kim-2026-12-18-8",
+        "onseok-kim-2026-12-18-9",
+        "onseok-kim-2026-12-18-10"
       ],
       "sections": [
         {
           "title": "Executive Summary",
-          "body": "가상 중장년 디지털 생활 교실에서 강조할 것은 도움을 주고받는 사람의 존중이다. 12월 11일 AI 페스티벌에는 가족 영상과 생활 디지털 역량 사례가 소개되었다. 같은 날 정부는 주거 현장 인력의 복지 위기 발견과 공식 도움 요청을 연결하는 협약을 발표했다. 두 소식을 함께 활용하되 주민이 실제로 사용하는 서비스를 대신 신청하거나 개인 사정을 기록하도록 강요하지 않는다."
+          "body": "생활형 디지털 교실에서는 어려운 기능을 많이 가르치는 것보다 수강자가 스스로 안전하게 판단하고 다시 실행할 수 있는지가 중요하다. 이번 교육부 시안은 평생교육도 대상으로 삼아 기존 세대 간 배움 프로그램의 안전 활동을 설계할 참고가 된다. 아직 확정된 지침은 아니며, 다음의 수업 설계는 시연 인물의 활동에 맞춘 제안이다."
         },
         {
           "title": "01 | 주요 동향",
-          "body": "첫 신규 동향은 AI 경진대회 성과와 다음 해 대회 확대 계획이다. 가족 이야기 창작과 생활 과제 수행 사례는 세대가 경험을 공유할 방법을 제공한다. 두 번째 동향은 주거복지센터 등 현장 인력과 복지위기 알림 앱을 잇는 협약이다. 이는 공식 연결 절차에 관한 소식이며 일반 참가자가 모든 위기 상황을 판단할 수 있다는 의미는 아니다. 이전 목록의 중장년 일자리, 음성 안내 키오스크, 청년 교육과 보이스피싱 예방 실습도 지역 교실의 주제를 만드는 참고자료다."
+          "body": "앞서 공개된 전국민 AI 경진대회와 복지위기 알림 앱 연계 협약은 참여 기회와 실제 생활 서비스의 연결을 다룬다. 이번 윤리 시안은 정보의 주체가 사람이 되어야 한다는 판단 기준을 제시한다는 점이 다르다. 기존 중장년 가치동행일자리와 음성 안내 키오스크, 의심 전화 구별 실습 사례는 디지털 기술을 일상 속에서 익히는 배경이다. 노인일자리 사업과 세대통합 활동은 청년 멘토가 일방적으로 대신 조작하지 않고 함께 학습하는 방법을 고민하게 한다."
         },
         {
           "title": "02 | 심층 분석",
-          "body": "첫 번째 짝 활동에는 가족 이야기의 가상 자료를 사용한다. 중장년 참여자는 사진에 얽힌 이야기를 어떻게 전달할지 설명하고 청년 참여자는 자막이나 문장 생성 도구를 다루는 법을 소개한다. 역할을 바꾸어 중장년이 결과를 직접 수정하고 청년이 이야기의 맥락을 설명한다. 두 번째 활동은 주민이 생활 정보가 필요하다는 가상 상황에서 공식 기관 안내를 찾는 것이다. 두 사람이 사이트 주소와 담당 기관을 확인한 다음 어떤 문의를 해야 할지 한 문장으로 작성한다. 실제 신고나 결제는 하지 않는다."
+          "body": "60분 교실의 중심 과제는 가상의 복지 안내 문장을 받아 실제 공공기관의 공개 페이지에서 내용을 대조하는 것이다. 청년 멘토는 먼저 화면을 보여주고, 다음에는 수강자가 직접 공식 홈페이지를 찾아 발행일과 연락처를 확인하도록 기다린다. AI가 제시한 전화번호나 신청 기한이 틀렸을 때 어떻게 알아차렸는지 말로 설명하게 한다. 다음 과제는 가상의 계정이나 전화번호가 있는 입력 문장에서 식별 정보를 제거하고 질문을 다시 쓰는 연습이다. 개인정보를 입력하지 않아도 필요한 안내를 얻는 경험을 제공한다. 마지막으로 자신이 판단하고 확인한 내용을 다른 수강자에게 설명하게 하여 도움 없이 다시 실행할 수 있는지 본다."
         },
         {
           "title": "03 | 기회와 위험",
-          "body": "기회는 도구를 배우는 속도보다 스스로 생활 문제를 해결할 자신감이 쌓이는 데 있다. 그러나 개인 사진을 외부 서비스에 업로드하면 동의와 보존 문제가 생길 수 있다. 공개용 자료를 쓰거나 당사자가 명시적으로 허용한 자료만 사용한다. 복지 정보를 안내하는 활동에서는 실제 주소나 건강 상태를 수강생이 공유하지 않아도 참여할 수 있게 한다. 자원봉사자의 역할과 기관 담당자의 전문적 판단을 혼동하지 않도록 공식 문의 안내를 중심에 둔다."
+          "body": "좋은 기회는 청년이 디지털 도구 사용법을 전달하고 중장년이 일상 사례와 경험을 공유하는 상호 학습이다. 그러나 속도가 느린 사람을 배제하거나 실제 민감정보를 수업 자료로 사용해서는 안 된다. 기기 종류, 글자 크기, 음성 안내 선호, 도움 요청 여부를 확인한다. 실습 결과가 느리더라도 스스로 오류를 발견한 경우에는 긍정적인 성과로 평가한다. 실제 복지 상담이나 개인 금융 거래는 교실에서 대신 처리하지 말고 공식 상담 경로를 안내하는 수준으로 제한한다."
         },
         {
           "title": "04 | 오늘의 실행",
-          "body": "오늘의 진행안은 10분 설명, 20분 짝 실습, 10분 역할 교대, 10분 독립 수행, 10분 소감과 질문으로 제안한다. 글자 크기와 말하기 속도는 참여자가 조절할 수 있게 한다. 진행자는 참가자 대신 화면을 누르기 전에 어떤 안내가 필요한지 묻는다. 종료 시 공식 페이지 찾기, 중요 조건 설명, 모르는 점을 확인하는 방법을 스스로 수행했는지 관찰한다. 동료가 알려준 유용한 생활 경험도 기록하되 공개를 강요하지 않는다."
+          "body": "오늘은 두 사람이 한 조가 되는 60분 활동지를 준비한다. 처음 10분은 기기 설정과 사전 질문, 다음 20분은 공공정보 검색, 이후 20분은 가상 개인정보 제거와 출처 대조, 마지막 10분은 서로 설명하기에 배정한다. 청년 멘토에게는 정답을 바로 알려주기보다 어떤 정보를 확인해야 하는지 질문하도록 안내한다. 수강자별 이름 대신 임의 번호로 독립 수행 여부와 도움 횟수를 남기고 다음 교실에서 개선할 한 가지를 기록한다."
         },
         {
           "title": "05 | 향후 관찰",
-          "body": "향후에는 온라인 참여 기회가 실제로 어떻게 확대되는지, 지역 기관의 디지털 교육 일정과 신청 조건을 확인한다. 복지 위기 연계는 협약의 후속 교육이나 공식 안내가 나온 뒤 그 내용을 반영한다. 기존 디지털 교실의 성과는 단순 참여 인원 외에 같은 과제를 다음 주에 독립적으로 해결할 수 있는지로 점검한다. 실제 도움이 필요할 때는 교육용 모의 과정과 구분해 공식 창구에 문의하도록 안내한다."
+          "body": "교육부 최종안과 평생교육 현장의 적용 사례를 확인한다. 발표된 원칙은 수강자의 생활 안전을 위한 참고이며 특정 서비스를 이용하도록 강요하는 근거가 아니다. 다음 교육에서는 기억한 원칙의 개수보다 시간이 지난 뒤 가상의 공공정보를 스스로 확인할 수 있는지를 다시 점검한다. 기존 생활 안전망과 지역 봉사 사례는 담당기관이 실제 서비스를 제공하는 범위 안에서만 연결한다."
         }
       ],
-      "issueDate": "2026-12-13",
-      "asOf": "2026-12-13T06:30:00+09:00",
+      "issueDate": "2026-12-18",
+      "asOf": "2026-12-18T06:34:44+09:00",
       "targetMinutes": 10,
-      "status": "regular"
+      "status": "regular",
+      "newCount": 1,
+      "updatedCount": 0
     },
     {
       "slug": "portfolio",
@@ -1728,54 +1984,55 @@
       "role": "제주대학교 경영학 연구·교육",
       "anchor": "관광산업 생태계 회복력 평가지표 개발",
       "anchorHref": "#publications",
-      "headline": "제주 주말 입도객 회복과 체류형 서비스 수요를 구분하기",
+      "headline": "제주 비수기 MICE 유치와 디지털 서비스의 운영 성과를 분리해 측정",
       "summary": {
-        "signal": "12월 12일 제주 입도 잠정치는 내·외국인 구성이 다르게 움직여 서비스 수요의 회복을 따로 볼 필요가 있습니다.",
-        "action": "요일·국적·이동 제약을 통제한 입도와 체류 지표의 비교표를 설계해 보세요."
+        "signal": "제주관광공사와 ICC제주가 비수기 MICE 공동유치와 통계 기준 통일을 추진한다.",
+        "action": "유치·개최·숙박·지역 소비의 단계별 성과지표를 설계한다."
       },
       "sourceIds": [
-        "d1214_boo_yun_cho_1",
-        "d1214_boo_yun_cho_2",
-        "d1214_boo_yun_cho_3",
-        "d1214_boo_yun_cho_4",
-        "d1214_boo_yun_cho_5",
-        "d1214_boo_yun_cho_6",
-        "d1214_boo_yun_cho_7",
-        "d1214_boo_yun_cho_8",
-        "d1214_boo_yun_cho_9",
-        "d1214_boo_yun_cho_10",
-        "choPaper"
+        "boo-yun-cho-2026-12-18-1",
+        "boo-yun-cho-2026-12-18-2",
+        "boo-yun-cho-2026-12-18-3",
+        "boo-yun-cho-2026-12-18-4",
+        "boo-yun-cho-2026-12-18-5",
+        "boo-yun-cho-2026-12-18-6",
+        "boo-yun-cho-2026-12-18-7",
+        "boo-yun-cho-2026-12-18-8",
+        "boo-yun-cho-2026-12-18-9",
+        "boo-yun-cho-2026-12-18-10"
       ],
       "sections": [
         {
-          "title": "Executive Summary | 관광 수요와 운영 복원력",
-          "body": "조부연 교수의 공개 연구 가운데 관광산업 생태계 회복력 평가지표 개발과 서비스운영관리 활동을 중심으로 두 자료를 선별했다. 제주관광공사의 12월 12일 잠정 입도객 수와 12월 11일 등록한 방문 패턴 보고서는 서로 관측 시점과 단위가 다르다. 관광객이 돌아오는 현상과 관광 서비스가 정상 운영 수준으로 회복하는 현상을 구분해 볼 필요가 있다. 아래 내용은 공개 자료에서 출발한 연구 제안이며 교수 본인의 연구 진행이나 판단으로 단정하지 않는다."
+          "title": "Executive Summary",
+          "body": "공개 연구 및 서비스운영관리 강의의 문제의식에 비추어 이번 공동유치 발표는 공급 능력과 수요를 동시에 관측할 계기다. 1~3월 비수기 수요를 선점한다는 목표와 실제 실적은 구분한다. 두 기관이 집계 기준을 맞추기로 한 점은 기관별 실적 중복을 줄일 가능성이 있지만 아직 통합 결과가 발표된 것은 아니다. 기존 입도객과 방문일수 자료는 비교 기준으로 유지하며, 아래 연구 설계와 행동은 제안이다."
         },
         {
-          "title": "01 | 입도객과 방문일수의 다른 의미",
-          "body": "일일 입도객 잠정치의 내국인과 외국인 증가율은 동일 요일과의 비교다. 주말 입도객이 늘었다는 사실로 지난 기상 악화 때 발생한 손실이 모두 회복됐다고 해석할 수 없다. 새 방문 패턴 보고서는 10월 자료에 바탕을 둔 월간 분석이며 12월 주말의 실시간 추정치가 아니다. 다일 체류자의 중복 집계가 허용되는 관측 단위이므로 입도객 수와 단순 합산하거나 나눠 체류 기간을 확정하지 않는다. 이전 판의 공항 결항, 감귤 피해, 관광 타운홀, 겨울 행사 등은 관광 생태계의 수요와 공급이 동시에 바뀔 수 있음을 보여주는 배경으로 유지한다."
+          "title": "01 | 주요 동향",
+          "body": "새 소식의 핵심은 회의 수요 유치의 시점 변경과 통계 정의의 통일 계획이다. 12월 12일 잠정 입도객은 유입 규모를 보여주는 반면 10월 이동통신 방문 패턴은 체류일수 기준으로 다르게 집계될 수 있다. 항공 결항 이후 운영 복구, 농작물 피해와 공급 일정, 겨울 행사에서 관측되는 시간대별 소비를 같은 날짜 축에 놓되 지표의 분모를 혼용하지 않는다. 특히 회의 참가자가 여러 프로그램에 중복 등록되는지 확인한 뒤 행사 단위와 개인 단위의 실적을 분리한다."
         },
         {
-          "title": "02 | 서비스 복원력 측정의 연구 가설",
-          "body": "공개 논문에서 연구진은 관광산업 회복력을 산업·사회·경제 관점에서 평가할 지표를 제안했다. 이를 일일 관광 자료와 연결하는 한 가지 방법은 유입, 체류, 운영 회복의 세 층을 분리하는 것이다. 유입은 공항과 항만을 통해 실제 들어온 인원을, 체류는 지역별 방문일수와 시간대를, 운영은 객실 공급, 차량 이용 가능 여부, 매장 영업시간 같은 서비스 상태를 나타내게 한다. 서로 다른 자료원에 동일 개인 식별자가 없어도 지역 및 날짜 단위의 비교는 가능하다. 다만 유입과 소비의 상관관계가 개별 관광객의 소비를 증명하지 않는다. 동일 요일의 최근 여러 주 자료와 기상 교란이 없는 시기의 자료를 비교 후보로 두고, 국적 구성과 지역별 행사 여부를 별도 변수로 둔다. 겨울 행사와 가격 변화는 통제할 교란요인이다."
+          "title": "02 | 심층 분석",
+          "body": "조부연 교수의 공개 논문에 등장하는 관광 생태계 회복력 관점과 연결해, 회의 유치가 지역 서비스 공급능력을 어떻게 사용하는지 검증하는 가설을 세울 수 있다. 분석의 최소 단위는 행사별 개최일과 지역별 주간 숙박 객실이다. 유치 건수와 취소 건수, 개최 확정일, 객실 판매 가능 수와 실제 사용 수, 참가자의 평균 체류일수를 분리한다. 비수기 비교는 전년 동일 주차를 우선하고 날씨·항공 공급·연휴 차이를 통제한다. 회의 유치 지원액을 모두 매출로 보거나 참가비를 지역에 남는 소득으로 계산하지 않는다. 지역 식음·운송 사업자의 대기시간과 인력 투입량까지 관측하면 매출과 서비스 생산성의 차이를 평가할 수 있다."
         },
         {
-          "title": "03 | 기회와 위험: 지역별 비교",
-          "body": "주말 방문객 증가가 숙박, 렌터카, 음식점, 농산물 유통에서 같은 방향의 성과로 이어지는지 확인할 수 있다. 제주산 농산물 구매 확대 협약은 실제 구매량이 아니라 공급망 연결 계획으로 분류한다. 우박 피해 접수와 감귤 전망 역시 식자재 납품 차질의 가능성을 보여주지만 확정 손실은 아니다. 서비스 운영의 회복을 관찰할 때는 총매출 외에 예약 변경률, 대기시간, 취소 후 재예약 비율, 대체 조달 가능 여부를 비교한다. 공개 통계는 집계 범위와 잠정·확정 여부를 기록하고 조사 표본의 선정 방식도 공개한다. 특정 지역의 업체 매출이나 관광객 행동을 실측하지 않은 상태에서 연구 결론을 제시하지 않는다."
+          "title": "03 | 기회와 위험",
+          "body": "지원사업 조기 공고는 예약 및 인력 배치의 불확실성을 줄일 수 있다. 그러나 지원을 받는 행사가 원래 예정되어 있었을 경우 순증 효과는 작을 수 있으며, 특정 권역에 수요가 몰리는 위험도 있다. 공동 통계에서는 행사 식별자, 중복 집계 처리, 잠정·확정 여부, 취소 시 처리 기준을 맞추는 것이 우선이다. 기존 제주 농산물과 관광 수요 자료를 참고해 지역 업체의 공급계약이 행사 일정에 맞춰 실제 이행되었는지 확인하고, 외부 조달이 늘어 지역 파급효과가 약해지는 경우도 별도로 분석한다."
         },
         {
-          "title": "04 | 오늘의 연구 설계 제안",
-          "body": "일일 자료의 비교표를 날짜, 요일, 기상 조건, 내·외국인 입도객, 행사 여부, 데이터 확정 상태로 작성한다. 월간 방문 패턴 보고서는 별도 표로 기준월, 행정동, 방문일수 정의, 중복 여부, 배포일을 기록한다. 가능하면 서비스업 표본의 영업 가능시간, 예약 취소 및 회복 시점을 익명 집계로 확보하는 조사안을 만든다. 연구 질문은 기상 교란 뒤 유입이 회복되는 날과 서비스 정상화의 날이 같은가로 시작한다. 자료가 없으면 결측으로 남기고 억지로 값을 보완하지 않는다. 수업에서는 학생에게 동일한 현상을 입도객 수와 서비스 대기시간으로 각각 설명하도록 제안할 수 있다. 연구 데이터는 공개 집계 또는 동의를 얻은 익명 자료로 제한한다."
+          "title": "04 | 오늘의 실행",
+          "body": "오늘의 제안은 비교표 한 장이다. 행에는 행사·기간·지역·규모·신규 또는 반복 개최 여부를, 열에는 유치 지원, 개최 상태, 숙박, 식음, 교통과 인력 투입을 기록한다. 집계 담당기관과 발표 시점도 함께 남긴다. 한 지역은 MICE 행사 기간, 다른 지역은 유사한 평일과 주말로 비교하고 사전 가설과 자료 누락 처리 규칙을 적는다. 교육에서는 같은 입도객 수라도 숙박일수와 서비스 운영 비용이 달라지는 두 사례를 비교시키고, 학생에게 추가 데이터의 필요성을 설명하도록 한다."
         },
         {
-          "title": "05 | 다음 관찰과 연구 활용",
-          "body": "12월 12일 일일통계가 확정치로 바뀌는지 먼저 확인한다. 방문 패턴의 차기 보고서 예정일은 1월 15일이므로 자료의 시간 지연도 연구 기록에 포함한다. 겨울 관광 행사와 농산물 공급망 협약의 후속 실적은 공급망·운영관리의 별도 설명변수로 살핀다. 기존 회복력 평가 연구와 비교할 때 강건성, 자원 동원, 서비스 연속성 등의 개념과 실제 관측값 사이의 대응 관계를 명시한다. 이처럼 유입, 체류, 공급망의 각 단위에 맞는 측정 항목을 정하는 것이 연구와 교육에 연결할 수 있는 이번 브리프의 핵심이다."
+          "title": "05 | 향후 관찰",
+          "body": "다음에는 실제 지원 공고, 지원 대상과 개최 조건, 공동 통계의 정의가 공개되는지 확인한다. 유치 발표에서 개최 결과까지 시간이 걸리는 만큼 2027년 1~3월 종료 후 회복력과 생산성을 평가할 수 있도록 기초자료를 미리 확보한다. 방문 패턴의 월별 시차와 잠정 입도객 수정 여부를 기록하고, 실제 계약과 지역 소비 자료는 공개 범위 안에서만 확보한다. 이번 발표만으로 교수 개인의 연구 수행이나 기관 참여를 추정하지 않는다."
         }
       ],
-      "issueDate": "2026-12-14",
-      "asOf": "2026-12-14T06:27:19+09:00",
+      "issueDate": "2026-12-18",
+      "asOf": "2026-12-18T06:34:44+09:00",
       "targetMinutes": 10,
-      "status": "regular"
+      "status": "regular",
+      "newCount": 1,
+      "updatedCount": 0
     },
     {
       "slug": "mjsong",
@@ -1839,133 +2096,138 @@
       "profileId": "harry-kang",
       "name": "Harry (BS) KANG",
       "language": "en",
-      "status": "preview",
+      "status": "regular",
       "role": "Global Business Team Manager · SCCEI",
       "anchor": "Global startup partnerships & open innovation",
       "anchorHref": "#expertise",
-      "headline": "From investor introductions to cross-border pilot opportunities",
+      "headline": "Match Hong Kong demand with Korean deep-tech evidence",
       "summary": {
-        "signal": "Seoul investor meetings and China-facing R&D initiatives offer new leads.",
-        "action": "Prioritize bilingual founder-to-partner matching and pilot readiness."
+        "signal": "Hong Kong counts 5,654 startups; SNU opens a humanoid robotics center.",
+        "action": "Map pilot-ready founders to verified buyers."
       },
       "sourceIds": [
-        "harry-1",
-        "harry-2",
-        "harry-3",
-        "harry-4",
-        "harry-5",
-        "harry-6",
-        "harry-7",
-        "harry-8",
-        "harry-9",
-        "harry-10"
+        "harry-kang-2026-12-18-1",
+        "harry-kang-2026-12-18-2",
+        "harry-kang-2026-12-18-3",
+        "harry-kang-2026-12-18-4",
+        "harry-kang-2026-12-18-5",
+        "harry-kang-2026-12-18-6",
+        "harry-kang-2026-12-18-7",
+        "harry-kang-2026-12-18-8",
+        "harry-kang-2026-12-18-9",
+        "harry-kang-2026-12-18-10"
       ],
       "sections": [
         {
-          "title": "Executive Summary",
-          "body": "The highest-priority signal is the reported K-Venture Investment Connect event in Seoul on December 8–9. Combine that opportunity with the Hong Kong–Shenzhen R&D policy update and Korean startup policy developments to identify potential partner conversations. The suggested action is to create a bilingual opportunity matrix before arranging any introductions. This is an editorial proposal, not an official SCCEI plan."
+          "title": "Executive Summary | Build a two-way partner pipeline",
+          "body": "The latest Hong Kong surveys and the December 10 COMEUP announcement suggest a practical way to connect the Greater Bay Area with Korea: separate technology founders seeking market validation from established companies that might own an operational problem. The survey counts are market context, not a list of prospects or proof that a particular company will buy Korean technology. COMEUP's announced sessions are useful for mapping institutions and follow-up channels, but attendance, introductions and agreements must be verified independently. For Harry's public profile, the most useful next step is a short bilingual opportunity matrix rather than another broad ecosystem presentation. His supplied engineering and cross-cultural communication background can inform questions about implementation constraints, technical readiness and the identity of the buyer. The actions below are editorial proposals; they are not evidence of Harry's personal participation in the events or commitments by SCCEI. Older items are retained for continuity and their original dates remain visible.\n\nThe December 17 SNU College of Engineering release adds a Korean research-to-industry signal: a humanoid AI robotics center opened on December 16 with two cooperation agreements and five robot demonstrations. Access to the infrastructure and datasets is a cooperation objective, not proof that a specific startup can use a facility. Identify the application route and the technical validation evidence needed for a repeatable test."
         },
         {
-          "title": "Ten key developments",
-          "body": "The ten selected items distinguish recently published information from older context. The OASIS challenge is scheduled today, but its registration deadline has passed. Boston and the Greater Bay Area forum are historical benchmarks rather than live calls. The Hong Kong policy proposals still require implementation checks."
+          "title": "01 | Separate the two populations before screening",
+          "body": "The December 15 Hong Kong announcement reports a startup survey and a separate survey of companies with parent organizations outside Hong Kong. Their populations are not interchangeable. A startup may need customer discovery, funding or a laboratory; an established company's local office may be a potential buyer, channel partner or regional headquarters, but that role must be established. Use the official English and Chinese releases together to avoid confusing the terms for non-local companies and startups. Record the survey year, source date and definition in the research sheet rather than projecting a conversion rate from the aggregate numbers.\n\nThe Korean SME ministry's December 10 release describes the APEC Startup Alliance business meetup and related international founder sessions at COMEUP. The event dates are past, so shift the question from registration to follow-up. Ask which outcomes are publicly available and whether an organizer can identify a suitable program contact. The prior December 6 investor meeting announcement is also historical; do not use its planned consultation count as achieved results. Korea's budget and venture studio announcements are policy background, not evidence of specific awards. The earlier Hong Kong research data and microelectronics statements likewise describe policy or expected capacity that must be confirmed before making a pilot commitment."
         },
         {
-          "title": "Implications for global business",
-          "body": "For a manager with Korean, English and Mandarin communication strengths, technical understanding can bridge a founder's product description and a prospective partner's operational problem. US conversations should emphasize evidence of customer demand, market-entry assumptions and technical readiness. China-facing conversations should clarify local decision processes, data access and intellectual property boundaries. These are suggested role applications, not confirmed personal activities."
+          "title": "02 | Turn ecosystem information into a founder-to-partner match",
+          "body": "Start with two proposed founder archetypes, clearly labeled as hypothetical. A Korean industrial AI venture with a working visual inspection system might need access to a production line, sample images and a counterpart who can authorize a test. A Hong Kong or Southeast Asian logistics software venture exploring Korea might instead need a distributor, integration partner or local customer who can explain operating requirements. These two cases use the same ecosystem map but lead to different questions and evidence requirements.\n\nFor each proposed match, record the problem owner, actual use case, technical environment, required data, deployment language, procurement path and expected decision date. If the founder cannot specify which manual task or defect the solution addresses, do not rush to a technical demonstration. Ask for a baseline and a narrow comparison task. If a prospective partner is an innovation hub rather than a buyer, identify which introduction or testing service it can provide. A local subsidiary is not necessarily authorized to sign a procurement agreement. Verify the relationship between the operational team, purchasing organization and legal entity.\n\nFor the Hong Kong research corridor, distinguish a research partnership from commercial delivery. Ask whether a laboratory actually offers the needed capability and whether external startups can use it. Earlier statements about cross-boundary data and pilot lines are useful reasons to investigate, not proof of access. Document where data would be collected, processed and stored, which organization can authorize sharing, what information must remain within the original environment, and which technical or legal specialist must review the arrangement.\n\nFor a Korean robotics or research-based venture, screen the specific asset that can be tested outside its original laboratory. Record the maturity of the prototype, ownership of the intellectual property, evidence of repeatability and any testing restrictions. A partnership announcement can justify a discovery call, but not a claim of readiness for overseas deployment."
         },
         {
-          "title": "Opportunities and risks",
-          "body": "Use public announcements to identify institutions and program models, then verify the current application status and official contact channels. An introduction is not a signed partnership; a demonstration is not evidence of paid deployment. For engineering-led startups, screen interoperability, testing capacity, export controls, data handling and pilot ownership before proposing cross-border collaboration."
+          "title": "03 | Opportunity and risk: prioritize evidence over introductions",
+          "body": "International founder events can lower the cost of finding a relevant contact, but a meeting is not equivalent to a qualified project. A useful pipeline distinguishes a public signal, a plausible match, a verified problem, permission to test, and a commercial decision. Advance a record only when evidence for its next stage exists. Keep unconfirmed statements in a hypothesis field. The same discipline applies to capital introductions: an investor's interest is not a corporate purchase order, and a grant announcement is not funding received by a founder.\n\nLanguage is another practical constraint. Prepare an English brief for the first introduction and a Mandarin version for Chinese-speaking counterparts, using the same metrics and assumptions. Avoid translating a planned capability as an existing service. Ask the founder to review any technical claim before external circulation. For regulated or sensitive deployments, do not offer assurances about cross-border data movement or product approval. Route those questions to the appropriate authorized specialists.\n\nConsider a small pilot before discussing market-wide expansion. Agree on a bounded use case, the evaluation dataset, acceptance criteria and the party responsible for stopping a test if results are unreliable. A proposed pilot may also reveal that a channel partner, rather than a direct customer, is the right first conversation. Do not contact organizations on Harry's behalf without authorization."
         },
         {
-          "title": "Action for today",
-          "body": "Build a short partner matrix with country, organization, demand area, founder fit, language, source, current status and next step. Draft one English and one Mandarin introduction template that asks for a concrete validation conversation. Mark whether each opportunity is an event, an active call, a policy announcement or background. Prioritize the December 8–9 investor meetings for research and verify participation rules."
+          "title": "04 | Today's action: prepare one bilingual matching sheet",
+          "body": "Prepare a one-page internal worksheet with five fields: company or institution, source and date, observed fact, proposed match, and next verification step. Create two shortlists, one for Korean founders testing demand abroad and one for foreign founders exploring Korea. Fill the sheets only with organizations whose public roles are verified. The Hong Kong survey provides a starting sector map; public company and program pages are needed for individual entries. Record the relevant market and distinguish possible buyers, accelerators, research facilities and capital providers.\n\nFor a first hypothetical industrial AI pilot, prepare a technical question list on image quality, production variability, integration and measurement. For an inbound software founder, prepare questions on localization, data interfaces, support obligations and procurement. Convert these questions into a small evidence checklist that a founder can answer before a meeting. If an introduction is appropriate, draft a short bilingual note explaining the problem and requesting a specific discovery discussion. Keep the draft internal until the relevant decision maker approves sending it.\n\nEnd the session with one proposed next action for each candidate, an owner field to be confirmed, and a reason for rejecting unsuitable matches. Do not invent the number of meetings, signed agreements or completed pilots."
         },
         {
-          "title": "Watchlist",
-          "body": "Watch for the official outcome of the OASIS challenge, follow-up notices from K-Venture Investment Connect, detailed 2027 Korean startup support calls, and operational updates on the Hong Kong research-data pilots and packaging facilities. For subsequent briefs, monitor official programs in the US, China, Japan, Singapore and Southeast Asia; avoid inferring Harry's personal activities from institutional news."
+          "title": "05 | Forward watch: qualify program rules and real outcomes",
+          "body": "Monitor public COMEUP follow-up results and the APEC alliance's next announced activities. Review the original Hong Kong survey definitions and any sector-level tables before treating a count as a market size. The official Techathon+ English and Chinese pages list a January 11, 2027 team formation and pitch submission deadline for local participants and teams; their publication dates are not established, so this is a planning reference rather than a new dated trend. Confirm international eligibility, host institution requirements and the actual application route before recommending it to Korean founders.\n\nFor the previously announced microelectronics and AI facilities, watch for operational notices rather than assume the expected start dates have been met. Track subsequent calls for Korea's funding and venture studio policies. Record the difference between an announced program, an open application, a closed event and an independently confirmed result. At the next review, update only the records with substantive new information and retain the dates of unchanged items. The useful outcome is a traceable set of next questions, not a claim that Harry or SCCEI has already entered any partnership."
         }
       ],
       "translations": {
         "ko": {
           "role": "서울창조경제혁신센터 글로벌사업팀 매니저",
           "anchor": "글로벌 스타트업 파트너십과 오픈이노베이션",
-          "headline": "투자자 소개에서 국경 간 실증 기회로",
+          "headline": "홍콩 수요와 한국 딥테크 검증 역량을 연결하다",
           "summary": {
-            "signal": "서울 투자 미팅과 중화권 연구개발 정책에서 새로운 협력 기회를 찾을 수 있습니다.",
-            "action": "다국어 창업자·파트너 매칭 및 실증 준비도를 우선 검토하세요."
+            "signal": "홍콩 스타트업은 5,654개이며 서울대 휴머노이드 로봇 센터가 개소했다.",
+            "action": "실증 준비 기업과 확인된 수요기업을 연결할 후보표를 작성한다."
           },
           "sections": [
             {
-              "title": "핵심 요약",
-              "body": "가장 우선할 신호는 12월 8~9일 서울에서 예정된 K-Venture Investment Connect 행사 보도입니다. 홍콩·선전 연구개발 정책 및 한국 창업정책 변화와 함께 잠재적인 파트너 논의 기회를 찾을 수 있습니다. 소개에 앞서 이중언어 기회 매트릭스를 만드는 것을 제안합니다. 이는 편집상의 제안이며 센터의 공식 계획이 아닙니다."
+              "title": "핵심 요약 | 양방향 파트너 발굴 체계",
+              "body": "홍콩 최신 조사와 12월 10일 컴업 발표는 광둥·홍콩·마카오 대만구와 한국을 연결하는 실무적 방법을 시사한다. 시장 검증을 원하는 기술 창업기업과 실제 운영상의 문제를 가진 기존 기업을 구분하자. 조사 수치는 시장 배경이지 잠재고객 명단이나 개별 기업의 한국 기술 구매 증거가 아니다. 컴업 발표 세션은 기관과 후속 접촉 경로를 파악하는 데 유용하지만 참석·소개·계약은 독립적으로 확인해야 한다. Harry의 공개 프로필에는 광범위한 생태계 소개보다 짧은 이중언어 기회 매트릭스가 유용하다. 제공된 공학 및 문화 간 소통 경험은 구현 제약, 기술 준비도와 구매 주체를 확인하는 질문에 연결할 수 있다. 아래 행동은 편집 제안이며 Harry가 행사에 참석했거나 센터가 약속했다는 증거가 아니다. 기존 항목의 원문 날짜는 그대로 유지한다.\n\n12월 17일 서울대 공과대학 발표는 한국 산학협력의 새 신호다. 16일 휴머노이드 AI 로봇 센터 개소와 협력 협약 2건, 로봇 5종의 시연이 있었다. 인프라와 데이터셋 접근은 협력 방향이며 개별 기업의 이용권을 보장하지 않는다. 신청 경로와 반복 가능한 시험에 필요한 기술 검증 증거를 확인한다."
             },
             {
-              "title": "핵심 동향 10건",
-              "body": "선별한 10건은 최근 공개된 정보와 과거 맥락을 구별합니다. OASIS 행사는 오늘 예정되어 있지만 등록은 마감됐습니다. 보스턴 프로그램과 광둥·홍콩·마카오 대만구 포럼은 현재 모집이 아닌 과거 벤치마크입니다. 홍콩 정책은 시행 여부를 추가 확인해야 합니다."
+              "title": "01 | 선별 전에 두 모집단 구분",
+              "body": "12월 15일 홍콩 발표에는 스타트업 조사와 역외 모기업을 둔 기업 조사가 따로 포함됐다. 두 모집단을 서로 대체할 수 없다. 스타트업은 고객 탐색, 투자 또는 연구시설을 필요로 할 수 있다. 기존 기업의 현지 사무소는 구매자, 채널 파트너 또는 지역 본부일 가능성이 있으나 실제 역할을 확인해야 한다. 영문·중문 공식 발표를 함께 읽어 두 용어를 혼동하지 않는다. 조사 연도, 원문 날짜, 정의를 조사표에 기록하고 전체 수치에서 전환율을 추정하지 않는다.\n\n중기부의 12월 10일 자료는 컴업에서 APEC 스타트업 얼라이언스 기업 밋업과 해외 창업가 교류 세션을 소개한다. 행사 날짜가 지났으므로 등록이 아니라 후속 연락으로 질문을 전환한다. 공개 성과가 있는지, 주최기관이 적합한 담당자를 안내할 수 있는지 확인한다. 12월 6일 투자자 미팅 발표 역시 과거 계획이며 예정 상담 수를 실제 실적으로 사용하지 않는다. 한국 예산과 벤처스튜디오 발표는 정책 배경이지 기업별 지원 확정이 아니다. 기존 홍콩 연구 데이터 및 마이크로전자 정책 역시 실증 전에 확인할 계획이나 예상 역량을 설명한다."
             },
             {
-              "title": "글로벌 사업에 주는 의미",
-              "body": "한국어·영어·중국어 소통 역량을 갖춘 매니저에게 기술 이해는 창업자의 제품 설명과 잠재 파트너의 운영 문제를 연결하는 기반입니다. 미국과의 논의에서는 고객 수요 증거, 진출 가정, 기술 준비도를 중시하고, 중국과의 협력에서는 현지 의사결정 절차, 데이터 접근과 지식재산권의 범위를 명확히 해야 합니다. 이는 직무 활용 제안이지 개인의 확인된 활동이 아닙니다."
+              "title": "02 | 창업기업과 파트너를 실제로 연결하는 방법",
+              "body": "두 가지 가상 창업기업 유형을 명확히 표시한다. 작동하는 영상검사 시스템을 가진 한국 산업 AI 기업에는 생산라인, 샘플 이미지, 테스트 승인자가 필요할 수 있다. 한국 진출을 탐색하는 홍콩 또는 동남아 물류 소프트웨어 기업에는 유통사, 연계 파트너, 운영 요건을 설명할 현지 고객이 필요할 수 있다. 동일한 생태계 지도라도 질문과 필요한 증거는 다르다.\n\n각 매칭 후보에 문제 책임자, 활용 사례, 기술 환경, 데이터, 배포 언어, 구매 절차, 예상 결정일을 적는다. 창업기업이 대상 수작업이나 불량 문제를 설명할 수 없다면 바로 기술 시연을 진행하지 않고 기준선과 좁은 비교 과제를 요청한다. 잠재 파트너가 구매자가 아니라 혁신 허브라면 어떤 소개나 시험 서비스를 제공하는지 확인한다. 현지 법인이 구매계약 권한을 가진다고 가정하지 말고 운영팀, 구매조직, 법인의 관계를 확인한다.\n\n홍콩 연구 협력에서는 연구와 상업적 납품을 구분한다. 연구시설의 실제 역량과 외부 스타트업 이용 가능 여부를 묻는다. 국경 간 데이터와 실증라인 관련 기존 발표는 조사 근거이지 이용 권한의 증거가 아니다. 데이터 수집·처리·보관 위치, 공유 승인 기관, 원래 환경을 벗어나면 안 되는 정보, 검토해야 할 기술·법률 전문가를 기록한다.\n\n한국 로봇 또는 연구 기반 창업기업은 원 연구실 밖에서 검증할 구체적 기술 자산을 선별한다. 시제품 성숙도, 지식재산권 소유권, 반복 재현 증거와 시험 제한을 기록한다. 협력 발표는 탐색 미팅의 근거가 될 수 있지만 해외 적용 준비를 증명하지 않는다."
             },
             {
-              "title": "기회와 위험",
-              "body": "공개 공고로 기관과 프로그램을 찾은 뒤 현재 신청 상태와 공식 연락 경로를 확인합니다. 소개는 계약이 아니며 시연은 유료 도입의 증거가 아닙니다. 기술 창업팀의 국제 협력을 제안하기 전 상호운용성, 시험 역량, 수출 통제, 데이터 처리, 실증 책임을 검토합니다."
+              "title": "03 | 기회와 위험: 소개보다 증거",
+              "body": "국제 창업 행사는 적합한 연락처를 찾는 비용을 낮출 수 있지만 미팅은 검증된 프로젝트와 같지 않다. 공개 신호, 매칭 가설, 확인된 문제, 시험 허락, 상업적 결정을 구분하고 다음 단계의 근거가 있을 때만 상태를 변경한다. 확인되지 않은 진술은 가설 항목에 남긴다. 투자자의 관심은 기업의 구매발주가 아니며 지원사업 발표는 창업자의 지원금 수령이 아니다.\n\n첫 소개에는 영문 자료, 중국어 사용 파트너에게는 동일 지표와 가정을 담은 중국어 자료를 준비한다. 예정 역량을 기존 서비스로 번역하지 않고 외부 배포 전 창업기업이 기술 주장을 확인하도록 한다. 규제 또는 민감한 배포의 국경 간 데이터 이동이나 제품 승인에 대해 보장하지 말고 권한 있는 전문가에게 확인한다.\n\n시장 확대 논의 전에 작은 실증을 검토한다. 범위가 정해진 사례, 평가 데이터, 합격 기준, 결과가 신뢰할 수 없을 때 중단할 책임자를 합의한다. 실증 준비 과정에서 직접 고객보다 채널 파트너가 먼저 필요하다는 점을 발견할 수도 있다. 허락 없이 Harry를 대신해 기관에 연락하지 않는다."
             },
             {
-              "title": "오늘의 실행",
-              "body": "국가·기관·수요 분야·창업팀 적합성·언어·출처·현황·다음 행동을 포함한 파트너 매트릭스를 작성합니다. 구체적인 검증 논의를 요청하는 영문 및 중국어 소개 문안 각 1개를 준비하고, 각 기회를 행사·모집·정책 발표·배경 자료로 구분합니다. 12월 8~9일 투자 미팅을 우선 조사하고 참가 조건을 확인하세요."
+              "title": "04 | 오늘의 실행: 이중언어 매칭표 한 장",
+              "body": "기업 또는 기관, 출처와 날짜, 관찰 사실, 매칭 가설, 다음 검증 단계의 다섯 항목으로 내부용 표를 만든다. 해외 수요를 검증하려는 한국 창업기업과 한국을 탐색하는 해외 창업기업의 두 후보 목록을 만든다. 공개된 역할을 확인한 기관만 입력한다. 홍콩 조사는 산업 지도 출발점이며 개별 기업에는 공개 홈페이지와 프로그램 자료가 필요하다. 시장과 구매자·액셀러레이터·연구시설·투자자를 구분해 기록한다.\n\n가상 산업 AI 실증의 첫 질문에는 이미지 품질, 생산 편차, 연계, 측정을 포함한다. 한국 진출 소프트웨어 기업에는 현지화, 데이터 인터페이스, 지원 의무, 구매 절차를 묻는다. 미팅 전 창업기업이 답할 수 있는 근거 점검표로 만든다. 소개가 적절하면 문제를 설명하고 구체적인 탐색 미팅을 요청하는 짧은 이중언어 메시지를 작성하되 발송 승인 전에는 내부에 보관한다.\n\n각 후보에 제안된 다음 행동, 확인 예정 책임자, 부적합 후보 제외 사유를 정리한다. 미팅 수, 계약, 완료 실증을 지어내지 않는다."
             },
             {
-              "title": "향후 관찰",
-              "body": "OASIS 결과, K-Venture Investment Connect 후속 발표, 2027년 한국 창업지원 세부 공고, 홍콩 연구 데이터 실증 및 패키징 시설 운영 소식을 관찰합니다. 이후 미국·중국·일본·싱가포르·동남아 공식 프로그램을 모니터링하되 기관 소식으로 Harry 개인의 활동을 추정하지 않습니다."
+              "title": "05 | 향후 관찰: 프로그램 규칙과 실제 결과",
+              "body": "공개 컴업 후속 성과와 APEC 얼라이언스의 다음 활동을 확인한다. 시장 규모를 판단하기 전 홍콩 조사 정의와 산업별 표를 검토한다. Techathon+ 공식 영문·중문 페이지는 현지 참가자와 팀의 팀 구성 및 제안서 제출 기한을 2027년 1월 11일로 안내하지만 페이지 발행일은 확인되지 않아 날짜가 있는 신규 뉴스가 아니라 계획 참고자료로 사용한다. 한국 창업기업에 추천하기 전에 국제 참가 자격, 소속기관 요건, 실제 신청 경로를 확인한다.\n\n기존 마이크로전자 및 AI 시설의 예정 개시일을 충족했다고 가정하지 않고 운영 공지를 관찰한다. 한국의 지원사업과 벤처스튜디오 후속 공고도 추적한다. 발표된 프로그램, 접수 중 공고, 종료 행사, 독립 확인 결과를 구별한다. 다음 검토에서는 실질적 새 정보가 있는 기록만 갱신하고 미변경 날짜는 유지한다. 목표는 추적 가능한 후속 질문이지 Harry나 센터가 이미 파트너십을 맺었다는 주장이 아니다."
             }
           ]
         },
         "zh": {
           "role": "首尔创造经济创新中心全球事业团队经理",
           "anchor": "全球初创企业合作与开放式创新",
-          "headline": "从投资者对接到跨境试点机会",
+          "headline": "将香港需求与韩国深科技验证能力相匹配",
           "summary": {
-            "signal": "首尔投资对接和面向中国的研发政策带来新的合作线索。",
-            "action": "优先开展双语创业者与伙伴匹配，并评估试点准备度。"
+            "signal": "香港初创企业达5654家，首尔大学启用人形机器人中心。",
+            "action": "建立具备试点准备的创业者与已核实买方的匹配表。"
           },
           "sections": [
             {
-              "title": "执行摘要",
-              "body": "首要信号是据报道将于12月8日至9日在首尔举行的 K-Venture Investment Connect。结合香港—深圳研发政策更新及韩国创业政策动态，寻找潜在伙伴交流机会。建议在介绍双方之前建立双语机会矩阵。这是编辑建议，并非 SCCEI 官方计划。"
+              "title": "执行摘要 | 建立双向合作伙伴线索",
+              "body": "香港最新调查与12月10日COMEUP公告提示了一种连接粤港澳大湾区和韩国的实际方法：区分寻求市场验证的科技创业公司与可能拥有运营问题的成熟企业。调查数量属于市场背景，不是客户名单，也不能证明某家企业会购买韩国技术。COMEUP公布的活动有助于了解机构和跟进渠道，但参会、引荐和协议必须单独核实。对于Harry的公开档案，一张简短的双语机会矩阵比宽泛的生态介绍更有用。其已提供的工程和跨文化沟通背景可用于提出实施约束、技术准备程度及买方身份的问题。以下行动为编辑建议，不代表Harry本人参加活动或首尔创造经济创新中心作出承诺。保留旧条目的原始日期。\n\n首尔大学工学院12月17日的公告提供了韩国产学合作的新信号：16日启用人形机器人AI中心，签订两项合作协议，并展示五种机器人。设施与数据集互联是合作目标，并非特定创业公司已获得使用权限。核实申请渠道与可重复测试所需的技术证据。"
             },
             {
-              "title": "十大动态",
-              "body": "十条信息区分近期发布内容与较早背景。OASIS 挑战赛计划今日举行，但报名已截止。波士顿加速计划和粤港澳大湾区论坛属于历史参考，而非当前开放申请。香港政策方案仍需核实实施进展。"
+              "title": "01 | 筛选前区分两类调查对象",
+              "body": "12月15日香港公告分别公布了初创企业调查和境外母公司驻港企业调查。两类对象不可互相替代。初创企业可能需要客户发现、资金或实验室；成熟企业的当地办公室可能是买方、渠道伙伴或区域总部，但须核实实际角色。对照官方英文和中文公告，避免混淆两个术语。在研究表中记录调查年份、来源日期及定义，不从总体数字推算转化率。\n\n韩国中小风险企业部12月10日公告介绍了COMEUP的APEC初创企业联盟商务对接及海外创业者交流。活动日期已过，因此重点由报名转为跟进。询问是否有公开成果、主办方能否确认合适的项目联系人。此前12月6日投资者会议公告也是历史计划，不把预计咨询次数当成实际成果。韩国预算与创业工作室公告是政策背景，不代表具体企业获得资助。此前香港研究数据和微电子相关声明同样描述须在试点承诺前确认的政策或预期能力。"
             },
             {
-              "title": "对全球业务的启示",
-              "body": "对于具备韩语、英语和普通话沟通优势的经理，技术理解可连接创业者的产品说明与潜在伙伴的运营问题。面向美国的交流应关注客户需求证据、市场进入假设和技术准备度；面向中国的交流应明确当地决策流程、数据访问及知识产权边界。这些是职责应用建议，并非已确认的个人活动。"
+              "title": "02 | 将生态信息转化为创业者与伙伴匹配",
+              "body": "先明确标注两个假设性的创业企业类型。拥有可运行视觉检测系统的韩国工业AI企业，可能需要生产线、样本图像及能够批准测试的负责人。探索韩国市场的香港或东南亚物流软件企业，可能需要分销商、集成伙伴或能够解释运营需求的本地客户。两个案例使用同一生态地图，但需要不同的问题和证据。\n\n为每个拟议匹配记录问题负责人、应用场景、技术环境、所需数据、部署语言、采购流程和预计决策日期。如果创业者无法说明解决的是哪项人工任务或缺陷，就不要急于演示，应要求提供基准和范围明确的对比任务。如果潜在伙伴是创新中心而非买方，应核实其能提供哪些引荐或测试服务。当地子公司不一定有权签署采购协议，应核实运营团队、采购组织与法人之间的关系。\n\n对于香港研究走廊，应区分科研合作与商业交付。询问实验室是否实际具备所需能力，以及外部初创企业能否使用。此前跨境数据与中试线声明是调查线索，不是使用权限的证明。记录数据采集、处理及存储地点、授权共享的组织、必须留在原环境的信息，以及需要参与审查的技术或法律专家。\n\n针对韩国机器人或科研型创业企业，筛选可在原实验室之外测试的具体技术资产。记录原型成熟度、知识产权归属、可重复性证据及测试限制。合作公告可作为探索性沟通的依据，但不能证明已具备海外部署条件。"
             },
             {
-              "title": "机会与风险",
-              "body": "通过公开公告识别机构和项目模式，再确认申请状态及官方联系渠道。介绍不等于签约，演示也不是付费部署的证据。在建议工程型初创企业开展跨境合作之前，评估互操作性、测试能力、出口管制、数据处理和试点责任。"
+              "title": "03 | 机会与风险：证据优先于引荐",
+              "body": "国际创业活动可以降低寻找相关联系人的成本，但会议不等同于合格项目。管道应区分公开信号、合理匹配假设、已验证问题、测试许可和商业决策。只有获得下一阶段证据时才推进状态。未确认的表述保留在假设字段。资本引荐同样如此：投资者的兴趣并不是企业采购订单，资助公告也不是创业者收到资金的证明。\n\n语言也是实际约束。首次引荐准备英文简报，为中文沟通伙伴准备使用同样指标与假设的中文版本。不要把计划中的能力翻译成现有服务。对外传播前请创业者审查技术表述。对受监管或敏感部署，不保证跨境数据流动或产品审批结果，应交给适当的授权专家确认。\n\n讨论全面市场拓展之前考虑小范围试点。协商有明确边界的用例、评估数据、验收标准及结果不可靠时负责停止测试的人员。试点准备也可能表明第一步应找渠道伙伴而非直接客户。未经授权，不代表Harry联系机构。"
             },
             {
-              "title": "今日行动",
-              "body": "建立包含国家、机构、需求领域、创业团队匹配度、语言、来源、当前状态及下一步的简明伙伴矩阵。分别准备英文和中文介绍模板，提出明确的验证交流请求。区分活动、开放申请、政策公告及背景资料。优先研究12月8日至9日的投资对接并核实参与规则。"
+              "title": "04 | 今日行动：制作一张双语匹配表",
+              "body": "制作内部单页工作表，包含企业或机构、来源与日期、观察事实、拟议匹配和下一验证步骤五个字段。建立两份候选名单，一份面向海外需求验证的韩国创业者，另一份面向探索韩国市场的海外创业者。仅纳入公开角色已核实的机构。香港调查是行业地图的起点；个别企业仍需查阅公开公司及项目页面。记录相关市场，区分潜在买方、加速器、研究设施与资本提供者。\n\n针对假设的工业AI试点，准备关于图像质量、生产差异、集成与测量的技术问题；针对进入韩国的软件创业者，准备本地化、数据接口、支持义务和采购问题。将问题转为创业者在会议前可回答的简短证据清单。如适合引荐，草拟简短双语说明，阐明问题并请求具体的需求探索讨论；获授权发送前仅供内部使用。\n\n为每个候选对象整理拟议下一步、待确认责任人和不合适候选的排除理由。不虚构会议数量、已签协议或完成的试点。"
             },
             {
-              "title": "后续观察",
-              "body": "关注 OASIS 挑战赛官方结果、K-Venture Investment Connect 后续公告、韩国2027年创业扶持细则，以及香港研发数据试点和先进封装设施运行更新。后续监测美国、中国、日本、新加坡及东南亚官方项目，不根据机构新闻推断 Harry 个人活动。"
+              "title": "05 | 后续观察：核实项目规则与实际成果",
+              "body": "关注公开的COMEUP后续成果与APEC联盟下一项公告活动。在将数量作为市场规模之前查阅香港调查定义及行业细分表。Techathon+官方英文与中文页面列出本地参与者和团队于2027年1月11日前组队并提交方案的期限，但页面发布日期未确认，因此仅作为计划参考，而非有日期的新动态。向韩国创业者推荐前核实国际参与资格、主办机构要求及实际申请渠道。\n\n继续关注此前公布的微电子和AI设施的实际运营通知，不假定已按预期日期启用。跟踪韩国资助与创业工作室政策的后续申报公告。区分已宣布项目、开放申请、已结束活动与独立确认结果。下次仅更新有实质新信息的条目，未变化日期保持不变。目标是一组可追溯的后续问题，而不是宣称Harry或首尔创造经济创新中心已建立合作关系。"
             }
           ]
         }
       },
-      "issueDate": "2026-12-07",
-      "asOf": "2026-12-07T07:00:00+09:00",
-      "targetMinutes": 19
+      "issueDate": "2026-12-18",
+      "asOf": "2026-12-18T06:34:44+09:00",
+      "targetMinutes": 10,
+      "newCount": 3,
+      "updatedCount": 0
     }
   ],
   "rolling": true,
   "updatedProfiles": [
-    "seoha-moon",
-    "haneul-baek"
+    "boo-yun-cho",
+    "dahyun-jung",
+    "onseok-kim",
+    "yurim-han",
+    "harry-kang"
   ]
 }
