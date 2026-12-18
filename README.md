@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 2f88c3777da2bc9624dfbef3a876dfbddc01ecc6 -->
+<!-- keep121-menu-through: bdbcd09c565bd00ea3dbf1f63c996720a96a56eb -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 02:41 | #296 KeepSignal export audit 114: restore Mojeon contract evidence | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [bdbcd09c](https://github.com/holyjoekang/keep121/commit/bdbcd09c565bd00ea3dbf1f63c996720a96a56eb) |
 | 2026-12-19 01:39 | #295 KeepSignal export audit 113: restore Geumsan shipment evidence | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [2f88c377](https://github.com/holyjoekang/keep121/commit/2f88c3777da2bc9624dfbef3a876dfbddc01ecc6) |
 | 2026-12-19 00:35 | #294 KeepSignal export audit 112: digital service source pairs | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [2e3e3101](https://github.com/holyjoekang/keep121/commit/2e3e3101fa5caf76041b7b216f4a8afd4c1e27ec) |
 | 2026-12-18 23:42 | #293 KeepSignal export audit 111: government support evidence | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [2a618f8c](https://github.com/holyjoekang/keep121/commit/2a618f8c511223cb7dccacfd2b076cfc8e4a2739) |
 | 2026-12-18 22:43 | #291 KeepSignal export audit 110: overseas hub sources and Mannafood replacement | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [14ebbb8a](https://github.com/holyjoekang/keep121/commit/14ebbb8a8f88506b9b2f4818444d99570f5dc5df) |
-| 2026-12-18 21:55 | KeepMoney · 50+ 생애 설계와 일상 점검, 자산·돌봄 시나리오 (#292) | assets/brand/keep-family.svg, content/pages/related.html, data/site.json 외 8개 | [0f725603](https://github.com/holyjoekang/keep121/commit/0f7256034fddf050fbf2ae7231eff1664c6e41fc) |
 <!-- keep121-menu-log:end -->
