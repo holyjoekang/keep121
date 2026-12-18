@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261219-audit118'
+V = '20261219-audit119'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -67,6 +67,11 @@ for c in D['cases']:
         assert '공개 제외' in c['selectionReason'] and 'sourcePairAudit' not in c, 'government support pending evidence'
     if c['company'] == '섬진강의 봄' and c.get('sourcePairAudit', {}).get('note', '').startswith('111차'):
         assert c['achievementSort'] == '2026-09-30' and '홍콩' in c['fact'], 'directly reopened first export versus prior shipment record'
+    if c['company'] == '이노하스' and c.get('sourcePairAudit', {}).get('note', '').startswith('119차'):
+        assert c['achievementSort'] == '2026-09-30' and c['date'] == '2026-12-17', 'Innohas export period versus award day'
+        assert all(w in c['fact'] for w in ('1천만 달러', '약 두 배', '포상 구간', '정확액', '합산하지 않음')), 'award threshold versus exact revenue'
+    if c['company'] == '섬진강의 봄' and c.get('sourcePairAudit', {}).get('note', '').startswith('119차'):
+        assert c['achievementSort'] == '2026-09-30' and '유상 여부' in c['selectionReason'], 'promotional shipment does not move commercial milestone'
     if c['type'] == '디지털·서비스 수출' and c['selectionStatus'] == 'pending':
         assert '공개 제외' in c['selectionReason'] and 'sourcePairAudit' not in c, 'digital service pending evidence'
     if c['company'] == '우리엘소프트' and c.get('sourcePairAudit', {}).get('note', '').startswith('112차'):
