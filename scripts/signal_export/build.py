@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261218-audit96'
+V = '20261218-audit97'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -83,6 +83,9 @@ for c in D['cases']:
         if c['outcomeKind'] == '해외 전시회 현장 판매·준비 물량 완판':
             assert c['type'] == '전시회·상담회' and all(w in c['fact'] for w in ('판매 수량', '통관 수출액', '수금', 'MOU', '미공개')), f"missing exhibition sale attribution: {c['company']}"
             assert all(w in c['reviewStatus'] for w in ('기간 종료일', '독립', '게시판 등록일')), f"missing exhibition sale provenance: {c['company']}"
+        if c['company'] == '아트박스':
+            assert c['type'] == '해외 거점 구축' and c['achievementSort'] == c['date'] == '2026-09-16', 'ARTBOX: use dated contract, not store opening or republication'
+            assert all(w in c['fact'] for w in ('300만 달러', '11-02', '중복 산입하지 않음', '선적', '실현 매출', '수금')), 'ARTBOX: separate follow-up and commercial stages'
         if c['outcomeKind'] == '반복 해외 B2B 공급계약 체결':
             assert c['type'] == '글로벌 B2B 영업' and all(w in c['fact'] for w in ('중복 합산하지 않음', '최종 사용자는 미공개', '선적', '실현 매출', '수금')), f"missing repeated contract attribution: {c['company']}"
             assert c['achievementSort'] <= c['date'], f"contract date after disclosure: {c['company']}"
