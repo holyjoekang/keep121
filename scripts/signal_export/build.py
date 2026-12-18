@@ -9,14 +9,14 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261218-audit102'
+V = '20261218-audit103'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
 D = json.loads(CP.read_text())
 AG = {a['id']: a for a in json.loads((R / 'signal/agents/agents.json').read_text())['agents']}
 BASE = ('company industry country type product profile goal process fact website websiteStatus '
-        'url date agent human output sourceStatus checkedAt outcomeKind successFactors research sourceLinks reviewStatus agentRoles achievementDate achievementSort selectionStatus selectionReason replacedCompany').split()
+        'url date agent human output sourceStatus checkedAt outcomeKind successFactors research sourceLinks reviewStatus agentRoles achievementDate achievementSort selectionStatus selectionReason replacedCompany sourcePairAudit').split()
 
 cases = []
 for c in D['cases']:
@@ -32,6 +32,10 @@ for c in D['cases']:
     assert c['selectionStatus'] in ('verified', 'pending'), f"invalid selection status: {c['company']}"
     if c['selectionStatus'] == 'pending':
         assert all(c.get(k) for k in ('selectionReason', 'reviewStatus')), f"missing pending audit reason: {c['company']}"
+    if 'sourcePairAudit' in c:
+        a = c['sourcePairAudit']
+        assert a['website'] == c['website'] and a['source'] == c['url'], f"source-pair audit URL mismatch: {c['company']}"
+        assert re.fullmatch(r'\d{4}-\d{2}-\d{2}', a['checkedAt']) and a['note'].strip(), f"invalid source-pair audit: {c['company']}"
     if c['selectionStatus'] == 'verified':
         assert c.get('websiteStatus') == '공식 사이트 확인' and c.get('sourceStatus') == '공개 원문 확인', c['company']
         assert all(c.get(k) for k in ('website', 'url', 'date', 'achievementDate', 'achievementSort', 'research', 'outcomeKind')), c['company']

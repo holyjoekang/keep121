@@ -1110,6 +1110,12 @@
    "selectionStatus": "verified",
    "selectionReason": "부산대 공식 원문의 법인 첫 해외 기술 수출 명시, 정확한 계약일·금액·목적국 및 회사 공식 법인·창업 연혁과 벤처 공지 교차 확인. 첫 계약 단계에 한정하고 이전 전체 상품 수출 이력 독립 증빙 미확보를 명시.",
    "replacedCompany": "이노백",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://pcentcorp.com/about",
+    "source": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?board_seq=1512289&mCode=MN114&mgr_seq=16&mode=view&page=2",
+    "note": "회사 소개의 법인·설립일 및 부산대 2026-11-17 보도자료의 11/12 인도네시아 60만 달러 기술수출 계약 확인; 1,000만 달러는 후속 전망, 이행 미확인."
+   },
    "steps": [
     "2025-11-04 연구소 기반 법인 설립",
     "2026-01-26 부산대 산학협력단 핵심 특허 2건 기술이전",
@@ -1224,6 +1230,12 @@
    "achievementSort": "2026-11-06",
    "selectionStatus": "verified",
    "selectionReason": "중기부 실명 첫 수출 실적 및 대표의 미국 첫 수출 인터뷰, 기업 공식 브랜드 사이트를 교차 확인.",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://www.reinsam.com/story/samon.do",
+    "source": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072352&cbIdx=86",
+    "note": "공식 SAMON 브랜드 스토리 및 중기부 2026-11-10 발표의 법인·2026년 약 1.1만 달러 첫 수출 재확인; 국가별 금액 미확인."
+   },
    "steps": [
     "홍삼 부산물을 활용한 건강 간식 개발",
     "2026년 글로벌 소상공인 육성사업 참여",
@@ -4243,6 +4255,12 @@
    "selectionStatus": "verified",
    "selectionReason": "공식 회사 본문과 중소기업 정보 일치, 이화여대기술지주 날짜 명시 원문에서 첫 유료 고객 및 유료 컨설팅·반복 매출, 11월 보도에서 법인 첫 수출 명시 확인. MOU가 아닌 유료 서비스 성과.",
    "replacedCompany": "파시",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://senior-vibe.com/ko",
+    "source": "https://holdings.ewha.ac.kr/bbs/holdings/394/34155/artclView.do",
+    "note": "공식 홈페이지 리디렉션 후 본문 및 https://senior-vibe.com/ko/privacy 법인명·대표·사업자번호 확인; 이화여대 기술지주 2026-11-11 원문의 교토 첫 유료 고객·9월 본계약 및 9~11월 입금 보고 재확인; 독립 회계자료 미확인."
+   },
    "steps": [
     "2025년 5월 설립",
     "2025년 12월 벤처기업협회 추천 및 JETRO 심사를 거쳐 일본 ILS 참가",
@@ -6696,6 +6714,12 @@
    "selectionStatus": "verified",
    "selectionReason": "기업 공식 원문에 첫 해외 라이선스 계약 및 싱가포르 구매자 실명, 대표 인터뷰에 법인 첫 해외 고객 확보가 명시됨. 계약 단계의 첫 수출 사례이며 매출 실현으로 해석하지 않음.",
    "replacedCompany": "다원체어스",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://monoflow.kr/kr/company",
+    "source": "https://monopro.kr/news/?bmode=view&idx=169628106",
+    "note": "법인·사업자번호 및 공식 MonoGPT 뉴스의 싱가포르 첫 제품 라이선스 공급계약 확인; 법인 전체 최초 거래는 별도 기존 자료에 의존, 이행·수금 미확인."
+   },
    "steps": [
     "2022년 법인 설립",
     "2023년 국내 공공·교육기관 대상 AI·에듀테크 조달 사업 확대",
@@ -8560,6 +8584,12 @@
    "selectionStatus": "verified",
    "selectionReason": "시흥산업진흥원 공식 실명 발표의 첫 수출 계약 및 동일 법인의 공식 연혁상 독일 실제 수출 완료에 근거. 법인 전체 최초 계약 상대국은 미공개로 독일 최초 계약이라고 단정하지 않음. 2025년 성과로 동일 유형 과거 사례 교체.",
    "replacedCompany": "엘트라글로벌",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://motorlpt.com/sh_page/page34.php?device=pc",
+    "source": "https://www.sida.kr/notification/pressView.html?uid=952",
+    "note": "회사 연혁의 2025년 11월 독일 수출 완료와 시흥산업진흥원 첫 아시아·유럽 수출계약 원문 확인; 첫 계약과 실제 수출 및 개별국 시점 구분."
+   },
    "steps": [
     "2023년 시흥창업센터 입주 및 기술검증·시제품 제작 지원",
     "2024년 CES 티칭리스 그리퍼 전시 및 인도네시아 MOU(상업성과 제외)",
@@ -8681,6 +8711,12 @@
    "selectionStatus": "verified",
    "selectionReason": "공식 한국거래소 공시의 첫수출 및 법인 수출매출 인식·과거 내수 매출표와 공식 홈페이지 법인 동일성 확인. 태국·베트남 수출 개시는 후속 공시 재현본으로 교차 검증. 최초 상업 수출매출 기준이며 이전 임상용 보급과 구분.",
    "replacedCompany": "그린텔",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://www.angel-robotics.com/ko",
+    "source": "https://kind.krx.co.kr/external/2026/03/12/001399/20260312003399/00591.htm",
+    "note": "공식 제품 홈페이지 및 2026-03-12 KRX 주총공고 법인·홈페이지 일치; 2025년 하반기 첫 수출 명시 및 2025년 간접 수출매출 241,238천원, 2023·2024년 해당 수출매출 없음 확인; 국가별 매출 미확인."
+   },
    "steps": [
     "2017년 법인 설립 및 웨어러블 로봇 개발",
     "2022년 말레이시아 재활병원 임상연구용역 및 연구용 제품 2대 보급(상업 수출매출과 구분)",
@@ -10017,6 +10053,12 @@
    "selectionStatus": "verified",
    "selectionReason": "기업 직접 발행 원문이 내수기업 수출기업화 지원, 몽골 공급계약 및 기업 첫 해외 수출을 명시. 계약 단계에 한해 선정하며 이전 전체 수출 이력 독립 검증 미확보를 명시. 동일 유형의 2017년 자료 사례 교체.",
    "replacedCompany": "대승",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://www.fundodental.com/",
+    "source": "https://www.newswire.co.kr/newsRead.php?no=1017075&sourceType=rss",
+    "note": "공식 FUNDODENTAL 사이트의 기업·대표 및 KOTRA 지원 사업 소개, 기업 발행 2025-08-21 보도자료의 몽골 치과의사협회 공급계약 재확인; 첫 제품 수출 보고이며 이전 법인 전체 거래 이력 미확인."
+   },
    "steps": [
     "국내 치과·교육기관에 교육형 치약 공급",
     "2025년 5월 2일 KOTRA 내수기업 수출기업화 지원 선정 공식 공지",
@@ -10352,6 +10394,12 @@
    "selectionStatus": "verified",
    "selectionReason": "기업 공식 첫 해외 수출 성과 원문 및 연혁의 2025년 6월 기록, 실명 법인·중소기업 정보 일치. 샘플링 규모 수출·계약이라는 보고 성과로 선정하고 실제 매출·수금과 구분.",
    "replacedCompany": "쌤시크코스메틱",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://seoholab.com/sub/greeting.php",
+    "source": "https://seoholab.com/bsr/board.php?bo_table=news&page=9&wr_id=74",
+    "note": "공식 회사 소개 및 첫 홍콩 ODM 앰플 수출 약 7천 달러 게시물 확인; 본문 작성 2025-06-11, 게시 2025-09-29, 정확한 선적일·입금 미확인."
+   },
    "steps": [
     "2023년 7월 법인 설립 및 원료 개발",
     "2024년 싱가포르 수출상담회에서 해외 바이어 접점 확보",
@@ -11652,6 +11700,12 @@
    "selectionStatus": "verified",
    "selectionReason": "기업 공식 원문과 한·영 연혁에 법인 첫 해외 공급계약·2025년 2월·Motiva 실명 명시, 서울대 관련 연구실의 날짜가 명시된 공식 계약 발표 및 기업 규모·법인정보 대조. 계약 단계 성과로 선정하며 설치·유상 도입·실현 매출로 해석하지 않음.",
    "replacedCompany": "엔티에스인터내셔날",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://www.ko.onepredict.ai/aboutus",
+    "source": "https://hai.snu.ac.kr/bbs/board.php?bo_table=sub6_1&page=17&sod=asc&sop=and&sst=wr_datetime&wr_id=308",
+    "note": "공식 연혁·법인명과 2025년 2월 첫 해외 공급계약 Motiva 확인, 서울대 HAI 연구실의 2025-02-19 계약 발표 제목 확인(본문은 이미지); 계약일·유상 도입·매출 미확인."
+   },
    "steps": [
     "2016년 법인 설립",
     "2020년 NET 신기술 인증",
@@ -11916,6 +11970,12 @@
    "selectionStatus": "verified",
    "selectionReason": "경기도 최초 수출기업 대상 신인왕 선정 및 실제 수출실적 공식 원문, 회사 공식 법인명·제품과 중소기업 분류 일치, 당시 대표 인터뷰에서 2024년 10월 간접 공급과 2025년 직접 계약·실수출을 교차 확인. 2024년 최초 확인 성과로 분류하며 2026년 포상일과 구분.",
    "replacedCompany": "테라시온바이오메디칼",
+   "sourcePairAudit": {
+    "checkedAt": "2026-12-18",
+    "website": "https://uniuni-ai.com/",
+    "source": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72209",
+    "note": "공식 홈페이지 법인·제품과 경기도 2026-12-08 수출실적 약 15만 달러 원문 재확인; 2024년 첫 간접수출일 자체는 이번 원문쌍으로 확인되지 않아 기존 근거 유지."
+   },
    "steps": [
     "2020년 법인 설립",
     "2024년 10월 국내 기업을 통한 일본·스위스 간접 서비스 공급(대표 인터뷰)",

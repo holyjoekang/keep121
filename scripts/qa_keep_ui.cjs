@@ -304,6 +304,8 @@ async function run() {
           await page.locator('#esReset').click();
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('미검증 사례는 검색·추천 제외'),'pending visibility notice');
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('공개 선정 수는 전수 독립검증 완료 수와 구분'),'selection versus independent audit notice');
+          const pairCount=exportData.cases.filter(c=>c.sourcePairAudit).length;
+          assert((await page.locator('#export-success .es-kpi').textContent()).includes(`원문쌍 재열람 ${pairCount}/${exportData.target}건 (전체 필수조건 검증과 별도)`),'source-pair audit count versus full verification');
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('납품 완료는 수금 완료와 구분'),'delivery versus payment notice');
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('첫 수출은 법인 최초 수출 기준'),'first export legal entity scope notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('해외 전시회 현장 판매량은 한국 법인의 통관 수출액 및 수금 완료와 구분합니다.'),'exhibition on-site sales versus customs export and collection notice');
