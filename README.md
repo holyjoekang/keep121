@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 395a9ac181e40251084fa533e5cb307893428e92 -->
+<!-- keep121-menu-through: 05a4530070ea3c9fe6e9dcfe2e1feeaa85a1be5d -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 06:45 | KeepSignal 12월 19일 자정 회차 · 신규 기회 9건, 163건 재확인, 4건 마감 (#303) | signal/archive.json, signal/gtm/vietnam/data.json, signal/research/2026-12-19/midnight/asia-audit.md 외 6개 | [05a45300](https://github.com/holyjoekang/keep121/commit/05a4530070ea3c9fe6e9dcfe2e1feeaa85a1be5d) |
 | 2026-12-19 06:44 | #301 KeepSignal export audit 119: refresh Innohas 2026 export results | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [395a9ac1](https://github.com/holyjoekang/keep121/commit/395a9ac181e40251084fa533e5cb307893428e92) |
 | 2026-12-19 06:39 | #302 KeepExpert 2026-12-19 — Song Myungjoo rolling brief | expert/brief/archive/2026-12-19.json, expert/brief/latest.json, expert/brief/trends/2026-12-19/myungjoo-song.json | [a3c32932](https://github.com/holyjoekang/keep121/commit/a3c329323c6dfd65c65e3b05bf13bab5547fb353) |
 | 2026-12-19 06:29 | #271 KeepExpert 2026-12-18 — five rolling briefs and Harry zh reader wrapping | expert/brief/archive/2026-12-18.json, expert/brief/latest.json, expert/brief/trends/2026-12-18/boo-yun-cho.json 외 5개 | [0850f9ab](https://github.com/holyjoekang/keep121/commit/0850f9ab58ce8fe3e892729aba57a7128958add0) |
 | 2026-12-19 06:00 | Publish KeepNews 2026-12-19 verified regular edition | news/archive/2026-12-19.json, news/archive/index.json, news/latest.json | [720867b1](https://github.com/holyjoekang/keep121/commit/720867b1a01668b64c9f80bfb18e1f31566eddea) |
-| 2026-12-19 05:38 | KeepSignal export audit 118: restore Mijin and reach 100 paired sources (#300) | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [51aeac21](https://github.com/holyjoekang/keep121/commit/51aeac21b025fe104d3efd00edff4c5660d09293) |
 <!-- keep121-menu-log:end -->

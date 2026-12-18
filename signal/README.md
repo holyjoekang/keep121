@@ -325,11 +325,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 06:45 | KeepSignal 12월 19일 자정 회차 · 신규 기회 9건, 163건 재확인, 4건 마감 (#303) | archive.json, gtm/vietnam/data.json, research/2026-12-19/midnight/asia-audit.md 외 6개 | [05a45300](https://github.com/holyjoekang/keep121/commit/05a4530070ea3c9fe6e9dcfe2e1feeaa85a1be5d) |
 | 2026-12-19 06:44 | #301 KeepSignal export audit 119: refresh Innohas 2026 export results | assets/signal-export.js, export-cases.json, index.html 외 1개 | [395a9ac1](https://github.com/holyjoekang/keep121/commit/395a9ac181e40251084fa533e5cb307893428e92) |
 | 2026-12-19 05:38 | KeepSignal export audit 118: restore Mijin and reach 100 paired sources (#300) | assets/signal-export.js, export-cases.json, index.html 외 1개 | [51aeac21](https://github.com/holyjoekang/keep121/commit/51aeac21b025fe104d3efd00edff4c5660d09293) |
 | 2026-12-19 04:53 | #299 KeepSignal export audit 117: replace held J&amp;Coceu with LAB021 | assets/signal-export.js, export-cases.json, index.html 외 1개 | [27c58ef8](https://github.com/holyjoekang/keep121/commit/27c58ef80672cfa89c86d049b22f0bcc1a6891f0) |
 | 2026-12-19 04:43 | #298 KeepSignal export audit 116: replace Biobio with Melaka | assets/signal-export.js, export-cases.json, index.html 외 1개 | [1d11a1f5](https://github.com/holyjoekang/keep121/commit/1d11a1f5f13bdab0c187735ad4c9ec1516f24b62) |
-| 2026-12-19 03:35 | #297 KeepSignal export audit 115: replace Sui Sports with Anua | assets/signal-export.js, export-cases.json, index.html 외 1개 | [9dc66fc3](https://github.com/holyjoekang/keep121/commit/9dc66fc34aff325aec269c0772096cd11c1fc4f4) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
