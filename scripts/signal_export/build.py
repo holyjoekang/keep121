@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261219-audit114'
+V = '20261219-audit115'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -81,6 +81,11 @@ for c in D['cases']:
     if c['company'] == '모전기공' and c['selectionStatus'] == 'verified':
         assert c.get('sourcePairAudit') and c['achievementSort'] == '2025-04-30' and c['date'] == '2025-05-02', 'restored Mojeon contract period versus publication'
         assert all(w in c['fact'] for w in ('연간 200만 달러', '선적', '실현 매출', '수금')), 'Mojeon contract must not imply realized revenue'
+    if c['company'] == '더파운더즈(아누아)' and c['selectionStatus'] == 'verified':
+        assert c['type'] == '글로벌 전자상거래' and c['replacedCompany'] == '수이스포츠(수이골프)', 'same type ecommerce replacement'
+        assert c['achievementSort'] == '2026-11-30' and c['date'] == '2026-12-10', 'campaign period versus publication'
+        assert all(w in c['fact'] for w in ('+147%', '+148%', '+358%', '+186%', '+139%', '절대 매출액', '통관 수출액', '수금')), 'country campaign metrics versus export proceeds'
+        assert all(w in c['profile'] for w in ('중견기업', '중소기업', '법정 확인서')), 'company size evidence limits'
     if 'sourcePairAudit' in c:
         a = c['sourcePairAudit']
         assert a['website'] == c['website'] and a['source'] == c['url'], f"source-pair audit URL mismatch: {c['company']}"
