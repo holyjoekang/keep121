@@ -159,6 +159,14 @@
 - 회사 소개(#about): 만든 계기 · 전문성 · 효과 · Keep Family 연계.
 
 ## 수출 성공사례 라이브러리 (#export-success, V1.2)
+
+### 100차 전자상거래 1:1 교체 (2026-12-18)
+
+- PR #278의 [Data QA](https://github.com/holyjoekang/keep121/actions/runs/50203614294), 생성기 재현성 및 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50203614692) 3개 너비 검사 성공 확인 후 main 병합(5fa043c5f6314d6b101d3758717ea294b7b76e7f). 기존 브랜치는 main보다 426개 커밋 뒤처져 최신 main 기반으로 신규 작업.
+- 그라스메디 → 부스터스(글로벌 전자상거래). [법인 공식몰](https://branden.shop/shopinfo/company.html), [법인·중소기업 분류](https://bizno.net/article/1828801269), [2026-12-15 기업 원문](https://feed.boosters.kr/news/eqqualberry-amazon-black-friday-cyber-monday-growth-2026), [2026-10-15 기업 원문](https://feed.boosters.kr/news/eqqualberry-amazon-prime-big-deal-days-5x-growth), [2026-12-07 전체 수출실적](https://feed.boosters.kr/news/boosters-50-million-dollar-export-tower-award), [2026-07-30 브랜든 성과](https://feed.boosters.kr/news/branden-japan-market-entry) 직접 열람. 미국 아마존 11월 19~30일 행사 매출 +96.4%, 10월 6~7일 +401%는 별도 행사. 2025-07~2026-06 전체 수출실적 5천만 달러 이상은 별도 기간이며 12월 4일 포상일과 구분. 절대 행사 매출·법인별 정산·통관·수금·법정 규모 확인서는 미확보. [DOI](https://doi.org/10.1108/RIBS-02-2021-0027) 일반 연구. 기존 2024년 그라스메디 정부 실적은 이전 main에 보존.
+- 추가 후보: 신지모루 공식몰 본문 확인, 쿠팡 공식 뉴스룸 본문 검색 색인은 확인되나 원문 직접 열람 실패. 더국민 첫 수출 후보는 회사 공식 홈페이지 및 쿠팡 직접 원문 미확보. 에프피엠테크놀러지·초이스테크코리아는 경기도 2026-12-08 신인왕 발표 관련 후보로 정확한 최초 수출일·국가·개별 이행 미확인. 삼온은 이미 등록된 법인이라 중복 제외; 더미스는 기존 국가 미확인 상태 유지.
+- 100 슬롯, 유형별 10개, 700개 계획, 2026/2025/2024년 55/43/2건(구조 검사). 기존 7 Agent 템플릿 사용, 독립 실행 0회. 남은 2024년 효진이앤하이·유니유니. 신규 CI 결과 및 운영 반영 확인 전 완료 아님.
+
 ### 86차 정부지원 활용 교체 후보 검증 기록 (2026-12-17)
 
 - 데이웰즈: [공식 회사소개](https://daywellz.com/en/about) 직접 확인, [영천시 공식 상세](https://www.yc.go.kr/news/ycNews/view.do?mId=0200000000&newsEpctNo=27385&searchCategory=1) 직접 접근 실패. 2025-09-18 캐나다 선적식 34,000달러 상당, 검색 색인과 [2025-09-19 교차 보도](https://www.newsro.kr/articles/1300597)만 확인. pending 유지 및 sourceStatus 정정.

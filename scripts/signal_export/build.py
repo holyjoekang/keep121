@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261218-audit99'
+V = '20261218-audit100'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -103,6 +103,9 @@ for c in D['cases']:
         if c['outcomeKind'] == '해외 플랫폼 실제 판매량 증가(행사 중간 집계)':
             assert c['type'] == '글로벌 전자상거래' and all(w in c['fact'] for w in ('중간 집계', '절대 판매량', '통관 수출액', '수금', '미공개')), f"missing interim sales volume attribution: {c['company']}"
             assert '상한일' in c['achievementDate'] and '상대 게시' in c['date'] and '추정 게시일' in c['reviewStatus'], f"missing source date uncertainty: {c['company']}"
+        if c['outcomeKind'] == '해외 플랫폼 행사 매출 증가':
+            assert c['type'] == '글로벌 전자상거래' and all(w in c['fact'] for w in ('행사 매출 증가율', '전체 수출실적', '포상일', '국가별 수출액', '통관 수출액', '수금', '합산하지 않음')), f"missing campaign and export aggregate attribution: {c['company']}"
+            assert '기간 종료일' in c['achievementDate'] and c['achievementSort'] <= c['date'], f"missing campaign period: {c['company']}"
         if c['outcomeKind'] == '해외 플랫폼 판매매출 성장(후속 순위·인기 지표 별도)':
             assert all(w in c['fact'] for w in ('순위 산정 지표 미공개', '통관 수출액', '수금')), f"missing later platform metric limitations: {c['company']}"
             assert datetime.date.fromisoformat(c['achievementSort']) <= datetime.date.fromisoformat(c['date'][:10]), f"later platform metrics cannot replace verified revenue period: {c['company']}"
