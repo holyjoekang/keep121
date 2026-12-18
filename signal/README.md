@@ -224,11 +224,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-18 09:41 | #275 KeepSignal export audit 97: verify ARTBOX contract date and separate republication | assets/signal-export.js, export-cases.json, index.html 외 1개 | [4dd1835e](https://github.com/holyjoekang/keep121/commit/4dd1835e833b987fbc6d1d77f35617448a10e1b5) |
 | 2026-12-18 09:13 | 12월 18일 자정 KeepSignal 배포 커밋·운영 응답 대조 및 화면 검증 기록 | runs/2026-12-18-0000-kst.json | [0d090b13](https://github.com/holyjoekang/keep121/commit/0d090b13e85c4a16876e2937fbf595d48acc13d9) |
 | 2026-12-18 09:11 | KeepSignal 12월 18일 자정 · 7건 신규, 162건 재확인, 보류 및 마감 갱신 (#276) | archive.json, gtm/vietnam/data.json, research/2026-12-18/midnight/asia-audit.md 외 6개 | [b1f799f5](https://github.com/holyjoekang/keep121/commit/b1f799f5f8668e50c2cfd56fa1d82d81b0ebbcfd) |
 | 2026-12-18 08:36 | #273 KeepSignal export audit 96: verify GigaVis cross-market repeat orders | assets/signal-export.js, export-cases.json, index.html 외 1개 | [7a4d19fe](https://github.com/holyjoekang/keep121/commit/7a4d19fe8a4f320f94f45d989df9410736fb7a4a) |
 | 2026-12-18 07:52 | Record verified KeepSignal solutions deployment 2026-12-18 | runs/2026-12-18-solutions-cyber.json | [5d72415d](https://github.com/holyjoekang/keep121/commit/5d72415d04c778d152de677246a8e7727e564f46) |
-| 2026-12-18 07:49 | KeepSignal cybersecurity opportunities: 2026-12-18 incremental update | archive.json, research/2026-12-18-solutions-cyber.json, runs/2026-12-18-solutions-cyber.json 외 2개 | [8ddd1060](https://github.com/holyjoekang/keep121/commit/8ddd106094046b9c5d558de5247a3ca42dee381c) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
