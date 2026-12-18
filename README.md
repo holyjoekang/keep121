@@ -12,6 +12,7 @@
 | [KeepHome](https://keep121.co.kr/home/) | 개인 홈페이지 제작 서비스 | [소스](home/) |
 | [KeepNews](https://keep121.co.kr/news/) · [KeepTrend](https://keep121.co.kr/trend/) | 뉴스와 트렌드 퀴즈 | [뉴스](news/) · [트렌드](trend/) |
 | [KeepRosha · 킵로샤](https://keep121.co.kr/rosha/) | 창작 잉크 그림 10장과 음성·글 응답, 자기성찰 노트 | [운영·AI 연결·검증](rosha/README.md) |
+| [KeepMoney](https://keep121.co.kr/money/) | 50+ 생애 설계, 영역별 실천과 가계 시나리오 비교 | [설계·운영·검증](money/README.md) |
 | [관련 서비스](https://keep121.co.kr/related.html) | KeepTrip, KeepMentor 등 다른 서비스로 이동 | [안내 본문](content/pages/related.html) |
 
 ## 2026-12-17 진행 현황
