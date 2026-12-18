@@ -37,3 +37,13 @@ UI 테스트는 320·390·768·1440px 메뉴와 본문, 음성 모의 입력, �
 - [Hogrefe 검사 안내](https://www.hogrefe.com/us/shop/rorschachr-test-102771.html)
 - [R-PAS 원격 실시 권고](https://r-pas.org/docs/remote%20administration%20of%20the%20rorschach.pdf)
 - [고영건 외, 로르샤흐 검사의 투사지표 개발 연구](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003254412)
+
+<!-- keep121-menu-log:begin -->
+## 최근 메뉴 변경
+
+한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
+
+| 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
+|---|---|---|---|
+| 2026-12-18 13:12 | KeepRosha · 로샤 마음 노트, 음성 입력과 Astra 시범 연동 (#281) | app.js, index.html, ink.js 외 2개 | [10bad8ad](https://github.com/holyjoekang/keep121/commit/10bad8adfd30d2c5095d95999ff5f0d191ec20b7) |
+<!-- keep121-menu-log:end -->
