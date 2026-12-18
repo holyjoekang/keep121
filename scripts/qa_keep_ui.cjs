@@ -305,6 +305,10 @@ async function run() {
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('미검증 사례는 검색·추천 제외'),'pending visibility notice');
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('공개 선정 수는 전수 독립검증 완료 수와 구분'),'selection versus independent audit notice');
           const pairCount=exportData.cases.filter(c=>c.sourcePairAudit).length;
+          const laserssel=exportData.cases.find(c=>c.company==='레이저쎌' && c.selectionStatus==='verified');
+          if(laserssel){assert(laserssel.sourcePairAudit && laserssel.replacedCompany==='서남','B2B replacement source-pair provenance');}
+          const rokit=exportData.cases.find(c=>c.company==='로킷헬스케어' && c.selectionStatus==='pending');
+          if(rokit){assert(rokit.selectionReason.includes('본문'),'pending source-body reason');}
           assert((await page.locator('#export-success .es-kpi').textContent()).includes(`원문쌍 재열람 ${pairCount}/${exportData.target}건 (전체 필수조건 검증과 별도)`),'source-pair audit count versus full verification');
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('납품 완료는 수금 완료와 구분'),'delivery versus payment notice');
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('첫 수출은 법인 최초 수출 기준'),'first export legal entity scope notice');

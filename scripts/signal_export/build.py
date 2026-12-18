@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261218-audit104'
+V = '20261218-audit105'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -34,6 +34,8 @@ for c in D['cases']:
         assert all(c.get(k) for k in ('selectionReason', 'reviewStatus')), f"missing pending audit reason: {c['company']}"
     if c['company'] == '서남' and c['selectionStatus'] == 'pending':
         assert '홈페이지' in c['selectionReason'] and '재확인' in c['selectionReason'], 'pending homepage audit must retain reason'
+    if c['company'] == '로킷헬스케어' and c['selectionStatus'] == 'pending':
+        assert '본문' in c['selectionReason'] and '공개 제외' in c['selectionReason'], 'pending source body audit must retain reason'
     if 'sourcePairAudit' in c:
         a = c['sourcePairAudit']
         assert a['website'] == c['website'] and a['source'] == c['url'], f"source-pair audit URL mismatch: {c['company']}"
