@@ -309,6 +309,8 @@ async function run() {
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('현지화 제품의 실증용 선적은 유상 판매나 실증 성공과 구분합니다. 제품별 매출과 법인 전체 수출액, 공동 계약의 개별 기업 배분액도 구분합니다.'),'localization shipment, sales and consortium attribution');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('108차 기술·인증 수출 원문 재검증: 해외 연결매출과 개별 국가·제품 실적, 인허가와 실제 출하를 구분합니다.'),'technical export attribution notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('109차 전시회·상담회 검증: 상담액·MOU·공동 계약 총액과 개별 확정계약·현장 판매·실제 출고를 구분합니다.'),'exhibition outcome attribution notice');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('110차 해외 거점 구축 검증: 현지법인 총매출과 내부거래 제거 후 연결 순매출, 한국 본사 수출매출을 합산하지 않습니다.'),'overseas hub revenue attribution notice');
+          const manna=exportData.cases.find(c=>c.company==='맛나푸드'); if(manna){assert(manna.replacedCompany==='로킷헬스케어' && manna.selectionStatus==='verified' && manna.type==='현지 파트너 발굴' && manna.sourcePairAudit,'verified partner replacement provenance');}
           for(const c of exportData.cases.filter(c=>c.type==='전시회·상담회'&&c.selectionStatus==='pending')){assert(c.selectionReason.includes('공개 제외')&&!c.sourcePairAudit,'exhibition pending audit provenance');}
           const coreline=exportData.cases.find(c=>c.company==='코어라인소프트');
           if(coreline?.sourcePairAudit){assert.equal(coreline.achievementSort,'2026-09-30'); assert(coreline.fact.includes('소급하지 않음'));}
