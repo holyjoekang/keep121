@@ -339,6 +339,9 @@ async function run() {
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('첫 간접 수출과 첫 직접 수출계약은 구분하며, 수출 신인왕 포상일은 최초 거래일이 아닙니다.'),'indirect/direct first export and award date distinction');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('행사 중간 판매량 증가율은 최종 집계·실현 매출·통관 수출액과 구분합니다.'),'interim sales volume versus final revenue');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('행사별 매출 증가율과 별도 기간 전체 수출실적은 합산하지 않으며, 포상일은 수출실적 발생일이 아닙니다.'),'campaign revenue versus separate export period');
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('선행 계약 납품 완료와 후속 발주를 별도로 기록하고, 입금 예정일을 실제 수금일로 보지 않습니다.'),'delivery vs reorder vs scheduled collections');
+          const sunam=visibleCases.find(c=>c.company==='서남');
+          if(sunam){await query.fill(sunam.company);assert((await cards.locator('h4').allTextContents()).includes(sunam.company),'SuNAM searchable');await page.locator('#esReset').click();}
           const uniuni=visibleCases.find(c=>c.company==='유니유니');
           if(uniuni){await query.fill(uniuni.company);assert((await cards.locator('h4').allTextContents()).includes(uniuni.company),'UNIUNI searchable');await page.locator('#esReset').click();}
           const tabs=page.locator('#export-success [data-type]');
