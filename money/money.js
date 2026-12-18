@@ -2,6 +2,9 @@
 const $=s=>document.querySelector(s);
 const modal=$('dialog');
 const paths={
+ left:'m15 6-6 6 6 6',question:'M12 2a10 10 0 1 0 .01 0M9 9a3 3 0 1 1 4 3c-1 1-1 1-1 2m0 3v.1',
+ book:'M12 6C9 4 6 4 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
+ phone:'M5 3h4l2 5-3 2q2 4 6 6l2-3 5 2v4q0 3-5 2C9 19 3 12 3 6q0-3 2-3Z',
  arrow:'M4 12h16m-7-7 7 7-7 7',right:'m9 6 6 6-6 6',external:'M6 18 18 6M7 6h11v11',down:'m6 9 6 6 6-6',up:'m6 15 6-6 6 6',
  check:'M19 12v6q0 3-3 3H6q-3 0-3-3V6q0-3 3-3h9M8 11l4 4L22 4',
  close:'M5 5l14 14M5 19 19 5',menu:'M3 6h18M3 12h18M3 18h18',
@@ -22,15 +25,17 @@ function icon(id){return `<svg aria-hidden="true" class="ico" viewBox="0 0 24 24
 function tag(a){return `<span class="tag" style="color:${a.color};background:${a.pale}">${icon(a.icon)}${a.short}</span>`;}
 document.querySelectorAll('[data-icon]').forEach(i=>i.outerHTML=icon(i.dataset.icon));
 const key='keepmoney.life.v1';
-const fresh=()=>({answers:null,focus:-1,plan:null,checks:{},large:false});
+const fresh=()=>({answers:null,focus:-1,plan:null,care:null,checks:{},large:false});
 let state=fresh(),remember=false;
 function validAnswers(arr){return Array.isArray(arr)&&arr.length===14&&arr.some(n=>n!==3)&&arr.every(n=>[0,1,2,3].includes(n));}
 try{
  const saved=JSON.parse(localStorage.getItem(key));
  if(saved){
+  if(validCare(saved.care))state.care=saved.care;
   if(validAnswers(saved.answers))state.answers=saved.answers;
   if(Number.isInteger(saved.focus)&&areas[saved.focus])state.focus=saved.focus;
   if(saved.plan&&!errorIn(saved.plan))state.plan=Object.fromEntries(Object.keys(samplePlan).map(k=>[k,saved.plan[k]]));
+  if(validBilling(saved.billing,state.plan))state.billing=saved.billing;
   if(saved.checks&&typeof saved.checks==='object')state.checks=saved.checks;
   state.large=!!saved.large;
   remember=true;
@@ -55,7 +60,7 @@ function openModal(title,html,wide=false){
 }
 function privacy(){
  openModal('기록 설정',`<p>이 페이지는 입력한 금액·답변·실천 기록을 서버로 전송하지 않습니다. 기본 설정에서는 새로고침하거나 페이지를 떠나면 기록이 사라질 수 있습니다.</p>
- <label class="opt"><input type="checkbox" id="keep" ${remember?'checked':''}>진단·금액·실천 기록을 이 기기에 저장</label>
+ <label class="opt"><input type="checkbox" id="keep" ${remember?'checked':''}>진단·금액·돌봄 분담표·실천 기록을 이 기기에 저장</label>
  <p>선택 시 이 브라우저의 로컬 저장소에 암호화 없이 보관합니다. 기기나 같은 사이트에 접근할 수 있는 사람이 볼 수 있으니 공용 기기에서는 사용하지 마세요. 해제하면 저장된 사본을 지우고 현재 화면에만 남깁니다.</p>
  <div class="modal-foot"><button class="text neg" data-act="erase">전체 기록 삭제</button><button class="primary" data-act="apply">설정 적용</button></div>`);
 }
@@ -101,12 +106,20 @@ function summary(){
  const s=scores(), sorted=order(), first=state.answers?sorted[0]:2;
  const strong=s.indexOf(Math.max(...s.map(x=>x??-1)));
  $('#sample').textContent=state.answers?'내 결과':'예시';
- $('#start').innerHTML=(state.answers?'다시 진단하기':'생애 진단 시작하기')+icon('arrow');
- $('#duration').innerHTML=state.answers?'14문항 완료':icon('clock')+'약 3분 · 14문항';
+ $('#start').innerHTML=(state.answers?'내 결과 보기':'생애 진단 시작하기')+icon('arrow');
+ $('#start').dataset.act=state.answers?'report':'quiz';
+ if(state.answers){
+  $('#welcome').innerHTML='오늘은 <em>'+areas[first].name+'</em>부터<br>살펴볼까요?';
+  $('#welcomeCopy').textContent=taskFor(first,0);
+ }else{
+  $('#welcome').innerHTML='앞으로의 <em>30년,</em><br>어떻게 살고 싶으세요?';
+  $('#welcomeCopy').textContent='건강, 가족, 일과 돈까지 함께 살펴보세요.';
+ }
+ $('#duration').innerHTML=state.answers?'<button class="text" data-act="quiz">다시 진단하기</button>':icon('clock')+'약 3분 · 14문항';
  $('#summary').innerHTML=radar(s)+`<div class="highlights">
  <div><span><i></i>${state.answers&&first===state.focus?'관심 영역':s[first]===100?'꾸준히 실천':'먼저 챙기기'}</span><b>${areas[first].name}</b></div>
  ${strong!==first?`<div><span><i></i>${s[strong]>=75?'잘하고 있어요':'함께 챙기기'}</span><b>${areas[strong].name}</b></div>`:''}
- <button class="text" data-guide="${first},0">가이드 보기 ${icon('right')}</button></div>
+ <button class="text" data-guide="${first},${topicFor(first,0)}">가이드 보기 ${icon('right')}</button></div>
  <p>${state.answers?'선택한 답변으로 계산했습니다. 제외한 영역은 중심에 표시됩니다.':'예시 결과입니다. 진단하면 내 균형표와 맞춤 실천 목록이 생깁니다.'}</p>`;
 }
 function startQuiz(){
@@ -132,13 +145,15 @@ function next(){
  if(draft.every(x=>x===3)){$('#qerror').textContent='한 문항 이상은 해당되는 답변을 골라 주세요.';return;}
  if(focusArea>=0&&draft.slice(focusArea*2,focusArea*2+2).every(x=>x===3)){$('#qerror').textContent='해당하는 문항이 있는 관심 영역을 선택해 주세요.';return;}
  state.answers=[...draft];state.focus=focusArea;
- period=0;expanded=false;save();summary();taskList();report();
+ period=0;expanded=false;save();summary();taskList();
+ if(location.hash==='#support')chooseNeeds(order().slice(0,2));else renderHelp();
+ report();
 }
 function report(){
  const s=scores(), ids=state.answers?order():order().sort((a,b)=>s[a]-s[b]);
  openModal((state.answers?'나의':'예시')+' 생애 설계 결과',`<p>${state.answers?'관심 영역을 우선하고 준비 점수가 낮은 순으로 정리했습니다.':'가상 응답으로 구성한 예시입니다. 진단을 마치면 내 실천 목록으로 바뀝니다.'}</p>
  <div class="insight"><b>${areas[ids[0]].name} · 오늘 할 일</b><br>${taskFor(ids[0],0)}</div>
- <div class="ratings">${ids.concat(s.map((n,i)=>n===null?i:-1).filter(i=>i>=0)).map(i=>`<button data-guide="${i},0">${areas[i].name}<progress value="${s[i]||0}" max="100"></progress><b>${s[i]===null?'제외':s[i]+'점'}</b>${icon('right')}</button>`).join('')}</div>
+ ${state.answers?'<button class="outline" data-act="personalContacts">내게 맞는 상담처 보기</button>':''}<div class="ratings">${ids.concat(s.map((n,i)=>n===null?i:-1).filter(i=>i>=0)).map(i=>`<button data-guide="${i},${topicFor(i,0)}">${areas[i].name}<progress value="${s[i]||0}" max="100"></progress><b>${s[i]===null?'제외':s[i]+'점'}</b>${icon('right')}</button>`).join('')}</div>
  <p class="minor">아직 0점, 준비 1점, 실천 2점을 합해 해당 문항 만점 대비 100점으로 환산합니다. 두 문항 모두 해당 없으면 목록에서 제외합니다. 의학적·재무적 등급은 아닙니다.</p>
  <div class="modal-foot"><button class="outline" data-act="quiz">${state.answers?'답변 수정':'진단 시작'}</button><button class="primary" data-act="goTasks">실천 목록 보기</button></div>`);
 }
@@ -155,6 +170,13 @@ function dates(now=new Date()){
 }
 // Pick the less prepared topic within each area. Completion belongs to the
 // actual action, so changing a diagnosis cannot check off an unrelated task.
+function topicFor(i,p){
+ const answers=state.answers?.slice(i*2,i*2+2);
+ if(i===0&&state.plan&&bridge(state.plan)?.sum>state.plan.liquid)return 0;
+ if(!answers||answers[0]===answers[1])return [[1,0,1,0],[1,1,1,0],[0,0,1,0],[0,0,1,0],[0,0,1,1],[0,0,0,1],[0,0,1,0]][i][p];
+ const index=answers[0]<answers[1]?0:1;
+ return [0,4].includes(i)?1-index:index;
+}
 function taskFor(i,period){
  const pair=state.answers?.slice(2*i,2*i+2);
  if(state.plan && i===0 && bridge(state.plan)?.sum>state.plan.liquid){
@@ -170,13 +192,14 @@ const isDone=(p,i)=>{
 };
 function updateCount(){
  const ids=order(),num=ids.filter(i=>isDone(period,i)).length;
+ $('#congrats').textContent=num===ids.length?periods[period]+' 할 일을 모두 마쳤습니다.':'';
  $('#done').innerHTML=`<b>${num}</b> / ${ids.length} 완료`;
 }
 function taskList(){
  $('#periods').innerHTML=periods.map((p,i)=>`<button aria-pressed="${period===i}" data-period="${i}">${p}</button>`).join('');
  const ids=order();
  $('#list').innerHTML=ids.slice(0,expanded?7:3).map(i=>`<div class="task"><label><input type="checkbox" data-id="${i}" ${isDone(period,i)?'checked':''}>${tag(areas[i])}<span>${taskFor(i,period)}</span></label>
- <button data-guide="${i},${period>1?1:0}" aria-label="${areas[i].name} 가이드">${icon('right')}</button></div>`).join('');
+ <button data-guide="${i},${topicFor(i,period)}" aria-label="${areas[i].name} 가이드">${icon('right')}</button></div>`).join('');
  $('#range').textContent=dates()[period][1]+' 기준';
  $('#expand').hidden=ids.length<=3;
  $('#expand').innerHTML=expanded?'접기 '+icon('up'):'전체 '+ids.length+'개 보기 '+icon('down');
@@ -197,7 +220,7 @@ let routeIndex=null;
 $('#routes').innerHTML=situations.map(({title,area},i)=>`<button data-route="${i}" style="--accent:${areas[area].color};--pale:${areas[area].pale}">${icon(areas[area].icon)}${title}${icon('right')}</button>`).join('');
 function situation(i){
  const s=situations[i];routeIndex=i;
- openModal(s.title,`<p>${s.lead}</p><ol class="steps">${s.steps.map(([title,body,a,j])=>`<li><b>${title}</b><p>${body}</p><button data-guide="${a},${j}" class="text">${areas[a].name} 가이드 ${icon('right')}</button></li>`).join('')}</ol><div class="modal-foot"><button class="outline" data-act="goBudget">생활비 비교</button><button class="primary" data-act="quiz">생애 진단 시작</button></div>`);
+ openModal(s.title,`<p>${s.lead}</p>${i===1?'<button data-act="care" class="outline">가족 돌봄 분담표 작성</button>':''}<ol class="steps">${s.steps.map(([title,body,a,j])=>`<li><b>${title}</b><p>${body}</p><button data-guide="${a},${j}" class="text">${areas[a].name} 가이드 ${icon('right')}</button></li>`).join('')}</ol><div class="modal-foot"><button class="outline" data-act="goBudget">생활비 비교</button><button class="primary" data-act="quiz">생애 진단 시작</button></div>`);
 }
 let filter=-1;
 function articles(){
@@ -206,13 +229,14 @@ function articles(){
  const matches=areas.flatMap((a,i)=>a.guides.map((g,j)=>({a,i,g,j}))).filter(({i,g,a})=>
  (filter<0||filter===i)&&(a.name+g.flat(Infinity).join('')).replace(/\s/g,'').toLowerCase().includes(query));
  matches.sort((a,b)=>a.j-b.j);
+ $('#count').textContent=matches.length+'편'+(query?' 검색됨':'');
  $('#articles').innerHTML=matches.map(({a,i,g,j})=>`<button class="article" data-guide="${i},${j}"><span class="row">${tag(a)}${icon('arrow')}</span><strong>${g[0]}</strong><span>${g[1]}</span></button>`).join('')||'<p>맞는 글이 없습니다. <button class="inline" data-act="clear">전체 가이드 보기</button></p>';
 }
 function guide(i,j){
  const a=areas[i],[title,lead,steps,example,refs]=a.guides[j];
  openModal(a.name+' 가이드',`<article>${routeIndex===null?'':'<button class="text" data-route="'+routeIndex+'">← 상황별 안내로 돌아가기</button>'}<h3>${title}</h3><p>${lead}</p><ol>${steps.map(t=>`<li>${t}</li>`).join('')}</ol>
  <div class="insight"><b>생활 속 예시</b><br>${example}</div>
- <h4>더 알아보기</h4>${refs.map(k=>`<a class="source" href="${sources[k][1]}" target="_blank" rel="noopener noreferrer">${sources[k][0]}${icon('external')}</a>`).join('')}
+ <div class="article-actions">${i===2?'<button data-act="care" class="outline">돌봄 분담표 작성</button>':''}<a href="#support" data-need="${i}" class="outline">${a.name} 상담처 찾기 ${icon('right')}</a></div><h4>더 알아보기</h4>${refs.map(k=>`<a class="source" href="${sources[k][1]}" target="_blank" rel="noopener noreferrer">${sources[k][0]}${icon('external')}</a>`).join('')}
  <div class="modal-foot"><button data-guide="${i},${1-j}" class="text">같은 주제의 다른 글 ${icon('right')}</button><button data-act="goBudget" class="outline">생활비 비교</button></div></article>`);
 }
 $('#search').oninput=articles;
@@ -228,7 +252,7 @@ window.addEventListener('afterprint',()=>$('#paper').replaceChildren());
 function fontSize(){
  document.documentElement.classList.toggle('large',state.large);
  $('#font').setAttribute('aria-pressed',state.large);
- $('#font').lastElementChild.textContent=state.large?'기본 글자':'글자 크게';
+ $('#font').lastElementChild.textContent=state.large?'기본 크기':'글자 크게';
  $('#font b span').textContent=state.large?'−':'+';
  $('#font').setAttribute('aria-label',$('#font').lastElementChild.textContent);
 }
@@ -240,8 +264,8 @@ document.addEventListener('keydown',e=>{
 });
 document.addEventListener('focusin',e=>{if(!e.target.closest('header'))toggle(false);});
 $('#font').onclick=()=>{state.large=!state.large;fontSize();save();};
-function jump(id){modal.close();$(id).focus();$(id).scrollIntoView();}
-function refresh(){fontSize();summary();taskList();renderPlan();articles();save();}
+function jump(id){visitView(id);}
+function refresh(){fontSize();summary();taskList();renderPlan();articles();homeLinks();chooseNeeds();save();}
 document.addEventListener('click',e=>{
  const el=e.target.closest('button,a');
  if(!menu.contains(e.target))toggle(false);
@@ -269,19 +293,13 @@ document.addEventListener('click',e=>{
    if($('#keep').checked)remember=true;
    else if(!clearSaved())return;
    save();modal.close();break;
-  case 'erase':openModal('전체 기록을 삭제할까요?','<p>이 브라우저에 남긴 답변, 입력 금액과 실천 기록을 모두 지웁니다. 되돌릴 수 없습니다.</p><div class="modal-foot"><button class="outline" data-act="close">취소</button><button class="primary" data-act="confirm">삭제하기</button></div>');break;
+  case 'erase':openModal('전체 기록을 삭제할까요?','<p>이 브라우저에 남긴 답변, 입력 금액, 돌봄 분담표와 실천 기록을 모두 지웁니다. 되돌릴 수 없습니다.</p><div class="modal-foot"><button class="outline" data-act="close">취소</button><button class="primary" data-act="confirm">삭제하기</button></div>');break;
   case 'confirm':
    if(!clearSaved())return;
    state=fresh();selection=null;draft=null;period=0;expanded=false;filter=-1;$('#search').value='';
-   modal.close();$('#dialogBody').replaceChildren();$('#paper').replaceChildren();refresh();notify('기록을 삭제했습니다.');break;
+   modal.close();$('#dialogBody').replaceChildren();$('#paper').replaceChildren();refresh();visitView('#top');notify('기록을 삭제했습니다.');break;
   case 'clear':filter=-1;$('#search').value='';articles();break;
  }
 });
 modal.addEventListener('close',()=>{if(!modal.open){routeIndex=null;$('#dialogBody').replaceChildren();}});
-function activeLink(){
- const sections=['#guide','#budget','#tasks'];
- const current=sections.find(id=>$(id).getBoundingClientRect().top<=145)||'#top';
- document.querySelectorAll('#nav a').forEach(a=>a.hash===current?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
-}
-refresh();activeLink();
-addEventListener('scroll',activeLink,{passive:true});
+refresh();bindNavigation();
