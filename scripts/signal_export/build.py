@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261218-audit106'
+V = '20261218-audit107'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -38,6 +38,11 @@ for c in D['cases']:
         assert '본문' in c['selectionReason'] and '공개 제외' in c['selectionReason'], 'pending source body audit must retain reason'
     if c['company'] == '수이스포츠(수이골프)' and c['selectionStatus'] == 'pending':
         assert '본문' in c['selectionReason'] and '공개 제외' in c['selectionReason'], 'pending seller homepage must retain reason'
+    if c['company'] == '동양메탈공업' and c['selectionStatus'] == 'pending':
+        assert '본문' in c['selectionReason'] and '공개 제외' in c['selectionReason'], 'localization source body audit must retain reason'
+        assert 'sourcePairAudit' not in c, 'failed direct source access cannot count as paired audit'
+    if c['company'] == '영인바이오' and 'sourcePairAudit' in c:
+        assert all(w in c['fact'] for w in ('미국 수출', '일본', '홍콩', '실현 매출')), 'localization mixed shipment and contract attribution'
     if c['company'] == '부스터스' and c.get('sourcePairAudit', {}).get('note', '').startswith('공식 브랜든 몰'):
         assert c['achievementSort'] == '2026-10-07' and c['date'] == '2026-10-15', 'sort by directly rechecked event'
         assert '106차 직접 접근 실패' in c['fact'], 'preserve prior source access limitation'
