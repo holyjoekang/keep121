@@ -10,7 +10,8 @@ button{background:none;border:none;padding:0;min-height:44px;display:inline-flex
 button:hover,a:hover,summary:hover{color:var(--green)}
 :focus-visible{outline:3px solid #1477af;outline-offset:3px}
 section[tabindex]:focus,#dialogTitle:focus{outline:none}
-[hidden],#paper,.compact,.menu-toggle{display:none!important}
+[hidden],.compact,.menu-toggle{display:none!important}
+#paper{display:none}
 h1,h2,h3,h4,p{margin:0}
 h1,h2,h3,h4,strong,b{font-weight:750}
 h2,.row,.actions,.tools,.tools a,.tag,.utility,.eyebrow,.source,.bar,nav,.filters,.task,.agebar,.modal-foot,.task label,.search,.segments,.inputs,.pension{display:flex;align-items:center}

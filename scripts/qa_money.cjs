@@ -39,6 +39,15 @@ async function run(){
  const click=sel=>page.locator(sel).first().click();
  const read=sel=>page.locator(sel).first().innerText();
  const press=key=>page.keyboard.press(key);
+ const checkPrint=async()=>{
+  await page.emulateMedia({media:'print'});
+  assert(await page.locator('#paper').isVisible());
+  assert(!await page.locator('dialog').isVisible());
+  assert(!await page.locator('.dock').isVisible());
+  assert(!await page.locator('main').isVisible());
+  await page.emulateMedia({media:'screen'});
+  assert(!await page.locator('#paper').isVisible());
+ };
  const overflow=async label=>assert.deepEqual(await page.evaluate(()=>[document.documentElement,...document.querySelectorAll('dialog[open]')].map(el=>el.scrollWidth-el.clientWidth).filter(v=>v>2)),[],label);
  await page.route('**/*',r=>{
   const url=new URL(r.request().url());
@@ -124,6 +133,7 @@ async function run(){
  await page.locator('.care-row input').nth(1).fill('4');
  assert.match(await read('#careTotal'),/12시간 중 내가 8시간/);
  await page.evaluate(()=>{window.print=()=>{};});await click('#printCare');assert.match(await page.locator('#paper').textContent(),/12시간/);
+ await checkPrint();
  await click('#familyPlan [type=submit]');assert.match(await read('#homeExtras'),/내가 8시간/);
  await click('#shortcuts a[href="#budget"]');
  assert.match(await read('.transit'),/41만 원/);
@@ -157,6 +167,7 @@ async function run(){
  await click('[data-filter="-1"]');assert.equal(await page.locator('.article').count(),14);
  await home();await page.evaluate(()=>{window.print=()=>{};});await click('[data-act=print]');
  assert.equal(await page.locator('#paper h2').count(),4);
+ await checkPrint();
  await click('#storage');await click('[data-act=erase]');await click('[data-act=confirm]');
  assert.equal(await page.evaluate(()=>localStorage.getItem('keepmoney.life.v1')),null);
  assert.match(await page.locator('#demo').textContent(),/가상/);
