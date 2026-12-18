@@ -44,5 +44,6 @@ Harry (BS) KANG의 수영 선수(중고등 시절), 베이스 기타 밴드 및 
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 06:39 | #302 KeepExpert 2026-12-19 — Song Myungjoo rolling brief | archive/2026-12-19.json, latest.json, trends/2026-12-19/myungjoo-song.json | [a3c32932](https://github.com/holyjoekang/keep121/commit/a3c329323c6dfd65c65e3b05bf13bab5547fb353) |
 | 2026-12-19 06:29 | #271 KeepExpert 2026-12-18 — five rolling briefs and Harry zh reader wrapping | archive/2026-12-18.json, latest.json, trends/2026-12-18/boo-yun-cho.json 외 4개 | [0850f9ab](https://github.com/holyjoekang/keep121/commit/0850f9ab58ce8fe3e892729aba57a7128958add0) |
 <!-- keep121-menu-log:end -->
