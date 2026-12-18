@@ -1,5 +1,11 @@
 # KeepSignal · 해외영업 기회 발굴과 실무 교육
 
+## 2026-12-19 수출 사례 검증 120차
+
+- PR #301 [Data QA](https://github.com/holyjoekang/keep121/actions/runs/50384288097) 및 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50384288059) 성공 및 생성기 재현성·3개 너비 단계 확인 후 main 병합 `395a9ac181e40251084fa533e5cb307893428e92`.
+- 정부지원 활용 담꽃 → 허니스트 동일 유형 1:1 교체. [공식 홈페이지](https://www.honest.co.kr/) 및 [관세청 2026-12-17 공식 원문](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794305) 직접 열람: 2025년 연간 수출 368만 달러. 2019년 수출새싹기업, 원산지 인증수출자, 지역기관의 해외 마케팅·성분 공동개발 및 아세안 진출 확대. 경북도 2025 중소기업대상 본문 및 BizNo 법인·규모 일치. 말레이시아 2025년 30만 달러 계약은 경산시 인용 보조 기사, 2026년 52만 달러 계약 공식 원문 직접 미확보로 선정 제외. 연간 실적과 계약액 합산 금지, 국가별 배분·수금·법정 확인서 미공개. DOI [10.3390/economies9030127](https://doi.org/10.3390/economies9030127) 출판사 본문 확인(일반 연구).
+- 100개·10유형 각 10·기존 99 유지·교체 1·원문쌍 100 기록·700 적용안 유지(독립 Agent 실행 0). 유니유니 2024년 최초 간접 수출 교체 후보 추가 탐색, 동일 유형 적격 후보 미확정. 전체 필수조건 독립 검증 미완료. 신규 QA 통과 전 병합 금지. 운영 URL 및 JSON 직접 열람 실패. 변경 URL https://keep121.co.kr/signal/#export-success.
+
 ## 2026-12-19 수출 사례 검증 119차
 
 - PR #300 Data/UI QA 및 생성기 재현성 성공 확인 후 main 병합(51aeac21b025fe104d3efd00edff4c5660d09293). 이노하스 [공식몰](https://www.innohas.com/)·[농식품부 12/17 수출탑 PDF](https://www.mafra.go.kr/bbs/home/792/612255/download.do#page=5) 최신 성과 확인: 2025.10~2026.9 1천만 달러 구간, 전년 대비 약 두 배. 정확액·국가별 배분·수금 미확인. 섬진강의 봄 [광양시 공식 원문](https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=310305&mid=a11007000000&tag=) 홍콩 10/19 판촉 선적 직접 복구, 유상 여부 미확인으로 9월 독일 상업 수출 정렬 유지.
