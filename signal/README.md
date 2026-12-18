@@ -1,5 +1,11 @@
 # KeepSignal · 해외영업 기회 발굴과 실무 교육
 
+## 2026-12-19 · 수출 사례 118차 검증
+
+- PR #299 [Data QA](https://github.com/holyjoekang/keep121/actions/runs/50375319976) 생성기 재현성 포함 및 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50375320156) 세 너비 검사 성공 확인 후 main 병합 `27c58ef80672cfa89c86d049b22f0bcc1a6891f0`. 병합 후 Data QA [50376152733](https://github.com/holyjoekang/keep121/actions/runs/50376152733) 및 메뉴 README 성공, UI는 재조회 시 진행 중.
+- 미진화장품 마지막 공개 보류 슬롯: [기업 공식 회사소개](https://www.mjcare.co.kr/about), [114On 공공데이터 기반 중소기업 분류](https://www.114.co.kr/biznumber/detail/c82fac52a4ab), [경북도 2025-10-19 공식 보도자료](https://www.gb.go.kr/Main/saemaul/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=505400901&B_STEP=505400900&Start=70&V_NUM=12858&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=) 본문 직접 확인. 2025-10-15~18 인터참 모스크바 러시아 마스코홀릭 리프팅시트 마스크팩 3종 51,000달러 계약, 행사 전체 상담액 15만 달러 제외. 2026-07-07 미국·중국 200만 달러 공식 본문 접근 실패로 선정하지 않고 기존 기록 보존. 2025-10-18 기간 종료일 정렬. 실제 선적·실현 매출·수금·법정 확인서 미공개; NICE 이번 직접 재열람 실패. DOI [10.1007/s11575-020-00421-y](https://doi.org/10.1007/s11575-020-00421-y) 출판사 본문 직접 확인(일반 연구). 제재 및 수출통제 준수는 경영자 사전 검토 과제.
+- 기존 100개 유지·신규 교체 0·공개 복구 1(이전 PR #299 교체 별도). 신규 브랜치 공개 선정 및 원문쌍 100/100, 10개 유형 각10, 2026/2025/2024 = 54/45/1, 7개 기존 Agent 및 700 적용안 유지(독립 실행 0). 공개 선정과 원문쌍 일치 검증을 생성기와 UI QA에 추가. 전체 필수조건 독립검증은 미완료: 트루쿡 상품 순위와 법인 귀속 성과, 비나우 순위 및 정확한 기간, 유니유니 2024년 최초 간접 수출 대체 후보, 일부 기업 법정 규모/거래국/성과 발생일 증빙 등 후속 검토. 운영 사이트 및 운영 JSON 직접 접근 실패, 신규 필수 QA 후 병합. 변경 URL https://keep121.co.kr/signal/#export-success.
+
 ## 2026-12-19 · 수출 사례 117차 검증
 
 - PR #298 최종 HEAD Data QA(생성기 재현성 포함) 및 Keep Family UI QA 세 너비 성공 확인 후 main 병합 `1d11a1f5f13bdab0c187735ad4c9ec1516f24b62`. 병합 후 Data QA 및 메뉴 README 성공, UI QA 진행 상태 확인.

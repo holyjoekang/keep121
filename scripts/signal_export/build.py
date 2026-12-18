@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261219-audit117'
+V = '20261219-audit118'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -96,6 +96,11 @@ for c in D['cases']:
         assert c['achievementSort'] == '2025-01-07' and c['date'] == '2025-01-09', 'CES contract date versus publication'
         assert all(w in c['fact'] for w in ('120,000달러', '65,000달러', '320,000달러', '합산하지 않음', '공급지역', '실현 매출', '수금')), 'supply versus partnership versus expected exports'
         assert c.get('sourcePairAudit') and any('btp.or.kr' in x['url'] for x in c['sourceLinks']), 'LAB021 official agency evidence'
+    if c['company'] == '미진화장품' and c['selectionStatus'] == 'verified' and c.get('sourcePairAudit', {}).get('note', '').startswith('118차'):
+        assert c['type'] == '전시회·상담회' and c['country'] == '러시아', 'Mijin verified market'
+        assert c['achievementSort'] == '2025-10-18' and c['date'] == '2025-10-19', 'Mijin event period versus publication'
+        assert all(w in c['fact'] for w in ('51,000달러', '마스코홀릭', '15만 달러', '2026-07-07', '선정 성과에서 제외', '실현 매출', '수금')), 'Mijin source fallback and contract attribution'
+    assert bool(c.get('sourcePairAudit')) == (c['selectionStatus'] == 'verified'), f"source-pair and publication status mismatch: {c['company']}"
     if 'sourcePairAudit' in c:
         a = c['sourcePairAudit']
         assert a['website'] == c['website'] and a['source'] == c['url'], f"source-pair audit URL mismatch: {c['company']}"

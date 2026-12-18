@@ -305,6 +305,10 @@ async function run() {
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('미검증 사례는 검색·추천 제외'),'pending visibility notice');
           assert((await page.locator('#export-success .es-kpi').textContent()).includes('공개 선정 수는 전수 독립검증 완료 수와 구분'),'selection versus independent audit notice');
           const pairCount=exportData.cases.filter(c=>c.sourcePairAudit).length;
+          assert(exportData.cases.every(c=>Boolean(c.sourcePairAudit)===(c.selectionStatus==='verified')),'source-pair audit gate');
+          const mijin=exportData.cases.find(c=>c.company==='미진화장품'&&c.selectionStatus==='verified'&&c.sourcePairAudit?.note.startsWith('118차'));
+          if(mijin){assert.equal(mijin.country,'러시아');assert.equal(mijin.achievementSort,'2025-10-18');assert.equal(mijin.date,'2025-10-19');assert(mijin.fact.includes('51,000달러')&&mijin.fact.includes('선정 성과에서 제외'));await query.fill('미진화장품');assert.equal(await cards.count(),1,'restored Mijin searchable');await page.locator('#esReset').click();}
+          assert((await page.locator('#export-success .es-note').first().textContent()).includes('원문쌍 재열람이 100건에 도달해도'),'pair count is not final verification');
           const restoredMojeon=exportData.cases.find(c=>c.company==='모전기공'&&c.selectionStatus==='verified');
           if(restoredMojeon){assert(restoredMojeon.sourcePairAudit?.website===restoredMojeon.website&&restoredMojeon.sourcePairAudit?.source===restoredMojeon.url,'restored exhibition source pair'); assert.equal(restoredMojeon.achievementSort,'2025-04-30'); assert.equal(restoredMojeon.date,'2025-05-02'); await query.fill('모전기공'); assert.equal(await cards.count(),1,'restored Mojeon searchable'); await page.locator('#esReset').click();}
           const restoredInsam=exportData.cases.find(c=>c.company==='금산인삼주'&&c.selectionStatus==='verified'); if(restoredInsam){assert(restoredInsam.sourcePairAudit?.website===restoredInsam.website&&restoredInsam.sourcePairAudit?.source===restoredInsam.url,'restored government case source pair'); assert.equal(restoredInsam.achievementSort,'2025-11-21'); assert(restoredInsam.fact.includes('합산하지 않음'));}
