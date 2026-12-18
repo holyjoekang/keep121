@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261219-audit120'
+V = '20261219-audit122'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -109,6 +109,10 @@ for c in D['cases']:
         assert c['type'] == '정부지원 활용' and c['replacedCompany'] == '담꽃', 'same-type government support replacement'
         assert c['achievementSort'] == '2025-12-31' and c['date'] == '2026-12-17', 'annual export period versus publication'
         assert all(w in c['fact'] for w in ('368만 달러', '30만 달러', '52만 달러', '선정 성과에서 제외', '합산하지 않음', '국가별 수출액', '수금')), 'annual exports versus contracts and attribution'
+    if c['company'] == '신지모루' and c['selectionStatus'] == 'verified':
+        assert c['type'] == '글로벌 전자상거래' and c['replacedCompany'] == '트루쿡', 'same-type platform replacement'
+        assert c['achievementSort'] == '2026-10-31' and c['date'] == '2026-11-11', 'platform period versus publication'
+        assert all(w in c['fact'] for w in ('2.8배', '거래액', '법인 순매출', '통관 수출액', '수금', '미공개')), 'GMV attribution'
     assert bool(c.get('sourcePairAudit')) == (c['selectionStatus'] == 'verified'), f"source-pair and publication status mismatch: {c['company']}"
     if 'sourcePairAudit' in c:
         a = c['sourcePairAudit']

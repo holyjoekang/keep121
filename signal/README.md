@@ -1,16 +1,5 @@
 # KeepSignal · 해외영업 기회 발굴과 실무 교육
 
-## 2026-12-19 수출 사례 검증 121차
-
-- PR #306 HEAD [Data QA](https://github.com/holyjoekang/keep121/actions/runs/50395427699) 및 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50395427616) 성공 확인. main과 README 자동 기록 충돌로 병합 불가. 최신 main 기반 후속 브랜치에 120차 변경 5개 파일을 그대로 이관하고 README 최신 자동 기록과 120차 수동 기록을 함께 보존. 새 HEAD 필수 QA 성공 전 병합 금지.
-- 허니스트 [공식 홈페이지](https://www.honest.co.kr/) 및 [관세청 2026-12-17 원문](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794305), [일반 연구 DOI](https://doi.org/10.3390/economies9030127) 재열람. 신규 첫 수출 후보 엠스푸드의 [고령군 원문](https://www.goryeong.go.kr/kor/boardView.do?BOARD_IDX=40023&BRD_ID=1062&IDX=157) 2025-12-02 베트남 냉동피자 3.1만 달러 선적은 확인되나 [그룹 사업소개](https://www.jaysgroup.co.kr/business/frozen.php)에 중국 수출 경로가 있어 법인 최초 여부 미확정. 제이와이스토리 2025년 약 6700만원 수출 보도 확인, 공식 홈페이지 본문 접근 실패 및 법인 최초 거래일/공식 기관 성과 원문 미확보. 초이스테크코리아 기업 발표에서 2024년부터 수출탑 수상 확인, 최초 거래일 불명. 후보 모두 미선정. 유니유니 기존 2024년 최초 간접수출 유지. 이번 회차 추가 교체 0, 신규 Agent 0/독립 실행 0. 전체 독립검증 및 운영 URL/JSON 확인 미완료.
-
-## 2026-12-19 수출 사례 검증 120차
-
-- PR #301 [Data QA](https://github.com/holyjoekang/keep121/actions/runs/50384288097) 및 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50384288059) 성공 및 생성기 재현성·3개 너비 단계 확인 후 main 병합 `395a9ac181e40251084fa533e5cb307893428e92`.
-- 정부지원 활용 담꽃 → 허니스트 동일 유형 1:1 교체. [공식 홈페이지](https://www.honest.co.kr/) 및 [관세청 2026-12-17 공식 원문](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794305) 직접 열람: 2025년 연간 수출 368만 달러. 2019년 수출새싹기업, 원산지 인증수출자, 지역기관의 해외 마케팅·성분 공동개발 및 아세안 진출 확대. 경북도 2025 중소기업대상 본문 및 BizNo 법인·규모 일치. 말레이시아 2025년 30만 달러 계약은 경산시 인용 보조 기사, 2026년 52만 달러 계약 공식 원문 직접 미확보로 선정 제외. 연간 실적과 계약액 합산 금지, 국가별 배분·수금·법정 확인서 미공개. DOI [10.3390/economies9030127](https://doi.org/10.3390/economies9030127) 출판사 본문 확인(일반 연구).
-- 100개·10유형 각 10·기존 99 유지·교체 1·원문쌍 100 기록·700 적용안 유지(독립 Agent 실행 0). 유니유니 2024년 최초 간접 수출 교체 후보 추가 탐색, 동일 유형 적격 후보 미확정. 전체 필수조건 독립 검증 미완료. 신규 QA 통과 전 병합 금지. 운영 URL 및 JSON 직접 열람 실패. 변경 URL https://keep121.co.kr/signal/#export-success.
-
 ## 2026-12-19 수출 사례 검증 119차
 
 - PR #300 Data/UI QA 및 생성기 재현성 성공 확인 후 main 병합(51aeac21b025fe104d3efd00edff4c5660d09293). 이노하스 [공식몰](https://www.innohas.com/)·[농식품부 12/17 수출탑 PDF](https://www.mafra.go.kr/bbs/home/792/612255/download.do#page=5) 최신 성과 확인: 2025.10~2026.9 1천만 달러 구간, 전년 대비 약 두 배. 정확액·국가별 배분·수금 미확인. 섬진강의 봄 [광양시 공식 원문](https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=310305&mid=a11007000000&tag=) 홍콩 10/19 판촉 선적 직접 복구, 유상 여부 미확인으로 9월 독일 상업 수출 정렬 유지.
@@ -336,11 +325,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 07:54 | KeepSignal 12월 19일 솔루션 배포 검증 기록 | runs/2026-12-19-solutions-cyber.json | [d183bbc8](https://github.com/holyjoekang/keep121/commit/d183bbc82b866215ea8ce3612f18ce7fda462108) |
+| 2026-12-19 07:52 | KeepSignal 12월 19일 솔루션 증분 · 사이버보안 8건 (#309) | archive.json, research/2026-12-19-solutions-cyber.json, runs/2026-12-19-solutions-cyber.json 외 2개 | [a5dc1443](https://github.com/holyjoekang/keep121/commit/a5dc14431669bf0c2ebaa1cbdb9237249562e4a3) |
 | 2026-12-19 06:48 | 12월 19일 자정 KeepSignal 배포본·운영 응답 대조 및 화면 검증 기록 | runs/2026-12-19-0000-kst.json | [061e3868](https://github.com/holyjoekang/keep121/commit/061e386868b11cc8734bc31805b67e334c5ebcca) |
 | 2026-12-19 06:45 | KeepSignal 12월 19일 자정 회차 · 신규 기회 9건, 163건 재확인, 4건 마감 (#303) | archive.json, gtm/vietnam/data.json, research/2026-12-19/midnight/asia-audit.md 외 6개 | [05a45300](https://github.com/holyjoekang/keep121/commit/05a4530070ea3c9fe6e9dcfe2e1feeaa85a1be5d) |
 | 2026-12-19 06:44 | #301 KeepSignal export audit 119: refresh Innohas 2026 export results | assets/signal-export.js, export-cases.json, index.html 외 1개 | [395a9ac1](https://github.com/holyjoekang/keep121/commit/395a9ac181e40251084fa533e5cb307893428e92) |
-| 2026-12-19 05:38 | KeepSignal export audit 118: restore Mijin and reach 100 paired sources (#300) | assets/signal-export.js, export-cases.json, index.html 외 1개 | [51aeac21](https://github.com/holyjoekang/keep121/commit/51aeac21b025fe104d3efd00edff4c5660d09293) |
-| 2026-12-19 04:53 | #299 KeepSignal export audit 117: replace held J&amp;Coceu with LAB021 | assets/signal-export.js, export-cases.json, index.html 외 1개 | [27c58ef8](https://github.com/holyjoekang/keep121/commit/27c58ef80672cfa89c86d049b22f0bcc1a6891f0) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
@@ -405,3 +394,21 @@
 ### 108차 원문 재열람 (2026-12-18)
 
 - 기술·인증 10개사 원문쌍 재열람, 동양메탈공업 공식 PDF 추출 본문 확보로 공개 선정 복구(스크린샷 실패). 총 100 슬롯/10유형 각 10/공개 98/원문쌍 58/잔여 42. 로킷헬스케어·수이스포츠 보류 유지. 신규 교체 0. 코어라인소프트 11/13 IR PDF 페이지 앵커로 본문 확인(스크린샷 실패), 9월 누적 해외매출 28억원과 11월 기준 142개 기관 계약/50개 가동 구분. 태산상역 KOTRA 도표의 타사명 혼입 주의. HLB 메디케어 사이트 법인명·본점 및 공시 대조. DOI 10.1057/jibs.2009.24 출판사, 10.1080/10696679.2020.1809461 대학 DB와 출판사 검색 색인 대조. 기존 Agent 7개 재사용, 독립 실행 0. 디알젬 공시 직접 본문 미확보로 교체 보류, 운영 주소 직접 접근 실패. 전체 필수조건 독립 검증 미완료. 변경 URL: https://keep121.co.kr/signal/#export-success. 신규 CI 통과 전 병합 금지.
+
+## 2026-12-19 수출 사례 검증 121차
+
+- PR #306 HEAD [Data QA](https://github.com/holyjoekang/keep121/actions/runs/50395427699) 및 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50395427616) 성공 확인. main과 README 자동 기록 충돌로 병합 불가. 최신 main 기반 후속 브랜치에 120차 변경 5개 파일을 그대로 이관하고 README 최신 자동 기록과 120차 수동 기록을 함께 보존. 새 HEAD 필수 QA 성공 전 병합 금지.
+- 허니스트 [공식 홈페이지](https://www.honest.co.kr/) 및 [관세청 2026-12-17 원문](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794305), [일반 연구 DOI](https://doi.org/10.3390/economies9030127) 재열람. 신규 첫 수출 후보 엠스푸드의 [고령군 원문](https://www.goryeong.go.kr/kor/boardView.do?BOARD_IDX=40023&BRD_ID=1062&IDX=157) 2025-12-02 베트남 냉동피자 3.1만 달러 선적은 확인되나 [그룹 사업소개](https://www.jaysgroup.co.kr/business/frozen.php)에 중국 수출 경로가 있어 법인 최초 여부 미확정. 제이와이스토리 2025년 약 6700만원 수출 보도 확인, 공식 홈페이지 본문 접근 실패 및 법인 최초 거래일/공식 기관 성과 원문 미확보. 초이스테크코리아 기업 발표에서 2024년부터 수출탑 수상 확인, 최초 거래일 불명. 후보 모두 미선정. 유니유니 기존 2024년 최초 간접수출 유지. 이번 회차 추가 교체 0, 신규 Agent 0/독립 실행 0. 전체 독립검증 및 운영 URL/JSON 확인 미완료.
+
+## 2026-12-19 수출 사례 검증 120차
+
+- PR #301 [Data QA](https://github.com/holyjoekang/keep121/actions/runs/50384288097) 및 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50384288059) 성공 및 생성기 재현성·3개 너비 단계 확인 후 main 병합 `395a9ac181e40251084fa533e5cb307893428e92`.
+- 정부지원 활용 담꽃 → 허니스트 동일 유형 1:1 교체. [공식 홈페이지](https://www.honest.co.kr/) 및 [관세청 2026-12-17 공식 원문](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794305) 직접 열람: 2025년 연간 수출 368만 달러. 2019년 수출새싹기업, 원산지 인증수출자, 지역기관의 해외 마케팅·성분 공동개발 및 아세안 진출 확대. 경북도 2025 중소기업대상 본문 및 BizNo 법인·규모 일치. 말레이시아 2025년 30만 달러 계약은 경산시 인용 보조 기사, 2026년 52만 달러 계약 공식 원문 직접 미확보로 선정 제외. 연간 실적과 계약액 합산 금지, 국가별 배분·수금·법정 확인서 미공개. DOI [10.3390/economies9030127](https://doi.org/10.3390/economies9030127) 출판사 본문 확인(일반 연구).
+- 100개·10유형 각 10·기존 99 유지·교체 1·원문쌍 100 기록·700 적용안 유지(독립 Agent 실행 0). 유니유니 2024년 최초 간접 수출 교체 후보 추가 탐색, 동일 유형 적격 후보 미확정. 전체 필수조건 독립 검증 미완료. 신규 QA 통과 전 병합 금지. 운영 URL 및 JSON 직접 열람 실패. 변경 URL https://keep121.co.kr/signal/#export-success.
+
+## 2026-12-19 수출 사례 검증 122차
+
+- PR #308 기존 HEAD Data QA 50403605869 및 UI QA 50403605889 성공(생성기 재현성·3개 너비 포함). main의 4개 후속 커밋 및 README 충돌 확인. 최신 main과 기존 PR HEAD를 병합 부모로 사용하여 다른 서비스 변경 및 자동 README 기록 보존; 120/121차 기록은 수동 기록 영역으로 이관. 새 HEAD QA 전 병합 금지.
+- 전자상거래 트루쿡 → 신지모루 동일 유형 교체: [법인 공식몰](https://sinjimall.com/shopinfo/brand_about.html)·[NICE 중소기업](https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=E10695)·[쿠팡 공식 PDF](https://news.coupang.com/archives/68481/?print=pdf#page=2) 본문 직접 확인. 2026년 10월까지 대만 거래액 약 2.8배, 11/11 발표. 기간 종료일 정렬, 정확한 비교 시작일·절대 거래액·원산지·통관·정산·수금 미공개. PDF 스크린샷 실패. [일반 연구 DOI](https://doi.org/10.1108/RIBS-02-2021-0027) 출판사 확인. 트루쿡 기존 매출 순위는 Git 이력 보존. 거래액과 실현 매출 구분.
+- 첫 수출 후보 아일랜드(감자아일랜드): 2026-01-08 보도는 2025년 10월 테스트 수출, 2026-12-14 인터뷰는 2024년 최초 중국 진출로 상충; [KOTRA 영상 소개](https://president.kotra.or.kr/kz.video.VideoBoardDetail.do?noti_seq=886) 직접 접근 실패, 공식몰 법인 및 최초 성과일 추가 확인 필요. 11월 100만 달러 수출협약은 확정 실현 수출로 인정하지 않음. 유니유니 교체 보류.
+- 관리 100개·10유형 각 10·원문쌍 기록 100·700 적용안, 신규 Agent 및 독립 실행 0. 이 회차 추가 교체 1, 직전 허니스트 교체 이관. 전체 독립 검증 및 운영 URL/JSON 직접 열람 미완료. 변경 URL https://keep121.co.kr/signal/#export-success.
