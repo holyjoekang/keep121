@@ -386,6 +386,9 @@ async function run() {
           if(sunam){await query.fill(sunam.company);assert((await cards.locator('h4').allTextContents()).includes(sunam.company),'SuNAM searchable');await page.locator('#esReset').click();}
           const uniuni=visibleCases.find(c=>c.company==='유니유니');
           if(uniuni){await query.fill(uniuni.company);assert((await cards.locator('h4').allTextContents()).includes(uniuni.company),'UNIUNI searchable');await page.locator('#esReset').click();}
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('수출탑의 수상 구간은 정확한 수출액이 아니며, 판촉용 선적의 유상 여부가 불명확하면 별도로 표시합니다.'),'award threshold and promotional shipment note');
+          const innohas=visibleCases.find(c=>c.company==='이노하스');
+          if(innohas){assert.equal(innohas.achievementSort,'2026-09-30','Innohas export period');await query.fill(innohas.company);assert((await cards.locator('h4').allTextContents()).includes(innohas.company),'Innohas searchable');await page.locator('#esReset').click();}
           const tabs=page.locator('#export-success [data-type]');
           assert.equal(await tabs.count(),10,'all export type filters');
           for(let i=0;i<await tabs.count();i++){
