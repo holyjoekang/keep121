@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261219-audit115'
+V = '20261219-audit116'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -86,6 +86,11 @@ for c in D['cases']:
         assert c['achievementSort'] == '2026-11-30' and c['date'] == '2026-12-10', 'campaign period versus publication'
         assert all(w in c['fact'] for w in ('+147%', '+148%', '+358%', '+186%', '+139%', '절대 매출액', '통관 수출액', '수금')), 'country campaign metrics versus export proceeds'
         assert all(w in c['profile'] for w in ('중견기업', '중소기업', '법정 확인서')), 'company size evidence limits'
+    if c['company'] == '멜라카' and c['selectionStatus'] == 'verified':
+        assert c['type'] == '전시회·상담회' and c['replacedCompany'] == '바이오바이오', 'same-type exhibition replacement'
+        assert c['achievementSort'] == c['date'] == '2026-12-14' and '상한일' in c['achievementDate'], 'contract date uncertainty'
+        assert all(w in c['fact'] for w in ('125만 달러', '연 100만 달러', '합산하지 않음', 'MOU', '실현 매출', '수금')), 'separate cumulative service contracts from MOU and revenue'
+        assert c.get('sourcePairAudit') and '중소기업' in c['profile'], 'legal entity and paired evidence'
     if 'sourcePairAudit' in c:
         a = c['sourcePairAudit']
         assert a['website'] == c['website'] and a['source'] == c['url'], f"source-pair audit URL mismatch: {c['company']}"

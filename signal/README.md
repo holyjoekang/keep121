@@ -1,5 +1,12 @@
 # KeepSignal · 해외영업 기회 발굴과 실무 교육
 
+## 2026-12-19 · 수출 사례 116차 검증
+
+- PR #297 최종 HEAD Data QA(생성기 재현성 포함)와 Keep Family UI QA 세 너비 통과 확인 후 main 병합 `9dc66fc34aff325aec269c0772096cd11c1fc4f4`. 병합 후 Data QA 및 메뉴 README 성공, UI QA 진행 상태 확인.
+- 바이오바이오 → 멜라카 동일 전시회·상담회 유형 1:1 교체. [공식 서비스 운영 법인 약관](https://gendia.ai/terms), [NICE 중소기업](https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=OV5212), [한국장학재단 12/14 원문](https://www.kosaf.go.kr/ko/info.do?ctgrId1=&ctgrId2=&mode=view&page=1&pg=press01_02&searchStr=&searchType=&seqNo=21580), [DIP 직접 배포 11/25 원문](https://www.newswire.co.kr/newsRead.php?no=1047956) 직접 확인. 2026년 5월 유료서비스 개시 이후 태국·베트남·미국 5건 125만 달러 계약. 11/25 전시·상담 지원 연계 2개국 4개사 연 100만 달러 계약과 합산 금지. 12/14는 확인 상한일, 개별 계약일·국가별 금액·행사별 계약 귀속·해외 실현 매출·수금 미확인. 법정 확인서 미확보. DOI 10.1007/s11575-020-00421-y 출판사 본문 확인(일반 연구).
+- 미진화장품·제이앤코슈 공식 홈페이지 본문 재확인, 경북도 기존 원문 직접 재열람 실패로 공개 제외 유지. 한국신체정보 7/8~10 방콕 행사 13만 달러 2건 계약은 정부 원문 확보했으나 구매자 국가별 귀속 미공개로 보류. 씨앤에스메디칼 공식 홈페이지 재검증 필요. 
+- 관리 100·10유형 각 10·공개 및 원문쌍 98·전시회 잔여 2·Agent 계획 700(독립 실행 0). 전체 필수조건 독립 검증과 운영 주소/JSON 직접 접근 미완료. 신규 Data QA·생성기 재현성 및 UI QA 성공 전 병합 금지. 변경 URL https://keep121.co.kr/signal/#export-success.
+
 ## 2026-12-19 · 수출 사례 115차 검증
 
 - PR #296 Data QA 및 생성기 재현성, Keep Family UI QA 3개 너비 성공 확인 후 main 병합 `bdbcd09c565bd00ea3dbf1f63c996720a96a56eb`. 병합 후 Data QA 및 메뉴 README 성공, UI QA 진행 상태 확인.
