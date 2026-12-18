@@ -312,6 +312,8 @@ async function run() {
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('110차 해외 거점 구축 검증: 현지법인 총매출과 내부거래 제거 후 연결 순매출, 한국 본사 수출매출을 합산하지 않습니다.'),'overseas hub revenue attribution notice');
           assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('111차 정부지원 활용 검증: 지원 선정·상담 실적은 확정 계약·선적·실현 수출액과 구분하며, 공동 계약 총액은 개별 기업 실적이 아닙니다.'),'government support outcome attribution notice');
           for(const c of exportData.cases.filter(c=>c.type==='정부지원 활용'&&c.selectionStatus==='pending')){assert(c.selectionReason.includes('공개 제외')&&!c.sourcePairAudit,'government support pending audit provenance');}
+          assert((await page.locator('#export-success .es-head > .es-note').textContent()).includes('112차 디지털·서비스 수출 검증: 소프트웨어 공급계약·구축·유상 사용·실현 매출을 구분하며, 연결 해외매출을 본사 직수출이나 특정 고객의 매출로 보지 않습니다.'),'digital service stage attribution notice');
+          for(const c of exportData.cases.filter(c=>c.type==='디지털·서비스 수출'&&c.selectionStatus==='pending')){assert(c.selectionReason.includes('공개 제외')&&!c.sourcePairAudit,'digital service pending evidence');}
           const manna=exportData.cases.find(c=>c.company==='맛나푸드'); if(manna){assert(manna.replacedCompany==='로킷헬스케어' && manna.selectionStatus==='verified' && manna.type==='현지 파트너 발굴' && manna.sourcePairAudit,'verified partner replacement provenance');}
           for(const c of exportData.cases.filter(c=>c.type==='전시회·상담회'&&c.selectionStatus==='pending')){assert(c.selectionReason.includes('공개 제외')&&!c.sourcePairAudit,'exhibition pending audit provenance');}
           const coreline=exportData.cases.find(c=>c.company==='코어라인소프트');
