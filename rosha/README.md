@@ -52,5 +52,6 @@ UI 테스트는 320·390·768·1440px 메뉴와 본문, 사례와 게임 두 판
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 07:15 | KeepRosha · 가상 사례 30개와 주관식·객관식으로 즐기는 오늘의 마음 카드 (#307) | app.js, cases.js, game.css 외 2개 | [0d2fef6d](https://github.com/holyjoekang/keep121/commit/0d2fef6d45685a3c968c43703d48876d5cbd54a5) |
 | 2026-12-18 13:12 | KeepRosha · 로샤 마음 노트, 음성 입력과 Astra 시범 연동 (#281) | app.js, index.html, ink.js 외 2개 | [10bad8ad](https://github.com/holyjoekang/keep121/commit/10bad8adfd30d2c5095d95999ff5f0d191ec20b7) |
 <!-- keep121-menu-log:end -->
