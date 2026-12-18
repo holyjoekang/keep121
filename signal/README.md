@@ -299,11 +299,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 03:35 | #297 KeepSignal export audit 115: replace Sui Sports with Anua | assets/signal-export.js, export-cases.json, index.html 외 1개 | [9dc66fc3](https://github.com/holyjoekang/keep121/commit/9dc66fc34aff325aec269c0772096cd11c1fc4f4) |
 | 2026-12-19 02:41 | #296 KeepSignal export audit 114: restore Mojeon contract evidence | assets/signal-export.js, export-cases.json, index.html 외 1개 | [bdbcd09c](https://github.com/holyjoekang/keep121/commit/bdbcd09c565bd00ea3dbf1f63c996720a96a56eb) |
 | 2026-12-19 01:39 | #295 KeepSignal export audit 113: restore Geumsan shipment evidence | assets/signal-export.js, export-cases.json, index.html 외 1개 | [2f88c377](https://github.com/holyjoekang/keep121/commit/2f88c3777da2bc9624dfbef3a876dfbddc01ecc6) |
 | 2026-12-19 00:35 | #294 KeepSignal export audit 112: digital service source pairs | assets/signal-export.js, export-cases.json, index.html 외 1개 | [2e3e3101](https://github.com/holyjoekang/keep121/commit/2e3e3101fa5caf76041b7b216f4a8afd4c1e27ec) |
 | 2026-12-18 23:42 | #293 KeepSignal export audit 111: government support evidence | assets/signal-export.js, export-cases.json, index.html 외 1개 | [2a618f8c](https://github.com/holyjoekang/keep121/commit/2a618f8c511223cb7dccacfd2b076cfc8e4a2739) |
-| 2026-12-18 22:43 | #291 KeepSignal export audit 110: overseas hub sources and Mannafood replacement | assets/signal-export.js, export-cases.json, index.html 외 1개 | [14ebbb8a](https://github.com/holyjoekang/keep121/commit/14ebbb8a8f88506b9b2f4818444d99570f5dc5df) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
