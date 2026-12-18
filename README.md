@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 14ebbb8a8f88506b9b2f4818444d99570f5dc5df -->
+<!-- keep121-menu-through: 2a618f8c511223cb7dccacfd2b076cfc8e4a2739 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-18 23:42 | #293 KeepSignal export audit 111: government support evidence | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [2a618f8c](https://github.com/holyjoekang/keep121/commit/2a618f8c511223cb7dccacfd2b076cfc8e4a2739) |
 | 2026-12-18 22:43 | #291 KeepSignal export audit 110: overseas hub sources and Mannafood replacement | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [14ebbb8a](https://github.com/holyjoekang/keep121/commit/14ebbb8a8f88506b9b2f4818444d99570f5dc5df) |
 | 2026-12-18 21:55 | KeepMoney · 50+ 생애 설계와 일상 점검, 자산·돌봄 시나리오 (#292) | assets/brand/keep-family.svg, content/pages/related.html, data/site.json 외 8개 | [0f725603](https://github.com/holyjoekang/keep121/commit/0f7256034fddf050fbf2ae7231eff1664c6e41fc) |
 | 2026-12-18 21:43 | #289 KeepSignal export audit 109: exhibition and consultation evidence | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [b9faccc3](https://github.com/holyjoekang/keep121/commit/b9faccc3664236e43d51f000643f9b5416e183c4) |
 | 2026-12-18 21:11 | chore(trend): refresh daily joke cache for 2026-12-19 | trend/jokes/index.html | [5e3bb924](https://github.com/holyjoekang/keep121/commit/5e3bb924066a6315d3d588f670c3ca4fc0a102d8) |
-| 2026-12-18 21:03 | 12월 18일 정오 KeepSignal 배포본·운영 응답 대조 및 화면 검증 기록 | signal/runs/2026-12-18-1200-kst.json | [4110e800](https://github.com/holyjoekang/keep121/commit/4110e80037b9e92f6e928bb9d510348e8a7191eb) |
 <!-- keep121-menu-log:end -->
