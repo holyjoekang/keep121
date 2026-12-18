@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261218-audit101'
+V = '20261218-audit102'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -52,6 +52,9 @@ for c in D['cases']:
             assert c['type'] == '첫 수출 성공' and all(w in c['fact'] for w in ('간접 수출', '직접 수출', '전체 수출실적', '국가별 수출액', '수금', 'MOU')), f"missing indirect/direct export distinction: {c['company']}"
             assert all(w in c['reviewStatus'] for w in ('기간 종료일', '정확한 거래일 아님', '포상일', '자체 통관 수출액')), f"missing first-export award attribution: {c['company']}"
             assert c['achievementSort'] <= c['date'], f"first export after award publication: {c['company']}"
+            if c['company'] == '유니유니':
+                assert all(w in c['fact'] for w in ('180대', '200대', '동일 계약 여부', '합산하지 않으며', '보조 자료')), 'distinguish secondary quantity reports'
+                assert '정렬일은 유지' in c['reviewStatus'], 'retain first milestone pending dated primary evidence'
         if c['outcomeKind'] == '첫 유료 서비스 수출 및 후속 구독 매출':
             assert c['type'] == '첫 수출 성공' and all(w in c['fact'] for w in ('유료 컨설팅', '본계약', '반복 매출', '입금', '독립 회계', 'LOI·MOU')), f"missing paid service export evidence: {c['company']}"
             assert all(w in c['reviewStatus'] for w in ('기간 종료일', '정확한 거래일 아님', '독립 회계')), f"missing service export date or evidence limits: {c['company']}"
