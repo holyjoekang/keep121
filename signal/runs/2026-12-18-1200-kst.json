@@ -11,7 +11,28 @@
   },
   "count": 203,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "status": "verified",
+    "verifiedAt": "2026-12-18T21:03:05.898+09:00",
+    "commit": "d523c33fdef6665ed9b3381d8f8c6d020f449a4f",
+    "mergeCommit": "d1aa9faf74d3f3fd513c9947e2ac5464bfe440a1",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/290",
+    "workflow": "https://github.com/holyjoekang/keep121/actions/runs/50290929656",
+    "previousWorkflow": "https://github.com/holyjoekang/keep121/actions/runs/50290884056",
+    "previousConclusion": "cancelled",
+    "notes": "최초 Pages 작업은 취소됐고 README 갱신 이후 배포가 성공했다. 배포 커밋의 전체 피드와 실제 운영 응답이 일치한다.",
+    "url": "https://keep121.co.kr/signal/",
+    "feedRunId": "2026-12-18-1200-kst",
+    "count": 203,
+    "activeCount": 181,
+    "desktop": true,
+    "mobile": true,
+    "brief": true,
+    "newSearch": true,
+    "inactiveHidden": true,
+    "changedKeys": [],
+    "errors": []
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
@@ -11463,6 +11484,15 @@
       ],
       "result": "passed"
     },
-    "ci": "pending"
+    "ci": {
+      "pullRequest": [
+        "https://github.com/holyjoekang/keep121/actions/runs/50290099028/job/155117800125",
+        "https://github.com/holyjoekang/keep121/actions/runs/50290099041/job/155117799902"
+      ],
+      "main": [
+        "https://github.com/holyjoekang/keep121/actions/runs/50290886293",
+        "https://github.com/holyjoekang/keep121/actions/runs/50290886279"
+      ]
+    }
   }
 }
