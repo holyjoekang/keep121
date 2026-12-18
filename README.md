@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 1d11a1f5f13bdab0c187735ad4c9ec1516f24b62 -->
+<!-- keep121-menu-through: 27c58ef80672cfa89c86d049b22f0bcc1a6891f0 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 04:53 | #299 KeepSignal export audit 117: replace held J&amp;Coceu with LAB021 | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [27c58ef8](https://github.com/holyjoekang/keep121/commit/27c58ef80672cfa89c86d049b22f0bcc1a6891f0) |
 | 2026-12-19 04:43 | #298 KeepSignal export audit 116: replace Biobio with Melaka | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [1d11a1f5](https://github.com/holyjoekang/keep121/commit/1d11a1f5f13bdab0c187735ad4c9ec1516f24b62) |
 | 2026-12-19 03:35 | #297 KeepSignal export audit 115: replace Sui Sports with Anua | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [9dc66fc3](https://github.com/holyjoekang/keep121/commit/9dc66fc34aff325aec269c0772096cd11c1fc4f4) |
 | 2026-12-19 02:41 | #296 KeepSignal export audit 114: restore Mojeon contract evidence | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [bdbcd09c](https://github.com/holyjoekang/keep121/commit/bdbcd09c565bd00ea3dbf1f63c996720a96a56eb) |
 | 2026-12-19 01:39 | #295 KeepSignal export audit 113: restore Geumsan shipment evidence | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [2f88c377](https://github.com/holyjoekang/keep121/commit/2f88c3777da2bc9624dfbef3a876dfbddc01ecc6) |
-| 2026-12-19 00:35 | #294 KeepSignal export audit 112: digital service source pairs | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [2e3e3101](https://github.com/holyjoekang/keep121/commit/2e3e3101fa5caf76041b7b216f4a8afd4c1e27ec) |
 <!-- keep121-menu-log:end -->
