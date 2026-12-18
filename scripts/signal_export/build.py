@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261219-audit113'
+V = '20261219-audit114'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -78,6 +78,9 @@ for c in D['cases']:
     if c['company'] == '금산인삼주' and c['selectionStatus'] == 'verified':
         assert c.get('sourcePairAudit') and c['achievementSort'] == '2025-11-21' and c['date'] == '2025-11-24', 'restored shipment evidence date'
         assert all(w in c['fact'] for w in ('10만 달러', '60만 달러', '합산하지 않음', '수금')), 'shipment versus total contract attribution'
+    if c['company'] == '모전기공' and c['selectionStatus'] == 'verified':
+        assert c.get('sourcePairAudit') and c['achievementSort'] == '2025-04-30' and c['date'] == '2025-05-02', 'restored Mojeon contract period versus publication'
+        assert all(w in c['fact'] for w in ('연간 200만 달러', '선적', '실현 매출', '수금')), 'Mojeon contract must not imply realized revenue'
     if 'sourcePairAudit' in c:
         a = c['sourcePairAudit']
         assert a['website'] == c['website'] and a['source'] == c['url'], f"source-pair audit URL mismatch: {c['company']}"
