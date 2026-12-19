@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261219-audit124'
+V = '20261219-audit125'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -108,6 +108,13 @@ for c in D['cases']:
         assert c['type'] == '전시회·상담회' and c['country'] == '러시아', 'Mijin verified market'
         assert c['achievementSort'] == '2025-10-18' and c['date'] == '2025-10-19', 'Mijin event period versus publication'
         assert all(w in c['fact'] for w in ('51,000달러', '마스코홀릭', '15만 달러', '2026-07-07', '선정 성과에서 제외', '실현 매출', '수금')), 'Mijin source fallback and contract attribution'
+    if c['company'] == '제이앤코슈' and c['selectionStatus'] == 'verified':
+        assert c['type'] == '전시회·상담회' and c['replacedCompany'] == '랩오투원', 'same-type J&Coceu restoration'
+        assert c['achievementSort'] == '2026-07-03' and c['date'] == '2026-07-07', 'InterCHARM event end versus source date'
+        assert c.get('sourcePairAudit') and all(w in c['fact'] for w in ('25,000달러', '32,000달러', '57,000달러', '실현 매출', '수금')), 'individual contracts and fulfillment limits'
+    if c['company'] == '미진화장품' and c.get('sourcePairAudit', {}).get('note', '').startswith('125차'):
+        assert c['achievementSort'] == '2026-07-03' and c['date'] == '2026-07-07', 'Mijin recovered latest contract date'
+        assert all(w in c['fact'] for w in ('200만 달러', '개발비', '순수 수출액', '51,000달러', '합산하지 않음')), 'development plus supply versus realized export'
     if c['company'] == '허니스트' and c['selectionStatus'] == 'verified':
         assert c['type'] == '정부지원 활용' and c['replacedCompany'] == '담꽃', 'same-type government support replacement'
         assert c['achievementSort'] == '2025-12-31' and c['date'] == '2026-12-17', 'annual export period versus publication'
