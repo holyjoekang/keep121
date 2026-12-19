@@ -101,6 +101,7 @@ function mark(x){
  if(art[x.id])m.innerHTML='<svg viewBox="0 0 48 48">'+art[x.id]+'</svg>';return m
 }
 function render(){
+ const focusCode=document.activeElement?.dataset?.stock;
  const dates=[...major,...list.map(x=>x.id)].map(id=>cache[id]?.date).filter(Boolean).sort();
  const date=dates.at(-1),mixed=dates[0]!==date;
  const qs=[...major,...list.map(x=>x.id)].map(id=>cache[id]).filter(Boolean);
@@ -115,13 +116,18 @@ function render(){
  card.append(m,el('div','value',fmt(q.price,2)),delta,chart(q,id));return card
  }));
  $('list').replaceChildren(...list.map(x=>{
- const row=el('div','row'),who=el('div','identity'),name=el('span','',x.name),q=cache[x.id];
+ const row=el('button','row'),who=el('div','identity'),name=el('span','',x.name),q=cache[x.id];
  name.append(el('small','small',x.id+(mixed&&q?' · '+stamp(q.date):'')));who.append(mark(x),name);
+ row.dataset.stock=x.id;
+ row.setAttribute('aria-label',x.name+' 상세 보기'+(q?', '+fmt(q.price)+'원, '+(q.diff>0?'상승 ':q.diff<0?'하락 ':'보합 ')+fmt(Math.abs(q.diff))+'원':''));
+ row.onclick=()=>showStock(x.id);
  const plot=el('div','plot');row.append(who,plot);
  if(q){plot.append(chart(q,x.id));row.append(el('span','price',fmt(q.price)),...change(q))}
  else row.append(el('span','none',busy?'조회 중':'시세 확인 불가'));
+ const cue=el('span','cue','›');cue.setAttribute('aria-hidden','true');row.append(cue);
  return row
  }));
+ if(focusCode)document.querySelector('[data-stock="'+focusCode+'"]')?.focus({preventScroll:true});
  if(!list.length)$('list').append(el('div','empty','위의 ‘종목 추가’를 눌러 주세요.'));
  $('edit').disabled=!list.length
 }
@@ -151,6 +157,7 @@ async function update(manual=false){
  write('quotes',Object.fromEntries(ids.filter(i=>cache[i]).map(i=>[i,cache[i]])));
  render();
  $('warning').textContent=fails.length?(fails.length===ids.length?'새 시세를 받지 못해 저장된 시세를 표시합니다.':'일부 시세를 갱신하지 못했습니다. 기준일을 확인해 주세요.'):'';
+ document.dispatchEvent(new CustomEvent('quotesdone',{detail:{fails,manual}}));
  if(manual)tell(fails.length?'시세를 모두 갱신하지 못했습니다.':'시세를 확인했습니다.')
 }
 const modal=$('popup'),panel=$('panel');
