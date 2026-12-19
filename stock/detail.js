@@ -25,6 +25,7 @@ function route(){
  $('news').href='https://m.stock.naver.com/domestic/stock/'+current+'/total';
  window.scrollTo(0,0);$('back').focus({preventScroll:true});
  loadDetails()
+ if(!busy&&!list.some(x=>x.id===current))standalone(current).then(paint)
 }
 $('back').onclick=goBack;
 window.addEventListener('popstate',route);
@@ -77,7 +78,7 @@ function paint(){
  const live={date:q.date,open:q.open||today?.open,high:q.high||today?.high,low:q.low||today?.low,close:q.price,volume:q.volume??today?.volume,diff:q.diff};
  if(today)dataRows.pop();
  if(!old||old.date<=q.date)dataRows.push(live);
- const facts=[['전일 종가',money(q.price-q.diff)],['시가',money(live.open)],['고가',money(live.high),'up'],['저가',money(live.low),'down'],['거래량',vol(live.volume)],['거래대금',q.turnover&&q.turnover!=='-'?q.turnover+'원':'—']];
+ const facts=[['전일 종가',money(q.price-q.diff)],['시가',money(live.open)],['고가',money(live.high),'up'],['저가',money(live.low),'down'],['거래량',vol(live.volume)],['거래대금',q.turnover&&q.turnover!=='-'?String(q.turnover).replace(/원$/,'')+'원':'—']];
  $('stats').replaceChildren(...facts.map(([label,value,cls])=>{const item=el('div');item.append(el('dt','',label),el('dd',cls||'',value));return item}))
  }else{quoted.textContent=busy?'조회 중':'시세 확인 불가';$('stats').replaceChildren(el('div','hint','현재 시세를 불러오지 못했습니다.'))}
  $('detailNote').textContent=failedCodes.includes(current)?'새 시세를 받지 못했습니다. 표시된 기준일을 확인하세요.':'';
@@ -100,7 +101,7 @@ function drawChart(){
  const canCandle=enough&&visible.some(barsOK);
  if(!canCandle)mode='line';
  for(const b of $('kind').children){b.setAttribute('aria-pressed',String(b.dataset.mode===mode));b.disabled=b.dataset.mode==='candle'&&!canCandle}
- $('chartNote').textContent=loading?'일별 시세를 확인하고 있습니다.':!enough?'일별 시세를 불러오지 못했습니다. 새로고침을 눌러 주세요.':(unavailable?'저장된 일별 시세입니다. ':'')+(span!==5&&span>1&&count<span*16?'조회 가능한 '+count+'거래일을 표시합니다. ':'')+'차트를 누르면 날짜별 시세가 보입니다.';
+ $('chartNote').textContent=loading?'일별 시세를 확인하고 있습니다.':!enough?'일별 시세를 불러오지 못했습니다. 새로고침을 눌러 주세요.':(unavailable?'저장된 일별 시세입니다. ':'')+((span===5?count<5:count<span*16)?'조회 가능한 '+count+'거래일을 표시합니다. ':'')+'차트를 누르면 날짜별 시세가 보입니다.';
  for(const id of ['cursor','axis','canvas','timeline','dayInfo'])$(id).replaceChildren();
  $('plotArea').hidden=!enough;
  if(!enough)return;
@@ -127,7 +128,7 @@ function drawChart(){
  })
  }else svg+='<polygon points="4,'+h+' '+line+' '+(w-4)+','+h+'" fill="url(#wash)"/><polyline points="'+line+'" fill="none" stroke="'+stroke+'" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>';
  c.innerHTML=svg+'<line id="guide" y1="0" y2="100%" stroke="#ffd07f" stroke-dasharray="4 3"/><circle id="dot" r="4.5" stroke="#101419" stroke-width="2" fill="#ffc25b"/></svg>';
- for(const i of [0,Math.floor((count-1)/2),count-1])$('timeline').append(el('span','',stamp(visible[i].date)));
+ for(const i of [0,Math.floor((count-1)/2),count-1])$('timeline').append(el('span','',span===12?dateLabel(visible[i].date).slice(2,7):stamp(visible[i].date)));
  c.setAttribute('aria-valuemax',count);
  function highlight(i,remember){
  i=Math.max(0,Math.min(count-1,i));const b=visible[i];
