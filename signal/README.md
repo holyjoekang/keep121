@@ -1,5 +1,12 @@
 # KeepSignal · 해외영업 기회 발굴과 실무 교육
 
+## 2026-12-19 · 수출 사례 127차 검증
+
+- PR #311 main 병합 후 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50438806837) 3개 너비 성공 확인. 100개·10유형 각 10 유지.
+- 제품 현지화 비나우(퓌) → 동국씨엠 1:1 교체. [회사 공식 사이트](https://www.dongkukcm.com/ko/company/leadership), [KRX 사업보고서](https://kind.krx.co.kr/external/2026/03/16/002542/20260316007146/11011.htm) 중견기업 해당, [산업통상부 공식 공적자료 p.154](https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/c3e2c63ac16c3e6590b869a919d26258/9a9db098b587ee18b321c826f3707a49#page=156) 본문 직접 확인. 2025.07~2026.06 전체 수출액 8억6209만 달러, 미국 현지화 제품 판매량 증가 및 브라질 계약은 별도 성과. 제품별 매출/계약액·수금 미공개, 합산 및 귀속 금지. 해당 PDF 페이지 이미지 실패, 본문 및 집계기간 p.4 이미지 확인. [관련 일반 연구](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11762998) DOI·초록 확인(DOI 리디렉션 접근 실패).
+- 더파운더즈 공식 수상업체 분류 중소 및 연간 3억149만 달러 공적자료 이미지 확인, 11월 행사 성과일 유지. 실리콘투 공식 사이트 및 정부 PDF p.152 이미지 재확인(8억3832만 달러). 별도 포상일/행사/연간 수출액 구분.
+- 기존 Agent 및 플레이북 7개·700개 적용안 재사용, 독립 실행 0. 데이터 구조와 원문쌍 기록은 전체 독립 사실 검증과 구분. 신규 Data/UI QA 완료 전 병합 금지. 운영 URL/JSON 직접 접근 실패, 유니유니 최신 교체 후보 미확정. 변경 URL https://keep121.co.kr/signal/#export-success.
+
 ## 2026-12-19 · 수출 사례 125차 검증
 
 - PR #310 필수 [Data QA](https://github.com/holyjoekang/keep121/actions/runs/50427441796) 및 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50427441795) 통과, main 병합 `e044a1243095bc555b9cb5125f3c8bc625feeaca`. 병합 후 main 100 관리/99 공개 확인.
