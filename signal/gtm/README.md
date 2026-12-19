@@ -54,6 +54,7 @@ CSV는 UTF-8, 따옴표 없는 7열 집계 형식이다. 브라우저 메모리�
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 17:39 | KeepSignal 12월 19일 정오 회차 · 신규 기회 12건, 기존 178건 갱신 (#316) | vietnam/data.json | [84faa07d](https://github.com/holyjoekang/keep121/commit/84faa07d66285aac6a1ee2b8f8339bac920358bf) |
 | 2026-12-19 06:45 | KeepSignal 12월 19일 자정 회차 · 신규 기회 9건, 163건 재확인, 4건 마감 (#303) | vietnam/data.json | [05a45300](https://github.com/holyjoekang/keep121/commit/05a4530070ea3c9fe6e9dcfe2e1feeaa85a1be5d) |
 | 2026-12-18 21:00 | KeepSignal 12월 18일 정오 · 신규 7건과 기한 연장 4건, 보류·마감 반영 (#290) | vietnam/data.json | [d1aa9faf](https://github.com/holyjoekang/keep121/commit/d1aa9faf74d3f3fd513c9947e2ac5464bfe440a1) |
 | 2026-12-18 09:11 | KeepSignal 12월 18일 자정 · 7건 신규, 162건 재확인, 보류 및 마감 갱신 (#276) | vietnam/data.json | [b1f799f5](https://github.com/holyjoekang/keep121/commit/b1f799f5f8668e50c2cfd56fa1d82d81b0ebbcfd) |

@@ -340,11 +340,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 17:39 | KeepSignal 12월 19일 정오 회차 · 신규 기회 12건, 기존 178건 갱신 (#316) | archive.json, gtm/vietnam/data.json, research/2026-12-19/noon/asia-audit.md 외 6개 | [84faa07d](https://github.com/holyjoekang/keep121/commit/84faa07d66285aac6a1ee2b8f8339bac920358bf) |
 | 2026-12-19 12:39 | KeepSignal export audit 125: restore J&amp;Coceu and refresh Mijin (#311) | assets/signal-export.js, export-cases.json, index.html 외 1개 | [a145bfb5](https://github.com/holyjoekang/keep121/commit/a145bfb5f862e55fedd802a6e7afb41febbeec37) |
 | 2026-12-19 11:43 | #310 KeepSignal export audit 124: hold LAB021 pending Korean export attribution | assets/signal-export.js, export-cases.json, index.html 외 1개 | [e044a124](https://github.com/holyjoekang/keep121/commit/e044a1243095bc555b9cb5125f3c8bc625feeaca) |
 | 2026-12-19 09:40 | #308 KeepSignal export audit 122: replace Truecook with Sinjimoru, reconcile main | assets/signal-export.js, export-cases.json, index.html 외 1개 | [914ba31c](https://github.com/holyjoekang/keep121/commit/914ba31caf528388083043b76eafc621cdebc859) |
 | 2026-12-19 07:54 | KeepSignal 12월 19일 솔루션 배포 검증 기록 | runs/2026-12-19-solutions-cyber.json | [d183bbc8](https://github.com/holyjoekang/keep121/commit/d183bbc82b866215ea8ce3612f18ce7fda462108) |
-| 2026-12-19 07:52 | KeepSignal 12월 19일 솔루션 증분 · 사이버보안 8건 (#309) | archive.json, research/2026-12-19-solutions-cyber.json, runs/2026-12-19-solutions-cyber.json 외 2개 | [a5dc1443](https://github.com/holyjoekang/keep121/commit/a5dc14431669bf0c2ebaa1cbdb9237249562e4a3) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
