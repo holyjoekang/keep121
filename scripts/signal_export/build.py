@@ -9,7 +9,7 @@
 """
 import json, re, pathlib, unicodedata, datetime
 R = pathlib.Path(__file__).resolve().parents[2]
-V = '20261219-audit122'
+V = '20261219-audit124'
 assert f'export-cases.json?v={V}' in (R / 'signal/assets/signal-export.js').read_text(), 'export data fetch version mismatch'
 P = json.loads((R / 'scripts/signal_export/playbooks.json').read_text())
 CP = R / 'signal/export-cases.json'
@@ -96,6 +96,9 @@ for c in D['cases']:
         assert c['achievementSort'] == c['date'] == '2026-12-14' and '상한일' in c['achievementDate'], 'contract date uncertainty'
         assert all(w in c['fact'] for w in ('125만 달러', '연 100만 달러', '합산하지 않음', 'MOU', '실현 매출', '수금')), 'separate cumulative service contracts from MOU and revenue'
         assert c.get('sourcePairAudit') and '중소기업' in c['profile'], 'legal entity and paired evidence'
+    if c['company'] == '랩오투원' and c['selectionStatus'] == 'pending':
+        assert '공개 제외' in c['selectionReason'] and '국내 조선사' in c['selectionReason'] and '싱가포르 법인' in c['selectionReason'], 'LAB021 export attribution hold'
+        assert any('new.abb.com/news/detail/122553/' in x['url'] for x in c['sourceLinks']), 'LAB021 counterparty primary evidence'
     if c['company'] == '랩오투원' and c['selectionStatus'] == 'verified':
         assert c['type'] == '전시회·상담회' and c['replacedCompany'] == '제이앤코슈', 'same-type LAB021 replacement'
         assert c['achievementSort'] == '2025-01-07' and c['date'] == '2025-01-09', 'CES contract date versus publication'
