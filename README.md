@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 914ba31caf528388083043b76eafc621cdebc859 -->
+<!-- keep121-menu-through: e044a1243095bc555b9cb5125f3c8bc625feeaca -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 11:43 | #310 KeepSignal export audit 124: hold LAB021 pending Korean export attribution | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [e044a124](https://github.com/holyjoekang/keep121/commit/e044a1243095bc555b9cb5125f3c8bc625feeaca) |
 | 2026-12-19 09:40 | #308 KeepSignal export audit 122: replace Truecook with Sinjimoru, reconcile main | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [914ba31c](https://github.com/holyjoekang/keep121/commit/914ba31caf528388083043b76eafc621cdebc859) |
 | 2026-12-19 07:54 | KeepSignal 12월 19일 솔루션 배포 검증 기록 | signal/runs/2026-12-19-solutions-cyber.json | [d183bbc8](https://github.com/holyjoekang/keep121/commit/d183bbc82b866215ea8ce3612f18ce7fda462108) |
 | 2026-12-19 07:52 | KeepSignal 12월 19일 솔루션 증분 · 사이버보안 8건 (#309) | signal/archive.json, signal/research/2026-12-19-solutions-cyber.json, signal/runs/2026-12-19-solutions-cyber.json 외 2개 | [a5dc1443](https://github.com/holyjoekang/keep121/commit/a5dc14431669bf0c2ebaa1cbdb9237249562e4a3) |
 | 2026-12-19 07:15 | KeepRosha · 가상 사례 30개와 주관식·객관식으로 즐기는 오늘의 마음 카드 (#307) | rosha/app.js, rosha/cases.js, rosha/game.css 외 2개 | [0d2fef6d](https://github.com/holyjoekang/keep121/commit/0d2fef6d45685a3c968c43703d48876d5cbd54a5) |
-| 2026-12-19 06:52 | KeepMoney 50+ · 쉬운 메뉴와 연금 전후 생활비, 가족 돌봄, 상담처 안내 (#305) | money/access.css, money/index.html, money/money.css 외 3개 | [ef06414b](https://github.com/holyjoekang/keep121/commit/ef06414bdba135ff627ca4f9cf9b1e5a6b405779) |
 <!-- keep121-menu-log:end -->
