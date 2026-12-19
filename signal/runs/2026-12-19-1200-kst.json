@@ -11,7 +11,28 @@
   },
   "count": 232,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "status": "verified",
+    "verifiedAt": "2026-12-19T17:43:27.947+09:00",
+    "commit": "03f411eb37a43f3f6df5b7b40dd476fce6350943",
+    "mergeCommit": "84faa07d66285aac6a1ee2b8f8339bac920358bf",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/316",
+    "workflow": "https://github.com/holyjoekang/keep121/actions/runs/50466424434",
+    "previousWorkflow": "https://github.com/holyjoekang/keep121/actions/runs/50466386800",
+    "previousConclusion": "cancelled",
+    "notes": "최초 Pages 작업 취소 후 후속 배포 성공. 배포 커밋의 전체 피드와 실제 운영 응답이 일치한다. 첫 화면에서 통계 영역 스타일이 불완전해 다시 확인했다. 재검사에서 CSS 10개가 모두 HTTP 200으로 응답하고 통계 영역이 정상 표시됐다.",
+    "url": "https://keep121.co.kr/signal/",
+    "feedRunId": "2026-12-19-1200-kst",
+    "count": 232,
+    "activeCount": 206,
+    "desktop": true,
+    "mobile": true,
+    "brief": true,
+    "newSearch": true,
+    "inactiveHidden": true,
+    "changedKeys": [],
+    "errors": []
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
@@ -13038,6 +13059,15 @@
       ],
       "result": "passed"
     },
-    "ci": "pending"
+    "ci": {
+      "pullRequest": [
+        "https://github.com/holyjoekang/keep121/actions/runs/50465916584/job/155715920457",
+        "https://github.com/holyjoekang/keep121/actions/runs/50465916520/job/155715920312"
+      ],
+      "main": [
+        "https://github.com/holyjoekang/keep121/actions/runs/50466387878",
+        "https://github.com/holyjoekang/keep121/actions/runs/50466387859"
+      ]
+    }
   }
 }
