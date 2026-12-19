@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 66326524cd7620f0980c81ef9d97eb99bf8d9bbb -->
+<!-- keep121-menu-through: fae0d3d594ef9ff4b05c3b35c829dccb98e2f9a5 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 17:47 | KeepStock · 국내 10개 증권사 100건 추천 순위와 승률 (#317) | stock/test/engine.js, stock/test/index.html, stock/test/picks.js 외 6개 | [fae0d3d5](https://github.com/holyjoekang/keep121/commit/fae0d3d594ef9ff4b05c3b35c829dccb98e2f9a5) |
 | 2026-12-19 17:43 | 12월 19일 정오 KeepSignal 배포본·운영 응답 대조 및 화면 검증 기록 | signal/runs/2026-12-19-1200-kst.json | [66326524](https://github.com/holyjoekang/keep121/commit/66326524cd7620f0980c81ef9d97eb99bf8d9bbb) |
 | 2026-12-19 17:39 | KeepSignal 12월 19일 정오 회차 · 신규 기회 12건, 기존 178건 갱신 (#316) | signal/archive.json, signal/gtm/vietnam/data.json, signal/research/2026-12-19/noon/asia-audit.md 외 6개 | [84faa07d](https://github.com/holyjoekang/keep121/commit/84faa07d66285aac6a1ee2b8f8339bac920358bf) |
 | 2026-12-19 17:29 | KeepStock · 종목 추천 테스트 및 보유 기간별 성과 비교 (#315) | stock/index.html, stock/test/engine.js, stock/test/index.html 외 5개 | [97b06233](https://github.com/holyjoekang/keep121/commit/97b062333e45b8f7639598342676b8f929cd5a92) |
 | 2026-12-19 15:11 | KeepStock · 종목 상세 시세와 기간별 차트 (#314) | stock/detail.js, stock/index.html, stock/stock.css 외 1개 | [cad3b28a](https://github.com/holyjoekang/keep121/commit/cad3b28abff939f3971f123ea2765d85c52256d7) |
-| 2026-12-19 14:43 | KeepStock · 로그인 없이 보는 큰 글씨 관심종목 (#313) | content/pages/related.html, data/site.json, stock/icon.png 외 3개 | [107be505](https://github.com/holyjoekang/keep121/commit/107be50580dd6799366b55c6448d42e1fba97d97) |
 <!-- keep121-menu-log:end -->

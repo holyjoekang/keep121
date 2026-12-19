@@ -25,5 +25,6 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 17:47 | KeepStock · 국내 10개 증권사 100건 추천 순위와 승률 (#317) | engine.js, index.html, picks.js 외 6개 | [fae0d3d5](https://github.com/holyjoekang/keep121/commit/fae0d3d594ef9ff4b05c3b35c829dccb98e2f9a5) |
 | 2026-12-19 17:29 | KeepStock · 종목 추천 테스트 및 보유 기간별 성과 비교 (#315) | engine.js, index.html, ledger.js 외 4개 | [97b06233](https://github.com/holyjoekang/keep121/commit/97b062333e45b8f7639598342676b8f929cd5a92) |
 <!-- keep121-menu-log:end -->
