@@ -1,5 +1,9 @@
 # KeepSignal · 해외영업 기회 발굴과 실무 교육
 
+## 연말연시 첫 화면
+
+2026년 12월 20일부터 일출 사진을 표시하고 한국 시간 1월 1일에 새해 인사로, 1월 16일에 기본 화면으로 전환합니다. [사진 출처와 공통 검증 방법](/docs/sunrise-2027.md)
+
 ## 2026-12-19 · 수출 사례 125차 검증
 
 - PR #310 필수 [Data QA](https://github.com/holyjoekang/keep121/actions/runs/50427441796) 및 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50427441795) 통과, main 병합 `e044a1243095bc555b9cb5125f3c8bc625feeaca`. 병합 후 main 100 관리/99 공개 확인.
