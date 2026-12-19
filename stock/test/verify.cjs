@@ -2,7 +2,7 @@
 const vm=require('node:vm');
 const fs=require('node:fs');
 const path=require('node:path');
-const input=['sample','ledger','engine','picks','quotes','scores'].map(name=>fs.readFileSync(path.join(__dirname,name+'.js'),'utf8')).join('\n');
+const input=['engine','picks','quotes','scores'].map(name=>fs.readFileSync(path.join(__dirname,name+'.js'),'utf8')).join('\n');
 const {panel,standings,boundaries,cut}=vm.runInNewContext(input+'\n;({panel,standings,boundaries,cut})');
 const assert=require('node:assert/strict');
 const all=panel.flat();
@@ -35,3 +35,10 @@ assert.equal(standings(3)[0].name,'하나증권');
 assert.equal(standings(3,false,'win')[0].name,'KB증권');
 assert.equal(standings(2).filter(s=>s.winRank===1).length,2);
 assert.equal(standings(4).filter(s=>s.rate>0).length,1);
+
+const html=fs.readFileSync(path.join(__dirname,'index.html'),'utf8');
+assert(!/유진|주간 추천|archive|id="modes"/.test(html));
+assert.equal(panel.length,10);
+assert(html.includes('추천주 성적표'));
+assert.equal(panel.flat().filter(t=>t.exits[4].rate>0).length,5);
+assert.equal(panel.flat().filter(t=>t.exits[4].rate<0).length,45);

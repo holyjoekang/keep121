@@ -1,81 +1,151 @@
 'use strict';
-(()=>{
- let term=4,sort='rate',equal=false;
- const desc=['1주','2주','3주','4주','3개월','6개월'];
- const buttons=(id)=>[...el(id).querySelectorAll('button')];
- const rankName=(s,k)=>s.n?((s[k+'Tie']?'공동 ':'')+s[k+'Rank']+'위'):'—';
- const fmt=x=>x.toFixed(1)+'%';
- const showRate=x=>x!==null&&x!==0&&Math.abs(x)<.005?`<b class="${color(x)}">${x>0?'+':''}${x.toFixed(3)}%</b>`:number(x);
- function top(data,k){
-  const first=data.filter(x=>x[k+'Rank']===1);
-  const b=first[0],rate=k==='rate';
-  return `<div class="leader"><span>${rate?'평균 수익률':'승률'} ${rankName(b,k)}</span><strong>${first.map(t=>t.name).join(' · ')}</strong><div>${rate?showRate(b.rate):fmt(b.win)}</div><small>${rate?b.n+'건 평균':b.n+'건 중 '+b.wins+'건 수익'}</small></div>`
+const el=id=>document.getElementById(id);
+const short=d=>d.slice(5).replace('-','.');
+const won=x=>x==null?'—':x.toLocaleString('ko-KR')+'원';
+const pct=(x,unit='%')=>x==null?'미도래':(x>0?'+':'')+x.toFixed(2)+unit;
+const color=x=>x>0?'up':x<0?'down':'';
+const number=(x,u)=>`<b class="${color(x)}">${pct(x,u)}</b>`;
+function setFont(big){
+ document.documentElement.classList.toggle('big',big);
+ el('font').setAttribute('aria-pressed',big);
+ el('font').querySelector('span').textContent=big?'기본 글자':'글자 크게';
+ el('font').querySelector('b').textContent=big?'가⁻':'가⁺'
+}
+try{setFont(localStorage.getItem('keepstock.large')==='true')}catch{}
+el('font').onclick=()=>{
+ const big=!document.documentElement.classList.contains('big');
+ setFont(big);
+ try{localStorage.setItem('keepstock.large',JSON.stringify(big))}catch{}
+};
+
+function downloadTable(rows,filename){
+ const csv=rows.map(r=>r.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
+ const link=document.createElement('a');
+ link.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));
+ link.download='KeepStock-'+filename+'.csv';link.click();
+ setTimeout(()=>URL.revokeObjectURL(link.href),5000)
+};
+
+const modal=el('company');
+let term=4,sort='rate',equal=false,results=[];
+const desc=periods;
+const fmt=x=>x.toFixed(1)+'%';
+const showRate=x=>Math.abs(x)<.005&&x!==0?`<b class="${color(x)}">${x>0?'+':''}${x.toFixed(3)}%</b>`:number(x);
+const dateLabel=d=>Number(d.slice(5,7))+'월 '+Number(d.slice(8))+'일';
+const buttons=id=>Array.from(el(id).querySelectorAll('button'));
+const status=x=>x.status==='미도래'?'대기 중':'가격 없음';
+function overview(s,total){
+ if(!s.n)return `<div class="empty"><b>아직 6개월이 지난 추천이 없습니다.</b>
+ <p>첫 매수일은 6월 22일로, 12월 22일부터 6개월 성과를 계산할 수 있습니다. 집계 기준일은 12월 18일입니다.</p>
+ <button id="show3" class="primary">3개월 성적 보기</button></div>`;
+ const message=equal?'1주부터 3개월까지 같은 50건만 비교 중':s.pending?'보유 기간을 채우지 못한 '+s.pending+'건은 제외했습니다.':'추천 '+total+'건을 모두 계산했습니다.';
+ return `<div class="figures">
+ <div><span>${periods[term]} 평균 수익률</span><strong>${showRate(s.rate)}</strong></div>
+ <div><span>수익이 난 추천</span><strong>${s.n}건 중 ${s.wins}건</strong></div>
+ </div><div class="coverage">${message}${equal?' <button id="allRows">전체 보기</button>':''}</div>`;
+}
+function firmButton(s,scale){
+ if(!s.n){
+  const first=s.list.map(t=>t.exits[term].goal).sort()[0];
+  return `<button class="schedule" data-company="${s.i}"><b>${s.name}</b><span>${dateLabel(first)} 이후</span><i class="arrow"></i></button>`;
  }
- function detail(s){
-  const [rating,link]=gradeInfo[s.i];
-  const tally=s.n?`<p>${s.wins}건 수익 · ${s.losses}건 손실${s.wins+s.losses<s.n?' · '+(s.n-s.wins-s.losses)+'건 보합':''} · ${s.pending}건 미도래</p>
-  <p>같은 기간 KODEX 200 ${number(s.market)}　시장 대비 ${number(s.excess,'%p')}</p>`:'<p>전 종목이 아직 보유 기간을 채우지 못했습니다.</p>';
-  return `<div class="firmDetail"><div class="firmInfo"><h3>${s.name} · ${desc[term]}</h3>
-  ${tally}<a href="${link}" target="_blank" rel="noopener">최상위 등급 ${rating} · 등급표 보기 ↗</a>
-  <p class="muted">종목을 누르면 매매일과 가격, 추천 근거가 열립니다.</p></div>
-  ${s.list.map(t=>record(t,term)).join('')}</div>`;
- }
- function firm(s,scale){
-  const next=s.list.map(t=>t.exits[term].goal).sort()[0];
-  const body=s.n?`<span class="place">${s[sort+'Rank']}</span><span class="firmName">${s.name}<small>${gradeInfo[s.i][0]} · ${s.n}건</small></span>
-  <span class="axis" aria-hidden="true"><i class="${color(s.rate)}" style="width:${50*Math.abs(s.rate)/scale}%"></i></span>
-  <span class="value">${showRate(s.rate)}<small>${rankName(s,'rate')}</small></span>
-  <span class="value">${fmt(s.win)}<small>${rankName(s,'win')}</small></span>
-  <span class="tally">${s.wins} / ${s.n}</span>`:`<span class="firmName">${s.name}</span><small>${next.replaceAll('-','.')} 이후</small>`;
-  return `<details class="firm" data-firm="${s.i}"><summary class="${s.n?'scoreline':'waiting'}" aria-label="${s.name} ${s.n?('수익률 '+pct(s.rate)+' '+rankName(s,'rate')+', 승률 '+fmt(s.win)+' '+rankName(s,'win')+', '+s.n+'건 중 '+s.wins+'건 수익'):'미도래'} 종목 보기">${body}</summary></details>`;
- }
- function renderScores(){
-  const data=standings(term,equal,sort), n=data.reduce((a,s)=>a+s.n,0);
-  const total=data.reduce((a,s)=>a+s.list.length,0);
-  const active=el('boards').querySelector('.firm[open]')?.dataset.firm;
-  buttons('terms').forEach((b,i)=>b.setAttribute('aria-pressed',term===i));
-  buttons('order').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.sort===sort);b.disabled=!n});
-  el('same').disabled=term===5;
-  el('same').checked=equal;
-  el('leaders').innerHTML=n?top(data,'rate')+top(data,'win'):`<div class="noRanks"><h3>아직 6개월이 지난 추천이 없습니다.</h3><p>첫 매수일은 2026년 6월 22일입니다. 첫 6개월 만기는 12월 22일이며 이번 집계는 12월 18일에 마감했습니다.</p><button id="three">3개월 순위 보기</button></div>`;
-  el('scoreTitle').textContent=desc[term]+(n?' 순위':' 만기 일정');
-  el('coverage').textContent=n?total+'건 중 '+n+'건 집계 · 증권사를 눌러 종목 보기':'회사별 첫 만기 예정일입니다. 휴장일은 다음 거래일로 넘깁니다.';
-  const scale=Math.max(1,...data.map(s=>Math.abs(s.rate||0)));
-  const head=n?`<div class="scoreline boardHead"><span>순위</span><span>증권사</span><span class="axisLabel">평균 수익률</span><span>수익률</span><span>승률</span><span class="tally">수익 / 집계</span><span></span></div>`:'';
-  el('boards').innerHTML=head+data.map(s=>firm(s,scale)).join('');
-  const cards=[...el('boards').querySelectorAll('.firm')];
-  for(const c of cards){
-   const dataRow=data.find(s=>s.i===Number(c.dataset.firm));
-   c.ontoggle=()=>{
-    if(c.open&&!c.querySelector('.firmDetail'))c.insertAdjacentHTML('beforeend',detail(dataRow))
-   };
-   if(active===c.dataset.firm)c.open=true
-  }
-  el('note').textContent=n?'동률은 공동 순위입니다. 승률은 집계한 종목 중 수익이 난 비율입니다.':'미도래 건은 순위와 평균에 넣지 않습니다.';
- }
- el('terms').innerHTML=desc.map((d,i)=>`<button data-term="${i}">${d}</button>`).join('');
- el('windows').textContent='각 구간 시작일은 '+boundaries.slice(0,-1).map(short).join(', ')+'입니다. 마지막 날은 12.18입니다.';
- el('ranking').addEventListener('click',e=>{
-  const b=e.target.closest('button');
-  if(!b)return;
-  if(b.dataset.term!=null){term=Number(b.dataset.term);if(term===5)equal=false}
-  else if(b.dataset.sort)sort=b.dataset.sort;
-  else if(b.id==='three')term=4;
-  else return;
-  renderScores();
-  if(b.id==='three')buttons('terms')[term].focus()
- });
- el('same').onchange=()=>{equal=el('same').checked;renderScores()};
- function mode(){
-  const id=location.hash==='#archive'?'archive':'ranking';
-  for(const b of buttons('modes')){
-   const target=b.getAttribute('aria-controls');
-   el(target).hidden=target!==id;
-   b.setAttribute('aria-pressed',target===id)
-  }
- }
- for(const b of buttons('modes'))b.onclick=()=>{history.replaceState(null,'',location.pathname+location.search+(b.getAttribute('aria-controls')==='archive'?'#archive':''));mode()};
- window.addEventListener('hashchange',mode);
+ const rank=s[sort+'Rank'],tie=s[sort+'Tie'];
+ return `<button class="firm line" data-company="${s.i}" aria-haspopup="dialog" aria-label="${tie?'공동 ':''}${rank}위 ${s.name}, 평균 수익률 ${pct(s.rate)}, 승률 ${fmt(s.win)}, ${s.n}개 중 ${s.wins}개 수익, 종목 보기">
+ <span class="place ${rank===1?'best':''}">${rank}${tie?'<small>공동</small>':''}</span>
+ <span class="firmLabel">${s.name}<small>${s.n}개 중 ${s.wins}개 수익</small></span>
+ <span class="axis" aria-hidden="true"><i class="${color(s.rate)}" style="width:${50*Math.abs(s.rate)/scale}%"></i></span>
+ <span class="stat"><span class="smallLabel">수익률 </span>${showRate(s.rate)}</span>
+ <span class="stat"><span class="smallLabel">승률 </span>${fmt(s.win)}</span>
+ <i class="arrow" aria-hidden="true"></i></button>`
+}
+function render(){
+ results=standings(term,equal,sort);
+ const list=results.flatMap(s=>s.list),s=summary(list,term);
+ buttons('terms').forEach((b,i)=>b.setAttribute('aria-pressed',term===i));
+ buttons('order').forEach(b=>b.setAttribute('aria-pressed',b.dataset.sort===sort));
+ el('same').checked=equal;
+ el('filter').hidden=!s.n;
+ el('order').hidden=!s.n;
+ el('overview').innerHTML=overview(s,list.length);
+ el('rankTitle').textContent=s.n?periods[term]+' 순위':'첫 6개월 만기일';
+ el('help').textContent=s.n?'증권사를 눌러 추천 종목을 보세요.':'휴장일이면 다음 거래일에 매도합니다.';
+ el('explain').textContent=s.n?'승률은 수익이 난 종목의 비율입니다. 동점은 같은 순위로 표시합니다.':'보유 기간이 끝나기 전에는 순위를 매기지 않습니다.';
+ const head=s.n?`<div class="line columns"><span>순위</span><span>증권사</span><span class="barCaption" aria-hidden="true">손실　│　수익</span><span class="${sort==='rate'?'active':''}">수익률</span><span class="${sort==='win'?'active':''}">승률</span></div>`:'';
+ const scale=Math.max(1,...results.map(t=>Math.abs(t.rate||0)));
+ el('boards').innerHTML=head+results.map(t=>firmButton(t,scale)).join('');
+}
+function stockInfo(t){
+ const x=t.exits[term];
+ const result=x.rate!=null?showRate(x.rate):status(x);
+ const description=x.rate!=null?`<p>${dateLabel(t.entry)} 매수　<b>${won(t.open)}</b><br>${dateLabel(x.day)} 매도　<b>${won(x.close)}</b></p>
+ <p class="gain">1주당 ${won(Math.abs(x.close-t.open))} ${x.rate>0?'수익':x.rate<0?'손실':'보합'}</p>
+ <p>같은 기간 KODEX 200 ${number(x.market)}<br>${won(t.base)} → ${won(x.benchmark)}</p>`:
+ `<p>매수가 ${won(t.open)} · ${dateLabel(t.entry)}<br>${periods[term]} 뒤 매도 예정일은 ${x.goal.replaceAll('-','.')} 이후입니다.</p>`;
+ return `<details class="stockCard"><summary>
+ <span>${t.name}<small>${dateLabel(t.date)} 추천</small></span><strong>${result}</strong><i class="arrow"></i></summary>
+ <div class="stockData">
+ ${description}
+ <div class="hold"><span>보유</span><span>매도일</span><span>주가(원)</span><span>수익률</span></div>
+ ${t.exits.map((e,i)=>`<div class="hold ${i===term?'selected':''}"><span>${e.period}</span>${e.rate==null?`<span class="later">${e.status==='미도래'?e.goal.slice(2).replaceAll('-','.')+' 이후':status(e)}</span>`:`<span>${short(e.day)}</span><span>${e.close.toLocaleString('ko-KR')}</span>${showRate(e.rate)}`}</div>`).join('')}
+ <p>종목 코드 ${t.id} · 등급 ${t.rating}<br>당시 목표 주가 ${won(t.target)}</p>
+ <div class="links"><a href="${t.source}" target="_blank" rel="noopener">추천 근거 ↗</a><a href="../#stock/${t.id}">종목 상세 ›</a></div>
+ </div></details>`;
+}
+function showCompany(s){
+ const [rating,url]=gradeInfo[s.i];
+ el('companyTitle').textContent=s.name;
+ el('companyBody').innerHTML=`<div class="statement">
+ ${s.n?`<strong>${periods[term]} 평균 ${showRate(s.rate)} · 승률 ${fmt(s.win)}</strong>
+ <p>수익 ${s.wins}개 · 손실 ${s.losses}개${s.n>s.wins+s.losses?' · 보합 '+(s.n-s.wins-s.losses)+'개':''}${s.pending?' · 대기 중 '+s.pending+'개':''}</p>
+ <details><summary>시장과 비교하기<i class="arrow"></i></summary><p>같은 기간 KODEX 200 평균 ${number(s.market)}<br>시장 대비 ${number(s.excess,'%p')}</p></details>`:
+ '<p>아직 6개월이 지나지 않았습니다.</p>'}
+ <p>종목을 눌러 매매 가격을 보세요.</p></div>
+ ${s.list.map(stockInfo).join('')}
+ <a class="grade" href="${url}" target="_blank" rel="noopener">매수 등급 기준 보기 (${rating}) ↗</a>
+ <button class="finish">순위로 돌아가기</button>`;
+ modal.showModal();
+ modal.scrollTop=0;
+}
+function restore(){
+ const id=location.hash.match(/^#company-(\d+)$/)?.[1];
+ const s=results.find(x=>String(x.i)===id);
+ if(s&&!modal.open)showCompany(s);
+ else if(!s&&modal.open)modal.close()
+}
+function dismiss(){
+ if(history.state?.scoreCompany)history.back();
+ else{history.replaceState(null,'',location.pathname+location.search);modal.close()}
+}
+el('terms').innerHTML=periods.map((t,i)=>`<button data-term="${i}">${t}</button>`).join('');
+el('windows').textContent='각 구간은 '+boundaries.slice(0,-1).map(short).join(', ')+'에 시작하며 마지막 구간은 12.18에 끝납니다.';
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(!b)return;
+ if(b.dataset.term!=null){term=Number(b.dataset.term);if(term===5)equal=false}
+ else if(b.dataset.sort)sort=b.dataset.sort;
+ else if(b.id==='show3')term=4;
+ else if(b.id==='allRows')equal=false;
+ else if(b.dataset.company!=null){
+  history.pushState({scoreCompany:true},'','#company-'+b.dataset.company);
+  restore();return
+ }else if(b.id==='return'||b.classList.contains('finish')){dismiss();return}
+ else return;
+ render();
+ if(!b.isConnected)buttons('terms')[term].focus({preventScroll:true})
+});
+el('same').onchange=()=>{
+ equal=el('same').checked;
+ render();buttons('terms')[term].focus({preventScroll:true});
+ el('holding').scrollIntoView()
+};
+modal.addEventListener('cancel',e=>{e.preventDefault();dismiss()});
+modal.addEventListener('click',e=>{
+ if(e.target!==modal)return;
+ const r=modal.getBoundingClientRect();
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dismiss();
+});
+window.addEventListener('popstate',restore);
+window.addEventListener('hashchange',restore);
  el('allCsv').onclick=()=>{
   const rows=[['기준일','증권사','구간','등급','종목','코드','추천일','목표가','매수일','시가','보유기간','만기','상태','매도일','종가','수익률(%)','KODEX200 시가','KODEX200 종가','시장(%)','차이(%p)','추천 근거','등급 근거']];
   panel.forEach((list,i)=>list.forEach((t,j)=>t.exits.forEach(x=>rows.push([cut,firms[i],j+1,t.rating,t.name,t.id,t.date,t.target,t.entry,t.open,x.period,x.goal,x.status,x.day,x.close,x.rate?.toFixed(6),t.base,x.benchmark,x.market?.toFixed(6),x.rate==null?'':(x.rate-x.market).toFixed(6),t.source,gradeInfo[i][1]]))));
@@ -86,5 +156,5 @@
   desc.forEach((p,i)=>standings(i,equal,sort).forEach(s=>rows.push([cut,equal?'3개월 경과':'전체',p,s.name,gradeInfo[s.i][0],s.n,s.pending,s.missing,s.wins,s.losses,s.n-s.wins-s.losses,s.rate?.toFixed(6),s.rateRank,s.win?.toFixed(6),s.winRank,s.market?.toFixed(6),s.excess?.toFixed(6)])));
   downloadTable(rows,'rank-'+(equal?'50-':'100-')+cut)
  };
- renderScores();mode();
-})();
+
+render();restore();
