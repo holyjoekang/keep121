@@ -1,5 +1,13 @@
 # KeepSignal · 해외영업 기회 발굴과 실무 교육
 
+## 2026-12-19 · 수출 사례 125차 검증
+
+- PR #310 필수 [Data QA](https://github.com/holyjoekang/keep121/actions/runs/50427441796) 및 [UI QA](https://github.com/holyjoekang/keep121/actions/runs/50427441795) 통과, main 병합 `e044a1243095bc555b9cb5125f3c8bc625feeaca`. 병합 후 main 100 관리/99 공개 확인.
+- 경북도 [2026-07-07 공식 보도자료 대체 경로](https://www.gb.go.kr/Main/saemaul/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=509569701&B_STEP=509569700&Start=270&V_NUM=14511&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=) 본문 직접 열람 성공. 제이앤코슈 [공식 법인 홈페이지](https://www.jncoceu.com/en/company), [NICE 중소기업](https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=HO3611&siteid=NAVER) 재대조. 파라과이 25,000달러 및 중앙아시아 32,000달러 개별 계약 합계 57,000달러. 이전 접근 실패로 제외한 사례를 랩오투원과 동일 전시회·상담회 슬롯 1:1 교체. 랩오투원의 보류 사유·원문은 124차 기록 및 #310에 보존. 선적·수금·실현 매출 미공개.
+- 미진화장품 [공식 홈페이지](https://www.mjcare.co.kr/about)와 [114On 중소기업](https://www.114.co.kr/biznumber/detail/c82fac52a4ab), 같은 경북도 원문으로 미국·중국 각각 100만 달러 개발 및 수출계약 재확인. 합계 200만 달러는 개발비·제품 수출액 분리 불가, 순수 수출액/매출 아님. 2025년 러시아 51,000달러 별도 계약 보존, 합산하지 않음. 양사 7/1~3 행사 종료일 정렬, 발표일 7/7. [학술논문 출판사](https://link.springer.com/article/10.1007/s11575-020-00421-y) 일반 연구 직접 확인.
+- 기존 Agent 정의/플레이북 7개 및 700 계획 재사용, 독립 실행 0. 관리 100/10유형 각 10, 공개·원문쌍 목표 100, 전체 필수조건 독립 사실 검증 및 운영 반영 확인은 별도 미완료. 신규 Data/UI QA 성공 확인 후에만 병합. 운영 주소 및 JSON 직접 접근 실패. 변경 URL https://keep121.co.kr/signal/#export-success.
+
+
 ## 2026-12-19 · 수출 사례 124차 검증
 
 - PR #308 병합 후 UI QA [50419811929](https://github.com/holyjoekang/keep121/actions/runs/50419811929) 세 너비 검사 성공 확인. 기존 100개 슬롯 및 10유형 각 10 유지.
