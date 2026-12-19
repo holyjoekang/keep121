@@ -82,6 +82,7 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-20 07:23 | 서브사이트 일출 실사와 한국 시간 기준 2027 새해 자동 전환 (#320) | index.html | [12610c5a](https://github.com/holyjoekang/keep121/commit/12610c5a8c3c870116573b25917a7e9775dc8c72) |
 | 2026-12-19 06:52 | KeepMoney 50+ · 쉬운 메뉴와 연금 전후 생활비, 가족 돌봄, 상담처 안내 (#305) | access.css, index.html, money.css 외 3개 | [ef06414b](https://github.com/holyjoekang/keep121/commit/ef06414bdba135ff627ca4f9cf9b1e5a6b405779) |
 | 2026-12-18 21:55 | KeepMoney · 50+ 생애 설계와 일상 점검, 자산·돌봄 시나리오 (#292) | icon.svg, index.html, lake.svg 외 5개 | [0f725603](https://github.com/holyjoekang/keep121/commit/0f7256034fddf050fbf2ae7231eff1664c6e41fc) |
 <!-- keep121-menu-log:end -->
