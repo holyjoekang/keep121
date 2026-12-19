@@ -1,5 +1,12 @@
 # KeepSignal · 해외영업 기회 발굴과 실무 교육
 
+## 2026-12-19 · 수출 사례 124차 검증
+
+- PR #308 병합 후 UI QA [50419811929](https://github.com/holyjoekang/keep121/actions/runs/50419811929) 세 너비 검사 성공 확인. 기존 100개 슬롯 및 10유형 각 10 유지.
+- 랩오투원 [공식 약관](https://home.vessellink.com/policy?condition=terms) 및 [부산TP 공식 성과](https://www.btp.or.kr/webzine/CMS/WebzineMgr/view.do?category_seq=2&content_seq=9579542&mCode=MN019&month=01&year=2025) 직접 재열람. [ABB 2025-01-08 공식 원문](https://new.abb.com/news/detail/122553/south-korean-vessels-to-benefit-from-safety-and-efficiency-offered-by-abb-routing-services)은 5자 MOU 및 국내 조선소 신조선에 ABB API 통합을 명시. [대표 인터뷰 2025-03-26](https://m.etnews.com/20250326000125)은 협업 패키지 케이조선 8척 공급, [IMECS 2026-04-28 보도](https://www.etnews.com/20260428000187)는 싱가포르 법인 첫 수주. 기관 발표 12만 달러 공급계약·6.5만 달러 파트너십 기록은 보존하되 한국 법인 수출 귀속 및 목적국 검증 부족으로 pending/공개 제외. 검색·추천 제외를 회귀검사. 적격 동일 유형 교체 전 슬롯 삭제 금지.
+- 엠스푸드 2025-12-02 베트남 3.1만 달러 선적의 고령군 공식 검색 색인 확인, 공식 본문 및 자체 사이트 직접 접근 실패(제이스그룹 냉동피자 페이지는 직접 열람). 디브이씨랩스 첫 수출 후보는 공식 브랜드몰 법인 확인, KOTRA 실제 성과 원문 미확보. 신규 확정 교체 0.
+- 관리 100·10유형 각 10·공개 및 유효 원문쌍 99·전시회 잔여 1·7 Agent/700 계획(독립 실행 0). 전체 사실 검증 미완료. 필수 신규 QA 통과 전 병합 금지. 운영 URL 및 JSON 직접 확인 실패. 변경 URL https://keep121.co.kr/signal/#export-success.
+
 ## 2026-12-19 수출 사례 검증 119차
 
 - PR #300 Data/UI QA 및 생성기 재현성 성공 확인 후 main 병합(51aeac21b025fe104d3efd00edff4c5660d09293). 이노하스 [공식몰](https://www.innohas.com/)·[농식품부 12/17 수출탑 PDF](https://www.mafra.go.kr/bbs/home/792/612255/download.do#page=5) 최신 성과 확인: 2025.10~2026.9 1천만 달러 구간, 전년 대비 약 두 배. 정확액·국가별 배분·수금 미확인. 섬진강의 봄 [광양시 공식 원문](https://gwangyang.go.kr/board.es?act=view&bid=0057&list_no=310305&mid=a11007000000&tag=) 홍콩 10/19 판촉 선적 직접 복구, 유상 여부 미확인으로 9월 독일 상업 수출 정렬 유지.
