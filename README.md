@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 107be50580dd6799366b55c6448d42e1fba97d97 -->
+<!-- keep121-menu-through: cad3b28abff939f3971f123ea2765d85c52256d7 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 15:11 | KeepStock · 종목 상세 시세와 기간별 차트 (#314) | stock/detail.js, stock/index.html, stock/stock.css 외 1개 | [cad3b28a](https://github.com/holyjoekang/keep121/commit/cad3b28abff939f3971f123ea2765d85c52256d7) |
 | 2026-12-19 14:43 | KeepStock · 로그인 없이 보는 큰 글씨 관심종목 (#313) | content/pages/related.html, data/site.json, stock/icon.png 외 3개 | [107be505](https://github.com/holyjoekang/keep121/commit/107be50580dd6799366b55c6448d42e1fba97d97) |
 | 2026-12-19 12:39 | KeepSignal export audit 125: restore J&amp;Coceu and refresh Mijin (#311) | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [a145bfb5](https://github.com/holyjoekang/keep121/commit/a145bfb5f862e55fedd802a6e7afb41febbeec37) |
 | 2026-12-19 11:43 | #310 KeepSignal export audit 124: hold LAB021 pending Korean export attribution | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [e044a124](https://github.com/holyjoekang/keep121/commit/e044a1243095bc555b9cb5125f3c8bc625feeaca) |
 | 2026-12-19 09:40 | #308 KeepSignal export audit 122: replace Truecook with Sinjimoru, reconcile main | scripts/signal\_export/build.py, signal/assets/signal-export.js, signal/export-cases.json 외 1개 | [914ba31c](https://github.com/holyjoekang/keep121/commit/914ba31caf528388083043b76eafc621cdebc859) |
-| 2026-12-19 07:54 | KeepSignal 12월 19일 솔루션 배포 검증 기록 | signal/runs/2026-12-19-solutions-cyber.json | [d183bbc8](https://github.com/holyjoekang/keep121/commit/d183bbc82b866215ea8ce3612f18ce7fda462108) |
 <!-- keep121-menu-log:end -->
