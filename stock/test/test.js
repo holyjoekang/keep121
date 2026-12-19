@@ -51,21 +51,21 @@ function result(list,stats){
  <div class="wl">수익 ${s.wins}건　손실 ${s.losses}건${s.n-s.wins-s.losses?'　보합 '+(s.n-s.wins-s.losses)+'건':''}</div>
  <dl>${fields.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`
 }
-function record(t){
- const x=t.exits[period];
+function record(t,selected=period){
+ const x=t.exits[selected];
  return `<details class="record" data-id="${t.date+t.id}"><summary><span>${t.name}<small>${short(t.date)} 공개 · ${short(t.entry)} 매수</small></span>
  <span class="prices">${won(t.open)} → ${x.close?won(x.close):x.status}</span>
  <strong>${x.rate==null?x.status:number(x.rate)}</strong></summary>
- <div class="body"><p>${names[group]} · ${t.id}${t.target?' · 당시 목표가 '+won(t.target):' · 주간 추천'}</p>
+ <div class="body"><p>${names[t.group]} · ${t.id}${t.rating?' · '+t.rating:''}${t.target?' · 당시 목표가 '+won(t.target):' · 주간 추천'}</p>
  <p><b>${short(t.entry)} 시가 ${won(t.open)} 매수</b>${x.rate==null?'':'<br>'+short(x.day)+' 종가 '+won(x.close)+' 매도 · 1주당 '+won(x.close-t.open)}</p>
  <div class="hold muted"><span>보유</span><span>매도일</span><span>종가(원)</span><span>수익률</span></div>
- ${t.exits.map((e,i)=>`<div class="hold ${period===i?'chosen':''}"><span>${e.period}</span>${e.rate==null?`<span class="wait">${e.status} · ${e.goal.slice(2).replaceAll('-','.')}${e.status==='미도래'?' 이후':''}</span>`:`<span>${short(e.day)}</span><span>${e.close.toLocaleString('ko-KR')}</span>${number(e.rate)}`}</div>`).join('')}
+ ${t.exits.map((e,i)=>`<div class="hold ${selected===i?'chosen':''}"><span>${e.period}</span>${e.rate==null?`<span class="wait">${e.status} · ${e.goal.slice(2).replaceAll('-','.')}${e.status==='미도래'?' 이후':''}</span>`:`<span>${short(e.day)}</span><span>${e.close.toLocaleString('ko-KR')}</span>${number(e.rate)}`}</div>`).join('')}
  ${x.rate==null?'':`<p>같은 기간 KODEX 200 ${number(x.market)}<br>${won(t.base)} → ${won(x.benchmark)}</p>`}
  <div class="links"><a href="${t.source}" target="_blank" rel="noopener">추천 근거 ↗</a><a href="../#stock/${t.id}">종목 상세 ›</a></div></div></details>`
 }
 function render(){
  const list=pick(),stats=periods.map((_,i)=>summary(list,i));
- const opened=Array.from(document.querySelectorAll('.record[open]'),d=>d.dataset.id);
+ const opened=Array.from(el('records').querySelectorAll('.record[open]'),d=>d.dataset.id);
  controls();result(list,stats);
  const scale=Math.max(1,...stats.map(s=>Math.abs(s.rate||0)));
  el('chart').innerHTML=stats.map((s,i)=>`<button data-horizon="${i}" aria-pressed="${i===period}">
@@ -74,12 +74,12 @@ function render(){
  const compare=(rows)=>rows.map(([label,t])=>`<div><span>${label}</span>${number(summary(t,period).rate)}</div>`).join('');
  el('compare').innerHTML=group==='eu'?`<h3>${periods[period]} · 반복 추천을 빼면?</h3>${compare([['전체 추천',trades.eu],['종목별 첫 추천',firstOnly]])}`:group==='old'?`<h3>같은 6종목의 평균 수익률</h3><div>3개월 ${number(stats[4].rate)}</div><div>6개월 ${number(stats[5].rate)}</div>`:`<h3>${periods[period]} · 주간 추천 비교</h3>${compare([['삼성증권',trades.samsung],['하나증권',trades.hana]])}`;
  el('heading').textContent=periods[period]+' 종목별 결과';
- el('records').innerHTML=list.map(record).join('');
- document.querySelectorAll('.record').forEach(d=>d.open=opened.includes(d.dataset.id))
+ el('records').innerHTML=list.map(t=>record(t)).join('');
+ el('records').querySelectorAll('.record').forEach(d=>d.open=opened.includes(d.dataset.id))
 }
 document.addEventListener('click',e=>{
  const btn=e.target.closest('button');
- if(!btn)return;
+ if(!btn||!el('archive').contains(btn))return;
  const {group:g,filter:f,horizon:h,broker:b}=btn.dataset;
  let focus;
  if(g){group=g==='weekly'?'samsung':g;period=g==='old'?5:4;filter='all';focus=el('choices').querySelector('[data-group="'+g+'"]')}
@@ -94,10 +94,13 @@ document.addEventListener('click',e=>{
 el('csv').onclick=()=>{
  const rows=[['기준일','구분','증권사','종목','코드','추천공개일','목표가','매수일','시가','기간','기준만기','상태','매도일','종가','수익률(%)','KODEX200 시가','KODEX200 종가','시장(%)','차이(%p)','근거']];
  for(const t of pick())for(const x of t.exits)rows.push([cut,isWeekly()?'주간 추천':group==='old'?'이전 강력매수':'최근 강력매수',names[group],t.name,t.id,t.date,t.target,t.entry,t.open,x.period,x.goal,x.status,x.day,x.close,x.rate?.toFixed(6),t.base,x.benchmark,x.market?.toFixed(6),x.rate==null?'':(x.rate-x.market).toFixed(6),t.source]);
+ downloadTable(rows,group+'-'+filter+'-'+cut)
+};
+function downloadTable(rows,filename){
  const csv=rows.map(r=>r.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
  const link=document.createElement('a');
  link.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));
- link.download='KeepStock-'+group+'-'+filter+'-'+cut+'.csv';link.click();
+ link.download='KeepStock-'+filename+'.csv';link.click();
  setTimeout(()=>URL.revokeObjectURL(link.href),5000)
 };
 render();
