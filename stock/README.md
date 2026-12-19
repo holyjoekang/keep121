@@ -33,6 +33,7 @@ test/ 아래의 기준일 고정 자료를 사용합니다. 실시간 시세와 
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-19 18:06 | KeepStock · 10개사 추천주 성적표 큰 글씨와 간편 조회 (#318) | index.html, test/engine.js, test/index.html 외 3개 | [f3ffdfc4](https://github.com/holyjoekang/keep121/commit/f3ffdfc44113a64aa40631bbe1b632013fcd41fd) |
 | 2026-12-19 17:47 | KeepStock · 국내 10개 증권사 100건 추천 순위와 승률 (#317) | test/engine.js, test/index.html, test/picks.js 외 6개 | [fae0d3d5](https://github.com/holyjoekang/keep121/commit/fae0d3d594ef9ff4b05c3b35c829dccb98e2f9a5) |
 | 2026-12-19 17:29 | KeepStock · 종목 추천 테스트 및 보유 기간별 성과 비교 (#315) | index.html, test/engine.js, test/index.html 외 5개 | [97b06233](https://github.com/holyjoekang/keep121/commit/97b062333e45b8f7639598342676b8f929cd5a92) |
 | 2026-12-19 15:11 | KeepStock · 종목 상세 시세와 기간별 차트 (#314) | detail.js, index.html, stock.css 외 1개 | [cad3b28a](https://github.com/holyjoekang/keep121/commit/cad3b28abff939f3971f123ea2765d85c52256d7) |
