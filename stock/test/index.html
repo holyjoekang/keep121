@@ -4,15 +4,15 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>종목 추천 테스트 | KeepStock</title>
 <meta name="theme-color" content="#101419"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="description" content="증권사 추천 다음 날 샀다면? 1~4주, 3개월, 6개월 뒤 수익과 손실을 확인하세요.">
+<meta name="description" content="국내 10개 증권사의 최상위 매수 추천 100건을 보유 기간별 수익률과 승률로 비교합니다.">
 <link rel="canonical" href="https://keep121.co.kr/stock/test/">
-<meta property="og:title" content="종목 추천 테스트 | KeepStock"><meta property="og:description" content="증권사 추천 다음 날 샀다면? 1~4주, 3개월, 6개월 뒤 수익과 손실을 확인하세요.">
+<meta property="og:title" content="종목 추천 테스트 | KeepStock"><meta property="og:description" content="국내 10개 증권사의 최상위 매수 추천 100건을 보유 기간별 수익률과 승률로 비교합니다.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://keep121.co.kr/stock/test/">
 <meta property="og:image" content="https://keep121.co.kr/stock/icon.png"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="금색 주가 막대가 있는 KeepStock 로고">
 <meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://keep121.co.kr/stock/icon.png">
 <link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png">
 <link rel="stylesheet" href="../../assets/css/keep-family-ci.css"><link rel="stylesheet" href="../stock.css?v=3">
-<link rel="stylesheet" href="tabs.css"><link rel="stylesheet" href="test.css">
+<link rel="stylesheet" href="tabs.css"><link rel="stylesheet" href="test.css"><link rel="stylesheet" href="ranking.css?v=1">
 </head>
 <body id="top">
 <header><div class="wrap bar">
@@ -25,6 +25,32 @@
 <main class="wrap">
 <nav class="stocknav" aria-label="KeepStock 메뉴"><a href="../">관심종목</a><a href="./" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v17h18M7 14l4-5 4 3 6-8"/></svg>종목 추천 테스트</a></nav>
 <div class="intro"><h1>종목 추천 테스트</h1><span>2026.12.18 기준</span></div>
+<div id="modes" role="group" aria-label="분석 선택">
+<button aria-pressed="true" aria-controls="ranking">10개사 순위</button>
+<button aria-pressed="false" aria-controls="archive">유진·주간 추천</button></div>
+<section id="ranking" aria-labelledby="rankTitle">
+<h2 id="rankTitle">증권사별 최상위 매수 10종목</h2>
+<p class="muted">2026.06.19 ~ 12.18 추천 100건 · 회사 내 중복 제외</p>
+<div id="terms" role="group" aria-label="보유 기간"></div>
+<label class="same"><input id="same" type="checkbox">3개월 지난 같은 50건만 비교</label>
+<div id="leaders" aria-live="polite"></div>
+<div id="panelTop"><h2 id="scoreTitle">증권사 순위</h2>
+<div id="order" role="group" aria-label="순위 기준"><button data-sort="rate" aria-pressed="true">수익률순</button><button data-sort="win" aria-pressed="false">승률순</button></div></div>
+<p id="coverage" class="muted"></p>
+<div id="boards"></div>
+<p class="muted" id="note">수익률은 단순 평균, 승률은 수익이 난 건의 비율입니다.</p>
+<details class="guide"><summary>선정 기준과 계산 방법</summary>
+<p><b>비교 대상</b>　<a href="https://ir.newspim.com/news/view/20261104000942" target="_blank" rel="noopener">자기자본 기준 국내 주요 10개사 ↗</a>의 개별 종목 최고 매수 의견을 비교합니다. 이번 10개사의 등급표에서 최상위 의견은 ‘매수’ 또는 ‘Buy’입니다. 증권사마다 목표 기간과 등급 기준이 다릅니다. Strong Buy를 별도로 쓰는 유진투자증권은 ‘유진·주간 추천’에서 볼 수 있습니다.</p>
+<p><b>종목 선정</b>　최근 6개월을 약 18일씩 10구간으로 나눴습니다. 각 회사별로 확인한 기사에서 구간별 가장 이른 매수 의견을 선택하고, 같은 날에는 종목코드 오름차순으로 골랐습니다. 앞 구간과 같은 종목은 건너뜁니다. 여러 증권사가 같은 종목을 추천할 수 있습니다.</p>
+<p id="windows"></p>
+<p>뉴스핌 리포트 브리핑을 중심으로 공개일과 등급을 확인했습니다. 한국투자증권의 마지막 네 구간은 조선비즈·이투데이·파이낸셜뉴스·머니투데이 보도를 이용했습니다. 신규와 유지 의견을 모두 포함합니다. 전체 보고서나 실제 운용 계좌 성과를 대표하지 않습니다.</p>
+<p><b>매매 기준</b>　공개 다음 거래일 시가에 같은 금액으로 매수한다고 가정합니다. 매수일로부터 7·14·21·28일, 3·6개월 뒤 종가로 각각 매도합니다. 말일이 짧으면 해당 월 마지막 날을 쓰고 휴장일에는 다음 거래일로 넘깁니다. 네이버페이 증권 일별 시세의 가격 조정을 따릅니다. 배당·세금·수수료·체결 차이는 별도로 반영하지 않습니다.</p>
+<p><b>순위 기준</b>　수익률은 (매도가 ÷ 매수가 − 1) × 100의 산술평균, 승률은 수익 종목 수 ÷ 집계 종목 수 × 100입니다. 보합도 집계하며 수익으로 세지 않습니다. 보유 기간이 지나지 않았거나 가격을 확인할 수 없는 건은 제외합니다. 반올림 전 값으로 순위를 매기며 동률은 공동 순위입니다. 같은 날짜의 KODEX 200 수익률을 뺀 차이도 제공합니다.</p>
+<p>표본이 작고 시장과 종목 구성이 달라질 수 있습니다. 개별 사례와 기간별 집계 건수를 함께 확인하세요.</p>
+</details>
+<div class="downloads"><button id="scoresCsv">기간별 순위 저장</button><button id="allCsv">100건 내역 저장</button></div>
+</section>
+<section id="archive" hidden aria-label="기존 추천 사례">
 <div id="choices" class="choices" role="group" aria-label="비교할 추천">
 <button data-group="eu">최근 <br>강력매수</button>
 <button data-group="old">이전 추천 <br>6개월 결과</button>
@@ -49,7 +75,9 @@
 <p><b>가격 자료</b>　KeepStock 일별 시세(네이버페이 증권 우선, 장애 시 Yahoo Finance)를 기준일에 고정했습니다. 제공처의 가격 조정을 그대로 사용합니다. 배당·분배금은 별도 합산하지 않으며 세금·수수료·체결 차이는 제외합니다. 만기가 오지 않았거나 가격이 없는 건은 0%로 계산하지 않습니다.</p>
 <p>증권사가 제시한 12개월 목표가 달성 여부와 별개로, 보유 기간을 달리했을 때의 과거 가격 변화를 봅니다. 표본과 관측 건수가 다르면 직접 비교하기 어렵습니다.</p>
 </details>
+</section>
 <footer>과거 시세로 계산한 모의 결과입니다. 투자 권유나 향후 수익 보장이 아닙니다.<a href="../">관심종목으로</a></footer>
 </main>
-<script src="sample.js"></script><script src="ledger.js"></script><script src="engine.js"></script><script src="test.js"></script>
+<script src="sample.js"></script><script src="ledger.js"></script><script src="engine.js?v=2"></script><script src="test.js?v=2"></script>
+<script src="picks.js"></script><script src="quotes.js"></script><script src="scores.js"></script><script src="ranking.js"></script>
 </body></html>

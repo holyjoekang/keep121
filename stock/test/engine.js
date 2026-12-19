@@ -7,16 +7,17 @@ for(const line of ledger.split('\n')){
  else prices[day+second]=rest.map(Number);
 }
 const names={eu:'유진투자증권',old:'유진투자증권',samsung:'삼성증권',hana:'하나증권'};
-function trade([name,id,date,target,source],group){
- const key=date.slice(5), dates=calendar[key], asset=prices[key+id], etf=prices[key+'069500'];
+function trade([name,id,date,target,source,rating],group,data,asOf=cut){
+ const key=date.slice(5);
+ const [dates,asset,etf]=data||[calendar[key],prices[key+id],prices[key+'069500']];
  const exits=periods.map((period,i)=>{
   const j=i+1,day=dates[j],goal=due(dates[0],i);
-  const status=!day&&goal>cut?'미도래':day&&asset[0]&&asset[j]&&etf[0]&&etf[j]?'완료':'가격 미확인';
+  const status=!day&&goal>asOf?'미도래':day&&asset[0]&&asset[j]&&etf[0]&&etf[j]?'완료':'가격 미확인';
   const rate=status==='완료'?100*(asset[j]/asset[0]-1):null;
   const market=status==='완료'?100*(etf[j]/etf[0]-1):null;
   return {period,goal,status,day,close:asset[j]||null,benchmark:etf[j]||null,rate,market}
  });
- return {name,id,date,group,target,source,entry:dates[0],open:asset[0],base:etf[0],exits}
+ return {name,id,date,group,rating,target,source,entry:dates[0],open:asset[0],base:etf[0],exits}
 }
 const trades=Object.fromEntries(Object.entries(samples).map(([g,list])=>[g,list.map(x=>trade(x,g))]));
 function summary(list,i){
