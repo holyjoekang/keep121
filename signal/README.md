@@ -344,11 +344,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-20 08:25 | KeepSignal 12월 20일 자정 회차 · 신규 기회 10건, 기존 185건 갱신 (#321) | archive.json, gtm/vietnam/data.json, research/2026-12-20/midnight/asia-audit.md 외 6개 | [b1bd76b4](https://github.com/holyjoekang/keep121/commit/b1bd76b4b94ddd4cfd1c709d82819a6e7d94838f) |
 | 2026-12-20 07:23 | 서브사이트 일출 실사와 한국 시간 기준 2027 새해 자동 전환 (#320) | index.html | [12610c5a](https://github.com/holyjoekang/keep121/commit/12610c5a8c3c870116573b25917a7e9775dc8c72) |
 | 2026-12-19 17:43 | 12월 19일 정오 KeepSignal 배포본·운영 응답 대조 및 화면 검증 기록 | runs/2026-12-19-1200-kst.json | [66326524](https://github.com/holyjoekang/keep121/commit/66326524cd7620f0980c81ef9d97eb99bf8d9bbb) |
 | 2026-12-19 17:39 | KeepSignal 12월 19일 정오 회차 · 신규 기회 12건, 기존 178건 갱신 (#316) | archive.json, gtm/vietnam/data.json, research/2026-12-19/noon/asia-audit.md 외 6개 | [84faa07d](https://github.com/holyjoekang/keep121/commit/84faa07d66285aac6a1ee2b8f8339bac920358bf) |
 | 2026-12-19 12:39 | KeepSignal export audit 125: restore J&amp;Coceu and refresh Mijin (#311) | assets/signal-export.js, export-cases.json, index.html 외 1개 | [a145bfb5](https://github.com/holyjoekang/keep121/commit/a145bfb5f862e55fedd802a6e7afb41febbeec37) |
-| 2026-12-19 11:43 | #310 KeepSignal export audit 124: hold LAB021 pending Korean export attribution | assets/signal-export.js, export-cases.json, index.html 외 1개 | [e044a124](https://github.com/holyjoekang/keep121/commit/e044a1243095bc555b9cb5125f3c8bc625feeaca) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
