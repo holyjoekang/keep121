@@ -1,5 +1,5 @@
 /* Keep Family · Landing layouts. All rules are scoped to service landing heroes. */
-[data-holiday-hero]:not([data-holiday-hero="money"],[data-holiday-hero="stock"]) {
+[data-holiday-hero]:where(:not([data-holiday-hero="money"],[data-holiday-hero="stock"])) {
   --kh-ink: #193e35;
   --kh-red: #a3333f;
   --kh-gold: #927034;

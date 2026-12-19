@@ -153,6 +153,14 @@ async function checkPage(browser, service, width) {
       assert.equal(await hero.getAttribute('data-edition'),edition);
       assert.equal(await photo.count(),edition?1:0);
       assert.equal(await hero.locator('.kh-kicker').isVisible(),!!edition);
+      if (service.id === 'home') {
+        const colors = await hero.evaluate(el => {
+          const bg = getComputedStyle(el);
+          return [bg.backgroundImage, bg.backgroundColor, getComputedStyle(el.querySelector('h1')).color];
+        });
+        assert.equal(colors[2],'rgb(252, 246, 231)');
+        assert(edition ? colors[0].includes('rgb(23, 35, 65)') : colors[1] === 'rgb(23, 60, 53)', 'Home maintains a dark background for light text');
+      }
       await layout(page,label+' season change');
     }
     await preserveService(page, service);
