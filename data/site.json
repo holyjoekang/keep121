@@ -171,6 +171,10 @@
             "label": "KeepMoney · 50+ 생애 설계"
           },
           {
+            "href": "stock/",
+            "label": "KeepStock · 관심종목"
+          },
+          {
             "href": "rosha/",
             "label": "KeepRosha · 로샤 마음 노트"
           }
@@ -420,6 +424,10 @@
         {
           "href": "money/",
           "label": "KeepMoney · 50+ 생애 설계"
+        },
+        {
+          "href": "stock/",
+          "label": "KeepStock · 관심종목"
         },
         {
           "href": "rosha/",
