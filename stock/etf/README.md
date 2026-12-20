@@ -8,3 +8,13 @@
 - 저장소 루트에서 Python 3.11 이상과 curl로 `python3 stock/etf/update.py`를 실행합니다. 지수 날짜 불일치, 불완전한 응답, 기준일 시세 확보율 95% 미만이면 이전 파일을 유지합니다. history.json은 기준일별로 한 번씩 최근 52건을 보관합니다. 과거 상장 목록을 현재 목록으로 소급 생성하지 않습니다.
 - `python3 stock/check_weekly.py`로 비교일, 순위, 단가, 두 지수, 중복을 확인합니다. 화면에서 날짜 변경과 4개 기간 선택, 종목 펼치기, 글자 확대, 관심종목·추천주 성적표로 돌아가기를 확인합니다.
 - [주간 작업](https://github.com/holyjoekang/keep121/actions/workflows/keepstock-weekly.yml)은 한국 시간 일요일 07시에 시작하도록 예약합니다. 실제 반영은 대기 및 수집 시간만큼 늦어질 수 있습니다. GitHub Actions에서 수동으로도 실행할 수 있습니다.
+
+<!-- keep121-menu-log:begin -->
+## 최근 메뉴 변경
+
+한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
+
+| 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
+|---|---|---|---|
+| 2026-12-20 17:52 | KeepStock · 미국 ETF 수익률 TOP 10 및 국내 추천주 일요일 07시 갱신 (#323) | etf.css, etf.js, history.json 외 2개 | [4451c0eb](https://github.com/holyjoekang/keep121/commit/4451c0eb625cfe9aff915de4222069d9d5583096) |
+<!-- keep121-menu-log:end -->
