@@ -13,6 +13,7 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-21 06:39 | #319 KeepExpert 2026-12-21 — five rolling briefs, accurate publication dates and counts | brief/archive/2026-12-21.json, brief/latest.json, brief/trends/2026-12-21/boo-yun-cho.json 외 4개 | [130888c2](https://github.com/holyjoekang/keep121/commit/130888c25ad20ead51c628c3735d84df586d3ecd) |
 | 2026-12-20 07:23 | 서브사이트 일출 실사와 한국 시간 기준 2027 새해 자동 전환 (#320) | index.html, landing.html | [12610c5a](https://github.com/holyjoekang/keep121/commit/12610c5a8c3c870116573b25917a7e9775dc8c72) |
 | 2026-12-20 06:31 | #304 KeepExpert 2026-12-19 — Kang and Yoon rolling follow-up | brief/archive/2026-12-19.json, brief/latest.json, brief/trends/2026-12-19/dohyun-kang.json 외 1개 | [d2624f51](https://github.com/holyjoekang/keep121/commit/d2624f5177946e0b837004314a5c53c4dd1aefd1) |
 | 2026-12-19 06:39 | #302 KeepExpert 2026-12-19 — Song Myungjoo rolling brief | brief/archive/2026-12-19.json, brief/latest.json, brief/trends/2026-12-19/myungjoo-song.json | [a3c32932](https://github.com/holyjoekang/keep121/commit/a3c329323c6dfd65c65e3b05bf13bab5547fb353) |
