@@ -1,5 +1,9 @@
 # KeepMoney · 50+ 생애 설계
 
+## 연말연시 첫 화면
+
+2026년 12월 20일부터 일출 사진을 표시하고 한국 시간 1월 1일에 새해 인사로, 1월 16일에 기본 화면으로 전환합니다. [사진 출처와 공통 검증 방법](/docs/sunrise-2027.md)
+
 [KeepMoney 시작](https://keep121.co.kr/money/) · [관련 사이트](https://keep121.co.kr/related.html#keepmoney) · [생활 가이드](https://keep121.co.kr/money/#guide)
 
 2026년 12월 19일 정보 제공판. 50대 이후 가구가 소득과 자산, 돌봄, 건강, 주거, 일, 관계와 여가를 함께 계획하도록 돕는 정적 서비스다. 회원 가입과 금융 계좌 연결이 필요 없다. 과금, 상품 판매, 상담 신청, 건강 자료 수집, 푸시 알림 기능은 없다.
@@ -78,6 +82,7 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-20 07:23 | 서브사이트 일출 실사와 한국 시간 기준 2027 새해 자동 전환 (#320) | index.html | [12610c5a](https://github.com/holyjoekang/keep121/commit/12610c5a8c3c870116573b25917a7e9775dc8c72) |
 | 2026-12-19 06:52 | KeepMoney 50+ · 쉬운 메뉴와 연금 전후 생활비, 가족 돌봄, 상담처 안내 (#305) | access.css, index.html, money.css 외 3개 | [ef06414b](https://github.com/holyjoekang/keep121/commit/ef06414bdba135ff627ca4f9cf9b1e5a6b405779) |
 | 2026-12-18 21:55 | KeepMoney · 50+ 생애 설계와 일상 점검, 자산·돌봄 시나리오 (#292) | icon.svg, index.html, lake.svg 외 5개 | [0f725603](https://github.com/holyjoekang/keep121/commit/0f7256034fddf050fbf2ae7231eff1664c6e41fc) |
 <!-- keep121-menu-log:end -->

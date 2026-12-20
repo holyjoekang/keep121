@@ -6,3 +6,7 @@
 @media(min-width:761px){.stocknav{grid-template-columns:1fr 1fr}}
 @media(max-width:420px){.stocknav{margin:10px 0}.stocknav a{font-size:calc(1.035rem * var(--factor));gap:5px}.stocknav svg{width:18px}.big .stocknav svg{display:none}}
 @media(max-width:360px){.stocknav svg{display:none}.big .stocknav a{font-size:1.08rem}}
+
+.stocknav{grid-template-columns:1fr 1.35fr 1fr}
+.stocknav a{word-break:keep-all;min-width:0}
+@media(max-width:560px){.stocknav{gap:2px;padding:4px}.stocknav svg{display:none}.stocknav a{font-size:clamp(14px,4.2vw,18px)}.big .stocknav a{font-size:clamp(15px,4.6vw,20px)}}

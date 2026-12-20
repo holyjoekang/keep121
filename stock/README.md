@@ -1,5 +1,9 @@
 # KeepStock
 
+## 연말연시 첫 화면
+
+2026년 12월 20일부터 일출 사진을 표시하고 한국 시간 1월 1일에 새해 인사로, 1월 16일에 기본 화면으로 전환합니다. [사진 출처와 공통 검증 방법](/docs/sunrise-2027.md)
+
 [관심종목 열기](https://keep121.co.kr/stock/) · 로그인 없이 지수와 국내 주식을 큰 글씨로 확인하는 웹 앱입니다. Keep121 관련 사이트 메뉴에서도 KeepStock을 선택할 수 있습니다.
 
 - 기본 지수는 코스피, 코스닥, 미국 다우입니다. 기본 관심종목은 삼성전자, 대한항공, 한진칼(180640), 노을입니다.
@@ -20,7 +24,15 @@
 
 [추천주 성적표](https://keep121.co.kr/stock/test/)에서 국내 주요 증권사 10곳의 최상위 매수 의견을 중복 없이 회사별 10종목씩 선정해 비교합니다. 1~4주와 3·6개월 수익률순 또는 승률순으로 정렬할 수 있습니다. 증권사를 누르면 회사별 10종목이 열립니다. 종목을 펼쳐 매수·매도 날짜와 가격, 추천 자료 및 시세 상세를 확인하고 순위로 돌아갈 수 있습니다. 선택한 표본을 CSV로 저장할 수 있습니다. 관심목록이나 거래에 영향을 주지 않습니다.
 
-test/ 아래의 기준일 고정 자료를 사용합니다. 실시간 시세와 따로 관리하며 표본 갱신 및 검증 방법은 [하위 메뉴 설명](test/README.md)에 있습니다.
+[추천주 운영 방법](test/README.md)에 따라 기존 100건과 최근 추천 목록을 구분해 매주 새 의견과 기간별 성적을 반영합니다.
+
+## 미국 ETF 수익률 TOP 10
+
+[미국 ETF](https://keep121.co.kr/stock/etf/)에서 1주·1개월·3개월·6개월별 수익률 상위 10개와 나스닥 종합·S&P 500을 비교합니다. 레버리지 포함·제외 각각 10개씩 집계하며, 종목별 투자 대상을 한 줄로 표시합니다. 종목을 누르면 영문 상품명과 시작·종료 종가 및 지수 대비 차이가 보입니다. [선정 및 검증 방법](etf/README.md)
+
+## 일요일 자동 갱신
+
+[KeepStock weekly](https://github.com/holyjoekang/keep121/actions/workflows/keepstock-weekly.yml)는 토요일 22:00 UTC(한국 일요일 07:00)에 두 Python 수집기를 실행합니다. 실제 반영까지 대기 시간이 있습니다. 한쪽이 실패해도 성공한 쪽만 반영하고 실패한 쪽은 이전 자료를 유지합니다. 로그 확인 후 Run workflow로 재실행할 수 있습니다. Pages 빌드를 요청하며 운영 화면은 배포본과 main의 JSON 중 더 최근 기준일을 선택합니다. 개별 시세 실시간 조회와는 별도로 관리합니다.
 
 ## 점검
 
@@ -33,9 +45,9 @@ test/ 아래의 기준일 고정 자료를 사용합니다. 실시간 시세와 
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-20 18:15 | KeepStock · 미국 ETF 레버리지 포함·제외 순위와 투자 대상 한 줄 설명 (#324) | check\_weekly.py, etf/etf.css, etf/etf.js 외 4개 | [767528c4](https://github.com/holyjoekang/keep121/commit/767528c4ad7d6069e512285e55d38d4b4ae39d7b) |
+| 2026-12-20 17:52 | KeepStock · 미국 ETF 수익률 TOP 10 및 국내 추천주 일요일 07시 갱신 (#323) | check\_weekly.py, etf/etf.css, etf/etf.js 외 15개 | [4451c0eb](https://github.com/holyjoekang/keep121/commit/4451c0eb625cfe9aff915de4222069d9d5583096) |
+| 2026-12-20 07:23 | 서브사이트 일출 실사와 한국 시간 기준 2027 새해 자동 전환 (#320) | index.html | [12610c5a](https://github.com/holyjoekang/keep121/commit/12610c5a8c3c870116573b25917a7e9775dc8c72) |
 | 2026-12-19 18:06 | KeepStock · 10개사 추천주 성적표 큰 글씨와 간편 조회 (#318) | index.html, test/engine.js, test/index.html 외 3개 | [f3ffdfc4](https://github.com/holyjoekang/keep121/commit/f3ffdfc44113a64aa40631bbe1b632013fcd41fd) |
 | 2026-12-19 17:47 | KeepStock · 국내 10개 증권사 100건 추천 순위와 승률 (#317) | test/engine.js, test/index.html, test/picks.js 외 6개 | [fae0d3d5](https://github.com/holyjoekang/keep121/commit/fae0d3d594ef9ff4b05c3b35c829dccb98e2f9a5) |
-| 2026-12-19 17:29 | KeepStock · 종목 추천 테스트 및 보유 기간별 성과 비교 (#315) | index.html, test/engine.js, test/index.html 외 5개 | [97b06233](https://github.com/holyjoekang/keep121/commit/97b062333e45b8f7639598342676b8f929cd5a92) |
-| 2026-12-19 15:11 | KeepStock · 종목 상세 시세와 기간별 차트 (#314) | detail.js, index.html, stock.css 외 1개 | [cad3b28a](https://github.com/holyjoekang/keep121/commit/cad3b28abff939f3971f123ea2765d85c52256d7) |
-| 2026-12-19 14:43 | KeepStock · 로그인 없이 보는 큰 글씨 관심종목 (#313) | icon.png, index.html, stock.css 외 1개 | [107be505](https://github.com/holyjoekang/keep121/commit/107be50580dd6799366b55c6448d42e1fba97d97) |
 <!-- keep121-menu-log:end -->

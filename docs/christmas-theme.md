@@ -1,3 +1,5 @@
+> 2026년 12월 20일부터 [일출 테마](sunrise-2027.md)를 사용합니다. 아래는 이전 크리스마스 화면의 기록입니다.
+
 # Keep Family Christmas landing theme
 
 The seasonal presentation is limited to service landing pages. News editions,

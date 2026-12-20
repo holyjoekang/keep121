@@ -1,5 +1,6 @@
 'use strict';
-const cut='2026-12-18',periods=['1주','2주','3주','4주','3개월','6개월'];
+let cut;
+const periods=['1주','2주','3주','4주','3개월','6개월'];
 function due(date,i){
  const d=new Date(date+'T00:00:00Z');
  if(i<4)d.setUTCDate(d.getUTCDate()+7*(i+1));

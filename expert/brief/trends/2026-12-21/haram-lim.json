@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "profileId": "haram-lim",
   "slug": "portfolio",
   "name": "임하람",
@@ -12,7 +12,7 @@
       "sourceTitle": "국토교통부 · 자율주행 AI 실증 및 상용화 로드맵",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978229&pWise=main&pWiseMain=L4",
       "date": "2026-12-17",
-      "updatedAt": "2026-12-20"
+      "updatedAt": "2026-12-21"
     },
     {
       "title": "역코드 기반 지하철역 위치조회 API 종료",

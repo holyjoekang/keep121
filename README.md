@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: d2624f5177946e0b837004314a5c53c4dd1aefd1 -->
+<!-- keep121-menu-through: bf06ac34d4d8aa075270ff74fa457759e0bcbede -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
-| 2026-12-20 06:31 | #304 KeepExpert 2026-12-19 — Kang and Yoon rolling follow-up | expert/brief/archive/2026-12-19.json, expert/brief/latest.json, expert/brief/trends/2026-12-19/dohyun-kang.json 외 1개 | [d2624f51](https://github.com/holyjoekang/keep121/commit/d2624f5177946e0b837004314a5c53c4dd1aefd1) |
-| 2026-12-20 06:04 | Publish KeepNews 2026-12-20 verified regular edition | news/archive/2026-12-20.json, news/archive/index.json, news/latest.json | [9f4c5d83](https://github.com/holyjoekang/keep121/commit/9f4c5d835e18be31c764e34a0ba609baed5e5002) |
-| 2026-12-19 21:55 | chore(trend): refresh daily joke cache for 2026-12-20 | trend/jokes/index.html | [efec64bc](https://github.com/holyjoekang/keep121/commit/efec64bc7857a3fca4a2c8120fa7b7c6473b8613) |
-| 2026-12-19 18:06 | KeepStock · 10개사 추천주 성적표 큰 글씨와 간편 조회 (#318) | stock/index.html, stock/test/engine.js, stock/test/index.html 외 3개 | [f3ffdfc4](https://github.com/holyjoekang/keep121/commit/f3ffdfc44113a64aa40631bbe1b632013fcd41fd) |
-| 2026-12-19 17:47 | KeepStock · 국내 10개 증권사 100건 추천 순위와 승률 (#317) | stock/test/engine.js, stock/test/index.html, stock/test/picks.js 외 6개 | [fae0d3d5](https://github.com/holyjoekang/keep121/commit/fae0d3d594ef9ff4b05c3b35c829dccb98e2f9a5) |
+| 2026-12-21 05:58 | Publish KeepNews 2026-12-21 verified preliminary edition | news/archive/2026-12-21.json, news/archive/index.json, news/latest.json | [bf06ac34](https://github.com/holyjoekang/keep121/commit/bf06ac34d4d8aa075270ff74fa457759e0bcbede) |
+| 2026-12-21 04:19 | Refresh KeepTrend weekly official reading | keeptrend/weekly-news.json, trend/weekly-news.json | [98fc5027](https://github.com/holyjoekang/keep121/commit/98fc5027ccbfb2d1e63366fb5f103859376f3d30) |
+| 2026-12-20 21:09 | chore(trend): refresh daily joke cache for 2026-12-21 | trend/jokes/index.html | [8ce144fa](https://github.com/holyjoekang/keep121/commit/8ce144fa74d7b05885dae9da522fc44e5b0fc9b3) |
+| 2026-12-20 21:09 | feat(trend): add daily joke for 2026-12-21 | trend/jokes/jokes.js | [bacb762b](https://github.com/holyjoekang/keep121/commit/bacb762baaee392d429fb34b68d2637315f97f79) |
+| 2026-12-20 18:15 | KeepStock · 미국 ETF 레버리지 포함·제외 순위와 투자 대상 한 줄 설명 (#324) | stock/check\_weekly.py, stock/etf/etf.css, stock/etf/etf.js 외 4개 | [767528c4](https://github.com/holyjoekang/keep121/commit/767528c4ad7d6069e512285e55d38d4b4ae39d7b) |
 <!-- keep121-menu-log:end -->
