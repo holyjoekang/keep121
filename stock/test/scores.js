@@ -1,16 +1,14 @@
 'use strict';
 // Keep the period-specific denominator and the per-firm exposure explicit.
-const keyOf=d=>d.slice(5).replace('-','');
-const fullDate=d=>'2026-'+d.slice(0,2)+'-'+d.slice(2);
-const panel= firms.map((name,i)=>{
- const group='firm'+i;
- names[group]=name;
- return picks[i].map(row=>{
-  const k=keyOf(row[2]), [days,etf]=matchedQuotes[k];
-  const stock=stockQuotes[k+'-'+row[1]];
-  return trade(row,group,[days.map(fullDate),stock,etf])
- })
-});
+let panel=[];
+function selectPanel(snapshot,rows){
+ cut=snapshot.date;
+ panel=firms.map((name,i)=>{
+  const group='firm'+i;
+  names[group]=name;
+  return rows[i].map(row=>trade(row,group,snapshot.quotes[row[2]+'-'+row[1]]));
+ });
+}
 function standings(horizon,equal=false,sort='rate'){
  const set=panel.map((rows,i)=>{
   const list=equal?rows.filter(t=>t.exits[4].status==='완료'):rows;
