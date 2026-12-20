@@ -19,5 +19,6 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-20 18:15 | KeepStock · 미국 ETF 레버리지 포함·제외 순위와 투자 대상 한 줄 설명 (#324) | etf.css, etf.js, history.json 외 3개 | [767528c4](https://github.com/holyjoekang/keep121/commit/767528c4ad7d6069e512285e55d38d4b4ae39d7b) |
 | 2026-12-20 17:52 | KeepStock · 미국 ETF 수익률 TOP 10 및 국내 추천주 일요일 07시 갱신 (#323) | etf.css, etf.js, history.json 외 2개 | [4451c0eb](https://github.com/holyjoekang/keep121/commit/4451c0eb625cfe9aff915de4222069d9d5583096) |
 <!-- keep121-menu-log:end -->
