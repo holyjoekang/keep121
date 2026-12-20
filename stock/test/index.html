@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://keep121.co.kr/stock/icon.png">
 <link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png">
 <link rel="stylesheet" href="../../assets/css/keep-family-ci.css"><link rel="stylesheet" href="../stock.css?v=3">
-<link rel="stylesheet" href="tabs.css"><link rel="stylesheet" href="ranking.css?v=3">
+<link rel="stylesheet" href="tabs.css?v=4"><link rel="stylesheet" href="ranking.css?v=4">
 </head>
 <body id="top">
 <header><div class="wrap bar">
@@ -23,9 +23,10 @@
 <div class="tools"><button id="font" aria-pressed="false"><b aria-hidden="true">가⁺</b><span>글자 크게</span></button>
 </div></div></header>
 <main class="wrap">
-<nav class="stocknav" aria-label="KeepStock 메뉴"><a href="../">관심종목</a><a href="./" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v17h18M7 14l4-5 4 3 6-8"/></svg>추천주 성적표</a></nav>
-<div class="titleLine"><h1>증권사 추천 성적표</h1><span>2026.12.18 기준</span></div>
-<p class="sub">국내 10개사 · 각 10종목 · 총 100건</p>
+<nav class="stocknav" aria-label="KeepStock 메뉴"><a href="../">관심종목</a><a href="./" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v17h18M7 14l4-5 4 3 6-8"/></svg>추천주 성적표</a><a href="../etf/">미국 ETF</a></nav>
+<div class="titleLine"><h1>증권사 추천 성적표</h1><span id="cutDate">주간 집계 중</span></div>
+<label class="cohort">추천 목록 <select id="cohort" disabled aria-label="비교할 추천 목록"><option>자료 확인 중</option></select></label>
+<p id="scope" class="sub" role="status">국내 10개사 · 각 10종목 · 매주 일요일 오전 7시 갱신 시작</p>
 <noscript>성적표를 보려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
 <section aria-labelledby="holding">
 <h2 id="holding">보유 기간</h2>
@@ -44,13 +45,15 @@
 </section>
 <section class="extras" aria-label="더 보기">
 <details id="filter">
-<summary>같은 50건으로 기간별 비교</summary>
+<summary>같은 종목으로 기간별 비교</summary>
 <p>3개월이 지난 추천만 골라 1주부터 3개월까지 같은 종목으로 비교할 수 있습니다.</p>
-<label><input id="same" type="checkbox">같은 50건만 보기</label>
+<label><input id="same" type="checkbox">3개월이 지난 추천만 보기</label>
 </details>
 <details class="guide"><summary>추천 종목과 수익률은 어떻게 정했나요?</summary>
 <p><b>비교 대상</b>　<a href="https://ir.newspim.com/news/view/20261104000942" target="_blank" rel="noopener">자기자본 기준 국내 주요 10개사 ↗</a>의 개별 종목 최고 매수 의견을 비교합니다. 이번 10개사의 등급표에서 최상위 의견은 ‘매수’ 또는 ‘Buy’입니다. 증권사마다 목표 기간과 등급 기준이 다릅니다. </p>
-<p><b>종목 선정</b>　2026년 6월 19일부터 12월 18일까지를 약 18일씩 10구간으로 나눴습니다. 각 회사별로 확인한 기사에서 구간별 가장 이른 매수 의견을 선택하고, 같은 날에는 종목코드 오름차순으로 골랐습니다. 앞 구간과 같은 종목은 건너뜁니다. 여러 증권사가 같은 종목을 추천할 수 있습니다.</p>
+<p><b>최근 추천</b>　기존 표본의 72종목에 대해 <a href="https://comp.fnguide.com/CompanyInfo/Consensus?cmp_cd=005930">FnGuide</a>에서 매주 확인한 증권사별 매수(4)·강력매수(5) 의견을 모읍니다. 해당 주 기준 최근 6개월 중 매수일이 지난 최신 10종목씩을 고릅니다. 같은 날은 코드 내림차순이며 회사별 중복은 제외합니다. 기준일 당일 의견은 다음 거래일부터 반영합니다. 날짜는 추정일자이며 출처 페이지는 계속 바뀝니다. 전체 시장을 대표하지 않습니다.</p>
+<p>지난 주의 추천 목록은 8개월 동안 보관하고 매주 성과를 다시 계산합니다. 장기 성적은 이전 목록을 선택해 확인하세요.</p>
+<p><b>기존 100건 선정</b>　2026년 6월 19일부터 12월 18일까지를 약 18일씩 10구간으로 나눴습니다. 각 회사별로 확인한 기사에서 구간별 가장 이른 매수 의견을 선택하고, 같은 날에는 종목코드 오름차순으로 골랐습니다. 앞 구간과 같은 종목은 건너뜁니다. 여러 증권사가 같은 종목을 추천할 수 있습니다.</p>
 <p id="windows"></p>
 <p>뉴스핌 리포트 브리핑을 중심으로 공개일과 등급을 확인했습니다. 한국투자증권의 마지막 네 구간은 조선비즈·이투데이·파이낸셜뉴스·머니투데이 보도를 이용했습니다. 신규와 유지 의견을 모두 포함합니다. 전체 보고서나 실제 운용 계좌 성과를 대표하지 않습니다.</p>
 <p><b>매매 기준</b>　공개 다음 거래일 시가에 같은 금액으로 매수한다고 가정합니다. 매수일로부터 7·14·21·28일, 3·6개월 뒤 종가로 각각 매도합니다. 말일이 짧으면 해당 월 마지막 날을 쓰고 휴장일에는 다음 거래일로 넘깁니다. 네이버페이 증권 일별 시세의 가격 조정을 따릅니다. 배당·세금·수수료·체결 차이는 별도로 반영하지 않습니다.</p>
@@ -69,6 +72,6 @@
 <div class="dialogHead"><h2 id="companyTitle"></h2><button id="return" autofocus>순위로 돌아가기</button></div>
 <div id="companyBody"></div>
 </dialog>
-<script src="engine.js?v=3"></script><script src="picks.js"></script><script src="quotes.js"></script>
-<script src="scores.js"></script><script src="ranking.js?v=3"></script>
+<script src="engine.js?v=4"></script><script src="picks.js"></script><script src="quotes.js"></script>
+<script src="scores.js?v=4"></script><script src="../weekly.js?v=1"></script><script src="ranking.js?v=4"></script>
 </body></html>

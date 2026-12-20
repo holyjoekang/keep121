@@ -148,3 +148,6 @@ button.firm{min-height:76px}
  .big .stat:last-of-type{align-items:flex-end}
  .big .firm.line{padding-right:7px}
 }
+.cohort{display:flex;align-items:center;flex-wrap:wrap;margin:12px 0 8px;gap:8px 12px;font-weight:650}
+.cohort select{font:inherit;min-height:48px;padding:6px 12px;border:1px solid #72603d;border-radius:12px;background:#28251e;color:var(--gold);max-width:100%}
+@media(max-width:470px){.cohort{font-size:.93em}.cohort select{padding:5px 6px}.schedule{flex-wrap:wrap}}
