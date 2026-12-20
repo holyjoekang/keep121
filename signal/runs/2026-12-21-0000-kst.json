@@ -11,7 +11,35 @@
   },
   "count": 268,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "verifiedAt": "2026-12-21T06:39:14.792+09:00",
+    "url": "https://keep121.co.kr/signal/",
+    "status": "verified",
+    "runId": "2026-12-21-0000-kst",
+    "count": 268,
+    "activeCount": 238,
+    "changes": {
+      "new": 14,
+      "updated": 209,
+      "held": 1,
+      "closed": 3
+    },
+    "feedStatus": "자료 기준 2026-12-21T06:31:57+09:00 · 매일 00:00 / 12:00 KST 조사 시작 · 공개 사실 검증, 구매 수요는 별도 확인",
+    "desktop": true,
+    "mobile": true,
+    "brief": true,
+    "newSearch": true,
+    "inactiveHidden": true,
+    "errors": [],
+    "publishedAt": "2026-12-21T06:38:22.000+09:00",
+    "commit": "727a7e6fd954124bf63d8777ea3e4e3396b42961",
+    "mergeCommit": "28b5de58c06b887b1c5fdab684b00aa43b9d3529",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/325",
+    "workflow": "https://github.com/holyjoekang/keep121/actions/runs/50683272282",
+    "notes": "호출 지연으로 오전 6시 25분 이후 확인한 자료를 사용했다. 최초 Pages 작업은 README 갱신에 따라 취소됐고 후속 배포가 성공했다. 배포 커밋의 전체 피드와 운영 응답을 대조하고 데스크톱 및 모바일 화면을 확인했다.",
+    "feedRunId": "2026-12-21-0000-kst",
+    "changedKeys": []
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
@@ -15054,6 +15082,15 @@
       ],
       "result": "passed"
     },
-    "ci": "pending"
+    "ci": {
+      "pullRequest": [
+        "https://github.com/holyjoekang/keep121/actions/runs/50682945794/job/156392445751",
+        "https://github.com/holyjoekang/keep121/actions/runs/50682945778/job/156392445654"
+      ],
+      "main": [
+        "https://github.com/holyjoekang/keep121/actions/runs/50683254039",
+        "https://github.com/holyjoekang/keep121/actions/runs/50683254033"
+      ]
+    }
   }
 }
