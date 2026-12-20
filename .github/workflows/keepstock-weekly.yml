@@ -1,0 +1,63 @@
+name: KeepStock weekly
+on:
+  schedule:
+    - cron: '0 22 * * 6' # Sunday 07:00 Asia/Seoul
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'stock/**'
+      - '.github/workflows/keepstock-weekly.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: stock
+          persist-credentials: false
+      - run: python3 stock/check_weekly.py && node stock/test/verify.cjs
+  refresh:
+    needs: verify
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    concurrency: keepstock-weekly
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: stock
+      - name: Korean recommendations and holding periods
+        id: korea
+        run: python3 stock/test/update.py && node stock/test/verify.cjs
+      - name: US ETF leaderboard and two indices
+        id: us
+        if: ${{ !cancelled() }}
+        run: python3 stock/etf/update.py
+      - name: Publish only successfully validated datasets
+        if: ${{ !cancelled() }}
+        env:
+          KOREA: ${{ steps.korea.outcome }}
+          US: ${{ steps.us.outcome }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [[ "$KOREA" == success ]]; then git add stock/test/weekly.json; fi
+          if [[ "$US" == success ]]; then git add stock/etf/history.json; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "KeepStock 주간 성적표 갱신"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Pages build unavailable. The app also reads the main branch directly."
+              exit 0
+            fi
+            git pull --rebase --autostash origin main
+          done
+          exit 1
