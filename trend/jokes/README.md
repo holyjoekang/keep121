@@ -13,8 +13,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-20 21:09 | chore(trend): refresh daily joke cache for 2026-12-21 | index.html | [8ce144fa](https://github.com/holyjoekang/keep121/commit/8ce144fa74d7b05885dae9da522fc44e5b0fc9b3) |
+| 2026-12-20 21:09 | feat(trend): add daily joke for 2026-12-21 | jokes.js | [bacb762b](https://github.com/holyjoekang/keep121/commit/bacb762baaee392d429fb34b68d2637315f97f79) |
 | 2026-12-20 07:23 | 서브사이트 일출 실사와 한국 시간 기준 2027 새해 자동 전환 (#320) | index.html | [12610c5a](https://github.com/holyjoekang/keep121/commit/12610c5a8c3c870116573b25917a7e9775dc8c72) |
 | 2026-12-19 21:55 | chore(trend): refresh daily joke cache for 2026-12-20 | index.html | [efec64bc](https://github.com/holyjoekang/keep121/commit/efec64bc7857a3fca4a2c8120fa7b7c6473b8613) |
 | 2026-12-18 21:11 | chore(trend): refresh daily joke cache for 2026-12-19 | index.html | [5e3bb924](https://github.com/holyjoekang/keep121/commit/5e3bb924066a6315d3d588f670c3ca4fc0a102d8) |
-| 2026-12-17 21:54 | chore(trend): refresh daily joke cache for 2026-12-18 | index.html | [f88baf56](https://github.com/holyjoekang/keep121/commit/f88baf56ff588b7b292f48463b3f01f3fd814f5e) |
 <!-- keep121-menu-log:end -->

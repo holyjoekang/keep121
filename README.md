@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 767528c4ad7d6069e512285e55d38d4b4ae39d7b -->
+<!-- keep121-menu-through: 8ce144fa74d7b05885dae9da522fc44e5b0fc9b3 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-20 21:09 | chore(trend): refresh daily joke cache for 2026-12-21 | trend/jokes/index.html | [8ce144fa](https://github.com/holyjoekang/keep121/commit/8ce144fa74d7b05885dae9da522fc44e5b0fc9b3) |
+| 2026-12-20 21:09 | feat(trend): add daily joke for 2026-12-21 | trend/jokes/jokes.js | [bacb762b](https://github.com/holyjoekang/keep121/commit/bacb762baaee392d429fb34b68d2637315f97f79) |
 | 2026-12-20 18:15 | KeepStock · 미국 ETF 레버리지 포함·제외 순위와 투자 대상 한 줄 설명 (#324) | stock/check\_weekly.py, stock/etf/etf.css, stock/etf/etf.js 외 4개 | [767528c4](https://github.com/holyjoekang/keep121/commit/767528c4ad7d6069e512285e55d38d4b4ae39d7b) |
 | 2026-12-20 17:52 | KeepStock · 미국 ETF 수익률 TOP 10 및 국내 추천주 일요일 07시 갱신 (#323) | stock/check\_weekly.py, stock/etf/etf.css, stock/etf/etf.js 외 15개 | [4451c0eb](https://github.com/holyjoekang/keep121/commit/4451c0eb625cfe9aff915de4222069d9d5583096) |
 | 2026-12-20 14:51 | 12월 20일 정오 KeepSignal 배포본·운영 응답 대조 및 화면 검증 기록 | signal/runs/2026-12-20-1200-kst.json | [41cb17bf](https://github.com/holyjoekang/keep121/commit/41cb17bfacba43fea564706e65148294035cde56) |
-| 2026-12-20 14:48 | KeepSignal 12월 20일 정오 신규 12건과 기존 195건의 검증 근거·순위 갱신 (#322) | signal/archive.json, signal/gtm/vietnam/data.json, signal/research/2026-12-20/noon/asia-audit.md 외 6개 | [f3a72d05](https://github.com/holyjoekang/keep121/commit/f3a72d05e675364755f25f61ce6b5d6624a2bbb0) |
-| 2026-12-20 08:28 | 12월 20일 자정 KeepSignal 배포본·운영 응답 대조 및 화면 검증 기록 | signal/runs/2026-12-20-0000-kst.json | [31eef720](https://github.com/holyjoekang/keep121/commit/31eef720a5ca6ac4967f03750fdb08ed5f33ca73) |
 <!-- keep121-menu-log:end -->
