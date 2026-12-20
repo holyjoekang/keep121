@@ -10,6 +10,8 @@ from urllib.parse import quote
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from weekly import ROOT, FRIDAY, date, datetime, timedelta, ZoneInfo, time, json, fetch, shift, positive, save
 
+from etf.products import metadata, classify, describe
+
 INDEX = ['^IXIC', '^GSPC']
 OUT = ROOT / 'etf' / 'history.json'
 DIRECTORY = 'https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqtraded.txt'
@@ -61,7 +63,7 @@ def collect():
     return names, prices
 
 
-def returns(names, prices, friday):
+def returns(names, prices, friday, products):
     sessions = sorted(d for d in prices[INDEX[0]] if d in prices[INDEX[1]] and d<=friday)
     end = sessions[-1]
     if (friday-end).days>3 or any(max(d for d in prices[k] if d<=friday)!=end for k in INDEX):
@@ -69,6 +71,10 @@ def returns(names, prices, friday):
     current = [s for s in names if end in prices.get(s,{})]
     if len(current)<.95*len(names):
         raise ValueError(f'Insufficient coverage: {len(current)}/{len(names)}')
+    fields = {k:products.get(k,(None,None,None)) for k in current}
+    styles = {s:classify(s,names[s],fields[s]) for s in current}
+    if sum(v[0] is not None for v in styles.values()) < .95*len(current):
+        raise ValueError('Incomplete ETF classifications')
     periods = []
     for day in [end-timedelta(days=7),shift(end,-1),shift(end,-3),shift(end,-6)]:
         start = max(d for d in sessions if d<=day)
@@ -79,13 +85,25 @@ def returns(names, prices, friday):
         eligible = [s for s in current if start in prices[s]]
         if len(eligible)<.60*len(names):
             raise ValueError('Incomplete historical coverage')
-        leaders = sorted(eligible, key=lambda s:(-rate(s),s))[:10]
-        if len(leaders)!=10:
-            raise ValueError('Missing leaders')
-        periods.append(dict(start=str(start),count=len(eligible),
+        ordered = sorted(eligible, key=lambda s:(-rate(s),s))
+        plain = [s for s in ordered if styles[s][0] is False]
+        if len(plain)<10:
+            raise ValueError('Missing non-leveraged leaders')
+
+        def leader(s):
+            leveraged, inverse = styles[s]
+            note = describe(s,names[s],fields[s],inverse)
+            if not note.strip():
+                raise ValueError('Missing investment description '+s)
+            return dict(symbol=s,name=names[s],pct=round(rate(s),6),
+                        start=prices[s][start],end=prices[s][end],
+                        leveraged=leveraged,inverse=inverse,summary=note)
+
+        periods.append(dict(start=str(start),count=len(ordered),plainCount=len(plain),
+                            unclassified=sum(styles[s][0] is None for s in ordered),
                             indices=[round(rate(k),6) for k in INDEX],
-                            top=[dict(symbol=s,name=names[s],pct=round(rate(s),6),
-                                      start=prices[s][start],end=prices[s][end]) for s in leaders]))
+                            top=[leader(s) for s in ordered[:10]],
+                            plain=[leader(s) for s in plain[:10]]))
     return dict(date=str(end),universe=len(names),priced=len(current),periods=periods)
 
 
@@ -124,7 +142,7 @@ def reconcile(prices, friday):
 def publish(names, prices):
     reconcile(prices, FRIDAY)
     past = json.loads(OUT.read_text()) if OUT.exists() else []
-    latest = returns(names, prices, FRIDAY)
+    latest = returns(names, prices, FRIDAY, metadata())
     if past and past[0]['date']>latest['date']:
         raise ValueError('Cannot replace a more recent snapshot')
     save(OUT,[latest]+[item for item in past if item['date']!=latest['date']][:51])

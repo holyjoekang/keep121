@@ -4,15 +4,15 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>미국 ETF 수익률 TOP 10 | KeepStock</title>
 <meta name="theme-color" content="#101419"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="description" content="미국 상장 ETF 중 1주, 1개월, 3개월, 6개월 수익률 상위 10개를 나스닥 종합 및 S&amp;P 500과 비교하세요.">
+<meta name="description" content="레버리지 포함·제외를 선택해 기간별 미국 ETF 상위 10개와 투자 대상을 확인하고 나스닥 종합 및 S&amp;P 500과 비교하세요.">
 <link rel="canonical" href="https://keep121.co.kr/stock/etf/">
-<meta property="og:title" content="미국 ETF 수익률 TOP 10 | KeepStock"><meta property="og:description" content="미국 상장 ETF 중 1주, 1개월, 3개월, 6개월 수익률 상위 10개를 나스닥 종합 및 S&amp;P 500과 비교하세요.">
+<meta property="og:title" content="미국 ETF 수익률 TOP 10 | KeepStock"><meta property="og:description" content="레버리지 포함·제외를 선택해 기간별 미국 ETF 상위 10개와 투자 대상을 확인하고 나스닥 종합 및 S&amp;P 500과 비교하세요.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://keep121.co.kr/stock/etf/">
 <meta property="og:image" content="https://keep121.co.kr/stock/icon.png"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="금색 주가 막대가 있는 KeepStock 로고">
 <meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://keep121.co.kr/stock/icon.png">
 <link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png">
 <link rel="stylesheet" href="../../assets/css/keep-family-ci.css"><link rel="stylesheet" href="../stock.css?v=3">
-<link rel="stylesheet" href="../test/tabs.css?v=4"><link rel="stylesheet" href="etf.css?v=1">
+<link rel="stylesheet" href="../test/tabs.css?v=4"><link rel="stylesheet" href="etf.css?v=2">
 </head>
 <body id="top">
 <header><div class="wrap bar">
@@ -28,6 +28,10 @@
 <h1>미국 ETF 수익률 <em>TOP 10</em></h1>
 <label>기준일 <select id="week" aria-label="미국 거래일 기준 주간 순위"></select></label>
 </div>
+<div id="scope" role="group" aria-label="레버리지 상품 포함 여부">
+<button data-list="top" aria-pressed="true">레버리지 포함</button>
+<button data-list="plain" aria-pressed="false">레버리지 제외</button>
+</div>
 <div id="terms" role="group" aria-label="비교할 기간">
 <button aria-pressed="true">1주</button><button aria-pressed="false">1개월</button><button aria-pressed="false">3개월</button><button aria-pressed="false">6개월</button>
 </div>
@@ -37,17 +41,19 @@
 <div id="compare" aria-label="같은 기간 1위와 두 지수의 수익률"></div>
 <div class="heading"><h2 id="title">수익률 순위</h2><span id="count"></span></div>
 <ol id="leaders"></ol>
-<p>종목을 누르면 두 지수와의 차이, 시작일과 기준일 종가를 볼 수 있습니다.</p>
+<p>종목을 누르면 영문 상품명과 두 지수와의 차이, 시작일과 기준일 종가를 볼 수 있습니다.</p>
 </section>
 <details class="guide"><summary>어떻게 계산하나요?</summary>
 <p>미국 거래소에 상장된 ETF 중 두 날짜의 시세가 있는 상품을 비교합니다. 나스닥 종합(IXIC)과 S&amp;P 500(GSPC)은 순위와 별도로 표시합니다. 전 세계 모든 투자 상품을 대상으로 한 순위는 아닙니다.</p>
 <p>미국의 주간 마지막 거래일에서 7일 또는 1·3·6개월을 거슬러 올라갑니다. 휴장일은 직전 거래일을 사용합니다. 종가 수익률은 (마지막 종가 ÷ 시작 종가 − 1) × 100입니다. 달러 기준이며 분배금 재투자와 환율, 세금, 거래 비용은 제외합니다. 수익률이 같으면 종목 코드순입니다.</p>
+<p>‘포함’은 전체 ETF 순위입니다. ‘제외’는 상승·하락 방향으로 수익률을 확대하는 레버리지 상품과 분류가 불확실한 상품을 뺀 뒤 다시 매깁니다. 단순 인버스(−1배)와 일부 옵션 전략은 남습니다.</p>
+<p>‘일간 2배’는 하루 수익률의 두 배, ‘일간 −2배’는 반대 방향으로 두 배를 목표로 합니다. 상품명·운용사 자료와 TradingView 분류로 투자 대상과 목표 배수를 정리합니다. 종목별 설명은 운용 목표이며 실제 수익률은 다를 수 있습니다.</p>
 <p id="coverage"></p>
-<p>주간 순위는 최대 52주간 보관합니다. 새로 진입한 종목은 직전 집계의 같은 기간 상위 10개에 없던 상품입니다.</p>
-<p><a href="https://www.nasdaqtrader.com/Trader.aspx?id=SymbolDirDefs">나스닥 종목 목록</a> · <a href="https://finance.yahoo.com/">Yahoo Finance 시세</a></p>
+<p>주간 순위는 최대 52주간 보관합니다. 새로 진입한 종목은 직전 집계의 같은 기간·같은 분류 상위 10개에 없던 상품입니다.</p>
+<p><a href="https://www.nasdaqtrader.com/Trader.aspx?id=SymbolDirDefs">나스닥 종목 목록</a> · <a href="https://finance.yahoo.com/">Yahoo Finance 시세</a> · <a href="https://www.tradingview.com/etf-screener/">ETF 분류</a></p>
 </details>
-<p class="notice">레버리지·인버스 ETF를 포함합니다. 일일 배수를 목표로 하는 상품은 장기 수익률이 기초자산의 배수와 크게 달라질 수 있습니다. <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec">위험 안내 ↗</a></p>
+<p class="notice">레버리지를 제외해도 인버스와 옵션 상품은 손실 위험이 큽니다. 일일 배수를 목표로 하는 상품은 장기 수익률이 기초자산의 배수와 크게 달라질 수 있습니다. <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec">위험 안내 ↗</a></p>
 <footer>매주 일요일 오전 7시 한국 시간 갱신 시작 · 과거 수익률은 미래 수익을 보장하지 않습니다.<a href="../">관심종목으로</a></footer>
 </main>
-<script src="../weekly.js?v=1"></script><script src="etf.js?v=1"></script>
+<script src="../weekly.js?v=1"></script><script src="etf.js?v=2"></script>
 </body></html>

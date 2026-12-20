@@ -19,41 +19,50 @@ el('font').onclick=()=>{
 const buttons=[...el('terms').children];
 const day=s=>s.replaceAll('-','.');
 const count=n=>n.toLocaleString('ko-KR');
-let snapshots=[], term=0;
+const scopes=[...el('scope').children];
+let snapshots=[], term=0, list='top';
+try{if(localStorage.getItem('keepstock.etfScope')==='plain')list='plain'}catch{}
 function render(){
  if(!snapshots.length)return;
  const w=el('week').selectedIndex, current=snapshots[w], p=current.periods[term];
- const previous=snapshots[w+1]?.periods[term].top;
+ const rows=p[list];
+ const previous=snapshots[w+1]?.periods[term]?.[list];
+ const total=list==='plain'?p.plainCount:p.count;
+ scopes.forEach(b=>b.setAttribute('aria-pressed',b.dataset.list===list));
  const title=buttons[term].textContent;
  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===term));
  const stale=w===0 && Date.now()-Date.parse(current.date)>10*86400000;
  el('info').textContent=(stale?'갱신 지연 · ':'')+day(p.start)+' ~ '+day(current.date)+' · 미국 종가 기준';
- el('coverage').textContent='목록 '+count(current.universe)+'개 중 기준일 종가가 있는 '+count(current.priced)+'개를 확인했습니다. 이 중 '+title+' 전 종가까지 확인한 '+count(p.count)+'개를 비교합니다.';
+ el('coverage').textContent='목록 '+count(current.universe)+'개 중 기준일 종가가 있는 '+count(current.priced)+'개를 확인했습니다. 이 중 '+title+' 전 종가까지 확인한 '+count(p.count)+'개 중 레버리지 제외 조건을 충족한 상품은 '+count(p.plainCount)+'개입니다. 분류 미확인 '+count(p.unclassified)+'개는 포함 화면에서만 집계합니다.';
  el('title').textContent=title+' 수익률 순위';
- el('count').textContent=count(p.count)+'개 ETF 비교';
- const first=p.top[0];
+ el('count').textContent=count(total)+'개 ETF 비교';
+ const first=rows[0];
  el('compare').innerHTML=['1위 '+first.symbol,'나스닥 종합','S&P 500'].map((name,i)=>
    '<div><span>'+name+'</span>'+number([first.pct,...p.indices][i])+'</div>').join('');
- const max=Math.max(1,...p.top.map(x=>Math.abs(x.pct)));
- el('leaders').replaceChildren(...p.top.map((x,i)=>{
+ const max=Math.max(1,...rows.map(x=>Math.abs(x.pct)));
+ el('leaders').replaceChildren(...rows.map((x,i)=>{
    const li=document.createElement('li');
    const rank=previous?.findIndex(y=>x.symbol===y.symbol);
    const move=!previous?'':rank<0?'신규':rank===i?'유지':rank>i?'▲ '+(rank-i):'▼ '+(i-rank);
-   const leveraged=/\d(?:\.\d+)?x\b|ultra|leveraged/i.test(x.name);
-   const inverse=/\binverse\b|\bshort\b(?![- ]term)|ultrashort|\bbear\b/i.test(x.name);
-   const tag=[leveraged?'레버리지':'',inverse?'인버스':''].filter(Boolean).join(' · ');
+   const tag=[x.leveraged===null?'분류 미확인':x.leveraged?'레버리지':'',x.inverse?'인버스':''].filter(Boolean).join(' · ');
    li.innerHTML='<details><summary><span class="rank">'+(i+1)+'</span><span class="ticker"><strong></strong> <small>'+tag+'</small></span>'+
     '<span class="fund"></span><span class="result">'+number(x.pct)+'<span class="track"><i style="width:'+Math.abs(x.pct)/max*100+'%"></i></span></span><span class="move">'+move+'</span></summary>'+
-    '<div class="facts"><span>종가 $'+x.start+' → $'+x.end+'</span><span>나스닥 대비 '+number(x.pct-p.indices[0],'%p')+'</span><span>S&amp;P 500 대비 '+number(x.pct-p.indices[1],'%p')+'</span><a target="_blank" rel="noopener" href="https://finance.yahoo.com/quote/'+encodeURIComponent(x.symbol)+'/history/">일별 시세 ↗</a></div></details>';
+    '<div class="facts"><span class="fullname" lang="en"></span><span>종가 $'+x.start+' → $'+x.end+'</span><span>나스닥 대비 '+number(x.pct-p.indices[0],'%p')+'</span><span>S&amp;P 500 대비 '+number(x.pct-p.indices[1],'%p')+'</span><a target="_blank" rel="noopener" href="https://finance.yahoo.com/quote/'+encodeURIComponent(x.symbol)+'/history/">일별 시세 ↗</a></div></details>';
    li.querySelector('strong').textContent=x.symbol;
-   li.querySelector('.fund').textContent=x.name;
+   li.querySelector('.fund').textContent=x.summary;
+   li.querySelector('.fullname').textContent=x.name;
    return li;
  }));
  el('etfResults').hidden=false;
 }
 buttons.forEach((b,i)=>b.onclick=()=>{term=i;render()});
+scopes.forEach(b=>b.onclick=()=>{
+ list=b.dataset.list;
+ try{localStorage.setItem('keepstock.etfScope',list)}catch{}
+ render();
+});
 el('week').onchange=render;
-weeklyData('etf/history.json',x=>x[0].date).then(data=>{
+weeklyData('etf/history.json',x=>x[0].periods.every(p=>p.plain?.length===10)?x[0].date:null).then(data=>{
  snapshots=data;
  snapshots.forEach((s,i)=>el('week').add(new Option(day(s.date),i)));
  el('week').selectedIndex=0;
