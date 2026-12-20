@@ -16,9 +16,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-21 06:37 | KeepSignal 12월 21일 자정 회차 신규 14건, 기존 209건 재검증 및 기한 반영 (#325) | data.json | [28b5de58](https://github.com/holyjoekang/keep121/commit/28b5de58c06b887b1c5fdab684b00aa43b9d3529) |
 | 2026-12-20 14:48 | KeepSignal 12월 20일 정오 신규 12건과 기존 195건의 검증 근거·순위 갱신 (#322) | data.json | [f3a72d05](https://github.com/holyjoekang/keep121/commit/f3a72d05e675364755f25f61ce6b5d6624a2bbb0) |
 | 2026-12-20 08:25 | KeepSignal 12월 20일 자정 회차 · 신규 기회 10건, 기존 185건 갱신 (#321) | data.json | [b1bd76b4](https://github.com/holyjoekang/keep121/commit/b1bd76b4b94ddd4cfd1c709d82819a6e7d94838f) |
 | 2026-12-19 17:39 | KeepSignal 12월 19일 정오 회차 · 신규 기회 12건, 기존 178건 갱신 (#316) | data.json | [84faa07d](https://github.com/holyjoekang/keep121/commit/84faa07d66285aac6a1ee2b8f8339bac920358bf) |
 | 2026-12-19 06:45 | KeepSignal 12월 19일 자정 회차 · 신규 기회 9건, 163건 재확인, 4건 마감 (#303) | data.json | [05a45300](https://github.com/holyjoekang/keep121/commit/05a4530070ea3c9fe6e9dcfe2e1feeaa85a1be5d) |
-| 2026-12-18 21:00 | KeepSignal 12월 18일 정오 · 신규 7건과 기한 연장 4건, 보류·마감 반영 (#290) | data.json | [d1aa9faf](https://github.com/holyjoekang/keep121/commit/d1aa9faf74d3f3fd513c9947e2ac5464bfe440a1) |
 <!-- keep121-menu-log:end -->
