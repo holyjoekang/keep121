@@ -344,11 +344,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-21 06:40 | KeepSignal 12월 21일 자정 회차 배포 시각·운영 피드 대조와 화면 검증 기록 | runs/2026-12-21-0000-kst.json | [a9f4e1ac](https://github.com/holyjoekang/keep121/commit/a9f4e1ace21257a393175165bf6ef9051d0655a7) |
 | 2026-12-21 06:37 | KeepSignal 12월 21일 자정 회차 신규 14건, 기존 209건 재검증 및 기한 반영 (#325) | archive.json, gtm/vietnam/data.json, research/2026-12-21/midnight/asia-audit.md 외 6개 | [28b5de58](https://github.com/holyjoekang/keep121/commit/28b5de58c06b887b1c5fdab684b00aa43b9d3529) |
 | 2026-12-20 14:51 | 12월 20일 정오 KeepSignal 배포본·운영 응답 대조 및 화면 검증 기록 | runs/2026-12-20-1200-kst.json | [41cb17bf](https://github.com/holyjoekang/keep121/commit/41cb17bfacba43fea564706e65148294035cde56) |
 | 2026-12-20 14:48 | KeepSignal 12월 20일 정오 신규 12건과 기존 195건의 검증 근거·순위 갱신 (#322) | archive.json, gtm/vietnam/data.json, research/2026-12-20/noon/asia-audit.md 외 6개 | [f3a72d05](https://github.com/holyjoekang/keep121/commit/f3a72d05e675364755f25f61ce6b5d6624a2bbb0) |
 | 2026-12-20 08:28 | 12월 20일 자정 KeepSignal 배포본·운영 응답 대조 및 화면 검증 기록 | runs/2026-12-20-0000-kst.json | [31eef720](https://github.com/holyjoekang/keep121/commit/31eef720a5ca6ac4967f03750fdb08ed5f33ca73) |
-| 2026-12-20 08:25 | KeepSignal 12월 20일 자정 회차 · 신규 기회 10건, 기존 185건 갱신 (#321) | archive.json, gtm/vietnam/data.json, research/2026-12-20/midnight/asia-audit.md 외 6개 | [b1bd76b4](https://github.com/holyjoekang/keep121/commit/b1bd76b4b94ddd4cfd1c709d82819a6e7d94838f) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
