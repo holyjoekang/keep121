@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 7b12aca8a6162bd957136d90908edc7e97bffc76 -->
+<!-- keep121-menu-through: d0727716594e11a9a92110068bfa61de30207a0d -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-22 05:59 | Publish KeepNews 2026-12-22 pre-edition | news/archive/2026-12-22.json, news/archive/index.json, news/latest.json | [d0727716](https://github.com/holyjoekang/keep121/commit/d0727716594e11a9a92110068bfa61de30207a0d) |
 | 2026-12-21 21:12 | chore(trend): refresh daily joke cache for 2026-12-22 | trend/jokes/index.html | [7b12aca8](https://github.com/holyjoekang/keep121/commit/7b12aca8a6162bd957136d90908edc7e97bffc76) |
 | 2026-12-21 21:12 | feat(trend): add daily joke for 2026-12-22 | trend/jokes/jokes.js | [a4cf7299](https://github.com/holyjoekang/keep121/commit/a4cf72996c3a1453348e4bbf94578dfc1d7b22d7) |
 | 2026-12-21 08:43 | Refresh KeepTrend weekly quiz and add 14 dad jokes for 2026-12-21 | keeptrend/jokes/jokes.js, keeptrend/weekly-special.json, trend/jokes/index.html 외 2개 | [80ba6f9a](https://github.com/holyjoekang/keep121/commit/80ba6f9a66b1976288b5e8cd17a2995ff0a27179) |
 | 2026-12-21 06:40 | KeepSignal 12월 21일 자정 회차 배포 시각·운영 피드 대조와 화면 검증 기록 | signal/runs/2026-12-21-0000-kst.json | [a9f4e1ac](https://github.com/holyjoekang/keep121/commit/a9f4e1ace21257a393175165bf6ef9051d0655a7) |
-| 2026-12-21 06:39 | #319 KeepExpert 2026-12-21 — five rolling briefs, accurate publication dates and counts | expert/brief/archive/2026-12-21.json, expert/brief/latest.json, expert/brief/trends/2026-12-21/boo-yun-cho.json 외 4개 | [130888c2](https://github.com/holyjoekang/keep121/commit/130888c25ad20ead51c628c3735d84df586d3ecd) |
 <!-- keep121-menu-log:end -->
