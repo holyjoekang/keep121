@@ -204,7 +204,7 @@ def run(offline=False):
             b = brief(s)
             if s.get('entryUntil'):
                 b['deadline'] = s['entryUntil']
-                b['title'] = (s['solution'].get('cutoffName') or '마감 시각 재확인') + ' · ' + b['title']
+                b['title'] = ((s.get('solution') or {}).get('cutoffName') or '마감 시각 재확인') + ' · ' + b['title']
             b['dday'] = (d.astimezone(KST).date() - now.date()).days
             b['nextAction'] = ((s.get('opportunity') or {}).get('nextActions') or [None])[0]
             due.append(b)
