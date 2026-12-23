@@ -357,11 +357,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-23 10:16 | KeepSignal AI 영업팀: 2026-12-23 일일 Agent 실행 결과 | agents/daily.json, agents/history/2026-12-23.json, agents/history/index.json 외 1개 | [c4c281bc](https://github.com/holyjoekang/keep121/commit/c4c281bcc00eba4e6f701462837064ee518cb636) |
 | 2026-12-23 07:35 | KeepSignal: 2026-12-22 정오 사업기회 증분 갱신 (#329) | archive.json, runs/2026-12-22-1200-kst.json, signals.json | [63d107a5](https://github.com/holyjoekang/keep121/commit/63d107a545b6821d0ae3b33bf6b3da5755adf37b) |
 | 2026-12-22 11:39 | KeepSignal AI 영업팀: 2026-12-22 일일 Agent 실행 결과 | agents/daily.json, agents/history/2026-12-22.json, agents/history/index.json 외 1개 | [6bad9720](https://github.com/holyjoekang/keep121/commit/6bad9720883865dc486bd481e44c50c13e6329d9) |
 | 2026-12-22 08:00 | Fix daily agent KeyError when a signal has no solution block (#328) | scripts/agents/daily\_run.py | [4a9d66ae](https://github.com/holyjoekang/keep121/commit/4a9d66ae49c46b63a5b7e7cdfc601ac0504abf41) |
 | 2026-12-22 07:38 | KeepSignal: 2026-12-22 incremental verified opportunities (#327) | archive.json, runs/2026-12-22-0000-kst.json, signals.json | [72e7c7e6](https://github.com/holyjoekang/keep121/commit/72e7c7e60502f57f944126ae6ede27af069ee96d) |
-| 2026-12-21 06:40 | KeepSignal 12월 21일 자정 회차 배포 시각·운영 피드 대조와 화면 검증 기록 | runs/2026-12-21-0000-kst.json | [a9f4e1ac](https://github.com/holyjoekang/keep121/commit/a9f4e1ace21257a393175165bf6ef9051d0655a7) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
