@@ -11,7 +11,36 @@
   },
   "count": 275,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "verifiedAt": "2026-12-23T17:22:42.415+09:00",
+    "url": "https://keep121.co.kr/signal/",
+    "status": "verified",
+    "runId": "2026-12-23-0000-kst",
+    "count": 275,
+    "activeCount": 225,
+    "changes": {
+      "new": 1,
+      "updated": 0,
+      "held": 0,
+      "closed": 4
+    },
+    "feedStatus": "자료 기준 2026-12-23T07:35:00+09:00 · 매일 00:00 / 12:00 KST 조사 시작 · 공개 사실 검증, 구매 수요는 별도 확인",
+    "displayed": 219,
+    "desktop": true,
+    "mobile": true,
+    "brief": true,
+    "newSearch": true,
+    "inactiveHidden": true,
+    "errors": [],
+    "publishedAt": "2026-12-23T17:21:29.000+09:00",
+    "commit": "fae00cff877b12de3c8cbf279a6353b94ec59997",
+    "mergeCommit": "d5f9c994ce807ae7fcf904ca6c06ff5d33b4d0aa",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/331",
+    "workflow": "https://github.com/holyjoekang/keep121/actions/runs/51285267247",
+    "notes": "신규 충칭 차량보험 공고의 허가 요건과 등록 기한을 독립 재확인했다. 조사 시점 활성 225건에서 추가로 기한이 지난 6건을 화면이 제외했다. 7일 순환 재확인은 미완료이며 사우디 외교부 계약 기사 본문은 접근이 제한됐다.",
+    "feedRunId": "2026-12-23-0000-kst",
+    "changedKeys": []
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
@@ -14202,5 +14231,36 @@
         "reason": "다른 기회의 신규 등록·상태·점수 변화"
       }
     }
+  },
+  "activeCount": 225,
+  "checks": {
+    "data": "passed",
+    "regression": "passed",
+    "ui": {
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "result": "passed"
+    },
+    "ci": {
+      "pullRequest": [
+        "https://github.com/holyjoekang/keep121/actions/runs/51189517008/job/158104667530",
+        "https://github.com/holyjoekang/keep121/actions/runs/51189517111/job/158104667457"
+      ],
+      "main": [
+        "https://github.com/holyjoekang/keep121/actions/runs/51285220022",
+        "https://github.com/holyjoekang/keep121/actions/runs/51285219958"
+      ]
+    }
+  },
+  "execution": {
+    "scheduledFor": "2026-12-23T00:00:00+09:00",
+    "missedRuns": [
+      "2026-12-21-1200-kst"
+    ],
+    "notes": "12월 21일 정오 회차는 지연 호출 이후 작업 환경이 중단돼 완료되지 않았다. 22일 이후 병합된 변경은 소급 생성하지 않고 이미 조사된 PR #331을 이어서 검증했다. 최초 조사 시각은 기존 기록 기준이다. 자정 회차의 최초 호출 시각은 미확인이다."
   }
 }
