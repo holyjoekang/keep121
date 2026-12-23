@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: aa7e7f00ecbb212bd7da82899dbea06518f2eb20 -->
+<!-- keep121-menu-through: 8a78e1ed653ceb2e26ac1282b2cb32261a343fa7 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-24 06:00 | news: 2026-12-24 정규판 발행 | news/archive/2026-12-24.json, news/archive/index.json, news/latest.json | [8a78e1ed](https://github.com/holyjoekang/keep121/commit/8a78e1ed653ceb2e26ac1282b2cb32261a343fa7) |
 | 2026-12-23 21:54 | chore(trend): refresh daily joke cache for 2026-12-24 | trend/jokes/index.html | [aa7e7f00](https://github.com/holyjoekang/keep121/commit/aa7e7f00ecbb212bd7da82899dbea06518f2eb20) |
 | 2026-12-23 21:54 | feat(trend): add daily joke for 2026-12-24 | trend/jokes/jokes.js | [ec20f688](https://github.com/holyjoekang/keep121/commit/ec20f688be62fd4165e06599ae6423466ca6ce04) |
 | 2026-12-23 17:41 | KeepSignal 12월 23일 정오 회차 배포 시각·실제 운영 피드와 화면 검증 기록 | signal/runs/2026-12-23-1200-kst.json | [2938f1c9](https://github.com/holyjoekang/keep121/commit/2938f1c92c845225d3407b94f617522d2a531bf9) |
 | 2026-12-23 17:37 | KeepSignal 12월 23일 정오 싱가포르 신규 3건, 연장 2건과 기한 경과 반영 (#332) | signal/archive.json, signal/gtm/vietnam/data.json, signal/research/2026-12-23/noon/review-audit.md 외 2개 | [8ebf170f](https://github.com/holyjoekang/keep121/commit/8ebf170fd01f6c13de4554bebcb4f10c07d7361f) |
-| 2026-12-23 17:23 | KeepSignal 12월 23일 자정 회차의 운영 피드·화면 검증 및 미발행 이력 기록 | signal/runs/2026-12-23-0000-kst.json | [cf8c277e](https://github.com/holyjoekang/keep121/commit/cf8c277e26527f9525ae049f41cf0101f0faf307) |
 <!-- keep121-menu-log:end -->

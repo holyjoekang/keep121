@@ -13,9 +13,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-24 06:00 | news: 2026-12-24 정규판 발행 | archive/2026-12-24.json, archive/index.json, latest.json | [8a78e1ed](https://github.com/holyjoekang/keep121/commit/8a78e1ed653ceb2e26ac1282b2cb32261a343fa7) |
 | 2026-12-23 06:01 | news: 2026-12-23 정규판 발행 | archive/2026-12-23.json, archive/index.json, latest.json | [f16e89ed](https://github.com/holyjoekang/keep121/commit/f16e89ede400d064239992ddd58ad6d9e87f9409) |
 | 2026-12-22 05:59 | Publish KeepNews 2026-12-22 pre-edition | archive/2026-12-22.json, archive/index.json, latest.json | [d0727716](https://github.com/holyjoekang/keep121/commit/d0727716594e11a9a92110068bfa61de30207a0d) |
 | 2026-12-21 05:58 | Publish KeepNews 2026-12-21 verified preliminary edition | archive/2026-12-21.json, archive/index.json, latest.json | [bf06ac34](https://github.com/holyjoekang/keep121/commit/bf06ac34d4d8aa075270ff74fa457759e0bcbede) |
 | 2026-12-20 07:23 | 서브사이트 일출 실사와 한국 시간 기준 2027 새해 자동 전환 (#320) | index.html | [12610c5a](https://github.com/holyjoekang/keep121/commit/12610c5a8c3c870116573b25917a7e9775dc8c72) |
-| 2026-12-20 06:04 | Publish KeepNews 2026-12-20 verified regular edition | archive/2026-12-20.json, archive/index.json, latest.json | [9f4c5d83](https://github.com/holyjoekang/keep121/commit/9f4c5d835e18be31c764e34a0ba609baed5e5002) |
 <!-- keep121-menu-log:end -->
