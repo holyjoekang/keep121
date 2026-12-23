@@ -370,11 +370,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-24 07:49 | KeepSignal 12월 24일 자정 회차 배포 시각과 운영 응답·화면 검증 기록 | runs/2026-12-24-0000-kst.json | [d2813965](https://github.com/holyjoekang/keep121/commit/d2813965f8eae750ef9178ab86f2fcd8ace3a177) |
 | 2026-12-24 07:46 | KeepSignal: 2026-12-24 morning verified opportunity delta (#334) | archive.json, runs/2026-12-24-0000-kst.json, signals.json | [dfbd1a54](https://github.com/holyjoekang/keep121/commit/dfbd1a54847e29d2ef9a47b3c7e38c78d508cea0) |
 | 2026-12-23 17:41 | KeepSignal 12월 23일 정오 회차 배포 시각·실제 운영 피드와 화면 검증 기록 | runs/2026-12-23-1200-kst.json | [2938f1c9](https://github.com/holyjoekang/keep121/commit/2938f1c92c845225d3407b94f617522d2a531bf9) |
 | 2026-12-23 17:37 | KeepSignal 12월 23일 정오 싱가포르 신규 3건, 연장 2건과 기한 경과 반영 (#332) | archive.json, gtm/vietnam/data.json, research/2026-12-23/noon/review-audit.md 외 2개 | [8ebf170f](https://github.com/holyjoekang/keep121/commit/8ebf170fd01f6c13de4554bebcb4f10c07d7361f) |
 | 2026-12-23 17:23 | KeepSignal 12월 23일 자정 회차의 운영 피드·화면 검증 및 미발행 이력 기록 | runs/2026-12-23-0000-kst.json | [cf8c277e](https://github.com/holyjoekang/keep121/commit/cf8c277e26527f9525ae049f41cf0101f0faf307) |
-| 2026-12-23 17:19 | signal: 2026-12-23 morning verified opportunity delta (#331) | archive.json, runs/2026-12-23-0000-kst.json, signals.json | [d5f9c994](https://github.com/holyjoekang/keep121/commit/d5f9c994ce807ae7fcf904ca6c06ff5d33b4d0aa) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
