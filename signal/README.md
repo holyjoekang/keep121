@@ -363,11 +363,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-23 17:41 | KeepSignal 12월 23일 정오 회차 배포 시각·실제 운영 피드와 화면 검증 기록 | runs/2026-12-23-1200-kst.json | [2938f1c9](https://github.com/holyjoekang/keep121/commit/2938f1c92c845225d3407b94f617522d2a531bf9) |
 | 2026-12-23 17:37 | KeepSignal 12월 23일 정오 싱가포르 신규 3건, 연장 2건과 기한 경과 반영 (#332) | archive.json, gtm/vietnam/data.json, research/2026-12-23/noon/review-audit.md 외 2개 | [8ebf170f](https://github.com/holyjoekang/keep121/commit/8ebf170fd01f6c13de4554bebcb4f10c07d7361f) |
 | 2026-12-23 17:23 | KeepSignal 12월 23일 자정 회차의 운영 피드·화면 검증 및 미발행 이력 기록 | runs/2026-12-23-0000-kst.json | [cf8c277e](https://github.com/holyjoekang/keep121/commit/cf8c277e26527f9525ae049f41cf0101f0faf307) |
 | 2026-12-23 17:19 | signal: 2026-12-23 morning verified opportunity delta (#331) | archive.json, runs/2026-12-23-0000-kst.json, signals.json | [d5f9c994](https://github.com/holyjoekang/keep121/commit/d5f9c994ce807ae7fcf904ca6c06ff5d33b4d0aa) |
 | 2026-12-23 10:16 | KeepSignal AI 영업팀: 2026-12-23 일일 Agent 실행 결과 | agents/daily.json, agents/history/2026-12-23.json, agents/history/index.json 외 1개 | [c4c281bc](https://github.com/holyjoekang/keep121/commit/c4c281bcc00eba4e6f701462837064ee518cb636) |
-| 2026-12-23 07:35 | KeepSignal: 2026-12-22 정오 사업기회 증분 갱신 (#329) | archive.json, runs/2026-12-22-1200-kst.json, signals.json | [63d107a5](https://github.com/holyjoekang/keep121/commit/63d107a545b6821d0ae3b33bf6b3da5755adf37b) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
