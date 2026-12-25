@@ -1,49 +1,52 @@
-"""Offline coverage, including a holiday, a missing close and six-month freeze."""
-from datetime import date, timedelta
-import json
-import sys
-from update import read_picks, build, OUT, BENCH
+"""Offline checks for public snapshots, duplicate names, next-session entry and maturity."""
+from update import OUT, date, timedelta, json, choose, track, SYMBOL, math
 
-groups = read_picks()
 data = json.loads(OUT.read_text())
-expected = {(g['published'], code): g['article'] for g in groups for code, *_ in g['stocks']}
-seen = set()
-for row in data['rows']:
-    key = (row['published'], row['code'])
-    assert key not in seen and expected[key] == row['article']
-    seen.add(key)
-    days, asset, index = row['quotes']
-    assert 1 <= len(days) == len(asset) == len(index) <= 7
-    assert days == sorted(set(days)) and row['published'] < days[0]
-    assert asset[0] > 0 and all(p > 0 for p in index)
-    assert all(p is None or p > 0 for p in asset)
-    end, price, market = row['latest']
-    assert days[-1] <= end <= data['date'] and price > 0 and market > 0
-    assert end == (days[-1] if len(days) == 7 else data['date'])
-    if end == days[-1] and len(days) > 1:
-        assert [price, market] == [asset[-1], index[-1]]
-assert seen
-if "--published" in sys.argv:
-    assert all(k in seen or k[0] >= data["date"] for k in expected)
-g = dict(published='2026-12-24', article='1234567', total=1, stocks=[['000270','기아','test']])
-start = date(2026, 12, 24)
-days = [start, start+timedelta(days=4), start+timedelta(days=12), date(2027,6,28)]
-bars = {BENCH: {d:[100,110] for d in days}, '000270': {d:[200,180] for d in days}}
-del bars['000270'][days[2]]
-partial = build([g], bars, days[1], {})
-assert partial['rows'][0]['quotes'][0] == ['2026-12-28']
-try:
-    build([g], bars, days[2], partial)
-except ValueError:
-    pass
-else:
-    raise AssertionError('Missing latest price')
-for i in range(13,186):
-    d = start+timedelta(days=i)
-    if d.weekday() < 5:
-        for symbol in bars:
-            bars[symbol][d] = [90,95]
-done = build([g], bars, days[-1], partial)
-assert done['rows'][0]['quotes'][1][:2] == [200, None]
-assert build([g], {BENCH:bars[BENCH]}, days[-1], done) == done
-print(len(seen), 'Investing.com records, calendar and missing prices passed')
+history = data['history']
+assert 1 <= len(history) <= 52 and data['date']==history[0]['date']
+assert [g['date'] for g in history]==sorted({g['date'] for g in history},reverse=True)
+for group in history:
+    top = group['top']
+    assert len(top)==len({g['issuer'] for g in top})==10
+    assert group['count']>=group['issuers']*3>=30
+    assert len(group['starts'])==len(group['spy'])==4
+    assert group['starts']==sorted(set(group['starts']))
+    assert len(set(group['symbols']))==len(group['symbols'])==21
+    assert group['symbols']==['SPY']+[s for g in top for s in (g['funds'][0]['symbol'],g['stock']['symbol'])]
+    assert all(a['score']>=b['score'] for a,b in zip(top,top[1:]))
+    for g in top:
+        funds = g['funds']
+        assert len(funds)>=3 and g['assets']==sum(f['aum'] for f in funds)
+        assert all(a['nav'][0]>=b['nav'][0] for a,b in zip(funds,funds[1:]))
+        assert all(len(f['nav'])==4 and f['aum']>=1e8 and SYMBOL.fullmatch(f['symbol']) for f in funds)
+        assert abs(g['score']-sum(f['nav'][0]*f['aum'] for f in funds)/g['assets'])<.00001
+        s = g['stock']
+        assert s['heldBy'] in {f['symbol'] for f in funds}
+        assert 0<s['weight']<=100 and SYMBOL.fullmatch(s['symbol']) and len(s['past'])==4
+        assert 0<=(date.fromisoformat(group['date'])-date.fromisoformat(s['disclosed'])).days<=120
+    if 'track' in group:
+        tr = group['track']
+        assert group['date'] < tr['entry'] <= tr['dates'][0] <= data['date']
+        assert 1<=len(tr['dates'])<=7 and set(tr['returns'])==set(group['symbols'])
+        assert all(tr['entry']<d<=tr['dates'][0] for d in tr['dates'][1:])
+        assert all(len(r)==len(tr['dates']) and all(p is None or math.isfinite(p) for p in r)
+                   for r in tr['returns'].values())
+# Duplicate stock and an ETF with no US-listed equity in the public holdings.
+firms=[dict(funds=[dict(symbol=s) for s in group]) for group in ('A','B','CD')]
+def sample(sym):
+    return [dict(symbol=s,disclosed='2026-12-22') for s in dict(A='X',B='XY',C='',D='Z')[sym]]
+choose(firms,date(2026,12,24),sample)
+assert [g['stock']['symbol'] for g in firms]==list('XYZ')
+start=date(2026,12,24)
+days=[start+timedelta(days=n) for n in range(190) if (start+timedelta(days=n)).weekday()<5 and n!=1]
+prices={'TEST':{d:100+i for i,d in enumerate(days)}}
+example={'date':str(start),'symbols':['TEST']}
+track(example,days[:1],prices)
+assert 'track' not in example
+track(example,days[:3],prices)
+assert example['track']['entry']=='2026-12-28'
+assert example['track']['returns']['TEST']==[round(100/101,5)]
+track(example,days,prices)
+assert len(example['track']['dates'])==7
+assert example['track']['dates'][0]==example['track']['dates'][-1]=='2027-06-28'
+print(len(history),'weeks verified: 10 issuers, 10 ETFs, 10 equities, weights, deduplication and forward dates')

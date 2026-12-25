@@ -1,19 +1,19 @@
-# Investing.com 추천주 추적
+# 펀드사 TOP 10
 
-[KeepStock 인베스팅 추천주](https://keep121.co.kr/stock/investing/) · ProPicks AI 한국 시장 대장주 기사에서 확인한 종목만 추적한다. 공개 표본으로 전체 유료 전략의 성과를 추정하지 않는다. 국내 증권사 성적표와 분리한다.
+[KeepStock에서 열기](https://keep121.co.kr/stock/investing/) · 주식과 ETF 각 10개를 발행사 순위로 묶어서 보거나 따로 본다. 기준일과 수익률 기간을 선택한 뒤 종목 행을 펼치면 편입 비중과 발행사별 산출 내역이 나온다. CSV에는 양쪽을 모두 담는다. 종전 국내 ProPicks 표본은 Git 이력에 보존하며 별도 증권사 성적표는 유지한다.
 
-## 공개 종목 등록
+## 대상과 계산
 
-- 월별 기사를 원문에서 검토한 뒤 picks.json에 published(한국 기준 기사 공개일), article(kr.investing.com/news/stock-market-news/article- 뒤의 번호), total(전략 전체 종목 수), stocks(코드 6자리, 종목명, 공개 근거를 짧게 요약한 설명)를 추가한다. 최초 표본은 [10월](https://kr.investing.com/news/stock-market-news/article-2117141) 3건, [11월](https://kr.investing.com/news/stock-market-news/article-2155301) 3건, [12월](https://kr.investing.com/news/stock-market-news/article-2202308) 4건이다. 12월은 본문에서 편입이 확인되는 코미코를 포함한다.
-- 기사 태그의 종목 전체를 가져오지 않는다. 비교 대상, 편출, 구독 전용, 추정 종목은 제외한다. 한 달 내 같은 코드는 처음 확인된 공개일을 유지하고 다른 달의 재등장은 별도 건으로 보존한다. 기존 행을 지우거나 수익률에 맞춰 표본을 바꾸지 않는다.
-- 시세 수집기는 새 종목을 추론하지 않는다. 공개 목록 변경은 별도 검토하고 다음 시세 갱신 때 반영한다.
+- [TradingView](https://www.tradingview.com/etf-screener/)에서 SPY·VTI·IVV와 같은 주식 분류, 비레버리지, 비인버스, 추종지수 없음, 순자산 1억 달러 이상, 당일 거래 및 1년 NAV 총수익률 확인 기준을 적용한다. 상품명에서 옵션·커버드콜·버퍼 등 일부 전략을 추가로 제외한다. 전체 펀드 시장 순위나 공식 추천이 아니다.
+- ETF 3개 이상인 발행사(issuer) 단위로 현재 순자산을 가중치로 적용해 최근 1년 NAV 총수익률을 평균한다. 분배금 재투자를 반영하며 전환 전 펀드 이력이 포함될 수 있다. 발행사 이름과 상품 브랜드를 구분한다. 각 회사에서 같은 기간 가장 높은 NAV 총수익률을 올린 ETF 하나를 선정한다.
+- [Stock Analysis](https://stockanalysis.com/etf/)가 공개한 상위 보유 목록에서 120일 이내 자료만 사용한다. 미국 상장 주식 링크가 있고 비중이 양수인 종목을 큰 비중 순으로 고른다. ADR과 파트너십 지분을 포함한다. 중복은 후순위 회사에서 건너뛴다. 후보가 없으면 같은 회사의 차순위 ETF로 넘어가며 실제 보유 ETF를 명시한다. 회사별 한 종목이 확보되지 않으면 게시하지 않는다.
+- 선정 시점 과거 1·3·6·12개월은 ETF의 NAV 총수익률과 주식·SPY의 Yahoo Finance 수정종가를 각각 사용한다. 기준일 다음 미국 거래일 수정종가부터 1·2·3·4주 및 3·6개월 후 첫 거래일의 수정종가까지 추적한다. 누적은 최대 6개월로 제한하고 결측은 평균에서 제외한다. 세금, 거래비용, 환율은 별도 반영하지 않는다.
 
-## 계산과 운영
+## 운영
 
-- 일요일 07시(한국 시간) KeepStock weekly에서 update.py를 실행한다. 기존 증권사 메뉴와 같은 네이버페이 증권 일봉과 KODEX 200(069500) 거래일을 사용한다. 통합 시세와 과거 가격 조정에 따라 정규장 종가와 다를 수 있다. 수수료, 세금, 현금 배당을 별도 반영하지 않는다.
-- 공개 다음 거래일 시가부터 1·2·3·4주와 3·6개월 뒤 첫 거래일 종가까지 계산한다. 누적은 기준일과 6개월 중 먼저 도래한 평가일까지다. 개별 수익률과 같은 기간의 KODEX 200 수익률을 각각 산술평균하며 승률은 양수인 건의 비율이다. 미도래와 결측은 제외한다.
-- weekly.json은 공개 근거 및 종목별 quotes(평가일 배열, 종목 가격 배열, ETF 가격 배열)와 latest(누적 평가일 및 두 종가)를 보관한다. 첫 가격은 시가다. 완료된 6개월 기록은 고정한다. 시세 오류나 기존 자료 유실 시 게시하지 않는다.
-- 저장소에서 Python 3.11 이상으로 `python3 stock/investing/verify.py`를 실행한다. 일요일 갱신은 `python3 stock/investing/update.py && python3 stock/investing/verify.py --published`로 검증한다. 월별·전체 전환, 일곱 기간, 상세와 기사 링크, CSV, 글자 확대, 모바일 메뉴와 복귀를 확인한다.
+일요일 한국 시간 07시 KeepStock weekly에서 update.py가 weekly.json을 갱신한다. 최대 52회 원본 순위를 보관하고 과거 순위에서 이탈해도 기존 선택을 고정해 추적한다. 기준일 역행, 수집 오류, 검증 실패 시 직전 게시본을 유지한다. GitHub Actions에서 실패한 자료의 원인을 확인한다.
+
+Python 3.11 이상과 curl이 필요하다. 저장소 루트에서 `python3 stock/investing/verify.py`로 점검한다. 주말 수집은 `python3 stock/investing/update.py && python3 stock/investing/verify.py`로 확인한다. 모바일과 데스크톱에서 메뉴, 기준일·기간 선택, 10개씩의 목록, 증빙 링크, CSV, 글자 확대와 복귀를 확인한다.
 
 <!-- keep121-menu-log:begin -->
 ## 최근 메뉴 변경

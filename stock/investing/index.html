@@ -2,17 +2,17 @@
 <html lang="ko" class="keep-product">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Investing.com 추천주 추적 | KeepStock</title>
+<title>펀드사 TOP 10 · 주식 10선과 ETF 10선 | KeepStock</title>
 <meta name="theme-color" content="#101419"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="description" content="ProPicks AI 한국 시장 대장주의 공개 종목을 월별로 추적하고 KODEX 200과 비교하세요.">
+<meta name="description" content="미국 상장 주식형 ETF의 1년 실적으로 펀드사 10곳을 선정하고 보유 주식 10개와 대표 ETF 10개를 추적합니다.">
 <link rel="canonical" href="https://keep121.co.kr/stock/investing/">
-<meta property="og:title" content="Investing.com 추천주 추적 | KeepStock"><meta property="og:description" content="ProPicks AI 한국 시장 대장주의 공개 종목을 월별로 추적하고 KODEX 200과 비교하세요.">
+<meta property="og:title" content="펀드사 TOP 10 · 주식 10선과 ETF 10선 | KeepStock"><meta property="og:description" content="미국 상장 주식형 ETF의 1년 실적으로 펀드사 10곳을 선정하고 보유 주식 10개와 대표 ETF 10개를 추적합니다.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://keep121.co.kr/stock/investing/">
 <meta property="og:image" content="https://keep121.co.kr/stock/icon.png"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="금색 주가 막대가 있는 KeepStock 로고">
 <meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://keep121.co.kr/stock/icon.png">
 <link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png">
 <link rel="stylesheet" href="../../assets/css/keep-family-ci.css"><link rel="stylesheet" href="../stock.css?v=3">
-<link rel="stylesheet" href="../test/tabs.css?v=5"><link rel="stylesheet" href="investing.css?v=1">
+<link rel="stylesheet" href="../test/tabs.css?v=5"><link rel="stylesheet" href="investing.css?v=2">
 <script defer src="../test/tabs.js?v=1"></script>
 </head>
 <body id="top">
@@ -24,32 +24,52 @@
 <div class="tools"><button id="font" aria-pressed="false"><b aria-hidden="true">가⁺</b><span>글자 크게</span></button>
 </div>
 <button class="menu-toggle" aria-controls="stock-menu" aria-expanded="false" hidden>메뉴</button>
-<nav id="stock-menu" class="stocknav wrap" aria-label="KeepStock 메뉴"><a href="../">관심종목</a><a href="../test/"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v17h18M7 14l4-5 4 3 6-8"/></svg>추천주 성적표</a><a href="./" aria-current="page">인베스팅 추천주</a><a href="../etf/">미국 ETF</a></nav>
+<nav id="stock-menu" class="stocknav wrap" aria-label="KeepStock 메뉴"><a href="../">관심종목</a><a href="../test/"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v17h18M7 14l4-5 4 3 6-8"/></svg>추천주 성적표</a><a href="./" aria-current="page">펀드사 TOP 10</a><a href="../etf/">미국 ETF</a></nav>
 </div></header>
 <main class="wrap">
 <div class="intro">
-  <div><div class="tag">ProPicks AI · 한국 시장 대장주</div>
-  <h1>Investing.com 추천주 추적</h1></div>
-  <label>공개 월 <select id="month" disabled aria-label="기사 공개 월"><option>불러오는 중</option></select></label>
+  <div><div class="tag">미국 상장 주식형 ETF · 최근 1년 실적</div>
+  <h1>펀드사 TOP 10</h1></div>
+  <label>선정 기준일 <select id="week" disabled><option>조회 중</option></select></label>
 </div>
-<p id="stamp" role="status">추천 기록을 확인하고 있습니다.</p>
-<noscript>성적표를 보려면 자바스크립트를 켜 주세요.</noscript>
-<section id="tracking" hidden aria-label="추천 성과">
-  <div id="periods" role="group" aria-label="보유 기간"></div>
-  <div id="summary" aria-live="polite"></div>
-  <div class="heading"><h2 id="caption">종목별 수익률</h2><button id="csv">CSV 저장</button></div>
-  <div id="records"></div>
-  <p id="sources"></p>
+<p id="scope" role="status">펀드사 성적과 보유 종목을 확인하고 있습니다.</p>
+<noscript>주식과 ETF 목록을 보려면 자바스크립트를 켜 주세요.</noscript>
+<section id="fundResults" hidden aria-label="펀드사별 주식과 ETF">
+  <div class="switches" role="group" aria-label="표시 대상">
+    <button data-view="both" aria-pressed="true">한눈에</button>
+    <button data-view="stock" aria-pressed="false">주식 10</button>
+    <button data-view="etf" aria-pressed="false">ETF 10</button>
+  </div>
+  <div class="controls">
+    <label>수익률 <select id="term">
+      <optgroup label="선정 당시 과거 실적">
+       <option value="0">과거 1년</option><option value="1">과거 6개월</option>
+       <option value="2">과거 3개월</option><option value="3">과거 1개월</option>
+      </optgroup>
+      <optgroup label="선정 후 추적">
+       <option value="4">선정 후 누적</option><option value="5">선정 후 1주</option>
+       <option value="6">선정 후 2주</option><option value="7">선정 후 3주</option>
+       <option value="8">선정 후 4주</option><option value="9">선정 후 3개월</option>
+       <option value="10">선정 후 6개월</option>
+      </optgroup>
+    </select></label>
+    <button id="csv">CSV 저장</button>
+  </div>
+  <div id="metrics" aria-live="polite"></div>
+  <p id="note"></p>
+  <div id="board"></div>
+  <p class="muted">종목을 누르면 보유 비중, 보유 내역 기준일, 펀드사별 계산 근거를 볼 수 있습니다.</p>
 </section>
-<details class="method"><summary>추천 기준과 계산 방법</summary>
-<p>Investing.com 한국어판 월별 기사에서 편입이 명시된 종목만 기록합니다. 단순 언급이나 편출 종목은 제외합니다. 기사 공개일은 실제 전략 편입일과 다를 수 있습니다. 구독자 전용 종목이 빠져 있어 전략 전체의 성과로 해석할 수 없습니다.</p>
-<p>기사 공개 다음 국내 거래일 시가를 기준으로 1~4주, 3·6개월이 되는 날 또는 이후 첫 거래일의 종가를 비교합니다. ‘누적’은 시세 기준일까지, 최대 6개월까지 계산합니다. 중간 편출과 관계없이 같은 기간을 적용합니다.</p>
-<p>평균은 건별 수익률의 산술평균입니다. 승률은 수익률이 0%를 넘는 건의 비율입니다. 대기 중이거나 시세가 없는 건은 모두 제외합니다. 같은 종목도 공개 월이 다르면 별도 집계합니다. KODEX 200도 각 종목과 같은 날짜를 적용합니다.</p>
-<p>기존 증권사 성적표와 동일한 네이버페이 증권 일봉을 사용합니다. 통합 시세와 가격 조정으로 정규장 종가와 다를 수 있습니다. 배당금·세금·거래비용을 따로 반영하지 않은 모의 성과입니다.</p>
+<details class="method"><summary>어떻게 뽑고 추적하나요?</summary>
+<p><b>펀드사 순위</b>는 TradingView의 미국 상장 주식형 ETF 발행사 기준입니다. 추종지수가 없고 레버리지·인버스에 해당하지 않는 순자산 1억 달러 이상 상품 중 1년 순자산가치(NAV) 총수익률이 있는 상품을 비교합니다. 상품명에 옵션·버퍼 등 특정 전략이 표시된 상품도 일부 제외합니다.</p>
+<p>해당 상품이 3개 이상인 회사별로 최근 1년 NAV 총수익률을 현재 순자산으로 가중평균합니다. 분배금 재투자를 반영하며, ETF 전환 이전 펀드의 실적을 포함할 수 있습니다. 회사 전체의 계좌 수익률과 다릅니다. 운용 브랜드와 발행사 이름도 다를 수 있습니다.</p>
+<p><b>ETF 10선</b>은 회사마다 1년 NAV 총수익률이 가장 높은 상품입니다. <b>주식 10선</b>은 해당 ETF의 공개 보유 목록에서 비중이 가장 큰 미국 상장 주식입니다. 예탁증서와 파트너십 지분을 포함합니다. 앞 순위에서 선정한 종목은 건너뛰며, 적합한 종목이 없으면 같은 회사의 다음 ETF에서 찾습니다. 공개 목록은 최대 25개 항목이며 120일 이내 자료를 사용합니다.</p>
+<p><b>기간별 성과</b>에서 과거 실적은 선정 시점의 주식 수정종가와 ETF NAV 기준입니다. 자료별 갱신 시차가 있습니다. 선정 후 수익률은 기준일 다음 미국 거래일 수정종가부터 각 기간이 지난 첫 거래일 수정종가까지 계산합니다. 누적은 최대 6개월입니다. 주식과 ETF 평균은 각각 확인된 종목의 단순평균이며 SPY는 S&amp;P 500 비교용 ETF입니다.</p>
+<p>모든 수익률은 달러 기준이며 환율·세금·거래비용은 별도로 반영하지 않습니다. 주간 선정 내역은 52회까지 보관합니다. 과거 성과가 미래 수익을 보장하지 않습니다.</p>
+<div class="links"><a href="https://www.tradingview.com/etf-screener/">TradingView ETF</a><a href="https://stockanalysis.com/etf/">Stock Analysis 보유 내역</a><a href="https://finance.yahoo.com/quote/SPY/history/">Yahoo Finance 시세</a></div>
 </details>
-<footer>매주 일요일 오전 7시 시세 갱신 시작 · 투자 권유가 아닙니다.<a href="../test/">증권사 성적표 →</a></footer>
+<footer>매주 일요일 오전 7시 갱신 시작 · 한국 시간<a href="../etf/">미국 ETF 순위 →</a></footer>
 </main>
-<script src="../test/engine.js?v=4"></script>
 <script src="../weekly.js?v=1"></script>
-<script src="investing.js?v=1"></script>
+<script src="investing.js?v=2"></script>
 </body></html>
