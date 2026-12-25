@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko" class="keep-product">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Investing.com 추천주 추적 | KeepStock</title>
+<meta name="theme-color" content="#101419"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="ProPicks AI 한국 시장 대장주의 공개 종목을 월별로 추적하고 KODEX 200과 비교하세요.">
+<link rel="canonical" href="https://keep121.co.kr/stock/investing/">
+<meta property="og:title" content="Investing.com 추천주 추적 | KeepStock"><meta property="og:description" content="ProPicks AI 한국 시장 대장주의 공개 종목을 월별로 추적하고 KODEX 200과 비교하세요.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://keep121.co.kr/stock/investing/">
+<meta property="og:image" content="https://keep121.co.kr/stock/icon.png"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="금색 주가 막대가 있는 KeepStock 로고">
+<meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://keep121.co.kr/stock/icon.png">
+<link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png">
+<link rel="stylesheet" href="../../assets/css/keep-family-ci.css"><link rel="stylesheet" href="../stock.css?v=3">
+<link rel="stylesheet" href="../test/tabs.css?v=5"><link rel="stylesheet" href="investing.css?v=1">
+<script defer src="../test/tabs.js?v=1"></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand keep-ci" data-tone="dark" href="../" aria-label="KeepStock 홈">
+<svg viewBox="4 3 40 44" aria-hidden="true"><path d="M12 40V22a12 12 0 0 1 24 0v18" stroke="white" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M18 34v-5m6 5v-9m6 9V21" stroke="#ffbd54" stroke-width="3.6" stroke-linecap="round"/></svg>
+<svg viewBox="-3 3 251 54" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0 8V40M19 8L3 25M8 20L20 40 M28 29H50A11 11 0 1 0 48 35.3 M56 29H78A11 11 0 1 0 76 35.3 M86 18V52"/><circle cx="97" cy="29" r="11"/><path d="M137 12C126 2 109 14 122 22L133 27C147 35 129 47 116 37 M149 10V33Q149 41 158 40M143 18H157 M187 29A11 11 0 1 1 165 29A11 11 0 1 1 187 29 M213 21A11 11 0 1 0 213 37 M222 8V40M241 18L222 34M231 27L243 40"/></g></svg>
+</a>
+<div class="tools"><button id="font" aria-pressed="false"><b aria-hidden="true">가⁺</b><span>글자 크게</span></button>
+</div>
+<button class="menu-toggle" aria-controls="stock-menu" aria-expanded="false" hidden>메뉴</button>
+<nav id="stock-menu" class="stocknav wrap" aria-label="KeepStock 메뉴"><a href="../">관심종목</a><a href="../test/"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v17h18M7 14l4-5 4 3 6-8"/></svg>추천주 성적표</a><a href="./" aria-current="page">인베스팅 추천주</a><a href="../etf/">미국 ETF</a></nav>
+</div></header>
+<main class="wrap">
+<div class="intro">
+  <div><div class="tag">ProPicks AI · 한국 시장 대장주</div>
+  <h1>Investing.com 추천주 추적</h1></div>
+  <label>공개 월 <select id="month" disabled aria-label="기사 공개 월"><option>불러오는 중</option></select></label>
+</div>
+<p id="stamp" role="status">추천 기록을 확인하고 있습니다.</p>
+<noscript>성적표를 보려면 자바스크립트를 켜 주세요.</noscript>
+<section id="tracking" hidden aria-label="추천 성과">
+  <div id="periods" role="group" aria-label="보유 기간"></div>
+  <div id="summary" aria-live="polite"></div>
+  <div class="heading"><h2 id="caption">종목별 수익률</h2><button id="csv">CSV 저장</button></div>
+  <div id="records"></div>
+  <p id="sources"></p>
+</section>
+<details class="method"><summary>추천 기준과 계산 방법</summary>
+<p>Investing.com 한국어판 월별 기사에서 편입이 명시된 종목만 기록합니다. 단순 언급이나 편출 종목은 제외합니다. 기사 공개일은 실제 전략 편입일과 다를 수 있습니다. 구독자 전용 종목이 빠져 있어 전략 전체의 성과로 해석할 수 없습니다.</p>
+<p>기사 공개 다음 국내 거래일 시가를 기준으로 1~4주, 3·6개월이 되는 날 또는 이후 첫 거래일의 종가를 비교합니다. ‘누적’은 시세 기준일까지, 최대 6개월까지 계산합니다. 중간 편출과 관계없이 같은 기간을 적용합니다.</p>
+<p>평균은 건별 수익률의 산술평균입니다. 승률은 수익률이 0%를 넘는 건의 비율입니다. 대기 중이거나 시세가 없는 건은 모두 제외합니다. 같은 종목도 공개 월이 다르면 별도 집계합니다. KODEX 200도 각 종목과 같은 날짜를 적용합니다.</p>
+<p>기존 증권사 성적표와 동일한 네이버페이 증권 일봉을 사용합니다. 통합 시세와 가격 조정으로 정규장 종가와 다를 수 있습니다. 배당금·세금·거래비용을 따로 반영하지 않은 모의 성과입니다.</p>
+</details>
+<footer>매주 일요일 오전 7시 시세 갱신 시작 · 투자 권유가 아닙니다.<a href="../test/">증권사 성적표 →</a></footer>
+</main>
+<script src="../test/engine.js?v=4"></script>
+<script src="../weekly.js?v=1"></script>
+<script src="investing.js?v=1"></script>
+</body></html>

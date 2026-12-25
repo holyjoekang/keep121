@@ -26,13 +26,19 @@
 
 [추천주 운영 방법](test/README.md)에 따라 기존 100건과 최근 추천 목록을 구분해 매주 새 의견과 기간별 성적을 반영합니다.
 
+## 인베스팅 추천주
+
+[Investing.com 추천주 추적](https://keep121.co.kr/stock/investing/)에서 ProPicks AI ‘한국 시장 대장주’의 월별 공개 종목과 6개월까지의 성과를 확인합니다. 국내 증권사 순위와 분리하며 기사 공개 다음 거래일 시가부터 KODEX 200과 함께 비교합니다. [자료 추가와 검증](investing/README.md)
+
+상단 메뉴에서 네 화면을 오갈 수 있습니다. 모바일에서는 ‘메뉴’를 누르면 두 열로 열리고, Esc로 닫으면 버튼으로 돌아옵니다.
+
 ## 미국 ETF 수익률 TOP 10
 
 [미국 ETF](https://keep121.co.kr/stock/etf/)에서 1주·1개월·3개월·6개월별 수익률 상위 10개와 나스닥 종합·S&P 500을 비교합니다. 레버리지 포함·제외 각각 10개씩 집계하며, 종목별 투자 대상을 한 줄로 표시합니다. 종목을 누르면 영문 상품명과 시작·종료 종가 및 지수 대비 차이가 보입니다. [선정 및 검증 방법](etf/README.md)
 
 ## 일요일 자동 갱신
 
-[KeepStock weekly](https://github.com/holyjoekang/keep121/actions/workflows/keepstock-weekly.yml)는 토요일 22:00 UTC(한국 일요일 07:00)에 두 Python 수집기를 실행합니다. 실제 반영까지 대기 시간이 있습니다. 한쪽이 실패해도 성공한 쪽만 반영하고 실패한 쪽은 이전 자료를 유지합니다. 로그 확인 후 Run workflow로 재실행할 수 있습니다. Pages 빌드를 요청하며 운영 화면은 배포본과 main의 JSON 중 더 최근 기준일을 선택합니다. 개별 시세 실시간 조회와는 별도로 관리합니다.
+[KeepStock weekly](https://github.com/holyjoekang/keep121/actions/workflows/keepstock-weekly.yml)는 토요일 22:00 UTC(한국 일요일 07:00)에 세 Python 수집기를 실행합니다. 실제 반영까지 대기 시간이 있습니다. 각 수집 결과를 별도 검증하며 실패한 자료는 이전 자료를 유지합니다. 로그 확인 후 Run workflow로 재실행할 수 있습니다. Pages 빌드를 요청하며 운영 화면은 배포본과 main의 JSON 중 더 최근 기준일을 선택합니다. 개별 시세 실시간 조회와는 별도로 관리합니다.
 
 ## 점검
 
