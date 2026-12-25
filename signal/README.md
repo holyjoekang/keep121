@@ -370,11 +370,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-25 10:15 | KeepSignal AI 영업팀: 2026-12-25 일일 Agent 실행 결과 | agents/daily.json, agents/history/2026-12-25.json, agents/history/index.json 외 1개 | [0c006d50](https://github.com/holyjoekang/keep121/commit/0c006d50ecd8711b04ac3681b8dbe34d9158cec9) |
 | 2026-12-25 08:28 | KeepSignal 12월 25일 자정 회차 원문 재확인 범위와 배포·운영 검증 기록 | runs/2026-12-25-0000-kst.json | [3ceee314](https://github.com/holyjoekang/keep121/commit/3ceee314b68136c55597e62b261ab3ced27d1fe0) |
 | 2026-12-25 08:25 | KeepSignal 12월 25일 자정 · 한국·중국·일본 신규 8건과 재확인 3건, 마감 7건 반영 (#337) | archive.json, runs/2026-12-25-0000-kst.json, signals.json | [61ac27a2](https://github.com/holyjoekang/keep121/commit/61ac27a256cb040602cdc9798909a2f4d0a62d44) |
 | 2026-12-24 12:18 | KeepSignal 12월 24일 정오 회차 원문 재확인 범위와 배포·운영 검증 기록 | runs/2026-12-24-1200-kst.json | [e3639334](https://github.com/holyjoekang/keep121/commit/e36393344e5abb6c9cc4140ff81cf62955392eb7) |
 | 2026-12-24 12:14 | KeepSignal 12월 24일 정오 · 한국·중국·일본 기회 6건 추가, 싱가포르 접수 1건 종료 (#335) | archive.json, runs/2026-12-24-1200-kst.json, signals.json | [a64c5c72](https://github.com/holyjoekang/keep121/commit/a64c5c7242042ff158edce8f64e5d6c7d3e35d87) |
-| 2026-12-24 10:22 | KeepSignal AI 영업팀: 2026-12-24 일일 Agent 실행 결과 | agents/daily.json, agents/history/2026-12-24.json, agents/history/index.json 외 1개 | [ad9ccfa6](https://github.com/holyjoekang/keep121/commit/ad9ccfa61d6ea4974a382ba81cd855f5e086d280) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)

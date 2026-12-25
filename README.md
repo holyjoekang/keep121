@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 3ceee314b68136c55597e62b261ab3ced27d1fe0 -->
+<!-- keep121-menu-through: 480b6592029021a10391f771f3ea6cf75aded368 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-25 11:47 | KeepStock · Investing.com 공개 추천주 추적과 주간 수익률 비교 (#338) | stock/etf/index.html, stock/index.html, stock/investing/index.html 외 9개 | [480b6592](https://github.com/holyjoekang/keep121/commit/480b6592029021a10391f771f3ea6cf75aded368) |
+| 2026-12-25 10:15 | KeepSignal AI 영업팀: 2026-12-25 일일 Agent 실행 결과 | signal/agents/daily.json, signal/agents/history/2026-12-25.json, signal/agents/history/index.json 외 1개 | [0c006d50](https://github.com/holyjoekang/keep121/commit/0c006d50ecd8711b04ac3681b8dbe34d9158cec9) |
 | 2026-12-25 08:28 | KeepSignal 12월 25일 자정 회차 원문 재확인 범위와 배포·운영 검증 기록 | signal/runs/2026-12-25-0000-kst.json | [3ceee314](https://github.com/holyjoekang/keep121/commit/3ceee314b68136c55597e62b261ab3ced27d1fe0) |
 | 2026-12-25 08:25 | KeepSignal 12월 25일 자정 · 한국·중국·일본 신규 8건과 재확인 3건, 마감 7건 반영 (#337) | signal/archive.json, signal/runs/2026-12-25-0000-kst.json, signal/signals.json | [61ac27a2](https://github.com/holyjoekang/keep121/commit/61ac27a256cb040602cdc9798909a2f4d0a62d44) |
 | 2026-12-25 06:34 | #336 KeepExpert 2026-12-25 — six rolling briefs, current-date correction | expert/brief/archive/2026-12-25.json, expert/brief/latest.json, expert/brief/trends/2026-12-25/dahyun-jung.json 외 5개 | [74f3c540](https://github.com/holyjoekang/keep121/commit/74f3c54097fc60205d9e2ba3198d04c3e213e8df) |
-| 2026-12-25 06:01 | news: 2026-12-25 성탄절 정규판 발행 | news/archive/2026-12-25.json, news/archive/index.json, news/latest.json | [286b4cef](https://github.com/holyjoekang/keep121/commit/286b4cefaff01c7141b1c4660ddad963c124ffea) |
-| 2026-12-24 21:06 | chore(trend): refresh daily joke cache for 2026-12-25 | trend/jokes/index.html | [a4251f21](https://github.com/holyjoekang/keep121/commit/a4251f215be9f41ae99fe5d7c4cd5a9a504cfaaa) |
 <!-- keep121-menu-log:end -->
