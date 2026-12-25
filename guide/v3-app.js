@@ -251,7 +251,15 @@ function renderSheet() {
   el.innerHTML = `<div class="scrim" data-act="close"></div><div class="sheet" role="dialog" aria-modal="true"><div class="grabber"></div><button class="sheet-x" data-act="close" aria-label="닫기">완료</button>${h}</div>`;
 }
 const scanMsg = t => { const x = document.getElementById('scanmsg'); if (x) x.textContent = t; };
-function byTag(v) { const p = s.people.find(p => p.device && p.device === String(v).trim()); if (!p) { scanMsg('등록되지 않은 태그: ' + v); buzz([60, 40, 60]); return; } if (open()?.checks[p.id]) { scanMsg(p.name + ' — 이미 확인됨 (중복 무시)'); return; } if (check(p, '태그 스캔')) scanMsg(p.name + ' 확인 · 남은 ' + pending().length + '명'); else scanMsg(p.name + ' 확인 미저장 — 다시 시도하세요.'); }
+function byTag(v) {
+  const p = s.people.find(p => p.device && p.device === String(v).trim());
+  if (!p) { scanMsg('등록되지 않은 태그: ' + v); buzz([60, 40, 60]); return; }
+  if (!live() || !open()) { scanMsg('진행 중인 점호가 없습니다.'); return; }
+  if (p.left) { scanMsg(p.name + ' — 이번 점호의 확인 대상이 아닙니다.'); return; }
+  if (open().checks[p.id]) { scanMsg(p.name + ' — 이미 확인됨 (중복 무시)'); return; }
+  if (check(p, '태그 스캔')) scanMsg(p.name + ' 확인 · 남은 ' + pending().length + '명');
+  else scanMsg(p.name + ' 확인 미저장 — 다시 시도하세요.');
+}
 async function startCam() {
   if (!('BarcodeDetector' in window) || !navigator.mediaDevices) return scanMsg('이 브라우저는 QR 카메라 인식을 지원하지 않습니다. ID를 직접 입력하세요.');
   try {
