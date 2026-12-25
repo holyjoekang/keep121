@@ -35,10 +35,10 @@ jobs:
       - name: Korean recommendations and holding periods
         id: korea
         run: python3 stock/test/update.py && node stock/test/verify.cjs
-      - name: Investing.com public recommendations
+      - name: US equity ETF issuer rankings and tracked stock picks
         id: investing
         if: ${{ !cancelled() }}
-        run: python3 stock/investing/update.py && python3 stock/investing/verify.py --published
+        run: python3 stock/investing/update.py && python3 stock/investing/verify.py
       - name: US ETF leaderboard and two indices
         id: us
         if: ${{ !cancelled() }}
