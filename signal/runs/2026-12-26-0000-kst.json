@@ -11,7 +11,37 @@
   },
   "count": 299,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "verifiedAt": "2026-12-26T08:52:30.148+09:00",
+    "url": "https://keep121.co.kr/signal/",
+    "status": "verified",
+    "runId": "2026-12-26-0000-kst",
+    "count": 299,
+    "activeCount": 223,
+    "changes": {
+      "new": 6,
+      "updated": 13,
+      "held": 0,
+      "closed": 9
+    },
+    "feedStatus": "자료 기준 2026-12-26T08:43:38+09:00 · 매일 00:00 / 12:00 KST 조사 시작 · 공개 사실 검증, 구매 수요는 별도 확인",
+    "displayed": 223,
+    "desktop": true,
+    "mobile": true,
+    "brief": true,
+    "newSearch": true,
+    "inactiveHidden": true,
+    "errors": [],
+    "httpStatus": 200,
+    "publishedAt": "2026-12-26T08:51:31.000+09:00",
+    "commit": "1722867f4fe61989be40f1d88cc339cd7d2fd660",
+    "mergeCommit": "4768f92e49b3f3bef9e77cba69c5b4dbbff345d4",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/342",
+    "workflow": "https://github.com/holyjoekang/keep121/actions/runs/51866709739",
+    "notes": "메뉴 README 자동 갱신 후 후속 배포 성공. 병합본·배포본·실제 공개 피드 일치. PC와 모바일에서 상세 보기, 신규 검색 및 비활성 제외 확인. 서울 쇼룸 모바일 카드에는 개별 사진 없이 기존 기본 배경이 표시된다.",
+    "feedRunId": "2026-12-26-0000-kst",
+    "changedKeys": []
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
@@ -14076,5 +14106,333 @@
         "reason": "다른 기회의 신규 등록·상태·점수 변화"
       }
     }
+  },
+  "activeCount": 223,
+  "checks": {
+    "data": "passed",
+    "regression": "passed",
+    "ui": {
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "result": "passed"
+    },
+    "ci": {
+      "pullRequest": [
+        "https://github.com/holyjoekang/keep121/actions/runs/51866252580/job/160352576173",
+        "https://github.com/holyjoekang/keep121/actions/runs/51866252519/job/160352575977"
+      ],
+      "main": [
+        "https://github.com/holyjoekang/keep121/actions/runs/51866653011",
+        "https://github.com/holyjoekang/keep121/actions/runs/51866652964"
+      ]
+    }
+  },
+  "execution": {
+    "scheduledFor": "2026-12-26T00:00:00+09:00",
+    "originalTrigger": "2026-12-25T15:36:22.366+09:00",
+    "resumedAt": "2026-12-26T08:38:11+09:00",
+    "missedRuns": [
+      "2026-12-25-1200-kst"
+    ],
+    "delayed": true,
+    "notes": "12월 25일 정오 회차는 15시 36분 지연 호출 후 조사 중 실행이 끊겨 검증 및 별도 발행이 이뤄지지 않았다. 중단 원인은 확인되지 않았다. 26일 아침 재개 시 도래한 자정 회차로 원문을 다시 읽고 직전 정상 피드에서 누적된 마감과 연장을 반영했다. 정오 회차는 소급 발행하지 않았다."
+  },
+  "research": {
+    "scope": "기존 활성 65건의 원문을 대상으로 상위·마감 임박·순환 조사를 진행했다. 별도로 싱가포르 통합 목록과 기존 ID를 대조하여 마감 처리됐던 창이공항 공고 재개를 확인했다. 전수 재검증은 아니다.",
+    "independentReview": "신규 6건의 업체 및 프로젝트 중복, 선행 자격과 신청 기한을 별도 검토했다. 싱가포르 2건은 원래 ID로 변경했다. 서울시 첨부 공고에서 이메일 도착 기준을 대조했다.",
+    "sourceChecks": [
+      {
+        "id": "ecredible-learning-platform-rfp-20261207",
+        "readAt": "2026-12-26T08:39:46.978549+09:00"
+      },
+      {
+        "id": "boe-shenyang-terminal-base-20261206",
+        "readAt": "2026-12-26T08:39:47.155891+09:00"
+      },
+      {
+        "id": "zhuhai-yiyuan-semiconductor-phase2-20261205",
+        "readAt": "2026-12-26T08:39:47.237795+09:00"
+      },
+      {
+        "id": "toshiba-wingarc-delivery-slip-poc-20261204",
+        "readAt": "2026-12-26T08:39:46.993133+09:00"
+      },
+      {
+        "id": "vsip-vietnam-network-expansion-20261204",
+        "readAt": "2026-12-26T08:39:50.660623+09:00"
+      },
+      {
+        "id": "miyoshi-johor-plant-20261201",
+        "readAt": "2026-12-26T08:39:47.360970+09:00"
+      },
+      {
+        "id": "schneider-tuas-20260917",
+        "browserReadAt": "2026-12-25T23:45:29.459Z"
+      },
+      {
+        "id": "sats-pallet-dollies-ct2612x103",
+        "access": "직접 조회 제한, 기존 확인일 유지",
+        "note": "SATS 상세 직접 재접속 제한. 이전 상세 28일과 목록 27일의 차이로 보수적인 추천 종료 유지."
+      },
+      {
+        "id": "sia-supplier-network",
+        "readAt": "2026-12-26T08:39:47.555969+09:00"
+      },
+      {
+        "id": "psa-ev-maintenance-4019546",
+        "browserReadAt": "2026-12-25T23:45:26.137Z",
+        "note": "PSA 공식 공고에서 28일 정오 마감 확인."
+      },
+      {
+        "id": "hitachi-builmirai-open-innovation-20261208",
+        "readAt": "2026-12-26T08:39:47.523372+09:00"
+      },
+      {
+        "id": "yanmu-songjiang-atomic-optics-20261209",
+        "readAt": "2026-12-26T08:39:47.984613+09:00"
+      },
+      {
+        "id": "cag-smoke-control-2026-00808",
+        "readAt": "2026-12-26T08:39:47.961838+09:00"
+      },
+      {
+        "id": "mandai-hornbill-playground-mpd-wlc-t26-12-02205",
+        "readAt": "2026-12-26T08:39:47.943551+09:00",
+        "note": "Mandai 02205 설계·시공 1월 6일 14시 SGT로 변경."
+      },
+      {
+        "id": "cag-smart-manhole-trial-2026-00814",
+        "readAt": "2026-12-26T08:39:47.961838+09:00"
+      },
+      {
+        "id": "yeongdeungpo-ai-education-2027",
+        "readAt": "2026-12-26T08:39:53.426374+09:00"
+      },
+      {
+        "id": "kiria-robot-manufacturing-2027",
+        "readAt": "2026-12-26T08:39:48.214089+09:00"
+      },
+      {
+        "id": "airchina-database-support-20261214",
+        "readAt": "2026-12-26T08:39:48.532915+09:00"
+      },
+      {
+        "id": "jp-mof-637753",
+        "readAt": "2026-12-26T08:39:48.345663+09:00",
+        "note": "설명서 교부 기간이 25일 17시에 종료. 최종 투찰 기한과 구분."
+      },
+      {
+        "id": "sa-stc-mofa-202612",
+        "browserReadAt": "2026-12-25T23:41:14.451Z",
+        "note": "브라우저에서 공식 본문 확인. 기존 원청과의 계약을 재확인했고 별도 모집으로 분류하지 않았다."
+      },
+      {
+        "id": "jbba-shanghai-east-china-fair-202703",
+        "readAt": "2026-12-26T08:39:48.680301+09:00"
+      },
+      {
+        "id": "cag-mma-apron-field-trial-2026-00825",
+        "readAt": "2026-12-26T08:39:48.820460+09:00"
+      },
+      {
+        "id": "mandai-night-safari-live-camera-wrs-shw-q26-12-02209",
+        "readAt": "2026-12-26T08:39:47.943551+09:00"
+      },
+      {
+        "id": "at-heb-central-market-2027",
+        "readAt": "2026-12-26T08:39:48.794568+09:00"
+      },
+      {
+        "id": "qa-qu-6227-2026",
+        "access": "직접 조회 제한, 기존 확인일 유지",
+        "note": "카타르 조달 포털 재접속 시간 초과."
+      },
+      {
+        "id": "jp-jfc-9-014",
+        "readAt": "2026-12-26T08:39:53.433195+09:00"
+      },
+      {
+        "id": "qa-mecc-6099-2026",
+        "access": "직접 조회 제한, 기존 확인일 유지",
+        "note": "카타르 조달 포털 재접속 시간 초과."
+      },
+      {
+        "id": "sg-tll-managed-security-20261106",
+        "readAt": "2026-12-26T08:39:47.961838+09:00"
+      },
+      {
+        "id": "kocema-cspi-chiba-2027",
+        "readAt": "2026-12-26T08:39:50.228008+09:00"
+      },
+      {
+        "id": "cag-crm-ballroom-2026-00828",
+        "readAt": "2026-12-26T08:39:47.961838+09:00"
+      },
+      {
+        "id": "airchina-domain-service-20261218",
+        "readAt": "2026-12-26T08:39:50.826773+09:00"
+      },
+      {
+        "id": "hk-cyberport-dtspp-2-sp-202612",
+        "readAt": "2026-12-26T08:39:50.964904+09:00"
+      },
+      {
+        "id": "za-ortdm-scmu-26-26-27",
+        "readAt": "2026-12-26T08:39:56.687487+09:00"
+      },
+      {
+        "id": "kothea-whx-dubai-2027",
+        "readAt": "2026-12-26T08:39:51.267025+09:00"
+      },
+      {
+        "id": "cag-carpark-posts-2026-00832",
+        "readAt": "2026-12-26T08:39:48.820460+09:00"
+      },
+      {
+        "id": "tll-raman-laser-enclosure-itq-cp-1612-666-kx",
+        "readAt": "2026-12-26T08:39:47.961838+09:00"
+      },
+      {
+        "id": "cae-guangzhou-ltl-20261219",
+        "readAt": "2026-12-26T08:39:51.824943+09:00"
+      },
+      {
+        "id": "airchina-cargo-shandong-delivery-20261218",
+        "readAt": "2026-12-26T08:39:52.249369+09:00"
+      },
+      {
+        "id": "kccmic-bangkok-thaifex-horec-2027",
+        "readAt": "2026-12-26T08:39:52.610406+09:00"
+      },
+      {
+        "id": "airchina-cargo-urumqi-lodging-20261219",
+        "readAt": "2026-12-26T08:39:53.070078+09:00"
+      },
+      {
+        "id": "mof-port-alv-ax-2026-1589",
+        "readAt": "2026-12-26T08:39:53.383513+09:00"
+      },
+      {
+        "id": "cnah-hohhot-linen-20261221",
+        "readAt": "2026-12-26T08:39:53.832080+09:00"
+      },
+      {
+        "id": "cae-beijing-filtration-logistics-20261218",
+        "readAt": "2026-12-26T08:39:53.807946+09:00"
+      },
+      {
+        "id": "sz-airlines-nantong-gse-maintenance-cgjh-xzf-zh-e-202630259",
+        "readAt": "2026-12-26T08:39:53.815844+09:00"
+      },
+      {
+        "id": "airchina-ai-training-cgxm-trd-e-202637959",
+        "readAt": "2026-12-26T08:39:54.205037+09:00"
+      },
+      {
+        "id": "jetro-domestic-parcel-ada261216004",
+        "readAt": "2026-12-26T08:39:54.142920+09:00"
+      },
+      {
+        "id": "airchina-chongqing-aircraft-tug-202643045",
+        "readAt": "2026-12-26T08:39:54.236586+09:00"
+      },
+      {
+        "id": "airchina-xinjiang-network-tv-202644432",
+        "readAt": "2026-12-26T08:39:54.538687+09:00"
+      },
+      {
+        "id": "airchina-inspur-private-cloud-cgxm-pur-e-202645200",
+        "readAt": "2026-12-26T08:39:54.618111+09:00"
+      },
+      {
+        "id": "cae-guangdong-pickup-202642890",
+        "readAt": "2026-12-26T08:39:54.614644+09:00"
+      },
+      {
+        "id": "inje-canada-gwep-2026-471",
+        "readAt": "2026-12-26T08:39:54.898474+09:00"
+      },
+      {
+        "id": "cae-suzhou-shanghai-202627434",
+        "readAt": "2026-12-26T08:39:55.094873+09:00"
+      },
+      {
+        "id": "chungnam-shanghai-consumer-2027",
+        "readAt": "2026-12-26T08:39:54.964489+09:00"
+      },
+      {
+        "id": "payco-welfare-seller-intake",
+        "browserReadAt": "2026-12-25T23:41:12.866Z",
+        "note": "등록 절차와 심사 기간만 재확인한 상시 프로그램이다."
+      },
+      {
+        "id": "shenshan-electronic-chemicals-pilot-base-20261208",
+        "access": "직접 조회 제한, 기존 확인일 유지",
+        "note": "직접 조회 재시도에도 연결 끊김."
+      },
+      {
+        "id": "cag-sports-lounge-furniture-2026-00830",
+        "readAt": "2026-12-26T08:39:48.820460+09:00"
+      },
+      {
+        "id": "sa-etimad-261039004254",
+        "browserReadAt": "2026-12-25T23:45:29.308Z",
+        "note": "공식 포털에서 공고번호와 사업 범위 및 승인 상태 대조. 상세 기한 재검증 유보."
+      },
+      {
+        "id": "sa-etimad-260739004855",
+        "browserReadAt": "2026-12-25T23:45:31.492Z",
+        "note": "공식 포털에서 공고번호와 사업 범위 및 승인 상태 대조. 상세 기한 재검증 유보."
+      },
+      {
+        "id": "sa-etimad-261239003942",
+        "browserReadAt": "2026-12-25T23:45:31.419Z",
+        "note": "공식 포털에서 공고번호와 사업 범위 및 승인 상태 대조. 상세 기한 재검증 유보."
+      },
+      {
+        "id": "sa-etimad-261239000974",
+        "browserReadAt": "2026-12-25T23:45:31.492Z",
+        "note": "공식 포털에서 공고번호와 사업 범위 및 승인 상태 대조. 상세 기한 재검증 유보."
+      },
+      {
+        "id": "cag-baggage-landscape-2026-00836",
+        "readAt": "2026-12-26T08:39:48.820460+09:00"
+      },
+      {
+        "id": "mandai-bird-viewing-hut-02211",
+        "readAt": "2026-12-26T08:39:47.943551+09:00"
+      },
+      {
+        "id": "mandai-night-safari-shutter-02161",
+        "readAt": "2026-12-26T08:39:47.943551+09:00"
+      },
+      {
+        "id": "cq-air-catering-vehicle-insurance-202636659",
+        "readAt": "2026-12-26T08:39:57.956606+09:00"
+      },
+      {
+        "id": "cae-dongguan-road-202642059",
+        "readAt": "2026-12-26T08:39:57.955602+09:00"
+      }
+    ],
+    "reopened": {
+      "id": "cag-fire-alarm-cad-2026-00816",
+      "readAt": "2026-12-26T08:39:48.820460+09:00",
+      "note": "창이공항과 통합 목록 모두 12월 29일 16시 SGT로 연장됐다."
+    },
+    "followUp": [
+      "sats-pallet-dollies-ct2612x103",
+      "qa-qu-6227-2026",
+      "qa-mecc-6099-2026",
+      "shenshan-electronic-chemicals-pilot-base-20261208",
+      "sa-etimad-261039004254",
+      "sa-etimad-260739004855",
+      "sa-etimad-261239003942",
+      "sa-etimad-261239000974"
+    ]
   }
 }
