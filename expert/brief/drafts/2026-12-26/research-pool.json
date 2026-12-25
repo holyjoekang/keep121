@@ -1,0 +1,30 @@
+{
+  "asOf": "2026-12-26T06:35:01+09:00",
+  "status": "research-only-not-published",
+  "items": [
+    {
+      "profileId": "boo-yun-cho",
+      "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795379",
+      "date": "2026-12-24",
+      "note": "Jeju government TF; culture/tourism research, education and training capacity and specialized industries. First meeting announced; no confirmed extra relocation. Compare service capacity/seasonality, not count as realised employment."
+    },
+    {
+      "profileId": "jiho-yoon",
+      "source": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073529&cbIdx=86&parentSeq=1073529",
+      "date": "2026-12-22",
+      "note": "Page registration Dec 22; text says plan announced Dec 23. 5.2506 trillion KRW total including 4.2506 trillion loans and 1 trillion interest support on lending supply basis; distinguish from 260.5 trillion broad policy financing and from grants."
+    },
+    {
+      "profileId": "harry-kang",
+      "source": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html?siteId=1",
+      "date": "2026-12-23",
+      "note": "Shanghai AI-driven micro-enterprise community policy. Mandarin official source verified; same-policy English official source not yet located. Eligibility for Korean founders unconfirmed. No publication or translation claim."
+    },
+    {
+      "profileId": "eden-choi",
+      "source": "https://www.postgresql.org/about/news/changes-to-the-postgresql-minor-release-schedule-3482/",
+      "date": "2026-12-11",
+      "note": "Older relevant official source; bimonthly minor releases starting Feb 2027. Check patch regression calendar, not fresh 24h news."
+    }
+  ]
+}
