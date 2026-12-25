@@ -12,6 +12,10 @@
 - `python3 stock/check_weekly.py`로 비교일, 순위, 단가, 두 지수, 중복을 확인합니다. 화면에서 날짜 변경과 두 분류별 4개 기간 선택 및 설명, 종목 펼치기, 글자 확대, 관심종목·추천주 성적표로 돌아가기를 확인합니다.
 - [주간 작업](https://github.com/holyjoekang/keep121/actions/workflows/keepstock-weekly.yml)은 한국 시간 일요일 07시에 시작하도록 예약합니다. 실제 반영은 대기 및 수집 시간만큼 늦어질 수 있습니다. GitHub Actions에서 수동으로도 실행할 수 있습니다.
 
+## 관련 메뉴
+
+[인베스팅 추천주](../investing/)에서 국내 ProPicks AI 공개 종목의 기간별 성과를 확인합니다. 모바일에서는 상단 메뉴를 누르면 열리고 Esc로 닫힙니다.
+
 <!-- keep121-menu-log:begin -->
 ## 최근 메뉴 변경
 

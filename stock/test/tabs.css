@@ -1,12 +1,32 @@
-.stocknav{display:grid;grid-template-columns:2fr 3fr;gap:5px;background:#1a2029;border-radius:15px;padding:5px;margin:18px 0}
-.stocknav a{font-weight:750;font-size:calc(1.15rem * var(--factor));display:flex;align-items:center;justify-content:center;gap:8px;color:#ebeff6;min-height:50px;line-height:1.2;text-align:center;text-decoration:none;border-radius:11px}
-.stocknav svg{color:var(--gold)}
+header .bar{flex-wrap:wrap}
+.stocknav{flex:0 0 100%;display:grid;grid-template-columns:1fr 1.32fr 1.32fr 1fr;gap:5px;background:#1a2029;border-radius:15px;padding:5px;margin:0 0 16px}
+.stocknav a{font-weight:750;font-size:calc(1.15rem * var(--factor));display:flex;align-items:center;justify-content:center;gap:8px;color:#ebeff6;min-height:50px;line-height:1.2;text-align:center;text-decoration:none;border-radius:11px;word-break:keep-all}
+.stocknav svg,.stock-cross{color:var(--gold)}
 .stocknav a[aria-current]{background:#3e3526;color:var(--gold);box-shadow:inset 0 0 0 1px #846634}
 .stocknav a:hover{background:#384252}
-@media(min-width:761px){.stocknav{grid-template-columns:1fr 1fr}}
-@media(max-width:420px){.stocknav{margin:10px 0}.stocknav a{font-size:calc(1.035rem * var(--factor));gap:5px}.stocknav svg{width:18px}.big .stocknav svg{display:none}}
-@media(max-width:360px){.stocknav svg{display:none}.big .stocknav a{font-size:1.08rem}}
-
-.stocknav{grid-template-columns:1fr 1.35fr 1fr}
-.stocknav a{word-break:keep-all;min-width:0}
-@media(max-width:560px){.stocknav{gap:2px;padding:4px}.stocknav svg{display:none}.stocknav a{font-size:clamp(14px,4.2vw,18px)}.big .stocknav a{font-size:clamp(15px,4.6vw,20px)}}
+.stock-cross{display:inline-flex;align-items:center;min-height:44px}
+header .menu-toggle{color:var(--gold);margin-left:8px}
+header .tools{margin-left:auto}
+@media(min-width:1101px){header .bar{padding-top:18px;row-gap:18px}}
+@media(max-width:1100px){
+ .stocknav{grid-template-columns:repeat(2,minmax(0,1fr));margin:6px 0 12px}
+ .stocknav svg{display:none}
+ header .bar{padding-block:8px}
+ .stocknav a{font-size:1rem}
+}
+@media(max-width:520px){
+ header .bar button{padding:0 8px;min-height:44px;font-size:1rem}
+ header .bar .tools{gap:5px}
+ header .menu-toggle{margin-left:5px}
+ header .bar #refresh svg{display:none}
+}
+@media(max-width:458px){
+ header .bar #refresh{min-width:44px}
+ header .bar #refresh svg{display:block}
+ header .bar #refresh span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
+@media(max-width:365px){
+ header .bar #font{min-width:44px}
+ header .bar #font b{display:inline;font-size:1.12rem}
+ header .bar #font span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}

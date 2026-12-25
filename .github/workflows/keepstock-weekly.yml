@@ -17,7 +17,7 @@ jobs:
         with:
           sparse-checkout: stock
           persist-credentials: false
-      - run: python3 stock/check_weekly.py && node stock/test/verify.cjs
+      - run: python3 stock/check_weekly.py && node stock/test/verify.cjs && python3 stock/investing/verify.py
   refresh:
     needs: verify
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
@@ -35,6 +35,10 @@ jobs:
       - name: Korean recommendations and holding periods
         id: korea
         run: python3 stock/test/update.py && node stock/test/verify.cjs
+      - name: Investing.com public recommendations
+        id: investing
+        if: ${{ !cancelled() }}
+        run: python3 stock/investing/update.py && python3 stock/investing/verify.py --published
       - name: US ETF leaderboard and two indices
         id: us
         if: ${{ !cancelled() }}
@@ -43,11 +47,13 @@ jobs:
         if: ${{ !cancelled() }}
         env:
           KOREA: ${{ steps.korea.outcome }}
+          INVESTING: ${{ steps.investing.outcome }}
           US: ${{ steps.us.outcome }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           if [[ "$KOREA" == success ]]; then git add stock/test/weekly.json; fi
+          if [[ "$INVESTING" == success ]]; then git add stock/investing/weekly.json; fi
           if [[ "$US" == success ]]; then git add stock/etf/history.json; fi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'

@@ -1,0 +1,84 @@
+main{font-size:calc(1.125rem * var(--factor));line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+.intro,.heading,.out{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.intro{margin-top:26px}
+.tag,main a,.out a{color:var(--gold)}
+.tag{font-weight:700;letter-spacing:.01em}
+h1{font-size:1.66em;display:block;line-height:1.25;margin-top:6px}
+h2{font-size:1.24em}
+label,#stamp,#sources,.method p,small,.columns,.point:first-of-type{color:var(--light)}
+select{margin-left:6px;padding:5px 10px;border:1px solid #536176;border-radius:10px;min-height:46px;font:inherit;background:var(--card);color:white}
+#stamp{margin:10px 0 20px}
+#periods{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+#periods button,#csv{padding:5px 10px;font-size:1em}
+#periods button[aria-pressed=true]{background:var(--gold);color:#161207;border-color:var(--gold)}
+#summary{display:grid;grid-template-columns:repeat(4,1fr);padding-top:20px;text-align:center;background:linear-gradient(120deg,#242f3e,#191f28);border:1px solid #394557;border-radius:18px;margin:16px 0 22px;color:#d6deeb}
+#summary div+div{border-left:1px solid #455165}
+#summary strong{display:block;font-size:1.55em;color:white}
+#summary p{grid-column:1/-1;font-size:.94em;margin:16px 0 0;padding:10px;border-top:1px solid #394557;color:var(--light)}
+.heading{margin-bottom:12px}
+#records{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.columns,.pick summary{display:grid;grid-template-columns:1.3fr 1.4fr .85fr .85fr 18px;gap:12px;text-align:right;align-items:center;padding:16px 22px}
+.columns{font-size:.94em;background:#222a36;padding-block:10px}
+.columns span:first-child,.pick summary span:first-child{text-align:left}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline-offset:-3px}
+.pick,.method{border-top:1px solid var(--line)}
+.pick summary:hover,.pick[open] summary{background:#242d3b}
+.pick summary:after,.method summary:after{content:"";width:9px;height:9px;border:solid var(--gold);border-width:0 2px 2px 0;transform:rotate(45deg);justify-self:end;margin:0 2px 5px 0}
+details[open]>summary:after{transform:rotate(225deg);margin-top:9px}
+small{display:block;font-size:.89em}
+.pick strong,.return{font-size:1.21em}
+.prices{color:#d3ddea}
+.expanded{padding:4px 22px 12px;background:#151b23}
+.point{display:grid;grid-template-columns:.8fr 1.5fr 1fr 1fr;text-align:right;gap:6px;padding:9px 8px;border-top:1px solid var(--line)}
+.point span:first-child{text-align:left}
+.chosen{background:#30303a;box-shadow:inset 3px 0 var(--gold)}
+.out{justify-content:flex-start;gap:20px;margin-top:10px}
+.out a,#sources a,footer a{display:inline-flex;align-items:center;min-height:44px}
+.method summary{display:flex;justify-content:space-between;align-items:center;padding:16px 4px;font-weight:700}
+footer{margin:12px 0 32px;flex-wrap:wrap}
+@media(max-width:900px){
+ .columns,.pick summary{grid-template-columns:1fr auto 16px;padding:14px;gap:3px 12px}
+ .columns{display:none}
+ .pick:first-of-type{border-top:0}
+ .pick summary:after{grid-column:3;grid-row:1/3}
+ .pick summary>span:first-child{grid-row:1/3}
+ .prices{display:none}
+ .excess{font-size:.9em}
+ .excess:before{content:"시장 대비 ";color:var(--light)}
+ #summary{grid-template-columns:repeat(2,1fr);row-gap:12px;padding-top:14px}
+ #summary div:nth-child(3){border:0}
+ #summary p{margin:0}
+}
+@media(max-width:690px){
+ main{font-size:calc(1.05rem * var(--factor))}
+ h1{font-size:1.37em}
+ .intro{margin-top:16px}
+ #periods{grid-template-columns:repeat(4,1fr);gap:6px}
+ #periods button{padding:4px}
+ #periods button:first-child{grid-row:span 2}
+ #summary strong{font-size:1.25em}
+ #summary div{font-size:.96em}
+ .expanded{padding:4px 10px}
+ .point{font-size:.92em;padding:8px 4px;grid-template-columns:.68fr 1.45fr 1fr 1fr}
+ .point span:nth-child(3){overflow-wrap:normal}
+ .pick summary{padding:12px 10px;gap:2px 6px}
+ .pick small{font-size:.84em}
+ .heading h2{font-size:1.12em}
+ .excess{font-size:.84em}
+}
+@media(max-width:480px){
+ .point{grid-template-columns:1fr 1fr;gap:0 6px}
+ .point span:nth-child(3){text-align:left}
+ .point span:nth-child(2),.point span:nth-child(3){color:var(--light)}
+ .point:first-of-type{display:none}
+ .point span:first-child{font-weight:700}
+ .pick summary{grid-template-columns:1fr auto 12px}
+ .pick small{max-width:13em}
+}
+@media(max-width:365px){
+ #summary div{font-size:.88em}
+ .pick summary{font-size:.94em}
+ .excess:before{display:block}
+}
