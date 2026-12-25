@@ -22,9 +22,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-25 14:46 | KeepStock · 펀드사 TOP 10과 주식·ETF 각 10선 (#339) | index.html | [3af92bd0](https://github.com/holyjoekang/keep121/commit/3af92bd07d5dd0ad58f0a9c3e545509ff6a5500e) |
 | 2026-12-25 11:47 | KeepStock · Investing.com 공개 추천주 추적과 주간 수익률 비교 (#338) | index.html, tabs.css, tabs.js | [480b6592](https://github.com/holyjoekang/keep121/commit/480b6592029021a10391f771f3ea6cf75aded368) |
 | 2026-12-20 17:52 | KeepStock · 미국 ETF 수익률 TOP 10 및 국내 추천주 일요일 07시 갱신 (#323) | engine.js, index.html, ranking.css 외 6개 | [4451c0eb](https://github.com/holyjoekang/keep121/commit/4451c0eb625cfe9aff915de4222069d9d5583096) |
 | 2026-12-19 18:06 | KeepStock · 10개사 추천주 성적표 큰 글씨와 간편 조회 (#318) | engine.js, index.html, ranking.css 외 2개 | [f3ffdfc4](https://github.com/holyjoekang/keep121/commit/f3ffdfc44113a64aa40631bbe1b632013fcd41fd) |
 | 2026-12-19 17:47 | KeepStock · 국내 10개 증권사 100건 추천 순위와 승률 (#317) | engine.js, index.html, picks.js 외 6개 | [fae0d3d5](https://github.com/holyjoekang/keep121/commit/fae0d3d594ef9ff4b05c3b35c829dccb98e2f9a5) |
-| 2026-12-19 17:29 | KeepStock · 종목 추천 테스트 및 보유 기간별 성과 비교 (#315) | engine.js, index.html, ledger.js 외 4개 | [97b06233](https://github.com/holyjoekang/keep121/commit/97b062333e45b8f7639598342676b8f929cd5a92) |
 <!-- keep121-menu-log:end -->
