@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 555f12b8c0bed41043fa03cfa271290bd7e89b0b -->
+<!-- keep121-menu-through: 3c433ada531829bb245cc3dd53021b32809b9d73 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-26 06:00 | news: 2026-12-26 정규판 발행 | news/archive/2026-12-26.json, news/archive/index.json, news/latest.json | [3c433ada](https://github.com/holyjoekang/keep121/commit/3c433ada531829bb245cc3dd53021b32809b9d73) |
 | 2026-12-25 21:13 | chore(trend): refresh daily joke cache for 2026-12-26 | trend/jokes/index.html | [555f12b8](https://github.com/holyjoekang/keep121/commit/555f12b8c0bed41043fa03cfa271290bd7e89b0b) |
 | 2026-12-25 21:13 | feat(trend): add daily joke for 2026-12-26 | trend/jokes/jokes.js | [c2171252](https://github.com/holyjoekang/keep121/commit/c217125243c223245f3fe7742a5a3b1e9da055d1) |
 | 2026-12-25 14:46 | KeepStock · 펀드사 TOP 10과 주식·ETF 각 10선 (#339) | stock/etf/index.html, stock/index.html, stock/investing/index.html 외 7개 | [3af92bd0](https://github.com/holyjoekang/keep121/commit/3af92bd07d5dd0ad58f0a9c3e545509ff6a5500e) |
 | 2026-12-25 11:47 | KeepStock · Investing.com 공개 추천주 추적과 주간 수익률 비교 (#338) | stock/etf/index.html, stock/index.html, stock/investing/index.html 외 9개 | [480b6592](https://github.com/holyjoekang/keep121/commit/480b6592029021a10391f771f3ea6cf75aded368) |
-| 2026-12-25 10:15 | KeepSignal AI 영업팀: 2026-12-25 일일 Agent 실행 결과 | signal/agents/daily.json, signal/agents/history/2026-12-25.json, signal/agents/history/index.json 외 1개 | [0c006d50](https://github.com/holyjoekang/keep121/commit/0c006d50ecd8711b04ac3681b8dbe34d9158cec9) |
 <!-- keep121-menu-log:end -->
