@@ -11,7 +11,36 @@
   },
   "count": 305,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "verifiedAt": "2026-12-26T12:23:08.494+09:00",
+    "url": "https://keep121.co.kr/signal/",
+    "status": "verified",
+    "runId": "2026-12-26-1200-kst",
+    "count": 305,
+    "activeCount": 227,
+    "changes": {
+      "new": 6,
+      "updated": 55,
+      "held": 2,
+      "closed": 0
+    },
+    "feedStatus": "자료 기준 2026-12-26T12:11:47+09:00 · 매일 00:00 / 12:00 KST 조사 시작 · 공개 사실 검증, 구매 수요는 별도 확인",
+    "displayed": 227,
+    "desktop": true,
+    "mobile": true,
+    "brief": true,
+    "newSearch": true,
+    "inactiveHidden": true,
+    "errors": [],
+    "httpStatus": 200,
+    "publishedAt": "2026-12-26T12:20:20.000+09:00",
+    "commit": "b805a8ccf9a3966d3bf4f3d455573c8794fd403a",
+    "mergeCommit": "b069373e31cdea0ae2594a5b6f8db9cbf72cec9b",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/343",
+    "workflow": "https://github.com/holyjoekang/keep121/actions/runs/51889482987",
+    "feedRunId": "2026-12-26-1200-kst",
+    "changedKeys": []
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
@@ -14328,5 +14357,61 @@
         "reason": "다른 기회의 신규 등록·상태·점수 변화"
       }
     }
+  },
+  "activeCount": 227,
+  "checks": {
+    "data": "passed",
+    "regression": "passed",
+    "ui": {
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "result": "passed"
+    },
+    "ci": {
+      "pullRequest": [
+        "https://github.com/holyjoekang/keep121/actions/runs/51889053494/job/160425930680",
+        "https://github.com/holyjoekang/keep121/actions/runs/51889053482/job/160425930534"
+      ],
+      "main": [
+        "https://github.com/holyjoekang/keep121/actions/runs/51889461665",
+        "https://github.com/holyjoekang/keep121/actions/runs/51889461587"
+      ]
+    },
+    "retry": "첫 데이터 검사에서 VSIP 확인 시각과 베트남 GTM 산출물 3곳 불일치. 생성 결과를 PR에 반영한 뒤 두 검사 모두 재통과."
+  },
+  "execution": {
+    "timezone": "Asia/Seoul",
+    "scheduledAt": "2026-12-26T12:00:00+09:00",
+    "triggeredAt": "2026-12-26T12:04:59.244+09:00",
+    "base": "84c00562fb2ec5aca3b3b31cc7d173dab9780289",
+    "missed": []
+  },
+  "research": {
+    "newIds": [
+      "jetro-zoom-adj261223001",
+      "jetro-battery-ada261221001",
+      "jetro-booth-ada261221002",
+      "jetro-rubrik-adj261204001",
+      "investseoul-4yfn-2027",
+      "motir-export-voucher-2026-757"
+    ],
+    "rechecked": 53,
+    "held": [
+      "qa-qu-6227-2026",
+      "qa-mecc-6099-2026"
+    ],
+    "scope": "7개 기본 프로필 상위 5위 내 24건, 마감 임박·순환 확인 등 기존 55건 검토. 한국 담당과 별도 반대 검토자가 신규 후보 7건과 상위권을 교차 점검. SESAMi 연결 62건 목록 대조. 등록 보안 시장 7일·30일 검색 및 사우디 4건 상세·일정 탭 확인.",
+    "updates": [
+      "서울 4YFN 전략 1위, 산업 패키지 수출바우처 물류 3위·기관 4위. 일본 JETRO 물품 2건, 지정 라이선스 2건 추가.",
+      "SATS CT2612X103 목록과 상세 모두 28일로 확인해 종전 27일 추천 제한 해제. Ariba 온보딩 선행. 사우디 2건 질의 종료."
+    ],
+    "limitations": [
+      "카타르 2건은 상세 및 기관별 목록 응답 지연이 반복되어 확인 시각 보존 후 추천 보류. 다음 회차 재시도 대상.",
+      "SATS 첨부 및 홍콩 Cyberport 세부 공급사 조건 재확인 제한. JETRO ADA261207001은 신규 등급 확인 기한이 지나 추가 제외."
+    ]
   }
 }
