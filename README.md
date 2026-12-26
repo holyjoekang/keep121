@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: b069373e31cdea0ae2594a5b6f8db9cbf72cec9b -->
+<!-- keep121-menu-through: d52c3acc283c89dd1573d910d7166103b88e7472 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-26 12:23 | KeepSignal 12/26 정오 · 공개 피드 305건 및 화면 227건 배포 검증 기록 | signal/runs/2026-12-26-1200-kst.json | [d52c3acc](https://github.com/holyjoekang/keep121/commit/d52c3acc283c89dd1573d910d7166103b88e7472) |
 | 2026-12-26 12:19 | KeepSignal 12/26 정오 · 4YFN·수출바우처·JETRO 4건 추가 및 55건 갱신 (#343) | signal/archive.json, signal/gtm/vietnam/data.json, signal/runs/2026-12-26-1200-kst.json 외 1개 | [b069373e](https://github.com/holyjoekang/keep121/commit/b069373e31cdea0ae2594a5b6f8db9cbf72cec9b) |
 | 2026-12-26 10:05 | KeepSignal AI 영업팀: 2026-12-26 일일 Agent 실행 결과 | signal/agents/daily.json, signal/agents/history/2026-12-26.json, signal/agents/history/index.json 외 1개 | [84c00562](https://github.com/holyjoekang/keep121/commit/84c00562fb2ec5aca3b3b31cc7d173dab9780289) |
 | 2026-12-26 09:51 | KeepExpert: 2026-12-26 two rolling briefs, verified prior checkpoints (#341) | expert/brief/archive/2026-12-26.json, expert/brief/latest.json, expert/brief/trends/2026-12-26/hajin-lee.json 외 1개 | [b57e1c05](https://github.com/holyjoekang/keep121/commit/b57e1c052420788fef0745f595fae19dd40b4105) |
 | 2026-12-26 08:54 | KeepSignal 12월 26일 자정 회차 원문 검증과 배포 결과 및 전일 미발행 기록 | signal/runs/2026-12-26-0000-kst.json | [d3c7a06b](https://github.com/holyjoekang/keep121/commit/d3c7a06b8117e959ece2254cee095df3d21a1c52) |
-| 2026-12-26 08:49 | KeepSignal 12월 26일 자정 · 신규 6건, 접수 재개·연장 2건과 마감 9건 반영 (#342) | signal/archive.json, signal/runs/2026-12-26-0000-kst.json, signal/signals.json | [4768f92e](https://github.com/holyjoekang/keep121/commit/4768f92e49b3f3bef9e77cba69c5b4dbbff345d4) |
 <!-- keep121-menu-log:end -->
