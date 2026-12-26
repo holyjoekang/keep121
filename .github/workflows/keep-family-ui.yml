@@ -37,6 +37,17 @@ jobs:
           fi
           NODE_PATH="$RUNNER_TEMP/keep-ui/node_modules" node scripts/qa_keep_ui.cjs "${files[@]}"
           QA_BASE_URL="http://127.0.0.1:4173" NODE_PATH="$RUNNER_TEMP/keep-ui/node_modules" node scripts/qa_signal_gtm.cjs
+      - name: Check KeepGuide persisted roll-call guards
+        if: ${{ always() && !cancelled() && steps.browser-test-support.outcome == 'success' }}
+        env:
+          QA_BASE_URL: http://127.0.0.1:4173
+        run: |
+          if ! curl -fsS "$QA_BASE_URL/guide/" -o /dev/null; then
+            python3 -m http.server 4173 --bind 127.0.0.1 >"$RUNNER_TEMP/keep-guide-server.log" 2>&1 &
+            for attempt in {1..20}; do curl -fsS "$QA_BASE_URL/guide/" -o /dev/null && break; sleep 1; done
+          fi
+          node scripts/test_guide_persistence.mjs
+          NODE_PATH="$RUNNER_TEMP/keep-ui/node_modules" node scripts/qa_guide_persistence.cjs
       - name: Check Christmas scenes and capture review screenshots
         if: ${{ always() && !cancelled() && steps.browser-test-support.outcome == 'success' }}
         env:
