@@ -9,9 +9,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-26 10:05 | KeepSignal AI 영업팀: 2026-12-26 일일 Agent 실행 결과 | daily.json, history/2026-12-26.json, history/index.json 외 1개 | [84c00562](https://github.com/holyjoekang/keep121/commit/84c00562fb2ec5aca3b3b31cc7d173dab9780289) |
 | 2026-12-25 10:15 | KeepSignal AI 영업팀: 2026-12-25 일일 Agent 실행 결과 | daily.json, history/2026-12-25.json, history/index.json 외 1개 | [0c006d50](https://github.com/holyjoekang/keep121/commit/0c006d50ecd8711b04ac3681b8dbe34d9158cec9) |
 | 2026-12-24 10:22 | KeepSignal AI 영업팀: 2026-12-24 일일 Agent 실행 결과 | daily.json, history/2026-12-24.json, history/index.json 외 1개 | [ad9ccfa6](https://github.com/holyjoekang/keep121/commit/ad9ccfa61d6ea4974a382ba81cd855f5e086d280) |
 | 2026-12-23 10:16 | KeepSignal AI 영업팀: 2026-12-23 일일 Agent 실행 결과 | daily.json, history/2026-12-23.json, history/index.json 외 1개 | [c4c281bc](https://github.com/holyjoekang/keep121/commit/c4c281bcc00eba4e6f701462837064ee518cb636) |
 | 2026-12-22 11:39 | KeepSignal AI 영업팀: 2026-12-22 일일 Agent 실행 결과 | daily.json, history/2026-12-22.json, history/index.json 외 1개 | [6bad9720](https://github.com/holyjoekang/keep121/commit/6bad9720883865dc486bd481e44c50c13e6329d9) |
-| 2026-12-22 08:00 | Fix daily agent KeyError when a signal has no solution block (#328) | scripts/agents/daily\_run.py | [4a9d66ae](https://github.com/holyjoekang/keep121/commit/4a9d66ae49c46b63a5b7e7cdfc601ac0504abf41) |
 <!-- keep121-menu-log:end -->
