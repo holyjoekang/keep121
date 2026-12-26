@@ -333,15 +333,23 @@ document.addEventListener('submit', ev => {
   if (k === 'scanid') { byTag(t('v')); f.reset(); return; }
   if (k === 'undo') { delete open().checks[p.id]; log('확인 취소', `${p.name} · ${t('v')}`); }
   if (k === 'issue') { p.issue = t('v'); p.issueAt = now(); log('대응 시작', `${p.name} · ${p.issue}`); }
-  if (k === 'resolve') { log('대응 종료', `${p.name} · ${t('v')}`); p.issue = ''; p.issueAt = ''; }
-  if (k === 'leave') { p.left = t('v'); p.issue = ''; log('점호 제외', `${p.name} · ${p.left}`); }
+  if (k === 'resolve' || k === 'leave') {
+    const before = s.events.length, previous = {issue: p.issue, issueAt: p.issueAt, left: p.left};
+    if (k === 'resolve') { log('대응 종료', `${p.name} · ${t('v')}`); p.issue = ''; p.issueAt = ''; }
+    else { p.left = t('v'); p.issue = ''; log('점호 제외', `${p.name} · ${p.left}`); }
+    sheet = null;
+    if (!save(() => { Object.assign(p, previous); s.events.length = before; })) {
+      toast(k === 'resolve' ? '대응 종료 미저장 — 다시 시도하세요.' : '점호 제외 미저장 — 다시 시도하세요.');
+    }
+    return;
+  }
   if (k === 'device') { const dv = t('device'); if (dv && s.people.some(x => x !== p && x.device === dv)) return toast('이미 다른 사람에게 연결된 태그입니다'); p.tag = t('tag'); p.device = dv; p.returned = false; log('장비 연결', `${p.name} · ${C.hardware[p.tag].label} · ${dv || '해제'}`); toast('장비 저장됨'); }
   if (k === 'loc') { if (!t('note')) return; p.loc = {note: t('note'), at: t('at') || '미제공', recorded: now()}; log('참고 위치 수동 기록', `${p.name} · ${p.loc.note} · 원본 갱신 ${p.loc.at}`); toast('참고 위치 기록됨'); }
   if (k === 'add') { const n = {id: 'p' + Date.now(), name: t('name'), group: t('group'), phone: t('phone'), note: '', tag: 'check', device: '', issue: '', issueAt: '', returned: false, left: '', loc: null}; s.people.push(n); log('참가자 추가', n.name); sheet = null; }
   if (k === 'depart') return confirmDeparture();
 
   if (k === 'finish') { if (open() || issues().length || unreturned().length) return; s.closed = true; log('인솔 종료', s.trip.name); sheet = null; tab = 'home'; }
-  if (['undo', 'issue', 'resolve', 'leave'].includes(k)) sheet = null;
+  if (['undo', 'issue'].includes(k)) sheet = null;
   save();
 });
 addEventListener('keydown', ev => { if (ev.key === 'Escape' && sheet) closeSheet(); });
