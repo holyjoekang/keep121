@@ -1,17 +1,17 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-25",
- "generatedAt": "2026-12-25T10:15:08+09:00",
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T10:05:15+09:00",
  "timezone": "Asia/Seoul",
  "schedule": "매일 06:10 KST",
  "scoringVersion": "2026-12-09.1",
- "feedRunId": "2026-12-25-0000-kst",
+ "feedRunId": "2026-12-26-0000-kst",
  "headline": [
-  "검증 피드 225건 점검 · 최신 회차 2026-12-25-0000-kst (신규 8 · 갱신 10)",
-  "21일 이내 마감 공식 모집 109건 (7일 이내 61건)",
-  "상위 후보 45건 중 공식 접점 확인 필요 8건",
+  "검증 피드 223건 점검 · 최신 회차 2026-12-26-0000-kst (신규 6 · 갱신 13)",
+  "21일 이내 마감 공식 모집 106건 (7일 이내 56건)",
+  "상위 후보 45건 중 공식 접점 확인 필요 10건",
   "수출바우처 포털: 공지 14건 확인, 관련 13건",
-  "사이버보안 수출 기회 42건 · 입찰 29건 · 7일 이내 발표 2건"
+  "사이버보안 수출 기회 40건 · 입찰 27건 · 7일 이내 발표 2건"
  ],
  "status": {
   "diagnosis": "ok",
@@ -27,7 +27,7 @@
    {
     "profile": "logistics",
     "name": "물류 영업",
-    "priority": 63,
+    "priority": 61,
     "topScore": 75,
     "regions": [
      "동남아",
@@ -38,7 +38,7 @@
    {
     "profile": "it",
     "name": "B2B 솔루션 스타트업",
-    "priority": 28,
+    "priority": 29,
     "topScore": 74,
     "regions": [
      "동남아",
@@ -49,7 +49,7 @@
    {
     "profile": "partner",
     "name": "중국·아시아 진출 기업",
-    "priority": 24,
+    "priority": 25,
     "topScore": 71,
     "regions": [
      "동남아",
@@ -60,7 +60,7 @@
    {
     "profile": "buy",
     "name": "구매·SCM",
-    "priority": 21,
+    "priority": 18,
     "topScore": 69,
     "regions": [
      "동남아",
@@ -71,7 +71,7 @@
    {
     "profile": "strategy",
     "name": "사업개발 컨설팅",
-    "priority": 84,
+    "priority": 82,
     "topScore": 78,
     "regions": [
      "동남아",
@@ -82,8 +82,8 @@
    {
     "profile": "export",
     "name": "수출 중소기업",
-    "priority": 36,
-    "topScore": 70,
+    "priority": 35,
+    "topScore": 68,
     "regions": [
      "동남아",
      "중국",
@@ -93,7 +93,7 @@
    {
     "profile": "institution",
     "name": "창업지원기관",
-    "priority": 80,
+    "priority": 78,
     "topScore": 78,
     "regions": [
      "동남아",
@@ -103,105 +103,93 @@
    }
   ],
   "signal": {
-   "runId": "2026-12-25-0000-kst",
-   "generatedAt": "2026-12-25T08:20:13+09:00",
+   "runId": "2026-12-26-0000-kst",
+   "generatedAt": "2026-12-26T08:43:38+09:00",
    "changes": {
-    "new": 8,
-    "updated": 10,
+    "new": 6,
+    "updated": 13,
     "held": 0,
-    "closed": 7
+    "closed": 9
    },
-   "active": 225,
+   "active": 223,
    "regions": {
-    "중국": 58,
-    "한국": 57,
-    "동남아": 54,
-    "일본": 29,
+    "한국": 58,
+    "중국": 55,
+    "동남아": 55,
+    "일본": 28,
     "중동": 16,
     "아시아": 6,
     "아프리카": 4,
     "기타": 1
    },
-   "stale": 3,
-   "feedAgeHours": 1.9,
+   "stale": 7,
+   "feedAgeHours": 1.4,
    "newest": [
     {
-     "id": "cae-suzhou-shanghai-202627434",
-     "company": "민항택배(民航快递)",
-     "title": "쑤저우 시내 및 쑤저우발 상하이행 정밀부품 운송사 모집",
+     "id": "payco-welfare-seller-intake",
+     "company": "NHN페이코",
+     "title": "PAYCO 복지몰 판매사 입점 신청",
+     "region": "한국",
+     "kind": "ongoing-program",
+     "url": "https://welfare.payco.com/seller/apply",
+     "deadline": null,
+     "contact": "official-channel",
+     "firstQuestion": "제안 상품군의 입점 가능 여부와 수수료·정산·배송 조건은 무엇인가요?"
+    },
+    {
+     "id": "airchina-cargo-pudong-hotel-202646386",
+     "company": "중국국제화물항공",
+     "title": "상하이 푸둥공항 정비 인력 숙박 서비스 3년 계약 재공고",
      "region": "중국",
      "kind": "open-call",
-     "url": "https://pur.airchina.com.cn/001/001001/20261224/9a57bb46-8301-432f-970d-4bcd280f7ec1.html",
+     "url": "https://pur.airchina.com.cn/001/001001/20261225/f955fb4e-052c-4cf7-928b-31f5d45f483e.html",
+     "deadline": "2026-12-31T23:59:00+08:00",
+     "contact": "official-channel",
+     "firstQuestion": "비정기 정비 수요에도 객실을 확보할 수 있는가?"
+    },
+    {
+     "id": "cnah-hohhot-paper-202652642",
+     "company": "중국항공그룹 여행업 내몽골지사",
+     "title": "후허하오터 객실·식당용 위생지와 맞춤 인쇄 냅킨 공급사 모집",
+     "region": "중국",
+     "kind": "open-call",
+     "url": "https://pur.airchina.com.cn/001/001001/20261225/7b4d8ab4-0616-4b7c-94f0-36600831487a.html",
      "deadline": "2026-12-31T23:59:59+08:00",
      "contact": "official-channel",
-     "firstQuestion": "쑤저우 내 긴급 호출 대응과 운행 이력 관리를 모두 충족하는가?"
+     "firstQuestion": "요구 품목을 함께 공급하고 긴급 재고를 유지할 수 있는가?"
     },
     {
-     "id": "airchina-cargo-qingdao-ground-202651132",
-     "company": "중국국제화물항공",
-     "title": "칭다오 자오둥공항 수입 화물 트럭편 지상조업사 모집",
+     "id": "cnah-beijing-water-filters-202632336",
+     "company": "국항물업호텔유한공사",
+     "title": "베이징 공항 지역 정수기 필터 공급·교체 기본계약 재공고",
      "region": "중국",
      "kind": "open-call",
-     "url": "https://pur.airchina.com.cn/001/001001/20261224/7743b999-8557-4b88-aadb-8917ebef9d2e.html",
-     "deadline": "2026-12-30T23:59:59+08:00",
+     "url": "https://pur.airchina.com.cn/001/001001/20261225/824520f6-d56f-4bd7-8b69-244ca13a01be.html",
+     "deadline": "2026-12-31T23:59:00+08:00",
      "contact": "official-channel",
-     "firstQuestion": "공항 내 승인 창고에서 봉인 해제 후 1시간 이내 화물 대조가 가능한가?"
+     "firstQuestion": "실적 금액은 연간 기준인가, 개별 계약 총액 기준인가?"
     },
     {
-     "id": "jp-nta-data-training-412464",
-     "company": "일본 국세청 세무대학교",
-     "title": "일본 세무대학교 2027년도 데이터 활용 교육 위탁 입찰",
-     "region": "일본",
+     "id": "airchina-cargo-daxing-fitout-202640455",
+     "company": "중국국제화물항공",
+     "title": "베이징 다싱 영업소 사무실 내부 공사 견적 모집",
+     "region": "중국",
      "kind": "open-call",
-     "url": "https://www.jetro.go.jp/gov_procurement/national/articles/412464/2026122400140000.html?_page=1",
-     "deadline": "2027-02-25T17:00:00+09:00",
+     "url": "https://pur.airchina.com.cn/001/001001/20261225/369a2eb6-f3e9-4641-826a-a38c47a04b14.html",
+     "deadline": "2027-01-01T23:59:59+08:00",
      "contact": "official-channel",
-     "firstQuestion": "구분별 자격과 증명서를 사전 제출일까지 확보할 수 있는가?"
-    },
-    {
-     "id": "chungnam-shanghai-consumer-2027",
-     "company": "충남경제진흥원",
-     "title": "충남 소비재 중소기업 대상 상하이 시장개척단 추가 모집",
-     "region": "한국",
-     "kind": "open-call",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128527",
-     "deadline": "2026-12-28",
-     "contact": "official-channel",
-     "firstQuestion": "충남 소재 요건과 해당 품목의 상담 대상 바이어 조건을 충족하는가?"
-    },
-    {
-     "id": "kotra-almaty-beauty-26ex04l",
-     "company": "KOTRA · 코이코",
-     "title": "카자흐스탄 알마티 뷰티 전시회 2027 한국관 참가기업 모집",
-     "region": "한국",
-     "kind": "open-call",
-     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128536",
-     "deadline": "2027-01-12",
-     "contact": "official-channel",
-     "firstQuestion": "전시 품목에 맞는 전시관과 세 가지 접수 절차의 기한은 어떻게 되는가?"
+     "firstQuestion": "현장 실측 일정과 동급 자재 인정 절차는 무엇인가?"
     }
    ],
    "solutions": [
     {
      "id": "cybersecurity",
      "name": "사이버보안",
-     "active": 42,
-     "bids": 29,
+     "active": 40,
+     "bids": 27,
      "recent": 2,
-     "month": 38,
+     "month": 36,
      "next": [
-      {
-       "id": "jp-jfc-9-014",
-       "market": "일본",
-       "firstStep": "제출",
-       "by": "2026-12-25T15:00:00+09:00"
-      },
-      {
-       "id": "jp-mof-637753",
-       "market": "일본",
-       "firstStep": "입찰 설명서 교부 종료",
-       "by": "2026-12-25T17:00:00+09:00"
-      },
       {
        "id": "sg-tll-managed-security-20261106",
        "market": "싱가포르",
@@ -219,12 +207,27 @@
        "market": "카타르",
        "firstStep": "제출",
        "by": "2027-01-05"
+      },
+      {
+       "id": "hk-dpo-8566-4-32",
+       "market": "홍콩",
+       "firstStep": "제출",
+       "by": "2027-01-05T12:00:00+08:00"
+      },
+      {
+       "id": "sg-simplygo-itq-26-00000022",
+       "market": "싱가포르",
+       "firstStep": "제출",
+       "by": "2027-01-05T15:00:00+08:00"
       }
      ],
      "toReview": [
-      "sa-stc-mofa-202612",
       "qa-qu-6227-2026",
-      "qa-mecc-6099-2026"
+      "qa-mecc-6099-2026",
+      "sa-etimad-261039004254",
+      "sa-etimad-260739004855",
+      "sa-etimad-261239003942",
+      "sa-etimad-261239000974"
      ]
     }
    ]
@@ -301,6 +304,21 @@
       "previousRank": 1
      },
      {
+      "id": "cnah-beijing-water-filters-202632336",
+      "company": "국항물업호텔유한공사",
+      "title": "베이징 공항 지역 정수기 필터 공급·교체 기본계약 재공고",
+      "region": "중국",
+      "kind": "open-call",
+      "url": "https://pur.airchina.com.cn/001/001001/20261225/824520f6-d56f-4bd7-8b69-244ca13a01be.html",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "contact": "official-channel",
+      "score": 64,
+      "rank": 2,
+      "firstQuestion": "실적 금액은 연간 기준인가, 개별 계약 총액 기준인가?",
+      "change": "new",
+      "previousRank": null
+     },
+     {
       "id": "airchina-inspur-private-cloud-cgxm-pur-e-202645200",
       "company": "중국국제항공",
       "title": "중국국제항공 인스퍼 프라이빗 클라우드 라이선스·유지보수 재공고",
@@ -310,25 +328,10 @@
       "deadline": "2026-12-29T23:59:00+08:00",
       "contact": "official-channel",
       "score": 64,
-      "rank": 2,
-      "firstQuestion": "지정 원제조사 인증과 엔지니어 IPPT 요건을 충족하며 협상서의 최종 응답 기한 및 범위를 확인할 수 있습니까?",
-      "change": "stable",
-      "previousRank": 2
-     },
-     {
-      "id": "yanmu-songjiang-atomic-optics-20261209",
-      "company": "상하이 옌무광전 (上海延目光电技术)",
-      "title": "쑹장 초정밀 광학부품·광전자 통합 본사 착공",
-      "region": "중국",
-      "kind": "announced-project",
-      "url": "https://www.songjiang.gov.cn/zjsj/002004/002004001/20261209/3c4ee508-7ded-4184-a838-a03bec0d744e.html",
-      "deadline": null,
-      "contact": "official-source-only",
-      "score": 64,
       "rank": 3,
-      "firstQuestion": "이미 선정된 가공·검사 장비 외에 외부 기술 또는 생산지원 업체를 검토하는 범위가 있습니까?",
-      "change": "stable",
-      "previousRank": 3
+      "firstQuestion": "지정 원제조사 인증과 엔지니어 IPPT 요건을 충족하며 협상서의 최종 응답 기한 및 범위를 확인할 수 있습니까?",
+      "change": "down",
+      "previousRank": 2
      }
     ]
    },
@@ -403,21 +406,6 @@
       "previousRank": 1
      },
      {
-      "id": "airchina-cargo-shandong-delivery-20261218",
-      "company": "중국국제화물항공",
-      "title": "산둥성 지난발 전자부품·기계장비 전국 집하 및 배송사 모집",
-      "region": "중국",
-      "kind": "open-call",
-      "url": "https://pur.airchina.com.cn/001/001001/20261218/8cdba2ba-ec4c-4e82-9250-72e3c67fa972.html",
-      "deadline": "2026-12-25T23:59:59+08:00",
-      "contact": "official-channel",
-      "score": 65,
-      "rank": 2,
-      "firstQuestion": "차량 경로와 배송 확인 정보를 기존 시스템에 어떤 형식으로 제출해야 합니까?",
-      "change": "stable",
-      "previousRank": 2
-     },
-     {
       "id": "cae-guangdong-pickup-202642890",
       "company": "민항택배(民航快递)",
       "title": "광둥성 방문 배송·컴퓨터 부품 교환 및 회수 일괄 운송사 모집",
@@ -427,10 +415,25 @@
       "deadline": "2026-12-29T23:59:59+08:00",
       "contact": "official-channel",
       "score": 63,
-      "rank": 3,
+      "rank": 2,
       "firstQuestion": "1시간 내 긴급 집하와 현장 점검을 모두 수행할 수 있는가?",
-      "change": "new",
-      "previousRank": null
+      "change": "up",
+      "previousRank": 3
+     },
+     {
+      "id": "sz-airlines-nantong-gse-maintenance-cgjh-xzf-zh-e-202630259",
+      "company": "선전항공 (Shenzhen Airlines)",
+      "title": "선전항공 난퉁 공항 지상조업 장비 정비·수리 사업자 모집",
+      "region": "중국",
+      "kind": "open-call",
+      "url": "https://pur.airchina.com.cn/001/001001/20261221/222ff337-38a3-45a2-bd2c-f12f86ed8af5.html",
+      "deadline": "2026-12-28T23:59:59+08:00",
+      "contact": "official-channel",
+      "score": 63,
+      "rank": 3,
+      "firstQuestion": "해당 정비 장비 목록과 공급 부품 범위, 중국 현지 등록 요건은 무엇인가?",
+      "change": "up",
+      "previousRank": 4
      }
     ]
    },
@@ -490,21 +493,6 @@
     "name": "수출 중소기업",
     "top": [
      {
-      "id": "airchina-cargo-shandong-delivery-20261218",
-      "company": "중국국제화물항공",
-      "title": "산둥성 지난발 전자부품·기계장비 전국 집하 및 배송사 모집",
-      "region": "중국",
-      "kind": "open-call",
-      "url": "https://pur.airchina.com.cn/001/001001/20261218/8cdba2ba-ec4c-4e82-9250-72e3c67fa972.html",
-      "deadline": "2026-12-25T23:59:59+08:00",
-      "contact": "official-channel",
-      "score": 70,
-      "rank": 1,
-      "firstQuestion": "차량 경로와 배송 확인 정보를 기존 시스템에 어떤 형식으로 제출해야 합니까?",
-      "change": "stable",
-      "previousRank": 1
-     },
-     {
       "id": "airchina-chongqing-aircraft-tug-202643045",
       "company": "중국국제항공(Air China)",
       "title": "충칭 장베이공항 내연기관 항공기 견인차 1대 재공고",
@@ -514,9 +502,9 @@
       "deadline": "2026-12-29T23:59:00+08:00",
       "contact": "official-channel",
       "score": 66,
-      "rank": 2,
+      "rank": 1,
       "firstQuestion": "민항국 장비 공고와 동일 모델 판매실적 증빙을 충족하는가?",
-      "change": "stable",
+      "change": "up",
       "previousRank": 2
      },
      {
@@ -529,10 +517,25 @@
       "deadline": "2027-01-05T17:00:00+09:00",
       "contact": "official-channel",
       "score": 66,
-      "rank": 3,
+      "rank": 2,
       "firstQuestion": "필수 등록 등급·현지 시공 자격과 기존 제어기 호환성, 사전 설명회 요건은 무엇인가?",
-      "change": "stable",
+      "change": "up",
       "previousRank": 3
+     },
+     {
+      "id": "yanmu-songjiang-atomic-optics-20261209",
+      "company": "상하이 옌무광전 (上海延目光电技术)",
+      "title": "쑹장 초정밀 광학부품·광전자 통합 본사 착공",
+      "region": "중국",
+      "kind": "announced-project",
+      "url": "https://www.songjiang.gov.cn/zjsj/002004/002004001/20261209/3c4ee508-7ded-4184-a838-a03bec0d744e.html",
+      "deadline": null,
+      "contact": "official-source-only",
+      "score": 64,
+      "rank": 3,
+      "firstQuestion": "이미 선정된 가공·검사 장비 외에 외부 기술 또는 생산지원 업체를 검토하는 범위가 있습니까?",
+      "change": "up",
+      "previousRank": 4
      }
     ]
    },
@@ -591,24 +594,24 @@
   "gtm": {
    "regions": [
     {
-     "region": "중국",
+     "region": "한국",
      "active": 58,
-     "openCalls": 17
+     "openCalls": 37
     },
     {
-     "region": "한국",
-     "active": 57,
-     "openCalls": 36
+     "region": "중국",
+     "active": 55,
+     "openCalls": 14
     },
     {
      "region": "동남아",
-     "active": 54,
-     "openCalls": 46
+     "active": 55,
+     "openCalls": 47
     },
     {
      "region": "일본",
-     "active": 29,
-     "openCalls": 21
+     "active": 28,
+     "openCalls": 20
     },
     {
      "region": "중동",
@@ -668,7 +671,7 @@
   "buyer": {
    "contact": {
     "official-source-only": 69,
-    "official-channel": 156
+    "official-channel": 154
    },
    "topCandidates": 45,
    "needCheck": [
@@ -733,18 +736,6 @@
      "score": 62
     },
     {
-     "id": "hengrong-fuzhou-biodegradable-materials-20261203",
-     "company": "恒榕科技 (헝룽과기)",
-     "title": "푸저우 생분해성 신소재 생산 프로젝트 투자 협약",
-     "region": "중국",
-     "kind": "announced-project",
-     "url": "https://fdi.swt.fujian.gov.cn/show-32460.html",
-     "deadline": null,
-     "contact": "official-source-only",
-     "firstQuestion": "발표된 생산 디지털 관리·배기가스·폐수 처리의 설계와 공급사 선정 일정은 무엇입니까?",
-     "score": 60
-    },
-    {
      "id": "miyoshi-johor-plant-20261201",
      "company": "Miyoshi Oil & Fat",
      "title": "조호르 첫 해외 제조시설 개소와 원료 공급망 검토",
@@ -754,6 +745,18 @@
      "deadline": null,
      "contact": "official-source-only",
      "firstQuestion": "말레이시아 생산 소재의 샘플·최소 주문·한국 공급 조건은 무엇인가?",
+     "score": 60
+    },
+    {
+     "id": "hengrong-fuzhou-biodegradable-materials-20261203",
+     "company": "恒榕科技 (헝룽과기)",
+     "title": "푸저우 생분해성 신소재 생산 프로젝트 투자 협약",
+     "region": "중국",
+     "kind": "announced-project",
+     "url": "https://fdi.swt.fujian.gov.cn/show-32460.html",
+     "deadline": null,
+     "contact": "official-source-only",
+     "firstQuestion": "발표된 생산 디지털 관리·배기가스·폐수 처리의 설계와 공급사 선정 일정은 무엇입니까?",
      "score": 60
     },
     {
@@ -773,123 +776,6 @@
   "sales": {
    "due": [
     {
-     "id": "jp-jfc-9-014",
-     "company": "일본정책금융공고(JFC)",
-     "title": "일본정책금융공고, 금융 사이버보안 컨설팅 대체 수행사 공모",
-     "region": "일본",
-     "kind": "open-call",
-     "url": "https://www.jfc.go.jp/n/supply/pdf/bid261211c.pdf",
-     "deadline": "2026-12-25T15:00:00+09:00",
-     "contact": "official-channel",
-     "firstQuestion": "공모 자격을 갖춘 일본 주사업자가 외부 분석 도구나 전문 하도급사를 포함할 수 있으며 사전 승인이 필요합니까?",
-     "dday": 0,
-     "nextAction": "요구 실적과 전문인력 조건을 충족하는 일본 금융보안 사업자를 확인한다."
-    },
-    {
-     "id": "jp-mof-637753",
-     "company": "일본 재무성 시코쿠재무국",
-     "title": "입찰 설명서 교부 종료 · 일본 다카마쓰 합동청사, 백신 소프트웨어 도입 용역",
-     "region": "일본",
-     "kind": "open-call",
-     "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?SyFromFlg=1&procurementItemInfoId=648422",
-     "deadline": "2026-12-25T17:00:00+09:00",
-     "contact": "official-channel",
-     "firstQuestion": "자격을 보유한 유지보수사가 외부 백신 공급사와 협력할 수 있으며, 대체 제품을 인정하는 조건은 무엇입니까?",
-     "dday": 0,
-     "nextAction": "시코쿠 지역 자격사와 입찰 설명서 교부 절차를 확인한다."
-    },
-    {
-     "id": "cae-guangzhou-ltl-20261219",
-     "company": "민항택배(民航快递)",
-     "title": "광저우발 중국 전역 혼적 운송 및 타지역 전세차 운송사 재모집",
-     "region": "중국",
-     "kind": "open-call",
-     "url": "https://pur.airchina.com.cn/001/001001/20261219/63db1489-f944-4120-8ba1-9755cbd85e64.html",
-     "deadline": "2026-12-25T23:59:00+08:00",
-     "contact": "official-channel",
-     "firstQuestion": "노선별 분할 참여가 가능하며 상차 증빙에 별도 전산 연동이 필요한가요?",
-     "dday": 1,
-     "nextAction": "등록심사와 운송허가를 확인한다."
-    },
-    {
-     "id": "airchina-ai-training-cgxm-trd-e-202637959",
-     "company": "중국국제항공 (Air China)",
-     "title": "중국국제항공 AI 실무 교육 라이브 과정 운영사 재모집",
-     "region": "중국",
-     "kind": "open-call",
-     "url": "https://pur.airchina.com.cn/001/001001/20261221/71e71de5-a029-42f9-8888-6bed0747bd0c.html",
-     "deadline": "2026-12-25T23:59:00+08:00",
-     "contact": "official-channel",
-     "firstQuestion": "교육 커리큘럼, 운영 환경과 제작 허가 증빙 범위는 무엇인가?",
-     "dday": 1,
-     "nextAction": "재공고와 최초 공고의 조건을 대조한다."
-    },
-    {
-     "id": "airchina-domain-service-20261218",
-     "company": "중국국제항공 집중구매부",
-     "title": "중국국제항공 외부 도메인 11개 DNS 서비스 경쟁협상",
-     "region": "중국",
-     "kind": "open-call",
-     "url": "https://pur.airchina.com.cn/001/001001/20261218/d3e3f8db-038a-4c32-94f7-0876b09bdd53.html",
-     "deadline": "2026-12-25T23:59:59+08:00",
-     "contact": "official-channel",
-     "firstQuestion": "성능 요건 증빙에는 어떤 기관이 발급한 검증 자료가 인정됩니까?",
-     "dday": 1,
-     "nextAction": "중국 등록 및 자체 제품 소유권을 확인한다."
-    },
-    {
-     "id": "airchina-cargo-shandong-delivery-20261218",
-     "company": "중국국제화물항공",
-     "title": "산둥성 지난발 전자부품·기계장비 전국 집하 및 배송사 모집",
-     "region": "중국",
-     "kind": "open-call",
-     "url": "https://pur.airchina.com.cn/001/001001/20261218/8cdba2ba-ec4c-4e82-9250-72e3c67fa972.html",
-     "deadline": "2026-12-25T23:59:59+08:00",
-     "contact": "official-channel",
-     "firstQuestion": "차량 경로와 배송 확인 정보를 기존 시스템에 어떤 형식으로 제출해야 합니까?",
-     "dday": 1,
-     "nextAction": "집하 권역과 차량 규격을 확인한다."
-    },
-    {
-     "id": "airchina-cargo-urumqi-lodging-20261219",
-     "company": "중국국제화물항공",
-     "title": "우루무치 공항 상주 정비 담당자 숙박 호텔 모집",
-     "region": "중국",
-     "kind": "open-call",
-     "url": "https://pur.airchina.com.cn/001/001001/20261219/96c7887b-dbc0-44de-ba89-deddd0bc4831.html",
-     "deadline": "2026-12-25T23:59:59+08:00",
-     "contact": "official-channel",
-     "firstQuestion": "정비 일정에 따른 객실 수 변경은 언제까지 알리며 미사용 객실은 어떻게 정산하나요?",
-     "dday": 1,
-     "nextAction": "호텔 등급과 영업 증빙을 확인한다."
-    },
-    {
-     "id": "cnah-hohhot-linen-20261221",
-     "company": "중국항공그룹여업유한공사 내몽골지사",
-     "title": "후허하오터 호텔·승무원 숙소 침구류 세탁 사업자 모집",
-     "region": "중국",
-     "kind": "open-call",
-     "url": "https://pur.airchina.com.cn/001/001001/20261221/98f3d943-626b-41a8-8181-f78b6b7b5606.html",
-     "deadline": "2026-12-25T23:59:59+08:00",
-     "contact": "official-channel",
-     "firstQuestion": "호텔과 승무원 숙소의 평일·성수기 수거 물량과 긴급 반송 기준은 어떻게 다릅니까?",
-     "dday": 1,
-     "nextAction": "사업장과 배출 신고 증빙, 최근 세탁 실적을 대조한다."
-    },
-    {
-     "id": "cae-beijing-filtration-logistics-20261218",
-     "company": "민항택배(民航快递)",
-     "title": "베이징 필터 장비 창고 운영·중국 전역 운송사 모집",
-     "region": "중국",
-     "kind": "open-call",
-     "url": "https://pur.airchina.com.cn/001/001001/20261218/f99fe7f2-f842-40e0-abf6-363aa729cf6f.html",
-     "deadline": "2026-12-25T23:59:59+08:00",
-     "contact": "official-channel",
-     "firstQuestion": "창고와 운송 구간의 인수증은 어떤 주기로 회수하며 SAP에 어떤 항목을 기록해야 합니까?",
-     "dday": 1,
-     "nextAction": "등록자본과 창고 운영 실적, 운송 허가와 보험을 확인한다."
-    },
-    {
      "id": "jbba-shanghai-east-china-fair-202703",
      "company": "전북특별자치도경제통상진흥원",
      "title": "2027 상하이 화동권 소비재 수출컨소시엄 참가기업 모집",
@@ -899,12 +785,129 @@
      "deadline": "2026-12-27",
      "contact": "official-channel",
      "firstQuestion": "영문 사업자등록증과 제품 소개·사진이 준비됐고 자부담 예산을 확보했나요?",
-     "dday": 2,
+     "dday": 1,
      "nextAction": "유효한 중소기업확인서·영문 사업자등록증·제품 사진과 소개자료를 준비한다"
+    },
+    {
+     "id": "sats-pallet-dollies-ct2612x103",
+     "company": "SATS",
+     "title": "마감 시각 재확인 · 항공화물용 10피트 팔레트 돌리 420대 공급 입찰",
+     "region": "동남아",
+     "kind": "open-call",
+     "url": "https://www.sats.com.sg/tenders/2026/12/ct2612x103-supply--delivery-and-commissioning-of-420-units-of-10",
+     "deadline": "2026-12-27T23:59:59+08:00",
+     "contact": "official-channel",
+     "firstQuestion": "목록·상세 마감 중 어느 것이 유효하며 신규 Ariba 등록과 납품 일정은 무엇인가?",
+     "dday": 2,
+     "nextAction": "목록 12/27 충돌로 12/27 이전에 담당 구매창구 확인·제출 준비 완료"
+    },
+    {
+     "id": "ecredible-learning-platform-rfp-20261207",
+     "company": "이크레더블",
+     "title": "온라인연수원 구축·위탁운영 사업 입찰",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://m2.widuspool.com/m/sc/sc020a.do",
+     "deadline": "2026-12-28",
+     "contact": "official-source-only",
+     "firstQuestion": "제안요청서의 시스템 범위·교육 대상·실적 기준과 제출 절차는 무엇인가요?",
+     "dday": 2,
+     "nextAction": "공고 첨부에서 RFP와 공식 제출처를 확인한다"
+    },
+    {
+     "id": "kocema-cspi-chiba-2027",
+     "company": "한국건설기계산업협회",
+     "title": "일본 치바 건설기계·건설기술 전시회 한국관 참가기업 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128394",
+     "deadline": "2026-12-28",
+     "contact": "official-channel",
+     "firstQuestion": "출품 모델이 대상 품목에 해당하고 편도 지원 한도를 넘는 운송비와 복귀 비용을 확보했나요?",
+     "dday": 2,
+     "nextAction": "전시포털에서 신청 자격과 필요 서류를 확인한다."
+    },
+    {
+     "id": "kothea-whx-dubai-2027",
+     "company": "범부처통합헬스케어협회",
+     "title": "두바이 WHX 2027 창원특례시 공동관 디지털헬스케어 기업 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128435",
+     "deadline": "2026-12-28",
+     "contact": "official-channel",
+     "firstQuestion": "부스에서 시연할 수 있는 장비의 규격과 기업별 추가 비용은 어떻게 정해집니까?",
+     "dday": 2,
+     "nextAction": "국내 본사 및 디지털 의료기기 요건을 대조한다."
+    },
+    {
+     "id": "kccmic-bangkok-thaifex-horec-2027",
+     "company": "한국조리기계공업협동조합",
+     "title": "태국 방콕 호레카 전시회 한국관 조리·냉장설비 기업 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128407",
+     "deadline": "2026-12-28",
+     "contact": "official-channel",
+     "firstQuestion": "시연 장비의 운송비와 참가 신청금 300만원 외 잔금까지 예산에 반영했나요?",
+     "dday": 2,
+     "nextAction": "조합에 출품 품목과 정확한 접수 시각을 확인한다."
+    },
+    {
+     "id": "inje-canada-gwep-2026-471",
+     "company": "강원특별자치도경제진흥원 · 인제군",
+     "title": "인제군 농수산식품 기업 대상 캐나다 특판·바이어 품평회 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128507",
+     "deadline": "2026-12-28",
+     "contact": "official-channel",
+     "firstQuestion": "특판과 품평회별 샘플 반입 요건과 이메일 접수 마감 시각은 언제인가?",
+     "dday": 2,
+     "nextAction": "소재지와 품목별 참가 자격 확인"
+    },
+    {
+     "id": "chungnam-shanghai-consumer-2027",
+     "company": "충남경제진흥원",
+     "title": "충남 소비재 중소기업 대상 상하이 시장개척단 추가 모집",
+     "region": "한국",
+     "kind": "open-call",
+     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128527",
+     "deadline": "2026-12-28",
+     "contact": "official-channel",
+     "firstQuestion": "충남 소재 요건과 해당 품목의 상담 대상 바이어 조건을 충족하는가?",
+     "dday": 2,
+     "nextAction": "기업 소재지와 업종·전시 품목 요건 확인"
+    },
+    {
+     "id": "psa-ev-maintenance-4019546",
+     "company": "PSA Singapore",
+     "title": "항만 전기차 서비스·유지보수 계약 입찰",
+     "region": "동남아",
+     "kind": "open-call",
+     "url": "https://www.singaporepsa.com/tender_uri/term-contract-for-servicing-maintenance-and-repair-of-electric-vehicles/",
+     "deadline": "2026-12-28T12:00:00+08:00",
+     "contact": "official-channel",
+     "firstQuestion": "현지 인증 주계약자와 해외 기술 파트너의 공동 참여가 허용되는가?",
+     "dday": 2,
+     "nextAction": "현지 파트너 인증·실적 확인"
+    },
+    {
+     "id": "cag-mma-apron-field-trial-2026-00825",
+     "company": "Changi Airport Group",
+     "title": "창이공항 계류장 노면표시용 MMA 도료 현장시험 견적 요청",
+     "region": "동남아",
+     "kind": "open-call",
+     "url": "https://sesami.online/cag/rfqTenderListing.jsp?hubID=CAG",
+     "deadline": "2026-12-28T16:00:00+08:00",
+     "contact": "official-channel",
+     "firstQuestion": "시험 구역·평가 조건과 도료 공급 주체, 현지 업체 자격은 무엇인가?",
+     "dday": 2,
+     "nextAction": "eProcure 등록과 전체 견적 문서 확인"
     }
    ],
-   "dueCount": 109,
-   "within7": 61
+   "dueCount": 106,
+   "within7": 56
   },
   "voucher": {
    "status": "ok",
