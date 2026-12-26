@@ -46,10 +46,16 @@ function migrate() {
   s.events = o.events || []; s.closed = !!o.closed;
   log('이관', 'v2 기록을 v3로 가져왔습니다');
 }
-function save() {
+function save(rollback) {
+  let saved = true;
   try { localStorage.setItem(KEY, JSON.stringify(s)); err = ''; }
-  catch { err = '저장 실패 — 기록 탭에서 JSON 백업을 내려받으세요.'; }
+  catch {
+    saved = false;
+    if (rollback) rollback();
+    err = '저장 실패 — 저장 공간을 확인하고 다시 시도하세요. 기록 탭에서 JSON 백업을 내려받을 수 있습니다.';
+  }
   render();
+  return saved;
 }
 const log = (type, detail) => s.events.push({time: now(), type, detail, actor: s.trip?.actor || ''});
 const M = () => C.modes[s.trip?.mode] || C.modes.travel;
@@ -72,9 +78,29 @@ function parseRoster(text) {
 /* ---------- actions ---------- */
 function check(p, method) {
   const r = open(); if (!live() || !r || !p || r.checks[p.id] || p.left) return false;
+  const before = s.events.length;
   r.checks[p.id] = {time: now(), method}; log('인원 확인', `${p.name} · ${method} · ${r.name}`);
-  buzz(12); save(); toast(`${p.name} 확인됨`, () => { if (r.checks[p.id] && !r.done) { delete r.checks[p.id]; log('확인 실행취소', p.name + ' · 즉시 취소'); save(); } });
+  if (!save(() => { delete r.checks[p.id]; s.events.length = before; })) {
+    toast('확인 미저장 — 다시 확인해 주세요.'); return false;
+  }
+  buzz(12); toast(`${p.name} 확인됨`, () => {
+    if (!r.checks[p.id] || r.done) return;
+    const savedCheck = r.checks[p.id], n = s.events.length;
+    delete r.checks[p.id]; log('확인 실행취소', p.name + ' · 즉시 취소');
+    if (!save(() => { r.checks[p.id] = savedCheck; s.events.length = n; })) toast('취소 미저장 — 기존 확인을 유지했습니다.');
+  });
   if (!pending().length) buzz([20, 60, 20]);
+  return true;
+}
+function confirmDeparture() {
+  const r = open(); if (!live() || !r || pending().length || issues().length) return false;
+  const before = s.events.length, previousTab = tab, previousSheet = sheet;
+  r.done = now(); log(M().complete, `${r.name} · ${Object.keys(r.checks).length}명 · ${dur(new Date(r.done) - new Date(r.started))}`);
+  sheet = null; tab = 'home';
+  if (!save(() => { r.done = ''; s.events.length = before; tab = previousTab; sheet = previousSheet; })) {
+    toast('확정 미저장 — 저장 공간을 확인하고 다시 시도하세요.'); return false;
+  }
+  buzz([30, 50, 30]); toast(`${r.name} 확정 완료`);
   return true;
 }
 function toast(msg, undo) {
@@ -127,7 +153,7 @@ function vHome() {
     sect('오늘 현황', `<div class="stats"><div><b>${total}</b><span>참가</span></div><div><b>${s.rounds.filter(r => r.done).length}</b><span>완료 점호</span></div><div><b>${s.people.filter(p => p.left).length}</b><span>불참·귀가</span></div><div><b>${unreturned().length}</b><span>미회수</span></div></div>`) +
     sect('빠른 시작', m.rounds.map(n => row(e(n), '', 'quickRound', n)).join(''), r ? '진행 중인 점호를 확정한 뒤 새 점호를 시작할 수 있습니다.' : '자주 쓰는 집결 단계를 눌러 바로 시작합니다.') +
     sect('', row('행사 종료 · 인계 및 회수', '', 'finish'), '최종 점호 확정, 대응 종료, 장비 회수 후 종료할 수 있습니다.') +
-    `<p class="foot">${err ? `<b class="red-t">${e(err)}</b><br>` : ''}이 기기에만 저장 · ${navigator.onLine ? '온라인' : '오프라인'} · BLE·GPS 자동 수신과 보호자 알림은 아직 연결되지 않았습니다. 장치 신호를 인원 확인으로 간주하지 않습니다.</p>`;
+    `<p class="foot">이 기기에만 저장 · ${navigator.onLine ? '온라인' : '오프라인'} · BLE·GPS 자동 수신과 보호자 알림은 아직 연결되지 않았습니다. 장치 신호를 인원 확인으로 간주하지 않습니다.</p>`;
 }
 
 function filtered() {
@@ -225,7 +251,15 @@ function renderSheet() {
   el.innerHTML = `<div class="scrim" data-act="close"></div><div class="sheet" role="dialog" aria-modal="true"><div class="grabber"></div><button class="sheet-x" data-act="close" aria-label="닫기">완료</button>${h}</div>`;
 }
 const scanMsg = t => { const x = document.getElementById('scanmsg'); if (x) x.textContent = t; };
-function byTag(v) { const p = s.people.find(p => p.device && p.device === String(v).trim()); if (!p) { scanMsg('등록되지 않은 태그: ' + v); buzz([60, 40, 60]); return; } if (open()?.checks[p.id]) { scanMsg(p.name + ' — 이미 확인됨 (중복 무시)'); return; } check(p, '태그 스캔'); scanMsg(p.name + ' 확인 · 남은 ' + pending().length + '명'); }
+function byTag(v) {
+  const p = s.people.find(p => p.device && p.device === String(v).trim());
+  if (!p) { scanMsg('등록되지 않은 태그: ' + v); buzz([60, 40, 60]); return; }
+  if (!live() || !open()) { scanMsg('진행 중인 점호가 없습니다.'); return; }
+  if (p.left) { scanMsg(p.name + ' — 이번 점호의 확인 대상이 아닙니다.'); return; }
+  if (open().checks[p.id]) { scanMsg(p.name + ' — 이미 확인됨 (중복 무시)'); return; }
+  if (check(p, '태그 스캔')) scanMsg(p.name + ' 확인 · 남은 ' + pending().length + '명');
+  else scanMsg(p.name + ' 확인 미저장 — 다시 시도하세요.');
+}
 async function startCam() {
   if (!('BarcodeDetector' in window) || !navigator.mediaDevices) return scanMsg('이 브라우저는 QR 카메라 인식을 지원하지 않습니다. ID를 직접 입력하세요.');
   try {
@@ -246,7 +280,7 @@ function render() {
   if (err && !s) { root.innerHTML = `<p class="fatal">${e(err)}</p>`; return; }
   const v = {home: vHome, roll: vRoll, people: vPeople, log: vLog}[tab]();
   const badge = {roll: open() ? pending().length : 0, people: issues().length};
-  root.innerHTML = `<main class="view v-${tab}">${v}</main>${s.trip && !s.closed ? `<nav class="tabbar">${[['home', '오늘'], ['roll', '점호'], ['people', '명단'], ['log', '기록']].map(([k, n]) => `<button data-tab="${k}" aria-current="${tab === k}">${ic(k === 'people' ? 'people' : k)}${badge[k] ? `<i class="tb-badge">${badge[k]}</i>` : ''}<span>${n}</span></button>`).join('')}</nav>` : ''}`;
+  root.innerHTML = `<main class="view v-${tab}">${err ? `<p class="foot red-t" role="alert">${e(err)}</p>` : ''}${v}</main>${s.trip && !s.closed ? `<nav class="tabbar">${[['home', '오늘'], ['roll', '점호'], ['people', '명단'], ['log', '기록']].map(([k, n]) => `<button data-tab="${k}" aria-current="${tab === k}">${ic(k === 'people' ? 'people' : k)}${badge[k] ? `<i class="tb-badge">${badge[k]}</i>` : ''}<span>${n}</span></button>`).join('')}</nav>` : ''}`;
   document.body.classList.toggle('big', !!s.big);
   window.scrollTo(0, y); if (f === 'q') { const i = document.getElementById('q'); i.focus(); try { i.setSelectionRange(ss, ss); } catch {} }
   if (!sheet || sheet.kind !== 'scan') renderSheet();
@@ -265,7 +299,7 @@ document.addEventListener('click', ev => {
   const a = b.dataset.act, id = b.dataset.id, p = find(id);
   const A = {
     close: closeSheet,
-    undoToast: () => { const t = document.getElementById('toast'); t._undo && t._undo(); t.className = 'toast'; },
+    undoToast: () => { const t = document.getElementById('toast'), undo = t._undo; t.className = 'toast'; t._undo = null; undo && undo(); },
     tap: () => { if (!open()) return openSheet('round'); check(p, '직접 확인'); if (sheet) closeSheet(); },
     person: () => openSheet('person', id),
     group: () => { group = id; render(); },
@@ -299,14 +333,23 @@ document.addEventListener('submit', ev => {
   if (k === 'scanid') { byTag(t('v')); f.reset(); return; }
   if (k === 'undo') { delete open().checks[p.id]; log('확인 취소', `${p.name} · ${t('v')}`); }
   if (k === 'issue') { p.issue = t('v'); p.issueAt = now(); log('대응 시작', `${p.name} · ${p.issue}`); }
-  if (k === 'resolve') { log('대응 종료', `${p.name} · ${t('v')}`); p.issue = ''; p.issueAt = ''; }
-  if (k === 'leave') { p.left = t('v'); p.issue = ''; log('점호 제외', `${p.name} · ${p.left}`); }
+  if (k === 'resolve' || k === 'leave') {
+    const before = s.events.length, previous = {issue: p.issue, issueAt: p.issueAt, left: p.left};
+    if (k === 'resolve') { log('대응 종료', `${p.name} · ${t('v')}`); p.issue = ''; p.issueAt = ''; }
+    else { p.left = t('v'); p.issue = ''; log('점호 제외', `${p.name} · ${p.left}`); }
+    sheet = null;
+    if (!save(() => { Object.assign(p, previous); s.events.length = before; })) {
+      toast(k === 'resolve' ? '대응 종료 미저장 — 다시 시도하세요.' : '점호 제외 미저장 — 다시 시도하세요.');
+    }
+    return;
+  }
   if (k === 'device') { const dv = t('device'); if (dv && s.people.some(x => x !== p && x.device === dv)) return toast('이미 다른 사람에게 연결된 태그입니다'); p.tag = t('tag'); p.device = dv; p.returned = false; log('장비 연결', `${p.name} · ${C.hardware[p.tag].label} · ${dv || '해제'}`); toast('장비 저장됨'); }
   if (k === 'loc') { if (!t('note')) return; p.loc = {note: t('note'), at: t('at') || '미제공', recorded: now()}; log('참고 위치 수동 기록', `${p.name} · ${p.loc.note} · 원본 갱신 ${p.loc.at}`); toast('참고 위치 기록됨'); }
   if (k === 'add') { const n = {id: 'p' + Date.now(), name: t('name'), group: t('group'), phone: t('phone'), note: '', tag: 'check', device: '', issue: '', issueAt: '', returned: false, left: '', loc: null}; s.people.push(n); log('참가자 추가', n.name); sheet = null; }
-  if (k === 'depart') { const r = open(); if (pending().length || issues().length) return; r.done = now(); log(M().complete, `${r.name} · ${Object.keys(r.checks).length}명 · ${dur(new Date(r.done) - new Date(r.started))}`); sheet = null; tab = 'home'; buzz([30, 50, 30]); toast(`${r.name} 확정 완료`); }
+  if (k === 'depart') return confirmDeparture();
+
   if (k === 'finish') { if (open() || issues().length || unreturned().length) return; s.closed = true; log('인솔 종료', s.trip.name); sheet = null; tab = 'home'; }
-  if (['undo', 'issue', 'resolve', 'leave'].includes(k)) sheet = null;
+  if (['undo', 'issue'].includes(k)) sheet = null;
   save();
 });
 addEventListener('keydown', ev => { if (ev.key === 'Escape' && sheet) closeSheet(); });
