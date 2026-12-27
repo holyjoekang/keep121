@@ -18,8 +18,8 @@ main button{padding:6px 16px;font-size:1em}
 #metrics b{display:block;font-size:1.48em}
 #note,.muted{font-size:.93em}
 #board{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.columns,.pair summary{display:grid;grid-template-columns:1.15fr 1fr 1fr 12px;gap:24px;align-items:center;padding:17px 21px}
-.columns{background:#242d38;font-size:.93em;padding-block:11px;color:#d7e1ed}
+.columns,.pair summary{display:grid;grid-template-columns:2.3em minmax(0,1fr) 7.7em minmax(0,1fr) 12px;gap:18px;align-items:center;padding:17px 21px}
+.columns{background:#242d38;font-size:1em;padding-block:11px;color:#d7e1ed}
 summary{list-style:none;cursor:pointer}
 summary::-webkit-details-marker{display:none}
 summary:focus-visible{outline-offset:-3px}
@@ -27,65 +27,74 @@ summary:focus-visible{outline-offset:-3px}
 .pair summary:hover,.pair[open] summary{background:#242d3b}
 summary:after{content:"";width:8px;height:8px;border:solid var(--gold);border-width:0 2px 2px 0;transform:rotate(45deg);justify-self:end;margin:0 3px 5px 0}
 details[open]>summary:after{transform:rotate(225deg);margin-top:9px}
-.company,.asset{display:flex;align-items:center;gap:10px;font-weight:700;min-width:0}
-.company b,.asset b{margin-left:auto;white-space:nowrap}
-.asset{padding-left:18px;border-left:1px solid #394557}
-.rank{color:var(--gold);min-width:1.3em;text-align:center;font-weight:800}
-small{display:block;font-size:.87em;font-weight:400}
-.asset strong{font-size:1.14em;letter-spacing:.015em}
-.body{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:22px;background:#151b23}
-.body h3{margin:0;font-size:1.05em}
-.calc{grid-column:1/-1}
-.fund{display:grid;grid-template-columns:1fr 1.45fr 1.05fr;gap:6px;padding:7px 0;border-top:1px solid var(--line)}
-.fund>*:not(:first-child){text-align:right}
+.pairGuide,.body{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:22px;background:#19212c}
+.pairGuide{border:1px solid #394656;border-radius:16px}
+.pairGuide h3,.body h3{font-size:1.08em;margin:0}
+.pairGuide h3{display:flex;align-items:center;gap:10px}
+.pairGuide h3 span{color:#181d24;background:var(--gold);border-radius:50%;display:inline-grid;place-items:center;min-width:1.55em;height:1.55em}
+.pairGuide>div+div{border-left:1px solid #485265;padding-left:22px}
+.pairGuide p{margin:8px 0 0;line-height:1.6}
+.weightHint{margin:14px 0 22px;color:#c6d2df}
+#funds .intro{gap:10px}
+#funds .rank{color:var(--gold);min-width:0;text-align:left;font-weight:750;white-space:nowrap}
+.asset{display:flex;justify-content:space-between;align-items:center;gap:8px;min-width:0}
+.asset strong,.vsMarket b{font-size:1.17em}
+.asset small{display:block;font-size:.92em}
+.instrument{min-width:0}
+.assetLabel{display:none}
+.vsMarket{text-align:right;flex-shrink:0}
+.vsMarket b{white-space:nowrap}
+.relation{color:var(--gold);display:grid;text-align:center}
+.relation span{font-size:.88em;color:var(--light)}
+.pair .relation{border-inline:1px solid #465263;padding-inline:3px}
+.body{background:#151b23}
 .links{gap:5px 20px}
 .links a,footer a{min-height:44px;display:inline-flex;align-items:center}
 .method summary{display:flex;justify-content:space-between;align-items:center;padding:16px 4px;font-weight:700}
 footer{margin:15px 0 30px;flex-wrap:wrap}
-#board[data-view=stock] .etf,#board[data-view=etf] .stock{display:none}
-#board:not([data-view=both]) :is(.columns,.pair summary){grid-template-columns:1fr 1fr 12px}
+#board[data-view=stock] .etf,#board[data-view=etf] :is(.stock,.relation){display:none}
+#board[data-view=etf] :is(.columns,.pair summary){grid-template-columns:2.3em 1fr 12px}
+#board[data-view=stock] :is(.columns,.pair summary){grid-template-columns:2.3em 8em 1fr 12px}
 @media(max-width:1000px){
  .switches{float:none;margin-bottom:10px}
  .controls{justify-content:space-between}
  .columns{display:none}
- .pair summary,#board:not([data-view=both]) .pair summary{grid-template-columns:1fr 1fr 12px;gap:8px 15px;padding:15px 18px}
- .company{grid-column:1/3}
- .company>span:nth-child(2){display:flex;flex-wrap:wrap;gap:0 10px;align-items:center}
- .company b:before{content:"1년 ";font-weight:400;color:var(--light);font-size:.83em}
- .pair summary:after{grid-row:1;grid-column:3}
- .asset{border:0;padding:0}
- .asset:before{font-size:.86em;color:var(--light)}
- .stock.asset:before{content:"주식"}
- .etf.asset:before{content:"ETF"}
- #board:not([data-view=both]) .asset{grid-column:1/3}
  .pair:first-of-type{border-top:0}
+ .pair summary,#board:not([data-view=both]) .pair summary{grid-template-columns:2em minmax(0,1fr) 12px;gap:9px 12px;padding:16px}
+ .pair summary:after{grid-column:3;grid-row:1}
+ .pair .rank{grid-column:1;grid-row:1}
+ .pair .asset,.pair .relation{grid-column:2}
+ .assetLabel{display:inline-block;margin-right:10px;color:var(--light);font-size:.93em}
+ .instrument small{display:inline;margin-left:8px}
+ .pair .relation{display:flex;align-items:center;gap:8px;border:0;padding:4px 0 4px 13px;border-left:2px solid #586780}
+ .pair .relation span{font-size:.94em}
+ #board[data-view=stock] .stock{grid-row:1}
 }
 @media(max-width:760px){
  main{font-size:calc(1.05rem * var(--factor))}
  h1{font-size:1.45em}
  .intro{margin-top:16px}
- .asset{grid-column:1/3}
- .company{border-bottom:1px solid var(--line);padding-bottom:8px}
- .company>span:nth-child(2){display:block}
- .body{grid-template-columns:1fr;padding:14px}
+ .pairGuide,.body{grid-template-columns:1fr;padding:16px;gap:14px}
+ .pairGuide>div+div{border-left:0;border-top:1px solid #465263;padding:14px 0 0}
+ .pairGuide p{margin-top:5px}
  #metrics{font-size:.94em;padding-block:12px}
  #metrics b{font-size:1.17em}
- .switches{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+ .switches{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:5px}
  main button{padding:5px}
- .pair summary,#board:not([data-view=both]) .pair summary{padding:12px;gap:8px}
- .asset{grid-column:1/-1;padding-right:20px}
- .asset>span{display:flex;gap:0 7px;align-items:center;flex-wrap:wrap}
- .asset:before{min-width:2.2em}
- .asset strong{font-size:1.04em}
- .rank{min-width:1em}
- .company,.asset{gap:7px}
  .controls select{padding-inline:6px;margin-left:1px}
+ .instrument small{display:block;margin:0}
+ .pair summary,#board:not([data-view=both]) .pair summary{grid-template-columns:minmax(0,1fr) 14px;padding:14px;gap:6px}
+ .pair summary:after{grid-column:2}
+ .pair .asset,.pair .relation{grid-column:1/-1}
+ #board[data-view=stock] .stock{grid-row:2}
+ .pair .assetLabel{font-size:.9em;margin-right:7px}
+ .asset small,.relation span{font-size:.89em}
+ .vsMarket{max-width:51%}
+ .asset strong,.vsMarket b{font-size:1.1em}
 }
 @media(max-width:380px){
  #metrics{font-size:.85em}
  main button,main label{font-size:.94em}
- .company b:before{display:block;text-align:right}
- .pair summary,#board:not([data-view=both]) .pair summary{padding:10px}
- .asset{padding-right:0}
- .fund{font-size:.9em}
+ .pair summary,#board:not([data-view=both]) .pair summary{padding:12px}
+ .controls{gap:8px}
 }

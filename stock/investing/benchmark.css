@@ -84,9 +84,5 @@
  .ruleRow{grid-template-columns:1fr 1fr}
  .proof{padding:14px 10px}
 }
-.asset .vsMarket{display:block;margin-left:auto;text-align:right;flex-shrink:0}
-.asset .vsMarket small{font-size:.8em;letter-spacing:-.04em}
-@media(max-width:760px){.asset .vsMarket{display:block}}
-@media(max-width:440px){.asset{flex-wrap:wrap}.asset>span:first-of-type{flex:1;min-width:5em}.asset .vsMarket{max-width:100%}}
 .periods{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:12px;color:var(--light);font-size:.95em}
 .periods b{color:#fff}

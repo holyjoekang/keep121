@@ -41,7 +41,7 @@ jobs:
         id: benchmark
         if: ${{ !cancelled() }}
         run: python3 stock/investing/benchmark.py && python3 stock/investing/test_benchmark.py
-      - name: US equity ETF issuer rankings and tracked stock picks
+      - name: US equity ETF returns and directly held stocks
         id: investing
         if: ${{ !cancelled() }}
         run: python3 stock/investing/update.py && python3 stock/investing/verify.py
