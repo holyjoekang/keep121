@@ -48,12 +48,12 @@ function selection(){
    end:i<4?group.date:t?.dates[i-4],past:i<4,label:term.selectedOptions[0].text};
 }
 
-function card({g,f,s,rank,stock,etf}){
+function card({g,f,s,rank,stock,etf},spy){
  const fundUrl=`https://www.tradingview.com/symbols/${f.exchange}-${f.symbol}/`;
  const name=companies[g.issuer]||g.issuer;
  const asset=(kind,p,value)=>`<span class="asset ${kind}">
    <span><strong>${safe(p.symbol)}</strong><small>${safe(namesKo[p.symbol]||p.name)}</small></span>
-   ${number(value)}</span>`;
+   <span class="vsMarket">${number(value)}${value!=null&&spy!=null?`<small>SPY 대비 ${pct(value-spy,'%p')}</small>`:''}</span></span>`;
  const funds=g.funds.map(x=>`<div class="fund"><span>${safe(x.symbol)}</span><span>${amount(x.aum)}</span>${number(x.nav[0])}</div>`).join('');
  return `<details class="pair"><summary>
   <span class="company"><span class="rank">${rank}</span><span>${safe(name)}<small>${safe(f.brand)} · ${g.funds.length}개</small></span>${number(g.score)}</span>
@@ -89,14 +89,14 @@ function render(){
    : end?`${dateText(start)} ~ ${dateText(end)} · 선정 후 수정종가 기준입니다.`
    : '아직 해당 기간의 성과가 없습니다. 선정 기준일 다음 미국 거래일 종가부터 주간 갱신 때 계산합니다.';
  el('board').dataset.view=view;
- el('board').innerHTML=`<div class="columns"><span>펀드사 · 1년 수익률</span><span class="stock">주식 10선 · ${label}</span><span class="etf">ETF 10선 · ${label}</span></div>`+rows.map(card).join('');
+ el('board').innerHTML=`<div class="columns"><span>펀드사 · 1년 수익률</span><span class="stock">주식 10선 · ${label}</span><span class="etf">ETF 10선 · ${label}</span></div>`+rows.map(row=>card(row,spy)).join('');
  document.querySelectorAll('.switches button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
 }
 
 function download(){
- const {group,rows,label,start,end}=selection();
- const out=[['선정 기준일','순위','펀드사','회사 1년(%)','기간','주식','종목명','주식 수익률(%)','보유 ETF','비중(%)','보유 내역 기준일','대표 ETF','ETF명','ETF 수익률(%)','주식 평가 시작','주식 평가 종료','보유 내역']];
- for(const {rank,g,f,s,stock,etf} of rows) out.push([group.date,rank,g.issuer,g.score,label,s.symbol,s.name,stock,s.heldBy,s.weight,s.disclosed,f.symbol,f.name,etf,start,end,holding(s.heldBy)]);
+ const {group,rows,label,start,end,spy}=selection();
+ const out=[['선정 기준일','순위','펀드사','회사 1년(%)','기간','주식','종목명','주식 수익률(%)','보유 ETF','비중(%)','보유 내역 기준일','대표 ETF','ETF명','ETF 수익률(%)','주식 평가 시작','주식 평가 종료','보유 내역','SPY(%)','주식 초과(%p)','ETF 초과(%p)']];
+ for(const {rank,g,f,s,stock,etf} of rows) out.push([group.date,rank,g.issuer,g.score,label,s.symbol,s.name,stock,s.heldBy,s.weight,s.disclosed,f.symbol,f.name,etf,start,end,holding(s.heldBy),spy,stock==null||spy==null?null:+(stock-spy).toFixed(5),etf==null||spy==null?null:+(etf-spy).toFixed(5)]);
  const quote=v=>'"'+(typeof v==='string'?v.replace(/^[=+\-@\t\r]/,"'$&"):String(v??'')).replaceAll('"','""')+'"';
  const csv=out.map(row=>row.map(quote).join(',')).join('\r\n');
  const a=document.createElement('a');

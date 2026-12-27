@@ -26,9 +26,13 @@
 
 [추천주 운영 방법](test/README.md)에 따라 기존 100건과 최근 추천 목록을 구분해 매주 새 의견과 기간별 성적을 반영합니다.
 
-## 펀드사 TOP 10
+## KeepStock 추천
 
-[주식·ETF 각 10선](https://keep121.co.kr/stock/investing/)에서 미국 상장 주식형 ETF의 1년 NAV 총수익률을 기준으로 선정한 펀드사 10곳을 비교합니다. 회사별 대표 ETF와 공개 보유 내역에서 고른 미국 상장 주식을 표시합니다. 선정 전 실적과 선정 이후 6개월까지의 추적 결과를 구분합니다. [선정·검증 방법](investing/README.md)
+[KeepStock 추천](https://keep121.co.kr/stock/investing/)은 성장·가치·배당·저변동성 등 미국 ETF 10개를 SPY와 비교합니다. 6개 방식 중 과거 5년의 앞 3년 연환산 수익률로 1위를 정합니다. 뒤 2년과 전체 5년을 포함한 검증 조건을 충족하지 못하면 SPY를 유지합니다. 과거 모의 성적과 실제 게시 후 시세 추적 결과를 구분합니다.
+
+### 펀드사 TOP 10
+
+[주식·ETF 각 10선](https://keep121.co.kr/stock/investing/#funds)에서 미국 상장 주식형 ETF의 1년 NAV 총수익률을 기준으로 선정한 펀드사 10곳을 비교합니다. 회사별 대표 ETF와 공개 보유 내역에서 고른 미국 상장 주식을 표시합니다. 선정 전 실적과 선정 이후 6개월까지의 추적 결과를 구분합니다. [선정·검증 방법](investing/README.md)
 
 상단 메뉴에서 네 화면을 오갈 수 있습니다. 모바일에서는 ‘메뉴’를 누르면 두 열로 열리고, Esc로 닫으면 버튼으로 돌아옵니다.
 
@@ -38,7 +42,7 @@
 
 ## 일요일 자동 갱신
 
-[KeepStock weekly](https://github.com/holyjoekang/keep121/actions/workflows/keepstock-weekly.yml)는 토요일 22:00 UTC(한국 일요일 07:00)에 세 Python 수집기를 실행합니다. 실제 반영까지 대기 시간이 있습니다. 각 수집 결과를 별도 검증하며 실패한 자료는 이전 자료를 유지합니다. 로그 확인 후 Run workflow로 재실행할 수 있습니다. Pages 빌드를 요청하며 운영 화면은 배포본과 main의 JSON 중 더 최근 기준일을 선택합니다. 개별 시세 실시간 조회와는 별도로 관리합니다.
+[KeepStock weekly](https://github.com/holyjoekang/keep121/actions/workflows/keepstock-weekly.yml)는 토요일 22:00 UTC(한국 일요일 07:00)에 네 Python 수집기를 실행합니다. 실제 반영까지 대기 시간이 있습니다. 각 수집 결과를 별도 검증하며 실패한 자료는 이전 자료를 유지합니다. 로그 확인 후 Run workflow로 재실행할 수 있습니다. Pages 빌드를 요청하며 운영 화면은 배포본과 main의 JSON 중 더 최근 기준일을 선택합니다. 개별 시세 실시간 조회와는 별도로 관리합니다.
 
 ## 점검
 

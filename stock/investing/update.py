@@ -121,8 +121,27 @@ def choose(families, day, source=holdings):
             raise ValueError('No eligible US equity in '+family['issuer'])
 
 
-def chart(sym):
+def adjusted(rows):
+    values = {}
+    for row in rows:
+        day = date.fromisoformat(row['t'])
+        if day in values or not positive(row.get('a')):
+            raise ValueError('Duplicate day or missing adjusted close')
+        values[day] = row['a']
+    if not values:
+        raise ValueError('Empty price history')
+    return values
+
+
+def chart(sym, etf=True):
     key = sym.replace('.','-')
+    kind = 'e' if etf else 's'
+    try:
+        url = f'https://stockanalysis.com/api/symbol/{kind}/{key}/history?range=Max'
+        rows = json.loads(fetch(url))['data']
+        return adjusted(rows)
+    except (ValueError, KeyError, TypeError, subprocess.CalledProcessError):
+        print('Trying alternate adjusted price source for', sym)
     raw = json.loads(fetch('https://query1.finance.yahoo.com/v8/finance/chart/'+key+'?range=2y&interval=1d'))
     return prices(key,raw)
 
@@ -173,8 +192,11 @@ def build(feed, old, cutoff, source=holdings, load=chart):
     history = old.get('history',[])[:51]
     active = [g for g in history if len(g.get('track',{}).get('dates',[]))<7]
     needed = sorted(set(symbols).union(*(g['symbols'] for g in active))-{'SPY'})
+    etfs = set(symbols[1::2]).union(*(g['symbols'][1::2] for g in active))
+    def quote(sym):
+        return chart(sym, sym in etfs) if load is chart else load(sym)
     with ThreadPoolExecutor(max_workers=3) as pool:
-        quotes = dict(zip(needed,pool.map(load,needed)))
+        quotes = dict(zip(needed,pool.map(quote,needed)))
     quotes['SPY'] = spy
     if any(end not in quotes[s] for s in symbols):
         raise ValueError('Missing latest prices')
