@@ -1,6 +1,10 @@
 """Deterministic regression checks for the five-year benchmark."""
 import unittest
 from unittest.mock import patch
+import base64
+import struct
+from update import adjusted
+from benchmark import parse_chart
 from benchmark import (OUT, MARKET, PANEL, FUNDS, date, timedelta, json, validate,
                        snapshot, drawdown, signals, indicators, run, COST, RULES, performance, anchors, select_rule)
 
@@ -77,6 +81,18 @@ class BenchmarkTest(unittest.TestCase):
         self.assertEqual(select_rule(results, market), ('six', True))
         results['six'].update(wins=2)
         self.assertEqual(select_rule(results, market), ('six', False))
+
+    def test_source_contract(self):
+        payload = base64.b64encode(struct.pack('<2f', 10000., 10100.)).decode()
+        tags = ''.join(f'label: "{s}",window.decodeFloat32Column("{payload}"),' for s in PANEL)
+        html = ('Total Return Stock Chart (Dividends Reinvested) sharedDatesColumnInput = [16437,3];'
+                '<script>window.sharedDatesColumn, '+tags+' price_chart_plot_holder</script>')
+        self.assertEqual(parse_chart(html)['SPY'][date(2015,1,5)], 10100.)
+        with self.assertRaises(ValueError):
+            parse_chart(html.replace('label: "SPY"', 'label: "BAD"'))
+        self.assertEqual(adjusted([{'t':'2026-12-24','a':100,'c':105}]), {date(2026,12,24):100})
+        with self.assertRaises(ValueError):
+            adjusted([{'t':'2026-12-24','c':105}])
 
     def test_published(self):
         if OUT.exists():

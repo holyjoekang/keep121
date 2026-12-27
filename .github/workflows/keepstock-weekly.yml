@@ -20,12 +20,6 @@ jobs:
       - run: python3 stock/check_weekly.py && node stock/test/verify.cjs && python3 stock/investing/verify.py
       - name: Backtest and validate the weekly KeepStock benchmark
         run: python3 stock/investing/test_benchmark.py
-      - name: Check live prices for the first five-year publication
-        if: github.event_name == 'pull_request' && hashFiles('stock/investing/benchmark.json') == ''
-        run: |
-          python3 stock/investing/benchmark.py --preview
-          cd stock/investing
-          python3 -c "from update import chart; print([(s, max(chart(s,etf))) for s,etf in [('SPY',True),('AAPL',False)]])"
   refresh:
     needs: verify
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'

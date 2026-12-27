@@ -2,17 +2,17 @@
 <html lang="ko" class="keep-product">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>펀드사 TOP 10 · 주식 10선과 ETF 10선 | KeepStock</title>
+<title>KeepStock 추천 | S&amp;P 500과 비교한 5년 성적</title>
 <meta name="theme-color" content="#101419"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="description" content="미국 상장 주식형 ETF의 1년 실적으로 펀드사 10곳을 선정하고 보유 주식 10개와 대표 ETF 10개를 추적합니다.">
+<meta name="description" content="미국 ETF 10종과 S&amp;P 500을 비교합니다. 지난 5년의 수익과 최대 하락폭, 이번 주 추천 근거와 실제 발표 후 성적을 확인하세요.">
 <link rel="canonical" href="https://keep121.co.kr/stock/investing/">
-<meta property="og:title" content="펀드사 TOP 10 · 주식 10선과 ETF 10선 | KeepStock"><meta property="og:description" content="미국 상장 주식형 ETF의 1년 실적으로 펀드사 10곳을 선정하고 보유 주식 10개와 대표 ETF 10개를 추적합니다.">
+<meta property="og:title" content="KeepStock 추천 | S&amp;P 500과 비교한 5년 성적"><meta property="og:description" content="미국 ETF 10종과 S&amp;P 500을 비교합니다. 지난 5년의 수익과 최대 하락폭, 이번 주 추천 근거와 실제 발표 후 성적을 확인하세요.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://keep121.co.kr/stock/investing/">
 <meta property="og:image" content="https://keep121.co.kr/stock/icon.png"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="금색 주가 막대가 있는 KeepStock 로고">
 <meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://keep121.co.kr/stock/icon.png">
 <link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../icon.png">
 <link rel="stylesheet" href="../../assets/css/keep-family-ci.css"><link rel="stylesheet" href="../stock.css?v=3">
-<link rel="stylesheet" href="../test/tabs.css?v=5"><link rel="stylesheet" href="investing.css?v=2">
+<link rel="stylesheet" href="../test/tabs.css?v=5"><link rel="stylesheet" href="investing.css?v=3"><link rel="stylesheet" href="benchmark.css?v=1">
 <script defer src="../test/tabs.js?v=1"></script>
 </head>
 <body id="top">
@@ -24,12 +24,41 @@
 <div class="tools"><button id="font" aria-pressed="false"><b aria-hidden="true">가⁺</b><span>글자 크게</span></button>
 </div>
 <button class="menu-toggle" aria-controls="stock-menu" aria-expanded="false" hidden>메뉴</button>
-<nav id="stock-menu" class="stocknav wrap" aria-label="KeepStock 메뉴"><a href="../">관심종목</a><a href="../test/"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v17h18M7 14l4-5 4 3 6-8"/></svg>추천주 성적표</a><a href="./" aria-current="page">펀드사 TOP 10</a><a href="../etf/">미국 ETF</a></nav>
+<nav id="stock-menu" class="stocknav wrap" aria-label="KeepStock 메뉴"><a href="../">관심종목</a><a href="../test/"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v17h18M7 14l4-5 4 3 6-8"/></svg>추천주 성적표</a><a href="./" aria-current="page">KeepStock 추천</a><a href="../etf/">미국 ETF</a></nav>
 </div></header>
 <main class="wrap">
 <div class="intro">
+  <div><h1>KeepStock 추천</h1><p id="benchDate" class="muted">미국 ETF 10종 · 시장 기준 S&amp;P 500</p></div>
+  <a class="goFunds" href="#funds">펀드사 TOP 10 보기 ↓</a>
+</div>
+<section id="benchmark" aria-label="이번 주 추천과 시장 비교">
+  <p role="status">지난 5년간 시장과 비교한 결과를 불러오고 있습니다.</p>
+</section>
+<details class="method" id="how">
+  <summary>어떻게 골랐나요? · 근거와 한계</summary>
+  <p><b>시장 기준</b>은 S&amp;P 500을 따라가는 SPY입니다. 성장·가치·배당 등 서로 다른 방식에 투자하는 미국 상장 ETF 10개를 고정해 비교합니다. 아래 펀드사별 주식·ETF 목록은 별도로 추적합니다.</p>
+  <p><b>매주 6개 방식을 비교합니다.</b> 직전 1년 수익률 1위, 5년 연환산 1위, 6개월 상대강도 1위, 변동성을 반영한 추세 1위, 변동성이 가장 작은 종목, 여러 조건을 결합한 방식입니다. 방식별 기준과 이번 주 후보는 비교표에서 볼 수 있습니다.</p>
+  <ol>
+    <li>최근 5년 중 앞 3년 연환산 수익률로 1위 방식을 정합니다. 뒤 2년의 성적은 이 순위를 바꾸지 않습니다.</li>
+    <li>앞 3년·뒤 2년·전체 5년의 연환산 수익률이 각각 SPY를 넘고, 1년씩 나눈 5개 구간 중 3번 이상 시장을 이겼는지 확인합니다.</li>
+    <li>통과하면 그 방식이 이번 주에 고른 ETF를 표시합니다. 미달하면 SPY를 유지하며 차순위 방식으로 바꾸지 않습니다.</li>
+  </ol>
+  <p><b>검증 방법</b>은 지난 5년의 각 주 마지막 거래일에 당시까지의 시세만 사용해 후보를 다시 고르는 것입니다. 다음 미국 거래일 종가에 교체하고 매도·매수 각각 0.1%의 비용을 뺍니다. 달러 기준 분배금 재투자 총수익으로 계산하며 환율과 세금은 제외합니다. 최대 하락폭은 직전 고점에서 가장 크게 떨어진 비율입니다.</p>
+  <p><b>복합 조건</b>은 5년 연환산 우위, 연간 3회 이상 우위, 최근 한 달을 뺀 6·12개월 동시 우위를 모두 충족하는 종목 중 양수인 정보비율이 가장 높은 ETF를 고릅니다. 정보비율은 5년간 일별 초과수익률의 평균을 그 표준편차로 나눈 뒤 √252를 곱한 값입니다. 조건을 통과한 ETF가 없으면 이 방식은 SPY를 택합니다.</p>
+  <p><b>모의 성적의 범위</b>는 한 가지 선정 방식을 과거에 매주 적용한 결과입니다. 3년과 2년을 나누는 기준은 전체 결과를 살펴본 뒤 정했습니다. 매주 방식을 다시 정하는 최종 추천의 성적은 발표 이후부터 따로 쌓습니다.</p>
+  <p>현재 거래되는 ETF를 골라 과거에 적용했기에 상장폐지 상품이 빠지는 생존 편향과 비교 대상 선정의 영향이 있습니다. 과거 성과는 미래 수익을 보장하지 않으며 원금을 잃을 수 있습니다.</p>
+  <p>2021년 상위 절반에 든 미국 대형주 펀드 중 2025년까지 매년 상위 절반을 유지한 비율은 약 4.5%였습니다. 그래서 펀드사 1년 순위는 별도로 두었습니다. 단기 구간을 제외하는 방식은 MSCI의 모멘텀 방법론을 참고했고, 조건과 계산식은 KeepStock 자체 기준입니다.</p>
+  <div class="links">
+    <a href="https://www.spglobal.com/spdji/en/documents/spiva/persistence-scorecard-year-end-2025.pdf">S&amp;P 펀드 성과 지속성 연구</a>
+    <a href="https://www.msci.com/indexes/documents/methodology/2_MSCI_Momentum_Indexes_Methodology_20260819.pdf">MSCI 모멘텀 산식</a>
+    <a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy">SPY 운용사</a>
+    <a href="https://totalrealreturns.com/n/SPY,QQQ,IWF,IWD,QUAL,MTUM,VLUE,USMV,RSP,VIG,IWM?start=2015-01-02">배당 재투자 시세</a>
+    <a href="benchmark.json">계산 결과 원본</a>
+  </div>
+</details>
+<div class="intro" id="funds">
   <div><div class="tag">미국 상장 주식형 ETF · 최근 1년 실적</div>
-  <h1>펀드사 TOP 10</h1></div>
+  <h2>펀드사 TOP 10</h2></div>
   <label>선정 기준일 <select id="week" disabled><option>조회 중</option></select></label>
 </div>
 <p id="scope" role="status">펀드사 성적과 보유 종목을 확인하고 있습니다.</p>
@@ -60,16 +89,17 @@
   <div id="board"></div>
   <p class="muted">종목을 누르면 보유 비중, 보유 내역 기준일, 펀드사별 계산 근거를 볼 수 있습니다.</p>
 </section>
-<details class="method"><summary>어떻게 뽑고 추적하나요?</summary>
+<details class="method"><summary>펀드사와 보유 종목은 어떻게 뽑나요?</summary>
 <p><b>펀드사 순위</b>는 TradingView의 미국 상장 주식형 ETF 발행사 기준입니다. 추종지수가 없고 레버리지·인버스에 해당하지 않는 순자산 1억 달러 이상 상품 중 1년 순자산가치(NAV) 총수익률이 있는 상품을 비교합니다. 상품명에 옵션·버퍼 등 특정 전략이 표시된 상품도 일부 제외합니다.</p>
 <p>해당 상품이 3개 이상인 회사별로 최근 1년 NAV 총수익률을 현재 순자산으로 가중평균합니다. 분배금 재투자를 반영하며, ETF 전환 이전 펀드의 실적을 포함할 수 있습니다. 회사 전체의 계좌 수익률과 다릅니다. 운용 브랜드와 발행사 이름도 다를 수 있습니다.</p>
 <p><b>ETF 10선</b>은 회사마다 1년 NAV 총수익률이 가장 높은 상품입니다. <b>주식 10선</b>은 해당 ETF의 공개 보유 목록에서 비중이 가장 큰 미국 상장 주식입니다. 예탁증서와 파트너십 지분을 포함합니다. 앞 순위에서 선정한 종목은 건너뛰며, 적합한 종목이 없으면 같은 회사의 다음 ETF에서 찾습니다. 공개 목록은 최대 25개 항목이며 120일 이내 자료를 사용합니다.</p>
 <p><b>기간별 성과</b>에서 과거 실적은 선정 시점의 주식 수정종가와 ETF NAV 기준입니다. 자료별 갱신 시차가 있습니다. 선정 후 수익률은 기준일 다음 미국 거래일 수정종가부터 각 기간이 지난 첫 거래일 수정종가까지 계산합니다. 누적은 최대 6개월입니다. 주식과 ETF 평균은 각각 확인된 종목의 단순평균이며 SPY는 S&amp;P 500 비교용 ETF입니다.</p>
 <p>모든 수익률은 달러 기준이며 환율·세금·거래비용은 별도로 반영하지 않습니다. 주간 선정 내역은 52회까지 보관합니다. 과거 성과가 미래 수익을 보장하지 않습니다.</p>
-<div class="links"><a href="https://www.tradingview.com/etf-screener/">TradingView ETF</a><a href="https://stockanalysis.com/etf/">Stock Analysis 보유 내역</a><a href="https://finance.yahoo.com/quote/SPY/history/">Yahoo Finance 시세</a></div>
+<div class="links"><a href="https://www.tradingview.com/etf-screener/">TradingView ETF</a><a href="https://stockanalysis.com/etf/">Stock Analysis 보유 내역</a><a href="https://finance.yahoo.com/quote/SPY/history/">Yahoo Finance 예비 시세</a><a href="https://stockanalysis.com/etf/spy/history/">Stock Analysis 시세</a></div>
 </details>
 <footer>매주 일요일 오전 7시 갱신 시작 · 한국 시간<a href="../etf/">미국 ETF 순위 →</a></footer>
 </main>
 <script src="../weekly.js?v=1"></script>
-<script src="investing.js?v=2"></script>
+<script src="investing.js?v=3"></script>
+<script src="benchmark.js?v=1"></script>
 </body></html>

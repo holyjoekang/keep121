@@ -4,7 +4,6 @@ import base64
 import re
 import struct
 from itertools import accumulate
-import sys
 from bisect import bisect_right
 from datetime import date, timedelta
 
@@ -233,7 +232,13 @@ def validate(data):
     assert data['rule'] in RULES
     assert data['rules'][data['rule']]['signal'] == data['signal']
     assert all(r['signal'] in PANEL for r in data['rules'].values())
-    assert data['rule'] == max(RULES, key=lambda k: data['rules'][k]['training'])
+    winner = data['rules'][data['rule']]
+    assert max(r['training'] for r in data['rules'].values()) == winner['training']
+    for field in ('training', 'check', 'cagr'):
+        if data['passed']:
+            assert winner[field] >= data['market'][field]
+    if data['passed']:
+        assert winner['wins'] >= 3
     for r in [*data['rules'].values(), data['market']]:
         assert 0 <= r['weekWins'] + r['weekLosses'] <= data['weeks']
         assert abs(100*(math.prod(1+x/100 for x in r['years'][3:])**.5-1)-r['check']) < .5
@@ -255,10 +260,5 @@ if __name__ == '__main__':
     prices_by_symbol = parse_chart(fetch(SOURCE).decode())
     result = snapshot(prices_by_symbol, FRIDAY, old)
     validate(result)
-    if '--preview' in sys.argv:
-        payload = json.dumps(result, separators=(',', ':'))
-        for i in range(0, len(payload), 800):
-            print('KEEPSTOCK_PREVIEW', payload[i:i+800])
-    else:
-        save(OUT, result)
-        print(result['date'], result['pick'], result['weeks'])
+    save(OUT, result)
+    print(result['date'], result['pick'], result['weeks'])
