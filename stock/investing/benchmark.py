@@ -1,6 +1,5 @@
 """KeepStock. Fixed ETF panel, Friday information, next-session execution in USD."""
 import math
-import statistics
 import base64
 import re
 import struct
@@ -52,7 +51,8 @@ def change(values, a, b):
 
 
 def deviation(values):
-    return statistics.pstdev(values) * math.sqrt(252)
+    avg = math.fsum(values) / len(values)
+    return math.sqrt(math.fsum((x-avg)**2 for x in values) * 252 / len(values))
 
 
 def drawdown(values):
@@ -144,6 +144,7 @@ def performance(v, spy, days, points, cuts):
     weeks = list(zip(points, points[1:]))
     spreads = [change(v, a, b)-change(spy, a, b) for a,b in weeks]
     return dict(cagr=compound(v, 0, len(days)-1, days), total=change(v, 0, -1),
+                training=compound(v, 0, cuts[3], days), check=compound(v, cuts[3], len(days)-1, days),
                 mdd=drawdown(v), years=annual, wins=sum(a > b + 1e-10 for a,b in zip(annual, yearly(spy, cuts))),
                 weekWins=sum(x>1e-10 for x in spreads), weekLosses=sum(x < -1e-10 for x in spreads))
 
@@ -158,12 +159,23 @@ def fields(row):
             for k, value in row.items()}
 
 
+def select_rule(results, market):
+    """Select by first three years only. Later results may veto but cannot promote a runner-up."""
+    rule = max(RULES, key=lambda k: results[k]['training'])
+    best = results[rule]
+    passed = (best['wins'] >= 3 and
+              all(best[k] > market[k] + 1e-10 for k in ('training', 'check', 'cagr')))
+    return rule, passed
+
+
 def snapshot(quotes, cutoff, old=None):
     old = old or {}
     days = sorted(d for d in quotes[MARKET] if d <= cutoff)
     end = days[-1]
     if (cutoff-end).days > 1 or str(end) < old.get('date', '') or cutoff.weekday() != 4:
         raise ValueError('Stale market or incomplete week')
+    if old.get('date') == str(end):
+        return old  # freeze same-week selections on manual reruns
     start = anchors(days, len(days)-1)[0]
     if start < 1280:
         raise ValueError('Need over ten years including pre-test history')
@@ -191,12 +203,13 @@ def snapshot(quotes, cutoff, old=None):
     market = performance(spy, spy, window, points, cuts)
     results = {k: dict(**performance(v, spy, window, points, cuts), switches=changes[k])
                for k, v in paths.items()}
-    passed = results['combined']['wins'] >= 3 and results['combined']['cagr'] > market['cagr'] + 1e-10
-    choice = signals(candidates)['combined']
+    rule, passed = select_rule(results, market)
+    now = signals(candidates)
+    choice = now[rule]
+    for k in RULES:
+        results[k]['signal'] = now[k]
     pick = choice if passed else MARKET
     log = [dict(date=r['date'], pick=r['pick']) for r in old.get('history', []) if r['date'] < str(end)][:51]
-    if old.get('date') == str(end):
-        return old  # freeze published selections, including same-week manual retries
     for row in log:
         j = bisect_right(days, date.fromisoformat(row['date']))
         k = next((k for k in range(j+1, len(days)) if days[k].isocalendar()[:2] != days[j].isocalendar()[:2]), None)
@@ -204,11 +217,11 @@ def snapshot(quotes, cutoff, old=None):
             row.update(entry=str(days[j]), exit=str(days[k]), result=pct(change(series[row['pick']], j, k)),
                        market=pct(change(series[MARKET], j, k)))
     sample = [bisect_right(window, shift(end, -i))-1 for i in range(60, -1, -1)]
-    return dict(date=str(end), start=str(window[0]), pick=pick, signal=choice, passed=passed,
+    return dict(date=str(end), start=str(window[0]), rule=rule, pick=pick, signal=choice, passed=passed,
                 market=fields(market), rules={k:fields(v) for k,v in results.items()},
                 funds=[fields(r) for r in candidates], weeks=len(points)-1, costBps=round(COST*10000),
                 dates=[str(window[i]) for i in cuts],
-                trend=[[str(window[i]), pct(change(paths['combined'],0,i)), pct(change(spy,0,i))] for i in sample],
+                trend=[[str(window[i]), pct(change(paths[rule],0,i)), pct(change(spy,0,i))] for i in sample],
                 history=[dict(date=str(end),pick=pick), *log])
 
 
@@ -217,13 +230,19 @@ def validate(data):
     assert len(data['dates']) == 6 and data['weeks'] >= 254
     assert set(data['rules']) == set(RULES) and data['costBps'] == round(COST*10000)
     assert len(data['funds']) == len(FUNDS) and {f['symbol'] for f in data['funds']} == set(FUNDS)
-    assert signals(data['funds'])['combined'] == data['signal']
+    assert data['rule'] in RULES
+    assert data['rules'][data['rule']]['signal'] == data['signal']
+    assert all(r['signal'] in PANEL for r in data['rules'].values())
+    assert data['rule'] == max(RULES, key=lambda k: data['rules'][k]['training'])
+    for r in [*data['rules'].values(), data['market']]:
+        assert 0 <= r['weekWins'] + r['weekLosses'] <= data['weeks']
+        assert abs(100*(math.prod(1+x/100 for x in r['years'][3:])**.5-1)-r['check']) < .5
     assert data['pick'] == (data['signal'] if data['passed'] else MARKET)
     for r in [*data['rules'].values(), data['market'], *data['funds']]:
         assert len(r['years']) == 5 and -100 <= r['mdd'] <= 0 and 0 <= r['wins'] <= 5
         assert abs(100*(math.prod(1+x/100 for x in r['years'])**.2-1)-r['cagr']) < .2
     assert len(data['trend']) == 61 and data['trend'][0][1:] == [0,0]
-    assert data['trend'][-1] == [data['date'], data['rules']['combined']['total'], data['market']['total']]
+    assert data['trend'][-1] == [data['date'], data['rules'][data['rule']]['total'], data['market']['total']]
     h = data['history']
     assert 1 <= len(h) <= 52 and h[0] == dict(date=data['date'],pick=data['pick'])
     assert [r['date'] for r in h] == sorted({r['date'] for r in h},reverse=True)

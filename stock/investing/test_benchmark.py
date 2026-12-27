@@ -2,7 +2,7 @@
 import unittest
 from unittest.mock import patch
 from benchmark import (OUT, MARKET, PANEL, FUNDS, date, timedelta, json, validate,
-                       snapshot, drawdown, signals, indicators, run, COST, RULES, performance, anchors)
+                       snapshot, drawdown, signals, indicators, run, COST, RULES, performance, anchors, select_rule)
 
 
 class BenchmarkTest(unittest.TestCase):
@@ -67,6 +67,16 @@ class BenchmarkTest(unittest.TestCase):
         self.assertEqual(current['history'][1]['entry'], str(end-timedelta(days=11)))
         self.assertEqual(current['history'][1]['exit'], str(end-timedelta(days=4)))
         self.assertIs(snapshot(self.quotes, end, current), current)
+
+    def test_select_without_future_reranking(self):
+        market = dict(training=.10, check=.10, cagr=.10)
+        results = {k:dict(training=.11, check=.25, cagr=.18, wins=5) for k in RULES}
+        results['six'].update(training=.14, check=.08)
+        self.assertEqual(select_rule(results, market), ('six', False))
+        results['six'].update(check=.12)
+        self.assertEqual(select_rule(results, market), ('six', True))
+        results['six'].update(wins=2)
+        self.assertEqual(select_rule(results, market), ('six', False))
 
     def test_published(self):
         if OUT.exists():
