@@ -108,5 +108,5 @@
    el('sortBench').onchange=e=>fundRows(d,e.target.value);
  }
  weeklyData('investing/benchmark.json',d=>d.funds?.length===10&&d.trend?.length===61&&d.rules?.[d.rule]&&d.date)
-  .then(show).catch(()=>{host.textContent='5년 비교 자료를 불러올 수 없습니다. 아래 펀드사별 자료는 따로 확인할 수 있습니다.';});
+  .then(show).catch(()=>{host.textContent='5년 비교 자료를 불러올 수 없습니다. 아래 ETF와 보유 주식 자료는 따로 확인할 수 있습니다.';});
 })();

@@ -17,17 +17,6 @@ jobs:
         with:
           sparse-checkout: stock
           persist-credentials: false
-      - name: Validate first ETF holdings snapshot with current data
-        if: github.event_name == 'pull_request'
-        run: |
-          cd stock/investing
-          python3 - <<'PY'
-          from update import build, screen, FRIDAY, OUT, save
-          save(OUT, build(screen(), {}, FRIDAY))
-          raw = OUT.read_text()
-          for i in range(0, len(raw), 720):
-              print('PAIRS', raw.strip()[i:i+720] + '::end')
-          PY
       - run: python3 stock/check_weekly.py && node stock/test/verify.cjs && python3 stock/investing/verify.py
       - name: Backtest and validate the weekly KeepStock benchmark
         run: python3 stock/investing/test_benchmark.py

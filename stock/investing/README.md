@@ -1,6 +1,6 @@
 # KeepStock 추천
 
-[추천 화면](https://keep121.co.kr/stock/investing/) · [펀드사와 주식·ETF 각 10선](https://keep121.co.kr/stock/investing/#funds)
+[추천 화면](https://keep121.co.kr/stock/investing/) · [ETF 10선과 보유 주식](https://keep121.co.kr/stock/investing/#funds)
 
 ## 무엇을 비교하나요?
 
@@ -19,22 +19,23 @@
 
 ## 추천 데이터 운영
 
-일요일 한국 시간 오전 7시 KeepStock weekly에서 `python3 stock/investing/benchmark.py`와 `python3 stock/investing/test_benchmark.py`를 실행한다. 11개 시계열, 자료 순서, 결측, 기준일, 연간 복리와 누적값 등을 확인한 뒤 검증한 benchmark.json만 갱신한다. 오류가 생겨도 기존 게시 자료를 유지하며 마지막 거래일 기준 9일을 넘기면 경고한다. 펀드사 순위와 별도 단계에서 실행한다.
+일요일 한국 시간 오전 7시 KeepStock weekly에서 `python3 stock/investing/benchmark.py`와 `python3 stock/investing/test_benchmark.py`를 실행한다. 11개 시계열, 자료 순서, 결측, 기준일, 연간 복리와 누적값 등을 확인한 뒤 검증한 benchmark.json만 갱신한다. 오류가 생겨도 기존 게시 자료를 유지하며 마지막 거래일 기준 9일을 넘기면 경고한다. ETF 보유 내역과 별도 단계에서 실행한다.
 
-## 펀드사 TOP 10
+## ETF 10선과 보유 주식
 
-[KeepStock에서 열기](https://keep121.co.kr/stock/investing/) · 주식과 ETF 각 10개를 발행사 순위로 묶어서 보거나 따로 본다. 기준일과 수익률 기간을 선택한 뒤 종목 행을 펼치면 편입 비중과 발행사별 산출 내역이 나온다. 화면과 CSV에 주식·ETF 각각의 SPY 대비 차이(%p)를 함께 표시한다. 종전 국내 ProPicks 표본은 Git 이력에 보존하며 별도 증권사 성적표는 유지한다.
+[ETF와 주식 비교](https://keep121.co.kr/stock/investing/#funds)에서는 ETF와 해당 상품의 보유 주식 한 종목을 한 줄에 연결한다. 좁은 화면은 위에서 아래 순서다. 선정 기준과 100만 원 투자 예시는 첫 번째 ETF의 실제 보유 비중으로 계산한다. 주식은 구성 예시이며 매수 추천이 아니다. 선정일과 기간을 선택해 ETF만 또는 주식만 볼 수 있다. 행을 열면 두 상품의 정보와 비중 기준일, 원문을 확인할 수 있다. CSV에도 ETF, 보유 주식 순서로 SPY 대비 차이와 함께 기록한다.
 
 ## 대상과 계산
 
 - [TradingView](https://www.tradingview.com/etf-screener/)에서 SPY·VTI·IVV와 같은 주식 분류, 비레버리지, 비인버스, 추종지수 없음, 순자산 1억 달러 이상, 당일 거래 및 1년 NAV 총수익률 확인 기준을 적용한다. 상품명에서 옵션·커버드콜·버퍼 등 일부 전략을 추가로 제외한다. 전체 펀드 시장 순위나 공식 추천이 아니다.
-- ETF 3개 이상인 발행사(issuer) 단위로 현재 순자산을 가중치로 적용해 최근 1년 NAV 총수익률을 평균한다. 분배금 재투자를 반영하며 전환 전 펀드 이력이 포함될 수 있다. 발행사 이름과 상품 브랜드를 구분한다. 각 회사에서 같은 기간 가장 높은 NAV 총수익률을 올린 ETF 하나를 선정한다.
-- [Stock Analysis](https://stockanalysis.com/etf/)가 공개한 상위 보유 목록에서 120일 이내 자료만 사용한다. 미국 상장 주식 링크가 있고 비중이 양수인 종목을 큰 비중 순으로 고른다. ADR과 파트너십 지분을 포함한다. 중복은 후순위 회사에서 건너뛴다. 후보가 없으면 같은 회사의 차순위 ETF로 넘어가며 실제 보유 ETF를 명시한다. 회사별 한 종목이 확보되지 않으면 게시하지 않는다.
+- 발행사와 관계없이 각 ETF의 1년 NAV 총수익률 내림차순으로 정렬한다. 동률은 종목 코드순이다. 분배금 재투자를 반영하며 전환 전 펀드 이력이 포함될 수 있다.
+- [Stock Analysis](https://stockanalysis.com/etf/)가 공개한 120일 이내 보유 목록에서 미국 상장 주식 링크가 있고 비중이 양수인 종목을 비중순으로 고른다. ADR과 파트너십 지분을 포함한다. 이미 선택된 주식은 건너뛴다. 적합한 종목이 없으면 ETF 자체를 건너뛴다. ETF와 보유 종목의 출처가 일치하고 각각 10개여야 게시한다.
+- 2026-12-24 기준 첫 발행분을 새 방식으로 다시 집계했다. 변경 전 1회분은 [종전 자료](https://github.com/holyjoekang/keep121/blob/2195843fa183fbd3f701b1c7144ba547a8199c1c/stock/investing/weekly.json)로 보관한다. 이후 발행분은 weekly.json의 schema 2를 사용한다.
 - 선정 시점 과거 1·3·6·12개월은 ETF의 NAV 총수익률과 주식·SPY의 Stock Analysis 수정종가(조회 오류 시 Yahoo Finance)를 각각 사용한다. 기준일 다음 미국 거래일 수정종가부터 1·2·3·4주 및 3·6개월 후 첫 거래일의 수정종가까지 추적한다. 누적은 최대 6개월로 제한하고 결측은 평균에서 제외한다. 세금, 거래비용, 환율은 별도 반영하지 않는다.
 
 ## 운영
 
-일요일 한국 시간 07시 KeepStock weekly에서 update.py가 weekly.json을 갱신한다. 최대 52회 원본 순위를 보관하고 과거 순위에서 이탈해도 기존 선택을 고정해 추적한다. 기준일 역행, 수집 오류, 검증 실패 시 직전 게시본을 유지한다. GitHub Actions에서 실패한 자료의 원인을 확인한다.
+일요일 한국 시간 07시 KeepStock weekly에서 update.py가 weekly.json을 갱신한다. 최대 52회 선정 결과를 보관하고 과거 순위에서 이탈해도 기존 선택을 고정해 추적한다. 기준일 역행, 수집 오류, 검증 실패 시 직전 게시본을 유지한다. GitHub Actions에서 실패한 자료의 원인을 확인한다.
 
 Python 3.11 이상과 curl이 필요하다. 저장소 루트에서 `python3 stock/investing/verify.py`로 점검한다. 주말 수집은 `python3 stock/investing/update.py && python3 stock/investing/verify.py`로 확인한다. 모바일과 데스크톱에서 메뉴, 기준일·기간 선택, 10개씩의 목록, 증빙 링크, CSV, 글자 확대와 복귀를 확인한다.
 
