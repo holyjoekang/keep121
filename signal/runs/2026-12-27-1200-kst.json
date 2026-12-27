@@ -11,7 +11,36 @@
   },
   "count": 316,
   "validation": "passed",
-  "deployment": "pending",
+  "deployment": {
+    "verifiedAt": "2026-12-27T16:00:40.551+09:00",
+    "url": "https://keep121.co.kr/signal/",
+    "status": "verified",
+    "runId": "2026-12-27-1200-kst",
+    "count": 316,
+    "activeCount": 238,
+    "changes": {
+      "new": 6,
+      "updated": 12,
+      "held": 0,
+      "closed": 0
+    },
+    "feedStatus": "자료 기준 2026-12-27T15:50:50+09:00 · 매일 00:00 / 12:00 KST 조사 시작 · 공개 사실 검증, 구매 수요는 별도 확인",
+    "displayed": 238,
+    "desktop": true,
+    "mobile": true,
+    "brief": true,
+    "newSearch": true,
+    "inactiveHidden": true,
+    "errors": [],
+    "httpStatus": 200,
+    "publishedAt": "2026-12-27T15:58:04.000+09:00",
+    "commit": "8cec9cf5665c8355ec9cd33771c74ce6a67e3790",
+    "mergeCommit": "e899b02dd407d0907be5325bfe492ed19ce8ea27",
+    "pullRequest": "https://github.com/holyjoekang/keep121/pull/348",
+    "workflow": "https://github.com/holyjoekang/keep121/actions/runs/52071876980",
+    "feedRunId": "2026-12-27-1200-kst",
+    "changedKeys": []
+  },
   "rankings": {
     "logistics": {
       "toshiba-wingarc-delivery-slip-poc-20261204": {
@@ -15021,5 +15050,71 @@
         "reason": "다른 기회의 신규 등록·상태·점수 변화"
       }
     }
+  },
+  "activeCount": 238,
+  "checks": {
+    "data": "passed",
+    "regression": "passed",
+    "ui": {
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "result": "passed"
+    },
+    "ci": {
+      "pullRequest": [
+        "https://github.com/holyjoekang/keep121/actions/runs/52071511968/job/161007199619",
+        "https://github.com/holyjoekang/keep121/actions/runs/52071511977/job/161007199510"
+      ],
+      "main": [
+        "https://github.com/holyjoekang/keep121/actions/runs/52071858619",
+        "https://github.com/holyjoekang/keep121/actions/runs/52071858610"
+      ]
+    }
+  },
+  "execution": {
+    "timezone": "Asia/Seoul",
+    "scheduledAt": "2026-12-27T12:00:00+09:00",
+    "triggeredAt": "2026-12-27T15:44:10.693+09:00",
+    "base": "6f3bdb9ce56bcc2798bc93d6fe8a56679df09491",
+    "missed": [],
+    "delay": "15시 44분 자동화 호출 이후 실제 자료를 확인했다. 직전 자정 회차 완료 확인. 지연 원인은 미확인이다."
+  },
+  "research": {
+    "newIds": [
+      "jp-npa-platform-412557",
+      "airchina-sanya-hotel-202648084",
+      "airchina-xinjiang-crew-drivers-202652496",
+      "ekr-agroex-fairs-brazil-2027",
+      "mandai-dynamics-365-02213",
+      "mandai-bird-feeding-platforms-02220"
+    ],
+    "updatedIds": [
+      "sats-pallet-dollies-ct2612x103",
+      "psa-ev-maintenance-4019546",
+      "jp-audit-636066",
+      "bh-gh-15-2026",
+      "jbba-shanghai-east-china-fair-202703",
+      "mandai-night-safari-live-camera-wrs-shw-q26-12-02209",
+      "mandai-bird-viewing-hut-02211",
+      "mandai-night-safari-shutter-02161",
+      "mandai-basin-cabinets-02207",
+      "jetro-fiebie-license-adj261214001",
+      "jetro-rubrik-adj261204001",
+      "mandai-hornbill-playground-mpd-wlc-t26-12-02205"
+    ],
+    "scope": "한국·중국 지역별 조사와 별도 반대 검토로 기존 7개 프로필 상위 5위 내 24건 및 신규 후보 6건을 대조했다. 마감 임박·보류·순환 확인 및 SESAMi 기존 62건의 마감 일정을 점검했다. 등록 보안 분야 7일·30일 범위 검색. 남아공 SABS 202180은 12/14 필수 설명회 종료로 제외했다.",
+    "updates": [
+      "만다이 현장 작업 5건에 안전 지침 1.5.6의 입찰 전 bizSAFE 3등급 요건을 반영했다. 일본 경찰청 제124호의 세 품목은 최초 필수 서류 기한을 적용해 한 건으로 관리한다.",
+      "전략 부문 도시바 실증 4→3위, SATS 3→4위. 기관 부문 항만 자율하역 실증 6→5위."
+    ],
+    "limitations": [
+      "카타르 2건은 조달 상세·기관 목록 시간 초과로 확인일과 보류 상태 유지. 다음 회차 재시도.",
+      "농산업 접수 사이트 접근이 제한돼 공사 첨부 공고문과 기업마당에서 1월 14일 18시 마감을 검증했다. SATS 첨부 PDF 및 홍콩 Cyberport 세부 공급사 조건 재확인 제한.",
+      "상하이 화동권 공고는 12월 27일 종료 시각 미표시. 바레인 GH 15/2026은 신규 문서 구매가 이미 끝나 기존 보류 유지."
+    ]
   }
 }
