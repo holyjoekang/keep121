@@ -22,7 +22,7 @@ jobs:
         run: python3 stock/investing/test_benchmark.py
       - name: Check live prices for the first five-year publication
         if: github.event_name == 'pull_request' && hashFiles('stock/investing/benchmark.json') == ''
-        run: python3 stock/investing/benchmark.py --preview
+        run: python3 stock/compare_feeds.py
   refresh:
     needs: verify
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
