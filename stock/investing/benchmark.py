@@ -7,7 +7,6 @@ import struct
 from itertools import accumulate
 import sys
 from bisect import bisect_right
-import time
 from datetime import date, timedelta
 
 from update import FRIDAY, ROOT, fetch, json, save, shift
@@ -20,25 +19,32 @@ RULES = ('combined', 'six', 'year', 'momentum', 'defensive', 'long')
 COST = .001  # per side on changes, no additional fee while holding
 
 
-def parse_chart(ticker, html):
-    """Read the two public numeric columns of the nominal growth-of-$10,000 chart."""
-    if f'<title>{ticker} Total Return' not in html:
-        raise ValueError('Unrecognized total return chart for '+ticker)
+SOURCE = 'https://totalrealreturns.com/n/' + ','.join(PANEL) + '?start=2015-01-02'
+
+
+def parse_chart(html):
+    """Read only the public USD growth-of-$10,000 chart. No page JavaScript execution."""
+    if 'Total Return Stock Chart (Dividends Reinvested)' not in html:
+        raise ValueError('Unrecognized nominal total return page')
     offsets = re.search(r'sharedDatesColumnInput\s*=\s*(\[[\d,\s]+\])', html)
-    growth = re.search(r'window\.sharedDatesColumn,\s*window\.decodeFloat32Column\("([A-Za-z0-9+/=]+)"\)', html)
-    if not offsets or not growth:
-        raise ValueError('Missing nominal total return chart for '+ticker)
+    scripts = re.findall(r'<script\b[^>]*>(.*?)</script>', html, re.S)
+    charts = [s for s in scripts if 'window.sharedDatesColumn,' in s and 'price_chart_plot_holder' in s]
+    if not offsets or len(charts) != 1:
+        raise ValueError('Missing total return chart')
     days = [date(1970, 1, 1)+timedelta(days=n) for n in accumulate(json.loads(offsets[1]))]
-    values = struct.unpack(f'<{len(days)}f', base64.b64decode(growth[1], validate=True))
-    if days != sorted(set(days)) or abs(values[0]-10000) > 1:
-        raise ValueError('Invalid initial value or calendar for '+ticker)
-    if any(d.weekday() > 4 for d in days):
-        raise ValueError('Unexpected weekend quote for '+ticker)
-    return dict(zip(days, values, strict=True))
-
-
-def load_chart(ticker):
-    return parse_chart(ticker, fetch('https://totalrealreturns.com/n/'+ticker).decode())
+    if days != sorted(set(days)) or any(d.weekday() > 4 for d in days):
+        raise ValueError('Invalid trading calendar')
+    labels = re.findall(r'label:\s*"([A-Z]+)"', charts[0])
+    columns = re.findall(r'window\.decodeFloat32Column\("([A-Za-z0-9+/=]+)"\)', charts[0])
+    if tuple(labels) != PANEL or len(columns) != len(PANEL):
+        raise ValueError('ETF order or coverage changed: '+str(labels))
+    quotes = {}
+    for ticker, encoded in zip(labels, columns, strict=True):
+        values = struct.unpack(f'<{len(days)}f', base64.b64decode(encoded, validate=True))
+        if not math.isfinite(values[0]) or abs(values[0]-10000) > 1:
+            raise ValueError('Invalid initial value for '+ticker)
+        quotes[ticker] = dict(zip(days, values, strict=True))
+    return quotes
 
 
 def change(values, a, b):
@@ -227,11 +233,7 @@ def validate(data):
 
 if __name__ == '__main__':
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
-    prices_by_symbol = {}
-    for symbol in PANEL:
-        if prices_by_symbol:
-            time.sleep(7)  # weekly job, pace chart requests
-        prices_by_symbol[symbol] = load_chart(symbol)
+    prices_by_symbol = parse_chart(fetch(SOURCE).decode())
     result = snapshot(prices_by_symbol, FRIDAY, old)
     validate(result)
     if '--preview' in sys.argv:
