@@ -1,7 +1,8 @@
 """Deterministic regression checks for the five-year benchmark."""
 import unittest
+from unittest.mock import patch
 from benchmark import (OUT, MARKET, PANEL, FUNDS, date, timedelta, json, validate,
-                       snapshot, drawdown, signals, indicators, run, COST)
+                       snapshot, drawdown, signals, indicators, run, COST, RULES, performance, anchors)
 
 
 class BenchmarkTest(unittest.TestCase):
@@ -28,6 +29,44 @@ class BenchmarkTest(unittest.TestCase):
             snapshot(broken, self.days[-1])
         with self.assertRaises(ValueError):
             snapshot(self.quotes, self.days[-1]+timedelta(days=7))
+
+    def test_no_false_wins(self):
+        cuts = anchors(self.days, len(self.days)-1)
+        days = self.days[cuts[0]:]
+        values = self.series[MARKET][cuts[0]:]
+        normalized = [v / values[0] for v in values]
+        r = performance(normalized, values, days, list(range(0, len(days), 5)), anchors(days, len(days)-1))
+        self.assertEqual(r['wins'], 0)
+        self.assertEqual(r['weekWins'], 0)
+
+    def test_spy_missing(self):
+        bad = {**self.quotes, MARKET:dict(self.quotes[MARKET])}
+        del bad[MARKET][self.days[-1]]
+        with self.assertRaisesRegex(ValueError, 'Mismatched'):
+            snapshot(bad, self.days[-1])
+
+    def test_holiday_next_close(self):
+        days = self.days[-25:]
+        del days[15]  # Monday holiday. Friday index 14, next session Tuesday 15.
+        series = {MARKET:[100]*len(days), FUNDS[0]:[100]*15+[200]+[220]*(len(days)-16)}
+        def fake_signal(i):
+            return dict.fromkeys(RULES, MARKET if i < 14 else FUNDS[0])
+        with patch('benchmark.indicators', side_effect=lambda d, s, i:i), patch('benchmark.signals', side_effect=fake_signal):
+            paths, changes, points = run(days, series, 10)
+        self.assertEqual(points[0], 5)
+        self.assertEqual(changes['combined'], 1)
+        self.assertAlmostEqual(paths['combined'][-1], (1-COST)**2*1.1)
+
+    def test_freeze_and_forward(self):
+        end = self.days[-1]
+        previous = snapshot(self.quotes, end-timedelta(days=14))
+        validate(previous)
+        current = snapshot(self.quotes, end, previous)
+        validate(current)
+        self.assertEqual(current['history'][1]['pick'], previous['pick'])
+        self.assertEqual(current['history'][1]['entry'], str(end-timedelta(days=11)))
+        self.assertEqual(current['history'][1]['exit'], str(end-timedelta(days=4)))
+        self.assertIs(snapshot(self.quotes, end, current), current)
 
     def test_published(self):
         if OUT.exists():

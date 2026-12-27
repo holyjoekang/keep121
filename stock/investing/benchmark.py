@@ -7,7 +7,7 @@ import struct
 from itertools import accumulate
 import sys
 from bisect import bisect_right
-from concurrent.futures import ThreadPoolExecutor
+import time
 from datetime import date, timedelta
 
 from update import FRIDAY, ROOT, fetch, json, save, shift
@@ -227,8 +227,11 @@ def validate(data):
 
 if __name__ == '__main__':
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        prices_by_symbol = dict(zip(PANEL, pool.map(load_chart, PANEL)))
+    prices_by_symbol = {}
+    for symbol in PANEL:
+        if prices_by_symbol:
+            time.sleep(7)  # weekly job, pace chart requests
+        prices_by_symbol[symbol] = load_chart(symbol)
     result = snapshot(prices_by_symbol, FRIDAY, old)
     validate(result)
     if '--preview' in sys.argv:
