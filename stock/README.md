@@ -55,9 +55,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-27 10:37 | KeepStock · ETF 수익률 10선과 실제 보유 주식 비교 (#347) | investing/benchmark.css, investing/benchmark.js, investing/index.html 외 6개 | [019fd566](https://github.com/holyjoekang/keep121/commit/019fd5662f465a67775228a5e240ea8fb839c064) |
 | 2026-12-27 10:23 | KeepStock 추천 · 미국 ETF 10종과 시장의 5년 비교 및 일요일 자동 검증 (#346) | etf/index.html, index.html, investing/benchmark.css 외 8개 | [fc6201b6](https://github.com/holyjoekang/keep121/commit/fc6201b6dee165106d58d6a444c5e00df208d1f8) |
 | 2026-12-27 10:11 | KeepStock 주간 성적표 갱신 | test/weekly.json | [a813436c](https://github.com/holyjoekang/keep121/commit/a813436c17f8299ee5e3f25ea169c647b8692779) |
 | 2026-12-25 14:46 | KeepStock · 펀드사 TOP 10과 주식·ETF 각 10선 (#339) | etf/index.html, index.html, investing/index.html 외 7개 | [3af92bd0](https://github.com/holyjoekang/keep121/commit/3af92bd07d5dd0ad58f0a9c3e545509ff6a5500e) |
 | 2026-12-25 11:47 | KeepStock · Investing.com 공개 추천주 추적과 주간 수익률 비교 (#338) | etf/index.html, index.html, investing/index.html 외 9개 | [480b6592](https://github.com/holyjoekang/keep121/commit/480b6592029021a10391f771f3ea6cf75aded368) |
-| 2026-12-20 18:15 | KeepStock · 미국 ETF 레버리지 포함·제외 순위와 투자 대상 한 줄 설명 (#324) | check\_weekly.py, etf/etf.css, etf/etf.js 외 4개 | [767528c4](https://github.com/holyjoekang/keep121/commit/767528c4ad7d6069e512285e55d38d4b4ae39d7b) |
 <!-- keep121-menu-log:end -->

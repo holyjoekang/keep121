@@ -22,9 +22,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-27 10:37 | KeepStock · ETF 수익률 10선과 실제 보유 주식 비교 (#347) | index.html | [019fd566](https://github.com/holyjoekang/keep121/commit/019fd5662f465a67775228a5e240ea8fb839c064) |
 | 2026-12-27 10:23 | KeepStock 추천 · 미국 ETF 10종과 시장의 5년 비교 및 일요일 자동 검증 (#346) | index.html | [fc6201b6](https://github.com/holyjoekang/keep121/commit/fc6201b6dee165106d58d6a444c5e00df208d1f8) |
 | 2026-12-27 10:11 | KeepStock 주간 성적표 갱신 | weekly.json | [a813436c](https://github.com/holyjoekang/keep121/commit/a813436c17f8299ee5e3f25ea169c647b8692779) |
 | 2026-12-25 14:46 | KeepStock · 펀드사 TOP 10과 주식·ETF 각 10선 (#339) | index.html | [3af92bd0](https://github.com/holyjoekang/keep121/commit/3af92bd07d5dd0ad58f0a9c3e545509ff6a5500e) |
 | 2026-12-25 11:47 | KeepStock · Investing.com 공개 추천주 추적과 주간 수익률 비교 (#338) | index.html, tabs.css, tabs.js | [480b6592](https://github.com/holyjoekang/keep121/commit/480b6592029021a10391f771f3ea6cf75aded368) |
-| 2026-12-20 17:52 | KeepStock · 미국 ETF 수익률 TOP 10 및 국내 추천주 일요일 07시 갱신 (#323) | engine.js, index.html, ranking.css 외 6개 | [4451c0eb](https://github.com/holyjoekang/keep121/commit/4451c0eb625cfe9aff915de4222069d9d5583096) |
 <!-- keep121-menu-log:end -->
