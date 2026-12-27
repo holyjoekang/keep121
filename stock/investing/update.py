@@ -1,5 +1,4 @@
-"""US equity ETF issuer ranks and forward tracking of published weekly picks."""
-from collections import defaultdict
+"""US equity ETFs paired with their own disclosed stocks and forward tracking of published weekly picks."""
 from concurrent.futures import ThreadPoolExecutor
 from html import unescape
 from pathlib import Path
@@ -14,7 +13,7 @@ from etf.products import classify
 
 OUT = ROOT/'investing'/'weekly.json'
 NY = ZoneInfo('America/New_York')
-COLUMNS = ('name subtype description issuer brand asset_class leveraged_flag leverage_ratio '
+COLUMNS = ('name subtype description asset_class leveraged_flag leverage_ratio '
            'index_tracked aum time nav_total_return.1Y nav_total_return.6M '
            'nav_total_return.3M nav_total_return.1M').split()
 EXCLUDE = re.compile(r'option|cover(ed)? call|putwrite|buffer|defined outcome|0dte|buywrite|weeklypay|synthetic|hedged equity', re.I)
@@ -37,16 +36,16 @@ def rank(feed, end):
     data = feed['data']
     if len(data) != feed['totalCount'] or len(data) < 4000:
         raise ValueError('Incomplete US fund directory')
-    equity = {x['d'][5] for x in data if x['d'][0] in ('SPY','IVV','VTI')}
+    equity = {x['d'][3] for x in data if x['d'][0] in ('SPY','IVV','VTI')}
     if len(equity) != 1 or None in equity:
         raise ValueError('Unknown equity category')
-    families = defaultdict(list)
+    ranked = []
     seen = set()
     for item in data:
         exchange = item['s'].split(':')[0]
-        sym, kind, name, issuer, brand, asset, flag, ratio, index, aum, ts, year, *short = item['d']
+        sym, kind, name, asset, flag, ratio, index, aum, ts, year, *short = item['d']
         if (exchange not in ('NASDAQ','AMEX','CBOE','NYSE') or kind != 'etf' or asset not in equity
-            or not issuer or flag != 'Non-leveraged' or index != 'No Underlying Index'
+            or flag != 'Non-leveraged' or index != 'No Underlying Index'
             or not positive(aum) or aum < 1e8 or year is None or not math.isfinite(year)
             or not ts or local_day(ts) != end or not SYMBOL.fullmatch(sym)
             or EXCLUDE.search(name) or classify(sym,name,(flag,ratio,index)) != (False,False)):
@@ -54,20 +53,12 @@ def rank(feed, end):
         if sym in seen:
             raise ValueError('Duplicate ETF '+sym)
         seen.add(sym)
-        families[issuer].append(dict(symbol=sym,name=name,brand=brand or issuer,
-                                     aum=round(aum),nav=[year,*short],exchange=exchange))
-    ranked = []
-    for issuer, funds in families.items():
-        if len(funds) < 3:
-            continue
-        funds.sort(key=lambda f:(-f['nav'][0],f['symbol']))
-        assets = sum(f['aum'] for f in funds)
-        score = sum(f['aum']*f['nav'][0] for f in funds)/assets
-        ranked.append(dict(issuer=issuer,assets=assets,score=round(score,6),funds=funds))
-    ranked.sort(key=lambda x:(-x['score'], x['issuer']))
-    if len(ranked)<20 or sum(len(g['funds']) for g in ranked)<150:
-        raise ValueError('Insufficient issuer coverage')
-    return ranked
+        ranked.append(dict(symbol=sym, name=name, aum=round(aum),
+                           nav=[round(x,5) if x is not None else None for x in [year,*short]],
+                           exchange=exchange))
+    if len(ranked) < 150:
+        raise ValueError('Insufficient ETF coverage')
+    return sorted(ranked, key=lambda f: (-f['nav'][0], f['symbol']))
 
 
 def plain(raw):
@@ -104,21 +95,23 @@ def parse_holdings(sym, text):
     return sorted(stocks,key=lambda x:(-x['weight'],x['position']))
 
 
-def choose(families, day, source=holdings):
+def choose(ranked, day, source=holdings, limit=10):
+    """Each stock must belong to the displayed ETF. Never substitute a related product."""
     used = set()
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        first = list(pool.map(source,[g['funds'][0]['symbol'] for g in families]))
-    for family, initial in zip(families, first):
-        for i,fund in enumerate(family['funds']):
-            options = initial if i==0 else source(fund['symbol'])
-            candidates = [s for s in options if 0 <= (day-date.fromisoformat(s['disclosed'])).days <= 120]
-            pick = next((s for s in candidates if s['symbol'] not in used),None)
-            if pick:
-                family['stock'] = pick
-                used.add(pick['symbol'])
-                break
-        else:
-            raise ValueError('No eligible US equity in '+family['issuer'])
+    pairs = []
+    for fund in ranked:
+        stocks = source(fund['symbol'])
+        fresh = [s for s in stocks if s['heldBy'] == fund['symbol']
+                 and 0 <= (day-date.fromisoformat(s['disclosed'])).days <= 120]
+        eligible = [s for s in fresh if s['symbol'] not in used]
+        if not eligible:
+            continue
+        pick = min(eligible, key=lambda s: (-s['weight'],s['position']))
+        used.add(pick['symbol'])
+        pairs.append(dict(etf=fund, stock=pick))
+        if len(pairs) == limit:
+            return pairs
+    raise ValueError('Not enough ETFs with unique disclosed stocks')
 
 
 def adjusted(rows):
@@ -183,12 +176,13 @@ def build(feed, old, cutoff, source=holdings, load=chart):
     end = sessions[-1]
     if (cutoff-end).days>4 or str(end)<old.get('date','') or len(sessions)<300:
         raise ValueError('Stale market data')
+    if old and old.get('schema') != 2:
+        raise ValueError('Check the published selection format before updating')
     if old.get('date')==str(end):
         return old
     ranked = rank(feed,end)
-    top = ranked[:10]
-    choose(top,end,source)
-    symbols = ['SPY'] + [s for g in top for s in (g['funds'][0]['symbol'],g['stock']['symbol'])]
+    top = choose(ranked,end,source)
+    symbols = ['SPY'] + [s for g in top for s in (g['etf']['symbol'],g['stock']['symbol'])]
     history = old.get('history',[])[:51]
     active = [g for g in history if len(g.get('track',{}).get('dates',[]))<7]
     needed = sorted(set(symbols).union(*(g['symbols'] for g in active))-{'SPY'})
@@ -203,16 +197,14 @@ def build(feed, old, cutoff, source=holdings, load=chart):
     for group in active:
         track(group,sessions,quotes)
     starts = [max(d for d in sessions if d<=shift(end,-m)) for m in (12,6,3,1)]
-    for family in top:
-        stock = family['stock']
+    for pair in top:
+        stock = pair['stock']
         stock['past'] = [change(quotes[stock['symbol']],d,end) for d in starts]
-        for fund in family['funds']:
-            fund['nav'] = [round(x,5) if x is not None else None for x in fund['nav']]
-    row = dict(date=str(end), issuers=len(ranked), count=sum(len(g['funds']) for g in ranked),
+    row = dict(date=str(end), count=len(ranked),
                starts=list(map(str,starts)), spy=[change(spy,d,end) for d in starts],
                top=top, symbols=symbols)
-    print(row['date'],row['issuers'],row['count'],symbols)
-    return dict(date=str(end),history=[row,*history])
+    print(row['date'],row['count'],symbols)
+    return dict(schema=2,date=str(end),history=[row,*history])
 
 
 if __name__=='__main__':
