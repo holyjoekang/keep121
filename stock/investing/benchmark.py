@@ -1,14 +1,16 @@
 """KeepStock. Fixed ETF panel, Friday information, next-session execution in USD."""
 import math
 import statistics
-import subprocess
+import base64
+import re
+import struct
+from itertools import accumulate
 import sys
 from bisect import bisect_right
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
-from pathlib import Path
 
-from update import FRIDAY, ROOT, fetch, json, prices, save, shift
+from update import FRIDAY, ROOT, fetch, json, save, shift
 
 OUT = ROOT / 'investing' / 'benchmark.json'
 FUNDS = ('QQQ', 'IWF', 'IWD', 'QUAL', 'MTUM', 'VLUE', 'USMV', 'RSP', 'VIG', 'IWM')
@@ -18,16 +20,25 @@ RULES = ('combined', 'six', 'year', 'momentum', 'defensive', 'long')
 COST = .001  # per side on changes, no additional fee while holding
 
 
+def parse_chart(ticker, html):
+    """Read the two public numeric columns of the nominal growth-of-$10,000 chart."""
+    if f'<title>{ticker} Total Return' not in html:
+        raise ValueError('Unrecognized total return chart for '+ticker)
+    offsets = re.search(r'sharedDatesColumnInput\s*=\s*(\[[\d,\s]+\])', html)
+    growth = re.search(r'window\.sharedDatesColumn,\s*window\.decodeFloat32Column\("([A-Za-z0-9+/=]+)"\)', html)
+    if not offsets or not growth:
+        raise ValueError('Missing nominal total return chart for '+ticker)
+    days = [date(1970, 1, 1)+timedelta(days=n) for n in accumulate(json.loads(offsets[1]))]
+    values = struct.unpack(f'<{len(days)}f', base64.b64decode(growth[1], validate=True))
+    if days != sorted(set(days)) or abs(values[0]-10000) > 1:
+        raise ValueError('Invalid initial value or calendar for '+ticker)
+    if any(d.weekday() > 4 for d in days):
+        raise ValueError('Unexpected weekend quote for '+ticker)
+    return dict(zip(days, values, strict=True))
+
+
 def load_chart(ticker):
-    path = f'/v8/finance/chart/{ticker}?period1=1388534400&period2={int((FRIDAY+timedelta(days=2)-date(1970,1,1)).days*86400)}&interval=1d'
-    for domain in ('query1', 'query2'):
-        try:
-            raw = json.loads(fetch('https://' + domain + '.finance.yahoo.com' + path))
-            return prices(ticker, raw)
-        except (ValueError, KeyError, TypeError, IndexError, AttributeError, RuntimeError, OSError, subprocess.CalledProcessError) as error:
-            if domain == 'query2':
-                raise
-            print('Retrying', ticker, type(error).__name__)
+    return parse_chart(ticker, fetch('https://totalrealreturns.com/n/'+ticker).decode())
 
 
 def change(values, a, b):
@@ -78,9 +89,9 @@ def indicators(days, series, last, detail=False):
         tracking = deviation(active)
         ir = sum(active) / len(active) * 252 / tracking if tracking > 1e-10 else 0.
         years = yearly(v, cuts)
-        wins = sum(x > y for x, y in zip(years, benchmark))
+        wins = sum(x > y + 1e-10 for x, y in zip(years, benchmark))
         growth = compound(v, cuts[0], last, days)
-        ahead = growth > compound(spy, cuts[0], last, days)
+        ahead = growth > compound(spy, cuts[0], last, days) + 1e-10
         row = dict(symbol=symbol, six=six, twelve=twelve, ir=ir, wins=wins,
                    cagr=growth, eligible=ahead and wins >= 3 and min(six, twelve, ir) > 0,
                    year=years[-1], vol=deviation(daily[cuts[-2]-cuts[0]:]))
@@ -127,7 +138,7 @@ def performance(v, spy, days, points, cuts):
     weeks = list(zip(points, points[1:]))
     spreads = [change(v, a, b)-change(spy, a, b) for a,b in weeks]
     return dict(cagr=compound(v, 0, len(days)-1, days), total=change(v, 0, -1),
-                mdd=drawdown(v), years=annual, wins=sum(a>b for a,b in zip(annual, yearly(spy, cuts))),
+                mdd=drawdown(v), years=annual, wins=sum(a > b + 1e-10 for a,b in zip(annual, yearly(spy, cuts))),
                 weekWins=sum(x>1e-10 for x in spreads), weekLosses=sum(x < -1e-10 for x in spreads))
 
 
@@ -145,7 +156,7 @@ def snapshot(quotes, cutoff, old=None):
     old = old or {}
     days = sorted(d for d in quotes[MARKET] if d <= cutoff)
     end = days[-1]
-    if (cutoff-end).days > 3 or str(end) < old.get('date', '') or cutoff.weekday() != 4:
+    if (cutoff-end).days > 1 or str(end) < old.get('date', '') or cutoff.weekday() != 4:
         raise ValueError('Stale market or incomplete week')
     start = anchors(days, len(days)-1)[0]
     if start < 1280:
@@ -156,7 +167,10 @@ def snapshot(quotes, cutoff, old=None):
     days = days[first:]
     start -= first
     series = {}
+    sessions = set(days)
     for symbol in PANEL:
+        if {d for d in quotes[symbol] if days[0] <= d <= cutoff} != sessions:
+            raise ValueError('Mismatched trading dates for '+symbol)
         values = [quotes[symbol].get(d) for d in days]
         if any(v is None or not math.isfinite(v) or v <= 0 for v in values):
             raise ValueError('Incomplete adjusted closes for '+symbol)
@@ -171,7 +185,7 @@ def snapshot(quotes, cutoff, old=None):
     market = performance(spy, spy, window, points, cuts)
     results = {k: dict(**performance(v, spy, window, points, cuts), switches=changes[k])
                for k, v in paths.items()}
-    passed = results['combined']['wins'] >= 3 and results['combined']['cagr'] > market['cagr']
+    passed = results['combined']['wins'] >= 3 and results['combined']['cagr'] > market['cagr'] + 1e-10
     choice = signals(candidates)['combined']
     pick = choice if passed else MARKET
     log = [dict(date=r['date'], pick=r['pick']) for r in old.get('history', []) if r['date'] < str(end)][:51]
