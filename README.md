@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: f811c6c21a36a2ecdcaef9dff6c7e897f4b5621b -->
+<!-- keep121-menu-through: fc6201b6dee165106d58d6a444c5e00df208d1f8 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-27 10:23 | KeepStock 추천 · 미국 ETF 10종과 시장의 5년 비교 및 일요일 자동 검증 (#346) | stock/etf/index.html, stock/index.html, stock/investing/benchmark.css 외 8개 | [fc6201b6](https://github.com/holyjoekang/keep121/commit/fc6201b6dee165106d58d6a444c5e00df208d1f8) |
+| 2026-12-27 10:11 | KeepStock 주간 성적표 갱신 | stock/test/weekly.json | [a813436c](https://github.com/holyjoekang/keep121/commit/a813436c17f8299ee5e3f25ea169c647b8692779) |
 | 2026-12-27 09:39 | KeepExpert: 2026-12-27 two rolling briefs with five new trends (#344) | expert/brief/archive/2026-12-27.json, expert/brief/latest.json, expert/brief/trends/2026-12-27/haneul-baek.json 외 1개 | [f811c6c2](https://github.com/holyjoekang/keep121/commit/f811c6c21a36a2ecdcaef9dff6c7e897f4b5621b) |
 | 2026-12-27 09:37 | KeepSignal AI 영업팀: 2026-12-27 일일 Agent 실행 결과 | signal/agents/daily.json, signal/agents/history/2026-12-27.json, signal/agents/history/index.json 외 1개 | [8b4db267](https://github.com/holyjoekang/keep121/commit/8b4db26748c728c56f1b380bfbc809b004015b17) |
 | 2026-12-27 09:29 | KeepSignal 12/27 자정 회차 · 공개 피드 310건 및 화면 232건 확인 기록 | signal/runs/2026-12-27-0000-kst.json | [9715d998](https://github.com/holyjoekang/keep121/commit/9715d998799309f35ed08c2b4c7ae14b5a8b5c59) |
-| 2026-12-27 09:25 | KeepSignal 12/27 자정 회차 · 한중일 5건, 스마트팜 기한 정정과 기보류 2건 마감 (#345) | signal/archive.json, signal/gtm/vietnam/data.json, signal/runs/2026-12-27-0000-kst.json 외 1개 | [1422220e](https://github.com/holyjoekang/keep121/commit/1422220e198cd90686fd5d15449551a94ca5f5bf) |
-| 2026-12-27 05:59 | news: 2026-12-27 사전판 발행 | news/archive/2026-12-27.json, news/archive/index.json, news/latest.json | [f927123d](https://github.com/holyjoekang/keep121/commit/f927123de216a898f797f32283acfce8cc20b7b6) |
 <!-- keep121-menu-log:end -->

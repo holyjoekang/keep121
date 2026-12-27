@@ -45,6 +45,7 @@ Python 3.11 이상과 curl이 필요하다. 저장소 루트에서 `python3 stoc
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-27 10:23 | KeepStock 추천 · 미국 ETF 10종과 시장의 5년 비교 및 일요일 자동 검증 (#346) | benchmark.css, benchmark.js, benchmark.json 외 5개 | [fc6201b6](https://github.com/holyjoekang/keep121/commit/fc6201b6dee165106d58d6a444c5e00df208d1f8) |
 | 2026-12-25 14:46 | KeepStock · 펀드사 TOP 10과 주식·ETF 각 10선 (#339) | index.html, investing.css, investing.js 외 4개 | [3af92bd0](https://github.com/holyjoekang/keep121/commit/3af92bd07d5dd0ad58f0a9c3e545509ff6a5500e) |
 | 2026-12-25 11:47 | KeepStock · Investing.com 공개 추천주 추적과 주간 수익률 비교 (#338) | index.html, investing.css, investing.js 외 4개 | [480b6592](https://github.com/holyjoekang/keep121/commit/480b6592029021a10391f771f3ea6cf75aded368) |
 <!-- keep121-menu-log:end -->
