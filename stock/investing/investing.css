@@ -39,7 +39,7 @@ details[open]>summary:after{transform:rotate(225deg);margin-top:9px}
 #funds .rank{color:var(--gold);min-width:0;text-align:left;font-weight:750;white-space:nowrap}
 .asset{display:flex;justify-content:space-between;align-items:center;gap:8px;min-width:0}
 .asset strong,.vsMarket b{font-size:1.17em}
-.asset small{font-size:.92em}
+.asset small{display:block;font-size:.92em}
 .instrument{min-width:0}
 .assetLabel{display:none}
 .vsMarket{text-align:right;flex-shrink:0}
