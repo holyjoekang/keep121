@@ -44,9 +44,9 @@ Harry (BS) KANG의 수영 선수(중고등 시절), 베이스 기타 밴드 및 
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-28 09:16 | KeepExpert: 2026-12-28 윤지호 rolling brief (1 new trend) (#349) | archive/2026-12-28.json, latest.json, trends/2026-12-28/jiho-yoon.json | [f3f1f481](https://github.com/holyjoekang/keep121/commit/f3f1f4815022a3ecdfb145aa81d2f1c90cd19d4e) |
 | 2026-12-27 09:39 | KeepExpert: 2026-12-27 two rolling briefs with five new trends (#344) | archive/2026-12-27.json, latest.json, trends/2026-12-27/haneul-baek.json 외 1개 | [f811c6c2](https://github.com/holyjoekang/keep121/commit/f811c6c21a36a2ecdcaef9dff6c7e897f4b5621b) |
 | 2026-12-26 09:51 | KeepExpert: 2026-12-26 two rolling briefs, verified prior checkpoints (#341) | archive/2026-12-26.json, latest.json, trends/2026-12-26/hajin-lee.json 외 1개 | [b57e1c05](https://github.com/holyjoekang/keep121/commit/b57e1c052420788fef0745f595fae19dd40b4105) |
 | 2026-12-25 06:34 | #336 KeepExpert 2026-12-25 — six rolling briefs, current-date correction | archive/2026-12-25.json, latest.json, trends/2026-12-25/dahyun-jung.json 외 5개 | [74f3c540](https://github.com/holyjoekang/keep121/commit/74f3c54097fc60205d9e2ba3198d04c3e213e8df) |
 | 2026-12-21 06:39 | #319 KeepExpert 2026-12-21 — five rolling briefs, accurate publication dates and counts | archive/2026-12-21.json, latest.json, trends/2026-12-21/boo-yun-cho.json 외 4개 | [130888c2](https://github.com/holyjoekang/keep121/commit/130888c25ad20ead51c628c3735d84df586d3ecd) |
-| 2026-12-20 06:31 | #304 KeepExpert 2026-12-19 — Kang and Yoon rolling follow-up | archive/2026-12-19.json, latest.json, trends/2026-12-19/dohyun-kang.json 외 1개 | [d2624f51](https://github.com/holyjoekang/keep121/commit/d2624f5177946e0b837004314a5c53c4dd1aefd1) |
 <!-- keep121-menu-log:end -->
