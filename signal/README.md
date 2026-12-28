@@ -370,11 +370,11 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-28 12:19 | KeepSignal 12/28 정오 공개 피드 확인 결과 기록 | runs/2026-12-28-1200-kst.json | [33f3f978](https://github.com/holyjoekang/keep121/commit/33f3f978bb46f9a993c3f792f9554d0b51c27d9b) |
 | 2026-12-28 12:14 | KeepSignal 12/28 정오 · 신규 5건과 테마섹 보안 운영 입찰 마감 변경 반영 (#351) | archive.json, gtm/vietnam/data.json, runs/2026-12-28-1200-kst.json 외 1개 | [cf1281b0](https://github.com/holyjoekang/keep121/commit/cf1281b0b12361c05490797c46ae097928151eec) |
 | 2026-12-28 09:57 | KeepSignal AI 영업팀: 2026-12-28 일일 Agent 실행 결과 | agents/daily.json, agents/history/2026-12-28.json, agents/history/index.json 외 1개 | [c7bb2792](https://github.com/holyjoekang/keep121/commit/c7bb2792addda3df6a98624785bc9c61ba4196fb) |
 | 2026-12-28 09:01 | KeepSignal 12/28 자정 공개 피드 확인 기록 | runs/2026-12-28-0000-kst.json | [846fa6d3](https://github.com/holyjoekang/keep121/commit/846fa6d319462146c7208590519b0dd40b8ad331) |
 | 2026-12-28 08:57 | KeepSignal 12/28 자정 회차 · 신규 8건 중 유효 7건, 보류 1건, 기존 2건 마감 (#350) | archive.json, gtm/vietnam/data.json, runs/2026-12-28-0000-kst.json 외 1개 | [c8792b02](https://github.com/holyjoekang/keep121/commit/c8792b02abea8462215bb56d8df855a6eb131383) |
-| 2026-12-27 16:01 | KeepSignal 12/27 정오 · 운영 피드 316건 및 화면 238건 대조 결과 기록 | runs/2026-12-27-1200-kst.json | [53446cd4](https://github.com/holyjoekang/keep121/commit/53446cd4b1b10d633473522bc907d284c563ca58) |
 <!-- keep121-menu-log:end -->
 
 ### 92차 전시회·상담회 교체 검증 (2026-12-18)
