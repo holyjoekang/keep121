@@ -9,9 +9,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-28 09:57 | KeepSignal AI 영업팀: 2026-12-28 일일 Agent 실행 결과 | daily.json, history/2026-12-28.json, history/index.json 외 1개 | [c7bb2792](https://github.com/holyjoekang/keep121/commit/c7bb2792addda3df6a98624785bc9c61ba4196fb) |
 | 2026-12-27 09:37 | KeepSignal AI 영업팀: 2026-12-27 일일 Agent 실행 결과 | daily.json, history/2026-12-27.json, history/index.json 외 1개 | [8b4db267](https://github.com/holyjoekang/keep121/commit/8b4db26748c728c56f1b380bfbc809b004015b17) |
 | 2026-12-26 10:05 | KeepSignal AI 영업팀: 2026-12-26 일일 Agent 실행 결과 | daily.json, history/2026-12-26.json, history/index.json 외 1개 | [84c00562](https://github.com/holyjoekang/keep121/commit/84c00562fb2ec5aca3b3b31cc7d173dab9780289) |
 | 2026-12-25 10:15 | KeepSignal AI 영업팀: 2026-12-25 일일 Agent 실행 결과 | daily.json, history/2026-12-25.json, history/index.json 외 1개 | [0c006d50](https://github.com/holyjoekang/keep121/commit/0c006d50ecd8711b04ac3681b8dbe34d9158cec9) |
 | 2026-12-24 10:22 | KeepSignal AI 영업팀: 2026-12-24 일일 Agent 실행 결과 | daily.json, history/2026-12-24.json, history/index.json 외 1개 | [ad9ccfa6](https://github.com/holyjoekang/keep121/commit/ad9ccfa61d6ea4974a382ba81cd855f5e086d280) |
-| 2026-12-23 10:16 | KeepSignal AI 영업팀: 2026-12-23 일일 Agent 실행 결과 | daily.json, history/2026-12-23.json, history/index.json 외 1개 | [c4c281bc](https://github.com/holyjoekang/keep121/commit/c4c281bcc00eba4e6f701462837064ee518cb636) |
 <!-- keep121-menu-log:end -->
