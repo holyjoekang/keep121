@@ -13,9 +13,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-29 21:12 | content(keeptrend): add Dec 30 dad joke | index.html, jokes.js | [eb0618a6](https://github.com/holyjoekang/keep121/commit/eb0618a6b9303ed8cfb28bd257678bdff1658099) |
 | 2026-12-28 21:18 | Refresh jokes.js cache for Dec 29 | index.html | [64992da0](https://github.com/holyjoekang/keep121/commit/64992da06f8399e7d9058d444b847f7ea50b54dd) |
 | 2026-12-28 21:18 | Add Dec 29 original dad joke | jokes.js | [151499e9](https://github.com/holyjoekang/keep121/commit/151499e928a721c55274e7d2075eca432bd4498f) |
 | 2026-12-28 08:46 | Refresh KeepTrend weekly quiz and add 14 dad jokes for 2026-12-28 | index.html, jokes.js | [945e7f05](https://github.com/holyjoekang/keep121/commit/945e7f05da9f2a0362bda76c74c55934fbf3813a) |
 | 2026-12-27 21:25 | chore(trend): refresh daily joke cache for 2026-12-28 | index.html | [81410704](https://github.com/holyjoekang/keep121/commit/81410704da03cda65aa5401edbb37ea67afebcdd) |
-| 2026-12-27 21:24 | feat(trend): add daily joke for 2026-12-28 | jokes.js | [9076750f](https://github.com/holyjoekang/keep121/commit/9076750f0f0c3c8520a8d0fd2b1fbdae20e6a8c5) |
 <!-- keep121-menu-log:end -->
