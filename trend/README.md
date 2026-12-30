@@ -13,9 +13,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-30 21:52 | jokes: 2026-12-31 캐시 버전 갱신 | jokes/index.html | [ebb55574](https://github.com/holyjoekang/keep121/commit/ebb55574ceaccd91c29fb1257ec0bf2ea0a50137) |
+| 2026-12-30 21:52 | jokes: 2026-12-31 오늘의 아재개그 추가 | jokes/jokes.js | [536dd814](https://github.com/holyjoekang/keep121/commit/536dd814e226bbbaa56666f872d8f7e150e6aa4f) |
 | 2026-12-29 21:12 | content(keeptrend): add Dec 30 dad joke | jokes/index.html, jokes/jokes.js | [eb0618a6](https://github.com/holyjoekang/keep121/commit/eb0618a6b9303ed8cfb28bd257678bdff1658099) |
 | 2026-12-28 21:18 | Refresh jokes.js cache for Dec 29 | jokes/index.html | [64992da0](https://github.com/holyjoekang/keep121/commit/64992da06f8399e7d9058d444b847f7ea50b54dd) |
 | 2026-12-28 21:18 | Add Dec 29 original dad joke | jokes/jokes.js | [151499e9](https://github.com/holyjoekang/keep121/commit/151499e928a721c55274e7d2075eca432bd4498f) |
-| 2026-12-28 08:46 | Refresh KeepTrend weekly quiz and add 14 dad jokes for 2026-12-28 | jokes/index.html, jokes/jokes.js, weekly-special.json | [945e7f05](https://github.com/holyjoekang/keep121/commit/945e7f05da9f2a0362bda76c74c55934fbf3813a) |
-| 2026-12-28 04:46 | Refresh KeepTrend weekly official reading | weekly-news.json | [acea9c26](https://github.com/holyjoekang/keep121/commit/acea9c268077b9f022e5a03fed00db64b4785170) |
 <!-- keep121-menu-log:end -->
