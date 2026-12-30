@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: ebb55574ceaccd91c29fb1257ec0bf2ea0a50137 -->
+<!-- keep121-menu-through: 3a9fb88c72ca9a43d9b6898b3002c7c99cf9f837 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2026-12-31 05:57 | news: verify source timestamp for 2026-12-31 edition | news/archive/2026-12-31.json, news/latest.json | [3a9fb88c](https://github.com/holyjoekang/keep121/commit/3a9fb88c72ca9a43d9b6898b3002c7c99cf9f837) |
+| 2026-12-31 05:56 | news: publish 2026-12-31 KeepNews pre-edition | news/archive/2026-12-31.json, news/archive/index.json, news/latest.json | [77a0a91e](https://github.com/holyjoekang/keep121/commit/77a0a91e990747151f105c5fa29c019f6c69e76c) |
 | 2026-12-30 21:52 | jokes: 2026-12-31 캐시 버전 갱신 | trend/jokes/index.html | [ebb55574](https://github.com/holyjoekang/keep121/commit/ebb55574ceaccd91c29fb1257ec0bf2ea0a50137) |
 | 2026-12-30 21:52 | jokes: 2026-12-31 오늘의 아재개그 추가 | trend/jokes/jokes.js | [536dd814](https://github.com/holyjoekang/keep121/commit/536dd814e226bbbaa56666f872d8f7e150e6aa4f) |
 | 2026-12-30 10:50 | KeepSignal AI 영업팀: 2026-12-30 일일 Agent 실행 결과 | signal/agents/daily.json, signal/agents/history/2026-12-30.json, signal/agents/history/index.json 외 1개 | [000cd6bb](https://github.com/holyjoekang/keep121/commit/000cd6bb9ded724987e5f42f65b59a00e63f8d8e) |
-| 2026-12-30 06:04 | news: publish KeepNews edition 2026-12-30 | news/archive/2026-12-30.json, news/archive/index.json, news/latest.json | [d62b6eb1](https://github.com/holyjoekang/keep121/commit/d62b6eb13970c9d52166f407b55495d247f47e9e) |
-| 2026-12-29 21:12 | content(keeptrend): add Dec 30 dad joke | trend/jokes/index.html, trend/jokes/jokes.js | [eb0618a6](https://github.com/holyjoekang/keep121/commit/eb0618a6b9303ed8cfb28bd257678bdff1658099) |
 <!-- keep121-menu-log:end -->
