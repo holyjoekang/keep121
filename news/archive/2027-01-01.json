@@ -1,0 +1,72 @@
+{
+  "edition": "2027-01-01",
+  "updatedAt": "2027-01-01T05:57:53+09:00",
+  "windowStart": "2026-12-31T06:00:00+09:00",
+  "windowEnd": "2027-01-01T06:00:00+09:00",
+  "note": "사전판(2027-01-01 05:57 KST 작성). 정규 수집 종료 시각인 06:00 이전이므로 05:57까지 발행시각을 확인한 신규 기사만 수록했으며 06:00 직전 수집분은 미포함이다. 일반 뉴스 3건, GoodNews 0건. GoodNews는 해당 시간대 최초 공개·실질 후속 보도와 실제 발행시각을 함께 확인한 기사를 확보하지 못해 제외했다. 공개 Most Read 순위는 검증하지 못해 popularity는 모두 null이며 중요도·최신성·교차보도 가능성을 중심으로 축소 편성했다.",
+  "articles": [
+    {
+      "id": "20270101-01",
+      "category": "economy",
+      "title": "한국 2026년 소비자물가 2.7% 상승…12월 상승률은 2.9%",
+      "summary": "국가데이터처가 발표한 공식 자료를 인용해 Reuters는 한국의 2026년 연간 소비자물가 상승률이 2.7%로 전년 2.1%보다 높아졌다고 보도했다. 12월 물가는 전년 동월 대비 2.9%, 전월 대비 0.4% 상승해 시장 예상치를 웃돌았다. 한국은행의 물가 목표 2%를 웃도는 흐름이 이어져 2027년 통화정책과 가계 실질구매력에 부담 요인으로 남는다.",
+      "why": "연간 물가와 월간 물가가 함께 높아져 금리·환율·소비 전망을 판단할 때 새해 초 확인해야 할 핵심 지표다.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-inflation-quickens-27-2026-keeps-policy-tightening-bias-alive-2026-12-31/",
+      "publishedAt": "2026-12-31T08:33:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Investing.com (Reuters 재게시)",
+          "url": "https://www.investing.com/news/economy-news/south-korea-inflation-quickens-to-27-in-2026-keeps-policy-tightening-bias-alive-5108353"
+        },
+        {
+          "name": "SBS",
+          "url": "https://news.sbs.co.kr/amp/news.amp?news_id=N1008918163"
+        }
+      ]
+    },
+    {
+      "id": "20270101-02",
+      "category": "world",
+      "title": "에티오피아·수단, 국경도시 민간인 피해 책임 공방…긴장 고조",
+      "summary": "에티오피아는 수단군이 국경도시 메테마를 포격·드론 공격해 민간인 사망과 기반시설 피해를 냈다고 주장했지만 수단 측은 이를 부인했다. Reuters는 위성사진에서 국경 양측 건물의 화재 흔적을 확인했으나 피해 원인과 사상자 규모를 독립적으로 확정하지는 못했다. 수단 내전과 주변국의 상호 지원 의혹이 맞물려 아프리카의 뿔 지역으로 분쟁이 번질 위험이 커지고 있다.",
+      "why": "내전이 국경을 넘어 확산될 가능성과 물·교통 등 민간 기반시설의 안전을 함께 보여주는 사안이다.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/africa/ethiopia-says-sudan-shelling-killed-scores-civilians-border-town-2026-12-31/",
+      "publishedAt": "2026-12-31T18:08:16+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/africa/ethiopia-accuses-sudanese-army-of-killing-scores-of-civilians-in-border-town/4176981"
+        },
+        {
+          "name": "Arab News (Reuters)",
+          "url": "https://www.arabnews.com/middle-east/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town-3018393"
+        }
+      ]
+    },
+    {
+      "id": "20270101-03",
+      "category": "industry",
+      "title": "프랑스 겨울폭풍 에릭, 새해 연휴 철도 운행 차질 예고",
+      "summary": "프랑스 당국은 겨울폭풍 에릭이 새해 첫날 강풍과 폭우를 동반할 것으로 보고 서부 여러 지역에 기상 경보를 발령했다. Météo-France는 내륙 최대 시속 90~110㎞, 브르타뉴·노르망디 해안은 최대 130㎞ 돌풍을 예보했고, SNCF는 노르망디와 브르타뉴에서 1월 1일 정오 이후 열차 운행을 중단한다고 밝혔다. 연휴 이동뿐 아니라 지역 물류 일정도 영향을 받을 수 있다.",
+      "why": "기상재해가 여객·철도 화물의 운행 계획에 미치는 영향을 보여줘 유럽 현지 공급망의 우회·재고 계획 점검이 필요하다.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/storm-eric-set-disrupt-new-year-rail-travel-france-2026-12-31/",
+      "publishedAt": "2026-12-31T18:30:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "ThePrint (Reuters)",
+          "url": "https://theprint.in/world/storm-eric-set-to-disrupt-new-year-rail-travel-in-france/3140981/"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.aol.co.uk/articles/storm-eric-disrupt-years-day-145925000.html"
+        }
+      ]
+    }
+  ]
+}

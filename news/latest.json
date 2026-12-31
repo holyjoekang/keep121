@@ -1,87 +1,70 @@
 {
-  "edition": "2026-12-31",
-  "updatedAt": "2026-12-31T05:56:17+09:00",
-  "windowStart": "2026-12-30T06:00:00+09:00",
-  "windowEnd": "2026-12-31T06:00:00+09:00",
-  "note": "사전판(2026-12-31 05:56 KST 작성). 정규 수집 종료 시각인 06:00 이전이므로 05:56까지 확인된 신규 기사만 우선 수록했으며 06:00 직전 수집분은 미포함이다. 일반 뉴스 4건, GoodNews 0건. GoodNews는 동일 시간대에 실제 발행시각과 성과를 함께 확인할 수 있는 별도 기사를 확보하지 못해 제외했다. 공개 Most Read/인기 순위는 확인하지 못해 popularity는 모두 null이며, 중요도·독립 보도·최신성 중심으로 편성했다.",
+  "edition": "2027-01-01",
+  "updatedAt": "2027-01-01T05:57:53+09:00",
+  "windowStart": "2026-12-31T06:00:00+09:00",
+  "windowEnd": "2027-01-01T06:00:00+09:00",
+  "note": "사전판(2027-01-01 05:57 KST 작성). 정규 수집 종료 시각인 06:00 이전이므로 05:57까지 발행시각을 확인한 신규 기사만 수록했으며 06:00 직전 수집분은 미포함이다. 일반 뉴스 3건, GoodNews 0건. GoodNews는 해당 시간대 최초 공개·실질 후속 보도와 실제 발행시각을 함께 확인한 기사를 확보하지 못해 제외했다. 공개 Most Read 순위는 검증하지 못해 popularity는 모두 null이며 중요도·최신성·교차보도 가능성을 중심으로 축소 편성했다.",
   "articles": [
     {
-      "id": "20261231-01",
-      "category": "tech",
-      "title": "구글, 성탄절 해킹으로 제미나이 4 모델 코드 유출…FBI 수사",
-      "summary": "구글은 성탄절 연휴 직원 인증정보 취약점을 악용한 침입으로 제미나이 4 하이드로젠과 카본의 코드 사본이 복사됐다고 30일 공개했다. 침입은 별도 클라우드 시험 환경에서 발생했으며 회사는 접근을 차단하고 수사기관과 협력 중이다. 고객·이용자·학습 데이터 접근이나 모델 변조 흔적은 없다고 밝혔지만, 유출 코드의 범위와 모델 가중치 포함 여부는 공개되지 않았다.",
-      "why": "최첨단 AI 모델 자체가 산업스파이와 사이버 침해의 표적이 됐다는 점에서 AI 기업의 모델·개발환경 보안이 경쟁력의 일부가 됐음을 보여준다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230006600091",
-      "publishedAt": "2026-12-30T05:43:00+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-        },
-        {
-          "name": "AP",
-          "url": "https://www.washingtonpost.com/business/2026/12/30/google-ai-hack-cyber/062fb8e8-0427-11f2-8f0a-79edf4db0f21_story/"
-        }
-      ]
-    },
-    {
-      "id": "20261231-02",
-      "category": "industry",
-      "title": "SK하이닉스, ASML서 9조3천억원 규모 DUV 노광장비 확보",
-      "summary": "SK하이닉스는 메모리 반도체 생산 대응을 위해 ASML과 65억3천만유로, 약 9조3천135억원 규모의 DUV 노광장비 구매 계약을 체결했다고 30일 공시했다. 장비는 제작·공급 기간을 고려해 2028년 말까지 약 2년에 걸쳐 순차 도입하고, 개별 장비 인도 때마다 대금을 지급한다. 금액에는 설치와 개조 비용이 포함되며 실제 취득액은 달라질 수 있다.",
-      "why": "AI 데이터센터용 메모리 수요에 대비한 선제 설비 확보로, 반도체 장비 공급망과 중장기 생산능력 투자 규모를 가늠할 지표다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230154200003",
-      "publishedAt": "2026-12-30T17:10:00+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/"
-        },
-        {
-          "name": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261230_0003930066"
-        }
-      ]
-    },
-    {
-      "id": "20261231-03",
-      "category": "industry",
-      "title": "삼성SDI, 미국 스타플러스에너지 지분 49% 인수…단독 운영 추진",
-      "summary": "삼성SDI는 미국 배터리 합작법인 스타플러스에너지의 나머지 49% 지분을 스텔란티스로부터 인수하기로 합의했다고 30일 발표했다. 거래 금액은 약 8억1천193만달러이며 완료되면 삼성SDI 지분은 51%에서 100%로 높아진다. 거래 종결에는 미국 에너지부 승인 등 통상적 조건이 필요하고, 양사는 배터리 공급과 기술 협력 가능성을 계속 논의하기로 했다.",
-      "why": "미국 전기차 수요 조정 속에서 기존 생산기지를 ESS용 LFP 배터리 등으로 전환하고 운영 통제권을 확보하려는 전략 변화다.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/",
-      "publishedAt": "2026-12-30T16:58:00+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "삼성SDI 공식 발표",
-          "url": "https://news.samsungsdi.com/global/click?seq=501"
-        },
-        {
-          "name": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261230148600008"
-        }
-      ]
-    },
-    {
-      "id": "20261231-04",
+      "id": "20270101-01",
       "category": "economy",
-      "title": "싱가포르 은행들, 보안 침해로 인한 고객 계좌 손실 보상 약속",
-      "summary": "싱가포르은행협회는 은행 또는 외주 서비스 제공업체의 사이버 방어체계가 침해돼 고객 계좌 손실이 발생하면 회원 은행들이 보상하겠다고 밝혔다. 12월 잇단 사이버 사고 이후 나온 조치로, 은행들은 추가 인증과 거래한도 축소, 일부 온라인 서비스 일시 중단도 검토할 수 있다. 보상 대상과 청구 절차의 세부 기준은 아직 구체화되지 않았다.",
-      "why": "금융기관의 사이버 보안 실패 비용을 고객에게만 전가하지 않겠다는 업계 차원의 책임 원칙을 제시했다는 점에서 주목된다.",
+      "title": "한국 2026년 소비자물가 2.7% 상승…12월 상승률은 2.9%",
+      "summary": "국가데이터처가 발표한 공식 자료를 인용해 Reuters는 한국의 2026년 연간 소비자물가 상승률이 2.7%로 전년 2.1%보다 높아졌다고 보도했다. 12월 물가는 전년 동월 대비 2.9%, 전월 대비 0.4% 상승해 시장 예상치를 웃돌았다. 한국은행의 물가 목표 2%를 웃도는 흐름이 이어져 2027년 통화정책과 가계 실질구매력에 부담 요인으로 남는다.",
+      "why": "연간 물가와 월간 물가가 함께 높아져 금리·환율·소비 전망을 판단할 때 새해 초 확인해야 할 핵심 지표다.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/singapore-banks-pledge-compensation-losses-cyberattacks-2026-12-30/",
-      "publishedAt": "2026-12-30T17:06:32+09:00",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-inflation-quickens-27-2026-keeps-policy-tightening-bias-alive-2026-12-31/",
+      "publishedAt": "2026-12-31T08:33:00+09:00",
       "popularity": null,
       "related": [
         {
-          "name": "StreetInsider Reuters 재게시",
-          "url": "https://www.streetinsider.com/Reuters/Singapore%2Bbanks%2Bpledge%2Bcompensation%2Bfor%2Blosses%2Bfrom%2Bcyberattacks/27524694.html"
+          "name": "Investing.com (Reuters 재게시)",
+          "url": "https://www.investing.com/news/economy-news/south-korea-inflation-quickens-to-27-in-2026-keeps-policy-tightening-bias-alive-5108353"
+        },
+        {
+          "name": "SBS",
+          "url": "https://news.sbs.co.kr/amp/news.amp?news_id=N1008918163"
+        }
+      ]
+    },
+    {
+      "id": "20270101-02",
+      "category": "world",
+      "title": "에티오피아·수단, 국경도시 민간인 피해 책임 공방…긴장 고조",
+      "summary": "에티오피아는 수단군이 국경도시 메테마를 포격·드론 공격해 민간인 사망과 기반시설 피해를 냈다고 주장했지만 수단 측은 이를 부인했다. Reuters는 위성사진에서 국경 양측 건물의 화재 흔적을 확인했으나 피해 원인과 사상자 규모를 독립적으로 확정하지는 못했다. 수단 내전과 주변국의 상호 지원 의혹이 맞물려 아프리카의 뿔 지역으로 분쟁이 번질 위험이 커지고 있다.",
+      "why": "내전이 국경을 넘어 확산될 가능성과 물·교통 등 민간 기반시설의 안전을 함께 보여주는 사안이다.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/africa/ethiopia-says-sudan-shelling-killed-scores-civilians-border-town-2026-12-31/",
+      "publishedAt": "2026-12-31T18:08:16+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/africa/ethiopia-accuses-sudanese-army-of-killing-scores-of-civilians-in-border-town/4176981"
+        },
+        {
+          "name": "Arab News (Reuters)",
+          "url": "https://www.arabnews.com/middle-east/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town-3018393"
+        }
+      ]
+    },
+    {
+      "id": "20270101-03",
+      "category": "industry",
+      "title": "프랑스 겨울폭풍 에릭, 새해 연휴 철도 운행 차질 예고",
+      "summary": "프랑스 당국은 겨울폭풍 에릭이 새해 첫날 강풍과 폭우를 동반할 것으로 보고 서부 여러 지역에 기상 경보를 발령했다. Météo-France는 내륙 최대 시속 90~110㎞, 브르타뉴·노르망디 해안은 최대 130㎞ 돌풍을 예보했고, SNCF는 노르망디와 브르타뉴에서 1월 1일 정오 이후 열차 운행을 중단한다고 밝혔다. 연휴 이동뿐 아니라 지역 물류 일정도 영향을 받을 수 있다.",
+      "why": "기상재해가 여객·철도 화물의 운행 계획에 미치는 영향을 보여줘 유럽 현지 공급망의 우회·재고 계획 점검이 필요하다.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/storm-eric-set-disrupt-new-year-rail-travel-france-2026-12-31/",
+      "publishedAt": "2026-12-31T18:30:00+09:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "ThePrint (Reuters)",
+          "url": "https://theprint.in/world/storm-eric-set-to-disrupt-new-year-rail-travel-in-france/3140981/"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.aol.co.uk/articles/storm-eric-disrupt-years-day-145925000.html"
         }
       ]
     }
