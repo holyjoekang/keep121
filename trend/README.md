@@ -13,9 +13,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2027-01-01 21:10 | jokes: add daily original joke for 2027-01-02 | jokes/index.html, jokes/jokes.js | [95433917](https://github.com/holyjoekang/keep121/commit/95433917df8549e3f3457e7a1edbe67a5e17579a) |
 | 2026-12-31 21:08 | Add Jan 1 daily dad joke | jokes/index.html, jokes/jokes.js | [ae363ca8](https://github.com/holyjoekang/keep121/commit/ae363ca87fbccb66d176a4f808e19ad34aeef7c1) |
 | 2026-12-30 21:52 | jokes: 2026-12-31 캐시 버전 갱신 | jokes/index.html | [ebb55574](https://github.com/holyjoekang/keep121/commit/ebb55574ceaccd91c29fb1257ec0bf2ea0a50137) |
 | 2026-12-30 21:52 | jokes: 2026-12-31 오늘의 아재개그 추가 | jokes/jokes.js | [536dd814](https://github.com/holyjoekang/keep121/commit/536dd814e226bbbaa56666f872d8f7e150e6aa4f) |
 | 2026-12-29 21:12 | content(keeptrend): add Dec 30 dad joke | jokes/index.html, jokes/jokes.js | [eb0618a6](https://github.com/holyjoekang/keep121/commit/eb0618a6b9303ed8cfb28bd257678bdff1658099) |
-| 2026-12-28 21:18 | Refresh jokes.js cache for Dec 29 | jokes/index.html | [64992da0](https://github.com/holyjoekang/keep121/commit/64992da06f8399e7d9058d444b847f7ea50b54dd) |
 <!-- keep121-menu-log:end -->
