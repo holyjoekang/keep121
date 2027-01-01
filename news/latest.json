@@ -1,70 +1,91 @@
 {
-  "edition": "2027-01-01",
-  "updatedAt": "2027-01-01T05:57:53+09:00",
-  "windowStart": "2026-12-31T06:00:00+09:00",
-  "windowEnd": "2027-01-01T06:00:00+09:00",
-  "note": "사전판(2027-01-01 05:57 KST 작성). 정규 수집 종료 시각인 06:00 이전이므로 05:57까지 발행시각을 확인한 신규 기사만 수록했으며 06:00 직전 수집분은 미포함이다. 일반 뉴스 3건, GoodNews 0건. GoodNews는 해당 시간대 최초 공개·실질 후속 보도와 실제 발행시각을 함께 확인한 기사를 확보하지 못해 제외했다. 공개 Most Read 순위는 검증하지 못해 popularity는 모두 null이며 중요도·최신성·교차보도 가능성을 중심으로 축소 편성했다.",
+  "edition": "2027-01-02",
+  "updatedAt": "2027-01-02T06:03:28+09:00",
+  "windowStart": "2027-01-01T06:00:00+09:00",
+  "windowEnd": "2027-01-02T06:00:00+09:00",
+  "note": "2027-01-02 06:03 KST 정규판. windowEnd 이전 24시간 내 발행시각을 원문 또는 신뢰 가능한 재게시 페이지에서 확인한 기사 4건을 수록했다. GoodNews는 해당 시간대에 최초 공개되거나 실질적으로 새롭게 후속 보도된 기사와 실제 발행시각을 함께 검증하지 못해 제외했다. 공개 Most Read 순위는 확인하지 못해 popularity는 모두 null이며 중요도·최신성·교차보도 확인 가능성을 중심으로 축소 편성했다.",
   "articles": [
     {
-      "id": "20270101-01",
-      "category": "economy",
-      "title": "한국 2026년 소비자물가 2.7% 상승…12월 상승률은 2.9%",
-      "summary": "국가데이터처가 발표한 공식 자료를 인용해 Reuters는 한국의 2026년 연간 소비자물가 상승률이 2.7%로 전년 2.1%보다 높아졌다고 보도했다. 12월 물가는 전년 동월 대비 2.9%, 전월 대비 0.4% 상승해 시장 예상치를 웃돌았다. 한국은행의 물가 목표 2%를 웃도는 흐름이 이어져 2027년 통화정책과 가계 실질구매력에 부담 요인으로 남는다.",
-      "why": "연간 물가와 월간 물가가 함께 높아져 금리·환율·소비 전망을 판단할 때 새해 초 확인해야 할 핵심 지표다.",
+      "id": "20270102-01",
+      "category": "tech",
+      "title": "뉴욕주, AI 안전법 시행…중대 사고 72시간 내 보고 의무",
+      "summary": "뉴욕주에서 프런티어 AI 개발사가 중대한 안전사고를 인지하면 주 정부에 72시간 안에 보고하도록 하는 책임 있는 AI 안전·교육법이 1월 1일 발효됐다. 새 모델 또는 실질적으로 변경된 모델을 출시할 때 투명성 보고서도 공개해야 하며, 연 매출 5억 달러 초과 기업에는 안전 프레임워크와 분기별 위험평가 의무가 추가된다. 대형 AI 개발사의 안전사고 대응과 공개 책임을 주 단위에서 법제화한 초기 사례다.",
+      "why": "AI 서비스의 안전관리 비용과 사고 대응 체계를 제품 출시·운영 단계에 반영해야 하는 규제 신호다.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/south-korea-inflation-quickens-27-2026-keeps-policy-tightening-bias-alive-2026-12-31/",
-      "publishedAt": "2026-12-31T08:33:00+09:00",
+      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "publishedAt": "2027-01-01T06:10:00-05:00",
       "popularity": null,
       "related": [
         {
           "name": "Investing.com (Reuters 재게시)",
-          "url": "https://www.investing.com/news/economy-news/south-korea-inflation-quickens-to-27-in-2026-keeps-policy-tightening-bias-alive-5108353"
+          "url": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675"
         },
         {
-          "name": "SBS",
-          "url": "https://news.sbs.co.kr/amp/news.amp?news_id=N1008918163"
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
         }
       ]
     },
     {
-      "id": "20270101-02",
-      "category": "world",
-      "title": "에티오피아·수단, 국경도시 민간인 피해 책임 공방…긴장 고조",
-      "summary": "에티오피아는 수단군이 국경도시 메테마를 포격·드론 공격해 민간인 사망과 기반시설 피해를 냈다고 주장했지만 수단 측은 이를 부인했다. Reuters는 위성사진에서 국경 양측 건물의 화재 흔적을 확인했으나 피해 원인과 사상자 규모를 독립적으로 확정하지는 못했다. 수단 내전과 주변국의 상호 지원 의혹이 맞물려 아프리카의 뿔 지역으로 분쟁이 번질 위험이 커지고 있다.",
-      "why": "내전이 국경을 넘어 확산될 가능성과 물·교통 등 민간 기반시설의 안전을 함께 보여주는 사안이다.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/africa/ethiopia-says-sudan-shelling-killed-scores-civilians-border-town-2026-12-31/",
-      "publishedAt": "2026-12-31T18:08:16+09:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Anadolu Agency",
-          "url": "https://www.aa.com.tr/en/africa/ethiopia-accuses-sudanese-army-of-killing-scores-of-civilians-in-border-town/4176981"
-        },
-        {
-          "name": "Arab News (Reuters)",
-          "url": "https://www.arabnews.com/middle-east/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town-3018393"
-        }
-      ]
-    },
-    {
-      "id": "20270101-03",
+      "id": "20270102-02",
       "category": "industry",
-      "title": "프랑스 겨울폭풍 에릭, 새해 연휴 철도 운행 차질 예고",
-      "summary": "프랑스 당국은 겨울폭풍 에릭이 새해 첫날 강풍과 폭우를 동반할 것으로 보고 서부 여러 지역에 기상 경보를 발령했다. Météo-France는 내륙 최대 시속 90~110㎞, 브르타뉴·노르망디 해안은 최대 130㎞ 돌풍을 예보했고, SNCF는 노르망디와 브르타뉴에서 1월 1일 정오 이후 열차 운행을 중단한다고 밝혔다. 연휴 이동뿐 아니라 지역 물류 일정도 영향을 받을 수 있다.",
-      "why": "기상재해가 여객·철도 화물의 운행 계획에 미치는 영향을 보여줘 유럽 현지 공급망의 우회·재고 계획 점검이 필요하다.",
+      "title": "프랑스 폭풍 에릭, 40만 가구 정전·철도와 항공 운송 차질",
+      "summary": "프랑스의 겨울폭풍 에릭이 1월 1일 동쪽으로 이동하며 약 40만 가구의 전력 공급을 끊고 철도·항공 운송을 방해했다. 송전사 Enedis가 집계한 수치는 14시 GMT 기준이며, 북부와 브르타뉴 피해가 컸고 해안 돌풍은 시속 120~130㎞에 이를 수 있었다. SNCF는 서부·북부 철도 운행을 중단하거나 제한했고 공항 지연도 예상돼 유럽 현지 운송 일정에 영향이 이어졌다.",
+      "why": "기상 충격이 전력 복구와 여객·화물 운송을 동시에 흔들어 유럽 공급망의 리드타임·대체 경로 관리가 필요하다.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/storm-eric-set-disrupt-new-year-rail-travel-france-2026-12-31/",
-      "publishedAt": "2026-12-31T18:30:00+09:00",
+      "url": "https://www.reuters.com/business/environment/storm-eric-cuts-power-hundreds-thousands-france-disrupts-transport-2027-01-01/",
+      "publishedAt": "2027-01-01T11:31:00-05:00",
       "popularity": null,
       "related": [
         {
-          "name": "ThePrint (Reuters)",
-          "url": "https://theprint.in/world/storm-eric-set-to-disrupt-new-year-rail-travel-in-france/3140981/"
+          "name": "AP",
+          "url": "https://apnews.com/article/82bd918d4b1ea3d48fbde3b9c8cbe663"
         },
         {
-          "name": "France 24",
-          "url": "https://www.aol.co.uk/articles/storm-eric-disrupt-years-day-145925000.html"
+          "name": "Boursorama (Reuters 재게시)",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/tempete-sur-la-france-400-000-foyers-prives-d-electricite-da7285c4c3829a199fa538ee5ebd83bb"
+        }
+      ]
+    },
+    {
+      "id": "20270102-03",
+      "category": "economy",
+      "title": "BYD, 브라질 자동차 판매 4위…시장점유율 8.4%로 확대",
+      "summary": "중국 전기차 업체 BYD는 2026년 브라질에서 차량 24만3,972대를 등록해 판매 기준 4위 완성차 업체에 올랐다고 밝혔다. 시장점유율은 전년 4.6%에서 8.4%로 상승했고, 전체 시장 증가분의 30.2%를 BYD가 차지했다고 회사는 설명했다. 소형 전기차 Dolphin Mini가 소매 판매 모델 1위를 기록해 현지 생산과 전기차 대중화 전략의 성과가 드러났다.",
+      "why": "중국 전기차 기업이 아시아 밖 생산거점과 판매망을 확대하는 흐름은 글로벌 완성차·부품·물류 경쟁 구도에 영향을 준다.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-2027-01-01/",
+      "publishedAt": "2027-01-01T11:38:00-05:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Channel NewsAsia (Reuters)",
+          "url": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021"
+        },
+        {
+          "name": "Investing.com (Reuters 재게시)",
+          "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707"
+        }
+      ]
+    },
+    {
+      "id": "20270102-04",
+      "category": "society",
+      "title": "이탈리아 에너지기업 A2A, AI 활용 사이버공격으로 고객정보 유출",
+      "summary": "이탈리아 전력·공공서비스 기업 A2A는 12월 24일 발생한 사이버공격으로 일부 고객의 이름과 납세자 식별번호, 연락처가 유출됐다고 1월 1일 밝혔다. 공격은 회사 웹사이트와 고객 포털, MyA2A 앱을 지원하는 서버에 영향을 줘 온라인 서비스를 중단시켰으며, 피해 고객 수와 공격에 AI가 사용된 구체적 방식은 공개되지 않았다. 회사는 대상 고객에게 노출 정보와 예방 조치를 개별 안내하고 있다.",
+      "why": "생성형 AI를 활용한 공격이 공공서비스 고객정보와 디지털 채널 가용성까지 위협할 수 있어 공급업체·고객 접점 보안 점검이 중요하다.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italian-utility-a2a-says-customer-data-stolen-ai-assisted-cyberattack-2027-01-01/",
+      "publishedAt": "2027-01-01T09:55:00-05:00",
+      "popularity": null,
+      "related": [
+        {
+          "name": "Borsa Italiana",
+          "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/a2a-con-recente-attacco-informatico-violati-dati-di-alcuni-clienti-a2a-energia-nRC_01012027_1231_155288117.html"
+        },
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/italian-utility-company-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack"
         }
       ]
     }
