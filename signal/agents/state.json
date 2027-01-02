@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "ranks": {
   "logistics": {
    "toshiba-wingarc-delivery-slip-poc-20261204": 1,
@@ -213,17 +213,17 @@
    "jp-aist-7gx61oqb": 17,
    "jp-ndl-ai-security-648897": 18,
    "jetro-domestic-parcel-ada261216004": 19,
-   "kmedihub-dmea-munich-2027": 20,
-   "ae-moei-pqc-13439": 21,
-   "ai-picasso-3dgs-poc-20261124": 22,
-   "yongin-plma-amsterdam-2027": 23,
-   "airchina-overseas-network-202626726": 24,
-   "jp-fdma-digital-government-412461": 25,
-   "hk-dpo-iams-pri-2027": 26,
-   "cbtp-interbattery-chungbuk-2027": 27,
-   "mandai-security-wrs-it-t26-11-02179": 28,
-   "mandai-wapt-wrs-it-t26-12-02208": 29,
-   "jp-nta-data-training-412464": 30
+   "ae-moei-pqc-13439": 20,
+   "ai-picasso-3dgs-poc-20261124": 21,
+   "yongin-plma-amsterdam-2027": 22,
+   "airchina-overseas-network-202626726": 23,
+   "jp-fdma-digital-government-412461": 24,
+   "hk-dpo-iams-pri-2027": 25,
+   "cbtp-interbattery-chungbuk-2027": 26,
+   "mandai-security-wrs-it-t26-11-02179": 27,
+   "mandai-wapt-wrs-it-t26-12-02208": 28,
+   "kmedihub-dmea-munich-2027": 29,
+   "hk-dpo-8566-4-32": 30
   }
  },
  "voucherSeen": [
