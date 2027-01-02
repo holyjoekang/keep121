@@ -13,9 +13,9 @@
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2027-01-02 10:11 | news: 2027-01-02 edition rebuilt from RSS; add collect/publish scripts | archive/2027-01-02.json, latest.json | [84861739](https://github.com/holyjoekang/keep121/commit/8486173962a45a57e5bdc11974f5836f1af50c70) |
 | 2027-01-02 06:04 | news: publish 2027-01-02 KeepNews edition | archive/2027-01-02.json, archive/index.json, latest.json | [4175e638](https://github.com/holyjoekang/keep121/commit/4175e6386e765ccde15b7574b80934d1daa003f9) |
 | 2027-01-01 05:58 | news: publish 2027-01-01 KeepNews presnapshot | archive/2027-01-01.json, archive/index.json, latest.json | [52667710](https://github.com/holyjoekang/keep121/commit/52667710f9b0543d5b704267e8eafe74e88516cb) |
 | 2026-12-31 05:57 | news: verify source timestamp for 2026-12-31 edition | archive/2026-12-31.json, latest.json | [3a9fb88c](https://github.com/holyjoekang/keep121/commit/3a9fb88c72ca9a43d9b6898b3002c7c99cf9f837) |
 | 2026-12-31 05:56 | news: publish 2026-12-31 KeepNews pre-edition | archive/2026-12-31.json, archive/index.json, latest.json | [77a0a91e](https://github.com/holyjoekang/keep121/commit/77a0a91e990747151f105c5fa29c019f6c69e76c) |
-| 2026-12-30 06:04 | news: publish KeepNews edition 2026-12-30 | archive/2026-12-30.json, archive/index.json, latest.json | [d62b6eb1](https://github.com/holyjoekang/keep121/commit/d62b6eb13970c9d52166f407b55495d247f47e9e) |
 <!-- keep121-menu-log:end -->

@@ -121,16 +121,16 @@ Keep121은 인원 확인 보조 도구이며 안전·구조를 보장하지 않�
 - 생성·통합: `scripts/build_home_service.py`, `scripts/build_expert_service.py`, `scripts/integrate_service_routes.py`. 기존 HTML 리디렉션 설치는 통합 스크립트에 `--legacy` 인자를 사용합니다.
 
 <!-- keep121-menu-log:begin -->
-<!-- keep121-menu-through: 4175e6386e765ccde15b7574b80934d1daa003f9 -->
+<!-- keep121-menu-through: 8486173962a45a57e5bdc11974f5836f1af50c70 -->
 ## 최근 메뉴 변경
 
 한국 시간 기준으로 최근 변경 5건을 표시합니다. 커밋에서 전체 수정 내용을 확인할 수 있습니다.
 
 | 반영 시각 | 변경 내용 | 주요 파일 | 커밋 |
 |---|---|---|---|
+| 2027-01-02 10:11 | news: 2027-01-02 edition rebuilt from RSS; add collect/publish scripts | news/archive/2027-01-02.json, news/latest.json | [84861739](https://github.com/holyjoekang/keep121/commit/8486173962a45a57e5bdc11974f5836f1af50c70) |
 | 2027-01-02 06:04 | news: publish 2027-01-02 KeepNews edition | news/archive/2027-01-02.json, news/archive/index.json, news/latest.json | [4175e638](https://github.com/holyjoekang/keep121/commit/4175e6386e765ccde15b7574b80934d1daa003f9) |
 | 2027-01-01 21:10 | jokes: add daily original joke for 2027-01-02 | trend/jokes/index.html, trend/jokes/jokes.js | [95433917](https://github.com/holyjoekang/keep121/commit/95433917df8549e3f3457e7a1edbe67a5e17579a) |
 | 2027-01-01 10:52 | KeepSignal AI 영업팀: 2027-01-01 일일 Agent 실행 결과 | signal/agents/daily.json, signal/agents/history/2027-01-01.json, signal/agents/history/index.json 외 1개 | [93c42f46](https://github.com/holyjoekang/keep121/commit/93c42f46ab04d675d714e1292b36046bdf4dfc05) |
 | 2027-01-01 05:58 | news: publish 2027-01-01 KeepNews presnapshot | news/archive/2027-01-01.json, news/archive/index.json, news/latest.json | [52667710](https://github.com/holyjoekang/keep121/commit/52667710f9b0543d5b704267e8eafe74e88516cb) |
-| 2026-12-31 21:08 | Add Jan 1 daily dad joke | trend/jokes/index.html, trend/jokes/jokes.js | [ae363ca8](https://github.com/holyjoekang/keep121/commit/ae363ca87fbccb66d176a4f808e19ad34aeef7c1) |
 <!-- keep121-menu-log:end -->
