@@ -1,93 +1,369 @@
 {
-  "edition": "2027-01-02",
-  "updatedAt": "2027-01-02T06:03:28+09:00",
-  "windowStart": "2027-01-01T06:00:00+09:00",
-  "windowEnd": "2027-01-02T06:00:00+09:00",
-  "note": "2027-01-02 06:03 KST 정규판. windowEnd 이전 24시간 내 발행시각을 원문 또는 신뢰 가능한 재게시 페이지에서 확인한 기사 4건을 수록했다. GoodNews는 해당 시간대에 최초 공개되거나 실질적으로 새롭게 후속 보도된 기사와 실제 발행시각을 함께 검증하지 못해 제외했다. 공개 Most Read 순위는 확인하지 못해 popularity는 모두 null이며 중요도·최신성·교차보도 확인 가능성을 중심으로 축소 편성했다.",
-  "articles": [
+ "edition": "2027-01-02",
+ "updatedAt": "2027-01-02T10:11:20+09:00",
+ "windowStart": "2027-01-01T06:00:00+09:00",
+ "windowEnd": "2027-01-02T06:00:00+09:00",
+ "note": "2027-01-02 재발행. RSS 발행시각으로 24시간 범위를 재수집해 보강했다. 인기도 순위는 확인하지 못해 null. 일반 뉴스 21건, GoodNews 6건.",
+ "articles": [
+  {
+   "id": "20270102-01",
+   "category": "tech",
+   "title": "뉴욕주, AI 안전법 시행…중대 사고 72시간 내 보고 의무",
+   "summary": "뉴욕주에서 프런티어 AI 개발사가 중대한 안전사고를 인지하면 주 정부에 72시간 안에 보고하도록 하는 책임 있는 AI 안전·교육법이 1월 1일 발효됐다. 새 모델 또는 실질적으로 변경된 모델을 출시할 때 투명성 보고서도 공개해야 하며, 연 매출 5억 달러 초과 기업에는 안전 프레임워크와 분기별 위험평가 의무가 추가된다. 대형 AI 개발사의 안전사고 대응과 공개 책임을 주 단위에서 법제화한 초기 사례다.",
+   "why": "AI 서비스의 안전관리 비용과 사고 대응 체계를 제품 출시·운영 단계에 반영해야 하는 규제 신호다.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+   "publishedAt": "2027-01-01T06:10:00-05:00",
+   "popularity": null,
+   "related": [
     {
-      "id": "20270102-01",
-      "category": "tech",
-      "title": "뉴욕주, AI 안전법 시행…중대 사고 72시간 내 보고 의무",
-      "summary": "뉴욕주에서 프런티어 AI 개발사가 중대한 안전사고를 인지하면 주 정부에 72시간 안에 보고하도록 하는 책임 있는 AI 안전·교육법이 1월 1일 발효됐다. 새 모델 또는 실질적으로 변경된 모델을 출시할 때 투명성 보고서도 공개해야 하며, 연 매출 5억 달러 초과 기업에는 안전 프레임워크와 분기별 위험평가 의무가 추가된다. 대형 AI 개발사의 안전사고 대응과 공개 책임을 주 단위에서 법제화한 초기 사례다.",
-      "why": "AI 서비스의 안전관리 비용과 사고 대응 체계를 제품 출시·운영 단계에 반영해야 하는 규제 신호다.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
-      "publishedAt": "2027-01-01T06:10:00-05:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Investing.com (Reuters 재게시)",
-          "url": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675"
-        },
-        {
-          "name": "CNA",
-          "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
-        }
-      ]
+     "name": "Investing.com (Reuters 재게시)",
+     "url": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675"
     },
     {
-      "id": "20270102-02",
-      "category": "industry",
-      "title": "프랑스 폭풍 에릭, 40만 가구 정전·철도와 항공 운송 차질",
-      "summary": "프랑스의 겨울폭풍 에릭이 1월 1일 동쪽으로 이동하며 약 40만 가구의 전력 공급을 끊고 철도·항공 운송을 방해했다. 송전사 Enedis가 집계한 수치는 14시 GMT 기준이며, 북부와 브르타뉴 피해가 컸고 해안 돌풍은 시속 120~130㎞에 이를 수 있었다. SNCF는 서부·북부 철도 운행을 중단하거나 제한했고 공항 지연도 예상돼 유럽 현지 운송 일정에 영향이 이어졌다.",
-      "why": "기상 충격이 전력 복구와 여객·화물 운송을 동시에 흔들어 유럽 공급망의 리드타임·대체 경로 관리가 필요하다.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/environment/storm-eric-cuts-power-hundreds-thousands-france-disrupts-transport-2027-01-01/",
-      "publishedAt": "2027-01-01T11:31:00-05:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "AP",
-          "url": "https://apnews.com/article/82bd918d4b1ea3d48fbde3b9c8cbe663"
-        },
-        {
-          "name": "Boursorama (Reuters 재게시)",
-          "url": "https://www.boursorama.com/actualite-economique/actualites/tempete-sur-la-france-400-000-foyers-prives-d-electricite-da7285c4c3829a199fa538ee5ebd83bb"
-        }
-      ]
-    },
-    {
-      "id": "20270102-03",
-      "category": "economy",
-      "title": "BYD, 브라질 자동차 판매 4위…시장점유율 8.4%로 확대",
-      "summary": "중국 전기차 업체 BYD는 2026년 브라질에서 차량 24만3,972대를 등록해 판매 기준 4위 완성차 업체에 올랐다고 밝혔다. 시장점유율은 전년 4.6%에서 8.4%로 상승했고, 전체 시장 증가분의 30.2%를 BYD가 차지했다고 회사는 설명했다. 소형 전기차 Dolphin Mini가 소매 판매 모델 1위를 기록해 현지 생산과 전기차 대중화 전략의 성과가 드러났다.",
-      "why": "중국 전기차 기업이 아시아 밖 생산거점과 판매망을 확대하는 흐름은 글로벌 완성차·부품·물류 경쟁 구도에 영향을 준다.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-2027-01-01/",
-      "publishedAt": "2027-01-01T11:38:00-05:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Channel NewsAsia (Reuters)",
-          "url": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021"
-        },
-        {
-          "name": "Investing.com (Reuters 재게시)",
-          "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707"
-        }
-      ]
-    },
-    {
-      "id": "20270102-04",
-      "category": "society",
-      "title": "이탈리아 에너지기업 A2A, AI 활용 사이버공격으로 고객정보 유출",
-      "summary": "이탈리아 전력·공공서비스 기업 A2A는 12월 24일 발생한 사이버공격으로 일부 고객의 이름과 납세자 식별번호, 연락처가 유출됐다고 1월 1일 밝혔다. 공격은 회사 웹사이트와 고객 포털, MyA2A 앱을 지원하는 서버에 영향을 줘 온라인 서비스를 중단시켰으며, 피해 고객 수와 공격에 AI가 사용된 구체적 방식은 공개되지 않았다. 회사는 대상 고객에게 노출 정보와 예방 조치를 개별 안내하고 있다.",
-      "why": "생성형 AI를 활용한 공격이 공공서비스 고객정보와 디지털 채널 가용성까지 위협할 수 있어 공급업체·고객 접점 보안 점검이 중요하다.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/italian-utility-a2a-says-customer-data-stolen-ai-assisted-cyberattack-2027-01-01/",
-      "publishedAt": "2027-01-01T09:55:00-05:00",
-      "popularity": null,
-      "related": [
-        {
-          "name": "Borsa Italiana",
-          "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/a2a-con-recente-attacco-informatico-violati-dati-di-alcuni-clienti-a2a-energia-nRC_01012027_1231_155288117.html"
-        },
-        {
-          "name": "The Straits Times",
-          "url": "https://www.straitstimes.com/world/europe/italian-utility-company-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack"
-        }
-      ]
+     "name": "CNA",
+     "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
     }
-  ]
+   ]
+  },
+  {
+   "id": "20270102-02",
+   "category": "industry",
+   "title": "프랑스 폭풍 에릭, 40만 가구 정전·철도와 항공 운송 차질",
+   "summary": "프랑스의 겨울폭풍 에릭이 1월 1일 동쪽으로 이동하며 약 40만 가구의 전력 공급을 끊고 철도·항공 운송을 방해했다. 송전사 Enedis가 집계한 수치는 14시 GMT 기준이며, 북부와 브르타뉴 피해가 컸고 해안 돌풍은 시속 120~130㎞에 이를 수 있었다. SNCF는 서부·북부 철도 운행을 중단하거나 제한했고 공항 지연도 예상돼 유럽 현지 운송 일정에 영향이 이어졌다.",
+   "why": "기상 충격이 전력 복구와 여객·화물 운송을 동시에 흔들어 유럽 공급망의 리드타임·대체 경로 관리가 필요하다.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/environment/storm-eric-cuts-power-hundreds-thousands-france-disrupts-transport-2027-01-01/",
+   "publishedAt": "2027-01-01T11:31:00-05:00",
+   "popularity": null,
+   "related": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/82bd918d4b1ea3d48fbde3b9c8cbe663"
+    },
+    {
+     "name": "Boursorama (Reuters 재게시)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/tempete-sur-la-france-400-000-foyers-prives-d-electricite-da7285c4c3829a199fa538ee5ebd83bb"
+    }
+   ]
+  },
+  {
+   "id": "20270102-03",
+   "category": "economy",
+   "title": "BYD, 브라질 자동차 판매 4위…시장점유율 8.4%로 확대",
+   "summary": "중국 전기차 업체 BYD는 2026년 브라질에서 차량 24만3,972대를 등록해 판매 기준 4위 완성차 업체에 올랐다고 밝혔다. 시장점유율은 전년 4.6%에서 8.4%로 상승했고, 전체 시장 증가분의 30.2%를 BYD가 차지했다고 회사는 설명했다. 소형 전기차 Dolphin Mini가 소매 판매 모델 1위를 기록해 현지 생산과 전기차 대중화 전략의 성과가 드러났다.",
+   "why": "중국 전기차 기업이 아시아 밖 생산거점과 판매망을 확대하는 흐름은 글로벌 완성차·부품·물류 경쟁 구도에 영향을 준다.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/autos-transportation/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-2027-01-01/",
+   "publishedAt": "2027-01-01T11:38:00-05:00",
+   "popularity": null,
+   "related": [
+    {
+     "name": "Channel NewsAsia (Reuters)",
+     "url": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021"
+    },
+    {
+     "name": "Investing.com (Reuters 재게시)",
+     "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707"
+    }
+   ]
+  },
+  {
+   "id": "20270102-04",
+   "category": "society",
+   "title": "이탈리아 에너지기업 A2A, AI 활용 사이버공격으로 고객정보 유출",
+   "summary": "이탈리아 전력·공공서비스 기업 A2A는 12월 24일 발생한 사이버공격으로 일부 고객의 이름과 납세자 식별번호, 연락처가 유출됐다고 1월 1일 밝혔다. 공격은 회사 웹사이트와 고객 포털, MyA2A 앱을 지원하는 서버에 영향을 줘 온라인 서비스를 중단시켰으며, 피해 고객 수와 공격에 AI가 사용된 구체적 방식은 공개되지 않았다. 회사는 대상 고객에게 노출 정보와 예방 조치를 개별 안내하고 있다.",
+   "why": "생성형 AI를 활용한 공격이 공공서비스 고객정보와 디지털 채널 가용성까지 위협할 수 있어 공급업체·고객 접점 보안 점검이 중요하다.",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/legal/litigation/italian-utility-a2a-says-customer-data-stolen-ai-assisted-cyberattack-2027-01-01/",
+   "publishedAt": "2027-01-01T09:55:00-05:00",
+   "popularity": null,
+   "related": [
+    {
+     "name": "Borsa Italiana",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/a2a-con-recente-attacco-informatico-violati-dati-di-alcuni-clienti-a2a-energia-nRC_01012027_1231_155288117.html"
+    },
+    {
+     "name": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/europe/italian-utility-company-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack"
+    }
+   ]
+  },
+  {
+   "id": "20270102-05",
+   "category": "world",
+   "title": "북한, 지대공미사일 공장 공개…\"탄도미사일 요격 성공\" 주장",
+   "summary": "조선중앙통신은 김정은 국무위원장이 지난달 30일 군수공장을 현지지도했다고 1일 보도하며, 이 공장에서 만든 대공미사일 체계가 탄도미사일 요격에 성공했다고 주장했다. 공장 위치는 공개하지 않았다.",
+   "why": "북한의 일방적 주장이지만 한미 타격체계에 대응한 방공 능력 과시라는 점에서 안보 변수다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270101024151504",
+   "publishedAt": "2027-01-01T15:44:21+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-06",
+   "category": "world",
+   "title": "트럼프, 이스라엘 총리와 이란 문제 통화",
+   "summary": "악시오스는 트럼프 대통령이 이란에 대한 군사작전 재개를 검토하는 가운데 이스라엘 총리와 통화했다고 보도했다. 당국자는 아직 결정은 내려지지 않았다고 전했다.",
+   "why": "중동 군사 긴장은 유가와 금융시장에 바로 영향을 줄 수 있다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270102003000071",
+   "publishedAt": "2027-01-02T03:27:17+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-07",
+   "category": "world",
+   "title": "트럼프, 캐나다산 자동차 관세 인상…무역전쟁 격화",
+   "summary": "트럼프 대통령이 캐나다산 자동차·부품 관세를 올렸고, 마크 카니 캐나다 총리는 전혀 정당하지 않다고 반발했다.",
+   "why": "북미 자동차 공급망과 통상 환경의 불확실성이 커진다.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2027-01-01T13:10:27+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-08",
+   "category": "economy",
+   "title": "작년 수출 1조1천931억달러…역대 최대, 세계 4위 전망",
+   "summary": "지난해 수출은 전년 대비 68.2% 늘었고 반도체 수출은 5천342억달러로 208.1% 증가해 전체의 약 45%를 차지했다. 12월 월 수출은 처음 1천400억달러를 넘었다.",
+   "why": "반도체 의존도가 커진 만큼 업황 변화에 대한 민감도도 높아졌다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270101023953003",
+   "publishedAt": "2027-01-01T11:54:16+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-09",
+   "category": "economy",
+   "title": "테슬라, 국내 모델Y·모델3 가격 최대 170만원 인상",
+   "summary": "테슬라코리아는 1일부터 6개 트림 중 4개의 가격을 110만~170만원(1.8~2.4%) 올렸다. 보급형 2개 트림은 유지했다.",
+   "why": "올해 보조금 전액 지급 기준이 5천만원 미만으로 낮아진 것과 함께 전기차 구매 비용에 영향을 준다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270101065500003",
+   "publishedAt": "2027-01-01T19:48:43+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-10",
+   "category": "society",
+   "title": "경기도 장애인기회소득 참여자 1만5천888명 개인정보 유출",
+   "summary": "운영 지원 용역업체의 클라우드 사용 중 침해사건으로 이름, 연락처, 계좌번호, 장애 유형 등이 유출된 것으로 확인됐다.",
+   "why": "민감정보가 포함돼 2차 금융사기에 주의해야 한다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270101044700061",
+   "publishedAt": "2027-01-01T14:04:17+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-11",
+   "category": "industry",
+   "title": "볼보코리아, 고객정보 해킹 유출 가능성 조사",
+   "summary": "딜러관리시스템에 외부 비인가 접근이 발생해 이름·이메일·전화번호·생년월일 등이 유출됐을 가능성이 있어 조사 중이다.",
+   "why": "해당 고객은 회사·딜러 사칭 연락에 주의해야 한다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270101064500003",
+   "publishedAt": "2027-01-01T19:24:37+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-12",
+   "category": "tech",
+   "title": "AI 해킹 확산에 미국 5개 주 사이버 비상사태",
+   "summary": "버지니아가 45일 비상사태를 선포하며 최대 1천200만달러를 투입하기로 했다. 앞서 메릴랜드·미주리·캔자스·와이오밍도 비상사태를 선언했다.",
+   "why": "AI를 이용한 공격이 공공서비스를 멈추게 하는 현실 위험이 됐다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270102003100071",
+   "publishedAt": "2027-01-02T03:28:59+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-13",
+   "category": "economy",
+   "title": "캐나다, AI 해킹 대비 권고에 현금 인출 급증",
+   "summary": "정부가 비상용 현금 확보를 권고한 뒤 지난해 12월 1~23일 지폐 유통액이 47억캐나다달러 늘었고, 당국이 불안 진화에 나섰다.",
+   "why": "사이버 위협 우려가 금융 행동까지 바꾸고 있다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270102003400072",
+   "publishedAt": "2027-01-02T03:59:52+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-14",
+   "category": "tech",
+   "title": "중국, 통제 벗어난 AI 모델 규제 법안 제안",
+   "summary": "법안은 당국에 AI 시스템을 중단시킬 권한을 주지만 독립적 안전성 시험 의무까지는 두지 않았다. 미국과의 안전 협약 기대를 키웠다.",
+   "why": "AI 안전 규제가 주요국 간 협상 의제로 떠오르고 있다.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "publishedAt": "2027-01-01T23:11:33+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-15",
+   "category": "society",
+   "title": "세무사시험 AI 부정행위, 계정 20여개 빌린 정황",
+   "summary": "경찰은 수석 합격자가 여자친구와 가족의 구글·AI 계정 20여개를 빌려 범행에 쓴 것으로 보고 있다. 피의자는 공범이 없다는 취지로 진술해 왔다.",
+   "why": "시험의 AI 부정행위 대책이 시급해졌다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270101055500004",
+   "publishedAt": "2027-01-01T16:51:09+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-16",
+   "category": "korea",
+   "title": "새해 첫날 제주 강풍·폭설…항공편 무더기 결항",
+   "summary": "1일 오후 1시 기준 제주공항에서 52편이 결항하고 36편이 지연됐다. 빙판길 사고와 강풍 피해도 잇따랐다.",
+   "why": "연휴 이동객은 운항 정보와 도로 상황을 확인해야 한다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270101038451056",
+   "publishedAt": "2027-01-01T13:57:24+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-17",
+   "category": "science",
+   "title": "캘리포니아 새해 첫날 폭우…LA 20년 만의 토네이도 주의보",
+   "summary": "로스앤젤레스 등 3개 카운티에 토네이도 주의보가 발령됐고 남부 주요 도로에 침수가 잇따랐다.",
+   "why": "극한 기상이 도시 교통과 안전을 위협하고 있다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270102003800075",
+   "publishedAt": "2027-01-02T04:49:15+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-18",
+   "category": "world",
+   "title": "민주콩고, 반군과 한 달 인도적 휴전 합의",
+   "summary": "분쟁으로 치명적인 에볼라 확산 억제가 어려웠던 동부 지역에 적용된다.",
+   "why": "휴전이 지켜지면 방역 접근이 가능해진다.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+   "publishedAt": "2027-01-02T00:49:49+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-19",
+   "category": "world",
+   "title": "우크라이나 \"러시아가 새해 휴전 위반, 6명 사망\"",
+   "summary": "우크라이나군은 전선 곳곳에서 공격이 있었다고 밝혔다.",
+   "why": "휴전의 실효성에 의문을 키우는 주장이다.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "publishedAt": "2027-01-01T22:26:36+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-20",
+   "category": "health",
+   "title": "영국, 2008년 이후 출생자에 담배 판매 영구 금지",
+   "summary": "첫 '비흡연 세대'를 만들기 위한 법이 시행됐다.",
+   "why": "세대 단위 금연 정책의 효과가 주목된다.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+   "publishedAt": "2027-01-01T14:00:10+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-21",
+   "category": "industry",
+   "title": "호주 케미스트 웨어하우스, 해킹에 웹사이트 폐쇄",
+   "summary": "호주·뉴질랜드 고객 4천300명의 정보에 해커가 접근했으며, 의류업체 피터 알렉산더도 침해 사실을 알렸다.",
+   "why": "유통업계를 겨냥한 사이버 공격이 이어지고 있다.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+   "publishedAt": "2027-01-01T15:58:16+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-good-01",
+   "category": "goodnews",
+   "title": "심정지 승객 살린 '지하철 의인' 15명 선정",
+   "summary": "서울교통공사가 심폐소생술과 응급처치, 사고 예방에 나선 시민 등 15명을 지난해 지하철 의인으로 선정했다. 역대 최다 규모다.",
+   "why": "곁에 있던 시민의 빠른 행동이 생명을 지켰다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261231123200004",
+   "publishedAt": "2027-01-01T11:15:00+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-good-02",
+   "category": "goodnews",
+   "title": "배우 김우빈, 새해 맞아 1억원 기부",
+   "summary": "2022년부터 매년 새해 서울아산병원에 1억원씩 기부해 온 나눔을 올해도 이어갔다.",
+   "why": "꾸준한 기부가 환자 치료에 힘이 된다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270101027800005",
+   "publishedAt": "2027-01-01T09:43:57+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-good-03",
+   "category": "goodnews",
+   "title": "에스파 윈터, 생일에 2억원 기부",
+   "summary": "순직·부상 군인과 치료비 부담을 겪는 환자의 의료비 지원에 쓰인다. 가수 딘딘도 위기가정에 3천만원을 기부했다.",
+   "why": "새해 첫날의 나눔이 어려운 이웃을 돕는다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270101037400005",
+   "publishedAt": "2027-01-01T11:41:57+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-good-04",
+   "category": "goodnews",
+   "title": "김장훈, 기름 유출 제주 해안 방제 동참 호소",
+   "summary": "가수 김장훈이 방제작업에 힘을 보태러 제주로 향하며 도민과 관광객의 참여를 요청했다.",
+   "why": "자원봉사의 연대가 해안 복구를 앞당긴다.",
+   "source": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270101053300056",
+   "publishedAt": "2027-01-01T16:25:01+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-good-05",
+   "category": "goodnews",
+   "title": "16세 학생, 136년 된 교회 오르간 되살려",
+   "summary": "미국 테네시의 한 학생이 독학한 실력으로 장인과 함께 수년간 멈췄던 오르간을 고쳐 예배에서 연주했다.",
+   "why": "한 사람의 열정이 공동체에 음악을 돌려줬다.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+   "publishedAt": "2027-01-01T23:00:39+09:00",
+   "popularity": null,
+   "related": []
+  },
+  {
+   "id": "20270102-good-06",
+   "category": "goodnews",
+   "title": "중학생들의 미니 돛단배, 197일 만에 영국 도착",
+   "summary": "미국 노스캐롤라이나 중학생들이 만든 소형 배가 영국 콘월 해변에서 발견돼 현지 가족과 연결됐다.",
+   "why": "작은 프로젝트가 대서양 너머의 우정을 만들었다.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+   "publishedAt": "2027-01-01T21:00:17+09:00",
+   "popularity": null,
+   "related": []
+  }
+ ]
 }
