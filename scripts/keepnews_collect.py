@@ -57,6 +57,8 @@ def main():
                     r["good"] = r["source"] == "Good News Network" or "upside" in r["feed"] or bool(GOOD.search(r["title"]))
                     items.append(r)
     print(f"{a.date}: {len(items)} items, good candidates {sum(i['good'] for i in items)}", file=sys.stderr)
+    if len(items) < 50:
+        sys.exit("수집 결과가 너무 적습니다. 피드 접속을 확인하세요.")
     out = json.dumps(items, ensure_ascii=False, indent=1)
     open(a.out, "w").write(out) if a.out else print(out)
 

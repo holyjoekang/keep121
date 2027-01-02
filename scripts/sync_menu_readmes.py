@@ -32,6 +32,7 @@ BUILDERS = {
     "scripts/publish_guide": "guide",
     "scripts/expert_media/": "expert",
     "scripts/refresh_goodnews": "news",
+    "scripts/keepnews_": "news",
     "scripts/signal_": "signal",
     "scripts/build_expert": "expert",
     "scripts/build_home": "home",

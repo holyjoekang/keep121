@@ -9,6 +9,8 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent / "news"
 date, cand, picks = sys.argv[1:4]
+if datetime.now(timezone.utc) < datetime.fromisoformat(date + "T06:00:00+09:00"):
+    sys.exit(f"{date} 06:00 KST 이전에는 발행하지 않습니다.")
 found = {i["url"]: i for i in json.load(open(cand))}
 spec = json.load(open(picks))
 path = root / "archive" / f"{date}.json"
